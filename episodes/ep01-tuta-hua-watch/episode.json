@@ -1,0 +1,48 @@
+{
+  "id": "ep01",
+  "slug": "ep01-tuta-hua-watch",
+  "title": "Tuta Hua Watch (Broken Watch, Full Heart)",
+  "duration_s": 30.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "heygen-rajan",
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 15.42,
+    "bgm1_vol": 0.50,
+    "bgm2_vol": 0.45,
+    "rain": "10.10-15.42",
+    "rain_vol": 0.24,
+    "sfx": [
+      {"file": "audio/sfx_whoosh.wav", "at": 5.18, "gain": 0.15, "lp": 1600, "trim": 0.45},
+      {"file": "audio/sfx_whoosh.wav", "at": 9.98, "gain": 0.16, "lp": 1500, "trim": 0.45},
+      {"file": "audio/sfx_bag_thud.wav", "at": 12.15, "gain": 0.24, "lp": 650, "trim": 0.35},
+      {"file": "audio/sfx_whoosh.wav", "at": 15.32, "gain": 0.16, "lp": 1500, "trim": 0.45},
+      {"file": "audio/sfx_alarm_chime.wav", "at": 21.34, "gain": 0.22, "lp": 2200, "trim": 1.30},
+      {"file": "audio/sfx_whoosh.wav", "at": 24.48, "gain": 0.14, "lp": 1400, "trim": 0.45}
+    ]
+  },
+  "youtube": {
+    "title": "Watchman Ki Ghadi 10:10 Par Kyun Ruki Thi? | Emotional Hinglish Story #shorts",
+    "description": "Roz subah coaching ke gate par bacche unki ruki hui ghadi dekh kar hanste the... par baarish ki us shaam jab bag gira, sabki aankhein bhar aayin.\n\nHar khamoshi ke peeche ek waada hota hai.\n\n#Shorts #HinglishStory #EmotionalStory #MoralStory #2DAnimation #WatchmanUncle",
+    "tags": [
+      "shorts",
+      "hinglish story",
+      "emotional short",
+      "father sacrifice",
+      "moral story",
+      "2d animation",
+      "hindi story"
+    ],
+    "category_id": "24",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "Watchman uncle ki ghadi hamesha 10:10 par kyun atki rehti thi? ⌚💔➡️🎓\n\nBaarish wali us shaam ne sabka nazariya badal diya. Har khamoshi ke peeche ek waada hota hai.\n\n#HinglishStories #EmotionalReel #ReelsIndia #ShortFilm #MoralStory #2DAnimation"
+  }
+}

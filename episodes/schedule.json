@@ -1,0 +1,106 @@
+{
+  "timezone": "Asia/Kolkata (+05:30)",
+  "default_publish_time_ist": "19:30",
+  "platforms": ["youtube_shorts", "instagram_reels"],
+  "queue": [
+    {
+      "id": "ep00",
+      "slug": "ep00-kabir-hidden-truth",
+      "title": "Bina Sach Jaane Judge Mat Karo | Kabir Ka Asli Sach",
+      "status": "ready",
+      "publish_at_ist": "2026-12-20T19:30:00+05:30",
+      "publish_at_utc": "2026-12-20T14:00:00Z",
+      "engine": "story-shorts-studio"
+    },
+    {
+      "id": "ep01",
+      "slug": "ep01-tuta-hua-watch",
+      "title": "Watchman Ki Ghadi 10:10 Par Kyun Ruki Thi?",
+      "status": "ready",
+      "publish_at_ist": "2026-12-21T19:30:00+05:30",
+      "publish_at_utc": "2026-12-21T14:00:00Z",
+      "engine": "story-shorts-studio"
+    },
+    {
+      "id": "ep02",
+      "slug": "ep02-do-rupaye-ki-chalk",
+      "title": "Do Rupaye Ki Chalk Box",
+      "status": "planned",
+      "publish_at_ist": "2026-12-22T19:30:00+05:30",
+      "publish_at_utc": "2026-12-22T14:00:00Z",
+      "engine": "story-shorts-studio"
+    },
+    {
+      "id": "ep03",
+      "slug": "ep03-khali-school-bag",
+      "title": "Attitude Girl Ka Khali School Bag",
+      "status": "planned",
+      "publish_at_ist": "2026-12-23T19:30:00+05:30",
+      "publish_at_utc": "2026-12-23T14:00:00Z",
+      "engine": "story-shorts-studio"
+    },
+    {
+      "id": "ep04",
+      "slug": "ep04-chaiwale-ki-laal-diary",
+      "title": "Chaiwale Ki 1 Rupee Laal Diary",
+      "status": "planned",
+      "publish_at_ist": "2026-12-24T19:30:00+05:30",
+      "publish_at_utc": "2026-12-24T14:00:00Z",
+      "engine": "story-shorts-studio"
+    },
+    {
+      "id": "ep05",
+      "slug": "ep05-airplane-window-hole",
+      "title": "Airplane Window Ka Tiny Hole Mystery",
+      "status": "planned",
+      "publish_at_ist": "2026-12-25T19:30:00+05:30",
+      "publish_at_utc": "2026-12-25T14:00:00Z",
+      "engine": "zero-keyframe-director"
+    },
+    {
+      "id": "ep06",
+      "slug": "ep06-thumba-cycle-rocket",
+      "title": "1963: Cycle Par India Ka Pehla Rocket (ISRO)",
+      "status": "planned",
+      "publish_at_ist": "2026-12-26T19:30:00+05:30",
+      "publish_at_utc": "2026-12-26T14:00:00Z",
+      "engine": "zero-keyframe-director"
+    },
+    {
+      "id": "ep07",
+      "slug": "ep07-mangalyaan-450-crore",
+      "title": "450 Crore Mein Mars: Gravity Movie Se Sasta Mission",
+      "status": "planned",
+      "publish_at_ist": "2026-12-27T19:30:00+05:30",
+      "publish_at_utc": "2026-12-27T14:00:00Z",
+      "engine": "story-shorts-studio"
+    },
+    {
+      "id": "ep08",
+      "slug": "ep08-blue-eraser-myth",
+      "title": "Blue Eraser Ka Jhooth: Copy Kyun Phatti Hai?",
+      "status": "planned",
+      "publish_at_ist": "2026-12-28T19:30:00+05:30",
+      "publish_at_utc": "2026-12-28T14:00:00Z",
+      "engine": "story-shorts-studio"
+    },
+    {
+      "id": "ep09",
+      "slug": "ep09-mona-lisa-theft-1911",
+      "title": "1911 Mein Chor Ne Mona Lisa Ko Famous Kaise Banaya?",
+      "status": "planned",
+      "publish_at_ist": "2026-12-29T19:30:00+05:30",
+      "publish_at_utc": "2026-12-29T14:00:00Z",
+      "engine": "zero-keyframe-director"
+    },
+    {
+      "id": "ep10",
+      "slug": "ep10-real-csv-15min-leak",
+      "title": "15 Minute Roz = Saal Ke 91 Ghante Gayab (Real CSV Proof)",
+      "status": "planned",
+      "publish_at_ist": "2026-12-30T19:30:00+05:30",
+      "publish_at_utc": "2026-12-30T14:00:00Z",
+      "engine": "story-shorts-studio"
+    }
+  ]
+}

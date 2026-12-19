@@ -1,0 +1,4 @@
+# Runtime core uses Python 3.11+ stdlib + system FFmpeg + Node Playwright.
+# Optional offline TTS fallback dependencies for headless CI episodes without pre-baked HeyGen audio:
+# kokoro-onnx>=0.4.0
+# soundfile>=0.12.1

@@ -1,0 +1,14 @@
+{
+  "name": "shorts-factory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic 1080x1920 animated Shorts factory with studio audio mastering, GitHub Actions CI build/release, and Zapier YouTube Shorts + Instagram Reels scheduling.",
+  "scripts": {
+    "env": "node scripts/check_env.mjs",
+    "build:next": "python scripts/build_episode.py --next-ready"
+  },
+  "dependencies": {
+    "playwright-core": "^1.51.0"
+  }
+}

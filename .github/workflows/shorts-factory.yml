@@ -1,0 +1,164 @@
+name: Build & Schedule Short via Zapier
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode_slug:
+        description: "Episode folder name (e.g. ep01-tuta-hua-watch) or 'next' for next ready item in schedule.json"
+        required: true
+        default: "next"
+      publish_now:
+        description: "Ignore schedule.json future timestamp and ask Zapier to post immediately"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Test webhook payload without uploading live videos"
+        type: boolean
+        default: false
+  schedule:
+    # 12:00 UTC = 17:30 IST daily queue runner (builds & arms next ready unreleased episode)
+    - cron: "0 12 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-trigger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FFmpeg & Fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation
+
+      - name: Install Node dependencies & Playwright Chromium
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+
+      - name: Collect Existing Release Tags
+        id: releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAGS=$(gh release list --limit 100 --json tagName -q '[.[].tagName] | join(",")' || echo "")
+          echo "existing=$TAGS" >> "$GITHUB_OUTPUT"
+
+      - name: Build, Master (-14 LUFS) & Verify Short
+        run: |
+          EP="${{ github.event.inputs.episode_slug || 'next' }}"
+          EXTRA=""
+          if [ "${{ github.event.inputs.publish_now }}" = "true" ]; then
+            EXTRA="$EXTRA --publish-now"
+          fi
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            EXTRA="$EXTRA --dry-run"
+          fi
+          if [ "$EP" = "next" ]; then
+            python scripts/build_episode.py --next-ready --skip-tags "${{ steps.releases.outputs.existing }}" $EXTRA
+          else
+            python scripts/build_episode.py --episode "$EP" $EXTRA
+          fi
+
+      - name: Read build metadata
+        id: meta
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          p = json.loads(pathlib.Path('dist/publish_payload.json').read_text(encoding='utf-8'))
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+              f.write(f"tag={p['release_tag']}\n")
+              f.write(f"slug={p['slug']}\n")
+              f.write(f"title={p['title']}\n")
+              f.write(f"video_file=dist/{p['video_filename']}\n")
+              f.write(f"sheet_file=dist/{p['slug']}_contact_sheet.jpg\n")
+          PY
+
+      - name: Upload Build Proof Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.meta.outputs.slug }}-build
+          path: |
+            dist/*.mp4
+            dist/*.jpg
+            dist/*.json
+
+      - name: Publish MP4 to GitHub Release (Public HTTPS Asset for Zapier)
+        if: ${{ github.event.inputs.dry_run != true }}
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: "${{ steps.meta.outputs.title }}"
+          files: |
+            ${{ steps.meta.outputs.video_file }}
+            ${{ steps.meta.outputs.sheet_file }}
+          draft: false
+          prerelease: false
+
+      - name: Inject Direct Video URL & POST to Zapier Webhook
+        id: webhook
+        env:
+          ZAPIER_WEBHOOK_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
+          REPO: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, urllib.request, sys
+          if not os.environ.get('ZAPIER_WEBHOOK_URL'):
+              print('::warning::ZAPIER_WEBHOOK_URL secret is not configured; skipping Zapier trigger.')
+              sys.exit(0)
+          p_path = pathlib.Path('dist/publish_payload.json')
+          payload = json.loads(p_path.read_text(encoding='utf-8'))
+          if not payload.get('dry_run'):
+              tag = payload['release_tag']
+              fn = payload['video_filename']
+              payload['video_url'] = f"https://github.com/{os.environ['REPO']}/releases/download/{tag}/{fn}"
+          else:
+              payload['video_url'] = "https://example.com/dry-run-placeholder.mp4"
+          p_path.write_text(json.dumps(payload, indent=2), encoding='utf-8')
+          req = urllib.request.Request(
+              os.environ['ZAPIER_WEBHOOK_URL'],
+              data=json.dumps(payload).encode('utf-8'),
+              headers={'Content-Type': 'application/json', 'User-Agent': 'ShortsFactory-CI/1.0'},
+              method='POST',
+          )
+          with urllib.request.urlopen(req, timeout=30) as resp:
+              print('Zapier webhook status:', resp.status, resp.read().decode('utf-8', 'replace'))
+          if not payload.get('dry_run'):
+              with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+                  f.write("sent=true\n")
+          PY
+
+      - name: Mark Dispatched in schedule.json
+        if: ${{ steps.webhook.outputs.sent == 'true' }}
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          p = pathlib.Path('episodes/schedule.json')
+          sched = json.loads(p.read_text(encoding='utf-8'))
+          slug = "${{ steps.meta.outputs.slug }}"
+          changed = False
+          for item in sched.get('queue', []):
+              if item.get('slug') == slug and item.get('status') == 'ready':
+                  item['status'] = 'queued_to_zapier'
+                  changed = True
+          if changed:
+              p.write_text(json.dumps(sched, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          PY
+          git config user.name "shorts-factory-bot"
+          git config user.email "shorts-factory-bot@users.noreply.github.com"
+          git add episodes/schedule.json
+          git diff --cached --quiet || (git commit -m "chore(schedule): mark ${{ steps.meta.outputs.slug }} queued_to_zapier [skip ci]" && git push) || echo "::warning::Could not push schedule.json update (protected branch?); existing GitHub Release tag still prevents duplicate cron runs."

@@ -1,0 +1,812 @@
+[
+  {
+    "start": 0.251,
+    "end": 1.171,
+    "words": [
+      {
+        "text": "School",
+        "start": 0.251,
+        "end": 0.586,
+        "hi": null
+      },
+      {
+        "text": "mein",
+        "start": 0.627,
+        "end": 0.809,
+        "hi": null
+      },
+      {
+        "text": "roz",
+        "start": 0.878,
+        "end": 1.109,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.171,
+    "end": 1.924,
+    "words": [
+      {
+        "text": "paanch",
+        "start": 1.171,
+        "end": 1.506,
+        "hi": "GOLD"
+      },
+      {
+        "text": "tiffin",
+        "start": 1.589,
+        "end": 1.882,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 1.924,
+    "end": 2.761,
+    "words": [
+      {
+        "text": "cheente",
+        "start": 1.924,
+        "end": 2.238,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "dekh,",
+        "start": 2.301,
+        "end": 2.51,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 2.761,
+    "end": 3.807,
+    "words": [
+      {
+        "text": "har",
+        "start": 2.761,
+        "end": 3.012,
+        "hi": null
+      },
+      {
+        "text": "koi",
+        "start": 3.054,
+        "end": 3.263,
+        "hi": null
+      },
+      {
+        "text": "Kabir",
+        "start": 3.305,
+        "end": 3.597,
+        "hi": "GOLD"
+      },
+      {
+        "text": "se",
+        "start": 3.639,
+        "end": 3.744,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 3.807,
+    "end": 4.574,
+    "words": [
+      {
+        "text": "nafrat",
+        "start": 3.807,
+        "end": 4.058,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "karta",
+        "start": 4.099,
+        "end": 4.329,
+        "hi": null
+      },
+      {
+        "text": "tha.",
+        "start": 4.392,
+        "end": 4.434,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 4.727,
+    "end": 5.48,
+    "words": [
+      {
+        "text": "Har",
+        "start": 4.727,
+        "end": 4.894,
+        "hi": null
+      },
+      {
+        "text": "shaam",
+        "start": 4.978,
+        "end": 5.229,
+        "hi": null
+      },
+      {
+        "text": "woh",
+        "start": 5.312,
+        "end": 5.417,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 5.48,
+    "end": 6.358,
+    "words": [
+      {
+        "text": "park",
+        "start": 5.48,
+        "end": 5.772,
+        "hi": "GOLD"
+      },
+      {
+        "text": "ke",
+        "start": 5.814,
+        "end": 5.898,
+        "hi": null
+      },
+      {
+        "text": "pipe",
+        "start": 5.94,
+        "end": 6.149,
+        "hi": null
+      },
+      {
+        "text": "par",
+        "start": 6.233,
+        "end": 6.316,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 6.358,
+    "end": 7.362,
+    "words": [
+      {
+        "text": "chillaakar",
+        "start": 6.358,
+        "end": 6.902,
+        "hi": null
+      },
+      {
+        "text": "besure",
+        "start": 6.944,
+        "end": 7.32,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 7.362,
+    "end": 8.115,
+    "words": [
+      {
+        "text": "gaane",
+        "start": 7.362,
+        "end": 7.592,
+        "hi": null
+      },
+      {
+        "text": "gaata,",
+        "start": 7.655,
+        "end": 7.892,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 8.115,
+    "end": 9.119,
+    "words": [
+      {
+        "text": "taaki",
+        "start": 8.115,
+        "end": 8.366,
+        "hi": null
+      },
+      {
+        "text": "chhote",
+        "start": 8.408,
+        "end": 8.742,
+        "hi": null
+      },
+      {
+        "text": "bachche",
+        "start": 8.826,
+        "end": 9.056,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 9.119,
+    "end": 9.97,
+    "words": [
+      {
+        "text": "darkar",
+        "start": 9.119,
+        "end": 9.37,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "bhaag",
+        "start": 9.412,
+        "end": 9.579,
+        "hi": null
+      },
+      {
+        "text": "jaayein.",
+        "start": 9.663,
+        "end": 9.83,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 10.31,
+    "end": 11.021,
+    "words": [
+      {
+        "text": "Par",
+        "start": 10.31,
+        "end": 10.52,
+        "hi": null
+      },
+      {
+        "text": "ek",
+        "start": 10.561,
+        "end": 10.645,
+        "hi": null
+      },
+      {
+        "text": "baarish",
+        "start": 10.687,
+        "end": 10.938,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 11.021,
+    "end": 11.642,
+    "words": [
+      {
+        "text": "wali",
+        "start": 11.021,
+        "end": 11.21,
+        "hi": null
+      },
+      {
+        "text": "shaam,",
+        "start": 11.273,
+        "end": 11.482,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 11.858,
+    "end": 12.736,
+    "words": [
+      {
+        "text": "hum",
+        "start": 11.858,
+        "end": 11.984,
+        "hi": null
+      },
+      {
+        "text": "chupchaap",
+        "start": 12.067,
+        "end": 12.653,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 12.736,
+    "end": 13.28,
+    "words": [
+      {
+        "text": "uske",
+        "start": 12.736,
+        "end": 12.925,
+        "hi": null
+      },
+      {
+        "text": "peeche",
+        "start": 12.988,
+        "end": 13.197,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 13.28,
+    "end": 13.88,
+    "words": [
+      {
+        "text": "ghar",
+        "start": 13.28,
+        "end": 13.406,
+        "hi": null
+      },
+      {
+        "text": "tak",
+        "start": 13.448,
+        "end": 13.573,
+        "hi": null
+      },
+      {
+        "text": "gaye.",
+        "start": 13.657,
+        "end": 13.74,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 14.075,
+    "end": 14.995,
+    "words": [
+      {
+        "text": "Kabir",
+        "start": 14.075,
+        "end": 14.326,
+        "hi": "GOLD"
+      },
+      {
+        "text": "ne",
+        "start": 14.368,
+        "end": 14.493,
+        "hi": null
+      },
+      {
+        "text": "kuch",
+        "start": 14.535,
+        "end": 14.661,
+        "hi": null
+      },
+      {
+        "text": "nahi",
+        "start": 14.744,
+        "end": 14.954,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 14.995,
+    "end": 15.448,
+    "words": [
+      {
+        "text": "cheena",
+        "start": 14.995,
+        "end": 15.184,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "tha.",
+        "start": 15.246,
+        "end": 15.288,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 15.79,
+    "end": 16.459,
+    "words": [
+      {
+        "text": "Woh",
+        "start": 15.79,
+        "end": 15.937,
+        "hi": null
+      },
+      {
+        "text": "school",
+        "start": 15.999,
+        "end": 16.25,
+        "hi": null
+      },
+      {
+        "text": "ke",
+        "start": 16.292,
+        "end": 16.397,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 16.459,
+    "end": 17.003,
+    "words": [
+      {
+        "text": "dustbin",
+        "start": 16.459,
+        "end": 16.794,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "se",
+        "start": 16.836,
+        "end": 16.94,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 17.003,
+    "end": 17.505,
+    "words": [
+      {
+        "text": "bache",
+        "start": 17.003,
+        "end": 17.15,
+        "hi": null
+      },
+      {
+        "text": "tiffin",
+        "start": 17.212,
+        "end": 17.463,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 17.505,
+    "end": 18.174,
+    "words": [
+      {
+        "text": "uthaakar,",
+        "start": 17.505,
+        "end": 17.924,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 18.174,
+    "end": 19.22,
+    "words": [
+      {
+        "text": "apni",
+        "start": 18.174,
+        "end": 18.488,
+        "hi": null
+      },
+      {
+        "text": "andhi",
+        "start": 18.551,
+        "end": 18.802,
+        "hi": "GOLD"
+      },
+      {
+        "text": "daadi",
+        "start": 18.886,
+        "end": 19.137,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 19.22,
+    "end": 19.973,
+    "words": [
+      {
+        "text": "aur",
+        "start": 19.22,
+        "end": 19.346,
+        "hi": null
+      },
+      {
+        "text": "chhoti",
+        "start": 19.387,
+        "end": 19.701,
+        "hi": "GOLD"
+      },
+      {
+        "text": "behan",
+        "start": 19.764,
+        "end": 19.931,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 19.973,
+    "end": 20.824,
+    "words": [
+      {
+        "text": "ka",
+        "start": 19.973,
+        "end": 20.057,
+        "hi": null
+      },
+      {
+        "text": "pet",
+        "start": 20.099,
+        "end": 20.224,
+        "hi": "GOLD"
+      },
+      {
+        "text": "bharta",
+        "start": 20.308,
+        "end": 20.559,
+        "hi": null
+      },
+      {
+        "text": "tha.",
+        "start": 20.642,
+        "end": 20.684,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 21.375,
+    "end": 22.212,
+    "words": [
+      {
+        "text": "Woh",
+        "start": 21.375,
+        "end": 21.626,
+        "hi": null
+      },
+      {
+        "text": "park",
+        "start": 21.71,
+        "end": 21.961,
+        "hi": null
+      },
+      {
+        "text": "mein",
+        "start": 22.003,
+        "end": 22.156,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 22.212,
+    "end": 23.299,
+    "words": [
+      {
+        "text": "zor",
+        "start": 22.212,
+        "end": 22.379,
+        "hi": "GOLD"
+      },
+      {
+        "text": "se",
+        "start": 22.421,
+        "end": 22.526,
+        "hi": null
+      },
+      {
+        "text": "gaata",
+        "start": 22.588,
+        "end": 22.818,
+        "hi": null
+      },
+      {
+        "text": "tha,",
+        "start": 22.881,
+        "end": 23.048,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 23.299,
+    "end": 24.011,
+    "words": [
+      {
+        "text": "taaki",
+        "start": 23.299,
+        "end": 23.53,
+        "hi": null
+      },
+      {
+        "text": "koi",
+        "start": 23.592,
+        "end": 23.718,
+        "hi": null
+      },
+      {
+        "text": "uske",
+        "start": 23.76,
+        "end": 23.948,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 24.011,
+    "end": 24.805,
+    "words": [
+      {
+        "text": "bhookhe",
+        "start": 24.011,
+        "end": 24.345,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "pet",
+        "start": 24.429,
+        "end": 24.596,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "ki",
+        "start": 24.638,
+        "end": 24.743,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 24.805,
+    "end": 25.573,
+    "words": [
+      {
+        "text": "awaaz",
+        "start": 24.805,
+        "end": 25.056,
+        "hi": "GOLD"
+      },
+      {
+        "text": "na",
+        "start": 25.098,
+        "end": 25.14,
+        "hi": null
+      },
+      {
+        "text": "sun",
+        "start": 25.182,
+        "end": 25.349,
+        "hi": null
+      },
+      {
+        "text": "le.",
+        "start": 25.391,
+        "end": 25.433,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 26.06,
+    "end": 26.562,
+    "words": [
+      {
+        "text": "Agli",
+        "start": 26.06,
+        "end": 26.249,
+        "hi": null
+      },
+      {
+        "text": "subah",
+        "start": 26.311,
+        "end": 26.52,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 26.562,
+    "end": 27.692,
+    "words": [
+      {
+        "text": "gate",
+        "start": 26.562,
+        "end": 26.771,
+        "hi": null
+      },
+      {
+        "text": "khaali",
+        "start": 26.813,
+        "end": 27.043,
+        "hi": "GOLD"
+      },
+      {
+        "text": "nahi",
+        "start": 27.106,
+        "end": 27.273,
+        "hi": null
+      },
+      {
+        "text": "tha.",
+        "start": 27.315,
+        "end": 27.357,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 27.692,
+    "end": 28.361,
+    "words": [
+      {
+        "text": "Paanch",
+        "start": 27.692,
+        "end": 27.943,
+        "hi": "GOLD"
+      },
+      {
+        "text": "dost",
+        "start": 28.026,
+        "end": 28.277,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 28.361,
+    "end": 28.737,
+    "words": [
+      {
+        "text": "uske",
+        "start": 28.361,
+        "end": 28.528,
+        "hi": null
+      },
+      {
+        "text": "liye",
+        "start": 28.57,
+        "end": 28.696,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 28.737,
+    "end": 29.323,
+    "words": [
+      {
+        "text": "garam",
+        "start": 28.737,
+        "end": 28.947,
+        "hi": "GOLD"
+      },
+      {
+        "text": "tiffin",
+        "start": 28.988,
+        "end": 29.281,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 29.323,
+    "end": 30.199,
+    "words": [
+      {
+        "text": "lekar",
+        "start": 29.323,
+        "end": 29.49,
+        "hi": null
+      },
+      {
+        "text": "khade",
+        "start": 29.532,
+        "end": 29.727,
+        "hi": null
+      },
+      {
+        "text": "the.",
+        "start": 29.783,
+        "end": 29.959,
+        "hi": null
+      }
+    ]
+  }
+]

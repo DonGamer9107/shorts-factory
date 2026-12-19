@@ -1,0 +1,40 @@
+{
+  "id": "ep00",
+  "slug": "ep00-kabir-hidden-truth",
+  "title": "Kabir's Hidden Truth (Asli Sach)",
+  "duration_s": 32.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "heygen-rajan",
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 13.95,
+    "bgm1_vol": 0.50,
+    "bgm2_vol": 0.44,
+    "rain": "9.9-15.2",
+    "rain_vol": 0.25
+  },
+  "youtube": {
+    "title": "Bina Sach Jaane Judge Mat Karo | Kabir Ka Asli Sach #shorts #hinglish",
+    "description": "School mein sab use bully samajhte the... par baarish wali us shaam ne sab kuch badal diya.\n\nWatch till the end for the real reason.\n\n#Shorts #HindiStory #MoralStory #Hinglish #2DAnimation #HeartTouching",
+    "tags": [
+      "shorts",
+      "hinglish story",
+      "moral story",
+      "emotional short",
+      "2d animation",
+      "hindi story",
+      "kabir"
+    ],
+    "category_id": "24",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "Bina sach jaane kisi ko judge mat karo. 💔➡️❤️\n\nKabir roz park mein besure gaane kyun gaata tha? Aakhri 5 second miss mat karna.\n\n#HinglishStories #EmotionalStory #ReelsIndia #ShortFilm #2DAnimation #MoralStory"
+  }
+}
