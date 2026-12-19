@@ -1,0 +1,47 @@
+{
+  "id": "ep02",
+  "slug": "ep02-do-rupaye-ki-chalk",
+  "title": "Do Rupaye Ki Chalk (The Two-Inch Chalk Box)",
+  "duration_s": 30.2,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "heygen-rajan",
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 18.12,
+    "bgm1_vol": 0.50,
+    "bgm2_vol": 0.45,
+    "rain": "11.62-18.12",
+    "rain_vol": 0.18,
+    "sfx": [
+      {"file": "audio/sfx_tin_clink.wav", "at": 3.85, "gain": 0.22, "lp": 1800, "trim": 0.40},
+      {"file": "audio/sfx_whoosh.wav", "at": 6.12, "gain": 0.15, "lp": 1500, "trim": 0.45},
+      {"file": "audio/sfx_whoosh.wav", "at": 11.52, "gain": 0.16, "lp": 1500, "trim": 0.45},
+      {"file": "audio/sfx_whoosh.wav", "at": 18.02, "gain": 0.16, "lp": 1400, "trim": 0.45},
+      {"file": "audio/sfx_chime.wav", "at": 23.22, "gain": 0.22, "lp": 2200, "trim": 1.30}
+    ]
+  },
+  "youtube": {
+    "title": "Verma Sir Tooti Chalk Jeb Mein Kyun Chhupate The? | Hinglish Story #shorts",
+    "description": "Puri class unhe kanjoos samajhti thi... par flyover ke neeche raat ke ujaale ne sabki aankhein khol din.\n\nKanjoosi nahi, kisi ka kal likha tha.\n\n#Shorts #HinglishStory #TeacherStory #EmotionalStory #MoralStory #2DAnimation",
+    "tags": [
+      "shorts",
+      "hinglish story",
+      "teacher story",
+      "emotional short",
+      "moral story",
+      "2d animation",
+      "hindi story"
+    ],
+    "category_id": "24",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "Class ke sabse 'kanjoos' teacher 2 inch ki chalk bhi kyun chhupa lete the? 🖍️💔➡️✨\n\nStation ke flyover ke neeche ka sach dekh kar aankhein bhar aayengi. Kanjoosi nahi, kisi ka kal likha tha.\n\n#HinglishStories #TeacherRespect #EmotionalReel #ReelsIndia #ShortFilm #MoralStory"
+  }
+}
