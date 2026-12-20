@@ -1,0 +1,51 @@
+name: Hourly Dashboard Updater
+
+on:
+  schedule:
+    # Runs every hour on the hour (UTC) to capture all queue, CI, release, and commit updates
+    - cron: "0 * * * *"
+  release:
+    types: [published]
+  push:
+    branches: ["main"]
+    paths:
+      - "episodes/**"
+      - "ROADMAP_OTHER_PLANS.md"
+      - "scripts/build_dashboard.py"
+      - ".github/workflows/**"
+      - "docs/index.html"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-dashboard:
+    if: ${{ !contains(github.event.head_commit.message, '[skip ci]') }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: dashboard-sync
+      cancel-in-progress: true
+    steps:
+      - name: Checkout repository (with commit history)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build Dashboard Snapshot (JSON + JS)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/build_dashboard.py --fetch-github
+
+      - name: Commit & Push Updated Snapshot ([skip ci])
+        run: |
+          git config user.name "shorts-factory-bot"
+          git config user.email "shorts-factory-bot@users.noreply.github.com"
+          git add docs/data/status.json docs/data/status.js
+          git diff --cached --quiet || (git commit -m "chore(dashboard): hourly status snapshot [skip ci]" && git pull --rebase origin main && git push)

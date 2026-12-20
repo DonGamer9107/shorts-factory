@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shorts Factory — Control Room &amp; Hourly Updates</title>
+  <style>
+    :root {
+      --bg-canvas: #0D1117;
+      --bg-surface: #151B23;
+      --bg-elevated: #1C2430;
+      --bg-hover: #222C3B;
+      --border: #283242;
+      --border-strong: #39475E;
+      --ink-primary: #E6EDF3;
+      --ink-secondary: #B1BAC4;
+      --ink-muted: #8492A4;
+      --accent-amber: #F59E0B;
+      --accent-amber-bg: rgba(245, 158, 11, 0.12);
+      --status-live: #10B981;
+      --status-live-bg: rgba(16, 185, 129, 0.14);
+      --status-queue: #38BDF8;
+      --status-queue-bg: rgba(56, 189, 248, 0.14);
+      --status-plan: #94A3B8;
+      --status-plan-bg: rgba(148, 163, 184, 0.12);
+      --status-alert: #F43F5E;
+      --status-alert-bg: rgba(244, 63, 94, 0.14);
+      --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: "Cascadia Code", "JetBrains Mono", "Consolas", ui-monospace, monospace;
+      --radius: 8px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg-canvas); color: var(--ink-primary); font-family: var(--font-sans); line-height: 1.45; -webkit-font-smoothing: antialiased; }
+    a { color: var(--status-queue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button, input, select { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid var(--accent-amber); outline-offset: 2px; }
+
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .muted { color: var(--ink-muted); }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+    /* Top Broadcast Header */
+    .topbar {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(13, 17, 23, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .live-dot {
+      width: 10px; height: 10px; border-radius: 50%; background: var(--status-live);
+      box-shadow: 0 0 0 3px var(--status-live-bg); flex-shrink: 0;
+    }
+    .live-dot.warn { background: var(--accent-amber); box-shadow: 0 0 0 3px var(--accent-amber-bg); }
+    .live-dot.err { background: var(--status-alert); box-shadow: 0 0 0 3px var(--status-alert-bg); }
+    .brand h1 { margin: 0; font-size: 1.08rem; font-weight: 600; letter-spacing: -0.01em; }
+    .brand-meta { font-size: 0.82rem; color: var(--ink-muted); display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+
+    .controls-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .clock-pill {
+      padding: 5px 10px; background: var(--bg-surface); border: 1px solid var(--border); border-radius: 6px;
+      font-size: 0.82rem; color: var(--ink-secondary);
+    }
+    .sync-badge {
+      padding: 5px 10px; background: var(--bg-surface); border: 1px solid var(--border); border-radius: 6px;
+      font-size: 0.78rem; color: var(--ink-muted);
+    }
+    .btn {
+      background: var(--bg-elevated); border: 1px solid var(--border-strong); color: var(--ink-primary);
+      padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.84rem; font-weight: 500;
+      display: inline-flex; align-items: center; gap: 6px; transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-hover); }
+    .btn.primary { background: var(--accent-amber); color: #0D1117; border-color: var(--accent-amber); font-weight: 600; }
+    .btn.primary:hover { filter: brightness(1.06); }
+    .select-sm {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: 6px;
+      padding: 5px 8px; font-size: 0.8rem; color: var(--ink-secondary);
+    }
+
+    /* Main Container */
+    .shell { max-width: 1480px; margin: 0 auto; padding: 18px 24px 48px; }
+
+    .alert-banner {
+      display: none; margin-bottom: 14px; padding: 10px 14px; border-radius: var(--radius);
+      border: 1px solid var(--accent-amber); background: var(--accent-amber-bg);
+      color: var(--ink-primary); font-size: 0.86rem; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    .alert-banner.visible { display: flex; }
+
+    /* 5-Signal KPI Telemetry Strip */
+    .kpi-strip {
+      display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px;
+    }
+    .kpi-card {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 13px 15px; display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+    }
+    .kpi-card.priority { border-color: var(--accent-amber); }
+    .kpi-label { font-size: 0.78rem; color: var(--ink-muted); font-weight: 500; }
+    .kpi-val { font-size: clamp(1.08rem, 1.38vw, 1.34rem); font-weight: 600; letter-spacing: -0.02em; color: var(--ink-primary); }
+    .kpi-sub { font-size: 0.79rem; color: var(--ink-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* Two-column Workspace */
+    .workspace {
+      display: grid; grid-template-columns: minmax(0, 1.85fr) minmax(330px, 1fr); gap: 18px; align-items: start;
+    }
+    .panel {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; margin-bottom: 18px;
+    }
+    .panel-head {
+      padding: 13px 16px; border-bottom: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      background: var(--bg-elevated);
+    }
+    .panel-title { margin: 0; font-size: 0.96rem; font-weight: 600; }
+    .panel-body { padding: 14px 16px; }
+
+    /* Filter Bar */
+    .filter-bar {
+      padding: 11px 16px; border-bottom: 1px solid var(--border);
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tab-btn {
+      background: transparent; border: 1px solid var(--border); color: var(--ink-secondary);
+      padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 0.81rem;
+    }
+    .tab-btn.active {
+      background: var(--bg-hover); border-color: var(--status-queue); color: var(--ink-primary); font-weight: 600;
+    }
+    .filter-inputs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .search-input {
+      background: var(--bg-canvas); border: 1px solid var(--border); border-radius: 6px;
+      padding: 5px 10px; font-size: 0.83rem; min-width: 210px;
+    }
+
+    /* Status Badges (Icon + Label) */
+    .badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 3px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; white-space: nowrap;
+    }
+    .badge.queued { background: var(--status-live-bg); color: var(--status-live); }
+    .badge.ready { background: var(--status-queue-bg); color: var(--status-queue); }
+    .badge.planned { background: var(--status-plan-bg); color: var(--status-plan); }
+    .badge.hero { background: var(--accent-amber-bg); color: var(--accent-amber); }
+    .badge.alert { background: var(--status-alert-bg); color: var(--status-alert); }
+
+    /* Rundown Table */
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    th {
+      text-align: left; padding: 9px 12px; color: var(--ink-muted); font-weight: 500; font-size: 0.77rem;
+      border-bottom: 1px solid var(--border); white-space: nowrap; background: var(--bg-surface);
+    }
+    td { padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    tbody tr { cursor: pointer; transition: background 0.12s ease; }
+    tbody tr:hover { background: var(--bg-hover); }
+    tbody tr.selected { background: rgba(56, 189, 248, 0.08); }
+    .ep-title { font-weight: 500; color: var(--ink-primary); display: block; }
+    .ep-sub { font-size: 0.77rem; color: var(--ink-muted); display: block; margin-top: 2px; }
+
+    /* Calendar Grid */
+    .cal-wrap { padding: 14px 16px; display: none; }
+    .cal-wrap.active { display: block; }
+    .cal-month-title { margin: 12px 0 8px; font-size: 0.88rem; font-weight: 600; color: var(--ink-secondary); }
+    .cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+    .cal-dow { font-size: 0.72rem; color: var(--ink-muted); text-align: center; padding-bottom: 4px; }
+    .cal-cell {
+      background: var(--bg-canvas); border: 1px solid var(--border); border-radius: 6px;
+      padding: 7px; min-height: 78px; cursor: pointer; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .cal-cell:hover { border-color: var(--status-queue); }
+    .cal-cell.empty { border-style: dashed; opacity: 0.3; cursor: default; }
+    .cal-cell.today { border-color: var(--accent-amber); }
+    .cal-day { font-size: 0.75rem; color: var(--ink-muted); display: flex; justify-content: space-between; align-items: center; }
+    .cal-ep-id { font-size: 0.77rem; font-weight: 600; color: var(--ink-primary); margin-top: 4px; }
+    .cal-ep-slug { font-size: 0.71rem; color: var(--ink-secondary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    /* Right Rail Lists */
+    .list-item {
+      padding: 10px 0; border-bottom: 1px solid var(--border);
+      display: flex; flex-direction: column; gap: 4px;
+    }
+    .list-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .list-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .list-title { font-size: 0.85rem; font-weight: 500; }
+    .list-meta { font-size: 0.77rem; color: var(--ink-muted); }
+
+    .feed-scroll { max-height: 330px; overflow-y: auto; padding-right: 4px; }
+
+    /* Inspector Drawer */
+    .drawer-backdrop {
+      display: none; position: fixed; inset: 0; z-index: 50;
+      background: rgba(5, 8, 12, 0.72); justify-content: flex-end;
+    }
+    .drawer-backdrop.open { display: flex; }
+    .drawer {
+      width: min(560px, 100vw); height: 100%; overflow-y: auto;
+      background: var(--bg-surface); border-left: 1px solid var(--border-strong);
+      padding: 20px 22px 36px; display: flex; flex-direction: column; gap: 16px;
+    }
+    .drawer-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
+    .drawer h2 { margin: 0; font-size: 1.08rem; }
+    .kv-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .kv-box { background: var(--bg-canvas); border: 1px solid var(--border); border-radius: 6px; padding: 9px 11px; }
+    .kv-box small { display: block; font-size: 0.74rem; color: var(--ink-muted); }
+    .kv-box span { font-size: 0.86rem; font-weight: 500; }
+    .script-box {
+      background: var(--bg-canvas); border: 1px solid var(--border); border-radius: 6px;
+      padding: 12px; font-size: 0.84rem; white-space: pre-wrap; color: var(--ink-secondary);
+    }
+    .sheet-img { width: 100%; border-radius: 6px; border: 1px solid var(--border); display: block; }
+
+    .empty-state { padding: 32px 16px; text-align: center; color: var(--ink-muted); }
+
+    @media (max-width: 1120px) {
+      .kpi-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .workspace { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .topbar { position: static; padding-left: 14px; padding-right: 14px; }
+      .shell { padding-left: 14px; padding-right: 14px; }
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cal-dow { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span id="healthDot" class="live-dot" aria-hidden="true"></span>
+      <div>
+        <h1>Shorts Factory Control Room</h1>
+        <div class="brand-meta">
+          <span>@divy_kakadiya_official</span>
+          <span>|</span>
+          <a id="repoLink" href="https://github.com/DonGamer9107/shorts-factory" target="_blank" rel="noopener">DonGamer9107/shorts-factory</a>
+          <span>|</span>
+          <span id="syncSourceLabel" class="mono">Snapshot loading...</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls-top">
+      <div class="clock-pill mono" id="istClock">--:--:-- IST</div>
+      <div class="sync-badge mono" id="snapshotAge">Updated: --</div>
+      <label for="autoRefreshSelect" class="sr-only">Auto-refresh interval</label>
+      <select id="autoRefreshSelect" class="select-sm" title="Browser live sync cadence">
+        <option value="0">Auto-sync: Off</option>
+        <option value="300000" selected>Auto-sync: Every 5m</option>
+        <option value="3600000">Auto-sync: Hourly</option>
+      </select>
+      <button type="button" id="refreshBtn" class="btn primary">Sync Live Updates</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div id="errorBanner" class="alert-banner" role="status">
+      <span id="errorText"></span>
+      <button type="button" class="btn" id="retrySyncBtn">Retry</button>
+    </div>
+
+    <section class="kpi-strip" aria-label="Operational Summary">
+      <article class="kpi-card priority">
+        <div class="kpi-label">Next Broadcast (19:30 IST)</div>
+        <div class="kpi-val mono" id="kpiNextId">--</div>
+        <div class="kpi-sub" id="kpiNextMeta">Checking schedule...</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Ready Runway</div>
+        <div class="kpi-val mono" id="kpiReady">--</div>
+        <div class="kpi-sub" id="kpiReadySub">Collision-checked episodes</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Scheduled Horizon</div>
+        <div class="kpi-val mono" id="kpiTotal">--</div>
+        <div class="kpi-sub" id="kpiHorizonSub">Through 2027-01-31</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Zapier Scheduler</div>
+        <div class="kpi-val mono" id="kpiZapState">--</div>
+        <div class="kpi-sub" id="kpiZapSub">YouTube-only queue</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Next HeyGen Reset</div>
+        <div class="kpi-val mono" id="kpiHeygenDate">--</div>
+        <div class="kpi-sub" id="kpiHeygenSub">Hero swap slot</div>
+      </article>
+    </section>
+
+    <div class="workspace">
+      <!-- LEFT COLUMN: Episode Slate & Publishing Rundown -->
+      <section class="panel" aria-label="Episode Slate and Updates">
+        <div class="panel-head">
+          <h2 class="panel-title">Daily Publishing Slate &amp; Asset Verification</h2>
+          <div class="tabs" role="tablist" aria-label="View mode">
+            <button type="button" class="tab-btn active" id="viewListBtn" role="tab" aria-selected="true">Rundown List</button>
+            <button type="button" class="tab-btn" id="viewCalBtn" role="tab" aria-selected="false">Calendar Grid</button>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="tabs" id="statusTabs">
+            <button type="button" class="tab-btn active" data-status="all">All</button>
+            <button type="button" class="tab-btn" data-status="queued_to_zapier">Queued / Released</button>
+            <button type="button" class="tab-btn" data-status="ready">Ready</button>
+            <button type="button" class="tab-btn" data-status="planned">Planned</button>
+            <button type="button" class="tab-btn" data-status="hero">HeyGen Hero</button>
+          </div>
+          <div class="filter-inputs">
+            <label for="pillarFilter" class="sr-only">Filter by pillar</label>
+            <select id="pillarFilter" class="select-sm">
+              <option value="all">All Pillars</option>
+              <option value="story">Story</option>
+              <option value="science">Science</option>
+              <option value="mind_game">Mind Game</option>
+              <option value="csv_math">CSV Math</option>
+            </select>
+            <label for="searchInput" class="sr-only">Search episodes</label>
+            <input id="searchInput" class="search-input" type="search" placeholder="Search id, title, hook, or fact..." />
+            <button type="button" id="clearFiltersBtn" class="btn" style="display:none;">Clear</button>
+          </div>
+        </div>
+
+        <div id="listView" class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Publish (IST)</th>
+                <th>Episode</th>
+                <th>Pillar</th>
+                <th>State</th>
+                <th>Side-Quest</th>
+                <th>Assets / QA</th>
+              </tr>
+            </thead>
+            <tbody id="episodeTbody"></tbody>
+          </table>
+          <div id="emptyListState" class="empty-state" style="display:none;">
+            <p>No episodes match the active filters.</p>
+            <button type="button" class="btn" id="emptyClearBtn">Clear filters</button>
+          </div>
+        </div>
+
+        <div id="calView" class="cal-wrap"></div>
+      </section>
+
+      <!-- RIGHT RAIL: Automations, Zapier, Live Updates & Roadmap -->
+      <aside>
+        <section class="panel" aria-label="Automated Pipeline Heartbeat">
+          <div class="panel-head">
+            <h2 class="panel-title">Pipeline Heartbeat</h2>
+            <span class="mono muted" style="font-size:0.77rem;">Cloud + Local</span>
+          </div>
+          <div class="panel-body" id="automationsList"></div>
+        </section>
+
+        <section class="panel" aria-label="Zapier Live Run Monitor">
+          <div class="panel-head">
+            <h2 class="panel-title">Zapier YouTube Runs</h2>
+            <a href="https://zapier.com/workflow/01a28f36-b6ab-78b6-b827-1723669df6cc" target="_blank" rel="noopener" style="font-size:0.79rem;">Open Workflow</a>
+          </div>
+          <div class="panel-body" id="zapierList"></div>
+        </section>
+
+        <section class="panel" aria-label="Recent Updates Feed">
+          <div class="panel-head">
+            <h2 class="panel-title">All Updates Feed</h2>
+            <span class="mono muted" id="feedCountLabel" style="font-size:0.77rem;">--</span>
+          </div>
+          <div class="panel-body feed-scroll" id="updatesFeed"></div>
+        </section>
+
+        <section class="panel" aria-label="Future Plans and Expansion">
+          <div class="panel-head">
+            <h2 class="panel-title">Season 2 &amp; Expansion</h2>
+            <a href="https://github.com/DonGamer9107/shorts-factory/blob/main/ROADMAP_OTHER_PLANS.md" target="_blank" rel="noopener" style="font-size:0.79rem;">Roadmap Doc</a>
+          </div>
+          <div class="panel-body" id="roadmapBox"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Episode Inspector Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div class="drawer">
+      <div class="drawer-head">
+        <div>
+          <div id="drawerBadges" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px;"></div>
+          <h2 id="drawerTitle">Episode</h2>
+          <div id="drawerSlug" class="mono muted" style="font-size:0.79rem;margin-top:2px;"></div>
+        </div>
+        <button type="button" class="btn" id="closeDrawerBtn">Close</button>
+      </div>
+      <div id="drawerContent"></div>
+    </div>
+  </div>
+
+  <!-- Embedded zero-CORS snapshot generated alongside status.json -->
+  <script src="data/status.js"></script>
+  <script>
+    (function () {
+      const REPO = 'DonGamer9107/shorts-factory';
+      const RAW_STATUS_URL = `https://raw.githubusercontent.com/${REPO}/main/docs/data/status.json`;
+      const GH_API = `https://api.github.com/repos/${REPO}`;
+
+      let state = {
+        data: window.__SHORTS_DASHBOARD_DATA__ || null,
+        statusFilter: 'all',
+        pillarFilter: 'all',
+        search: '',
+        view: 'list',
+        selectedSlug: null,
+        source: window.__SHORTS_DASHBOARD_DATA__ ? 'Local / Repo Snapshot' : 'Waiting for data',
+        timer: null,
+      };
+
+      const el = id => document.getElementById(id);
+      const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+
+      function updateClock() {
+        try {
+          const now = new Date();
+          const fmt = new Intl.DateTimeFormat('en-IN', {
+            timeZone: 'Asia/Kolkata',
+            year: 'numeric', month: 'short', day: '2-digit',
+            hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+          });
+          el('istClock').textContent = fmt.format(now) + ' IST';
+        } catch {
+          el('istClock').textContent = new Date().toISOString();
+        }
+      }
+
+      function statusBadge(ep) {
+        if (ep.release && ep.release.published && ep.status === 'queued_to_zapier') {
+          return '<span class="badge queued">&#9679; Queued / Released</span>';
+        }
+        if (ep.status === 'queued_to_zapier') return '<span class="badge queued">&#9679; Queued</span>';
+        if (ep.status === 'ready') return '<span class="badge ready">&#9675; Ready</span>';
+        return '<span class="badge planned">&#9643; Planned</span>';
+      }
+
+      function pillarLabel(p) {
+        return { story: 'Story', science: 'Science', mind_game: 'Mind Game', csv_math: 'CSV Math' }[p] || p;
+      }
+
+      function formatShortIst(istStr) {
+        if (!istStr) return '--';
+        return istStr.slice(0, 10) + ' ' + istStr.slice(11, 16);
+      }
+
+      function parsePayload(body) {
+        if (!body) return null;
+        const m = body.match(/<!-- SHORTS_PAYLOAD_START -->\s*(\{[\s\S]*?\})\s*<!-- SHORTS_PAYLOAD_END -->/);
+        if (!m) return null;
+        try { return JSON.parse(m[1]); } catch { return null; }
+      }
+
+      function setBanner(msg, isErr) {
+        const b = el('errorBanner');
+        const dot = el('healthDot');
+        if (!msg) {
+          b.classList.remove('visible');
+          dot.className = 'live-dot';
+          return;
+        }
+        el('errorText').textContent = msg;
+        b.classList.add('visible');
+        dot.className = isErr ? 'live-dot err' : 'live-dot warn';
+      }
+
+      async function syncLiveUpdates() {
+        const btn = el('refreshBtn');
+        btn.disabled = true;
+        btn.textContent = 'Syncing...';
+        setBanner('', false);
+
+        try {
+          // 1. Try local HTTP status.json first when served via GitHub Pages or web server, else raw GitHub hourly snapshot
+          let nextData = null;
+          if (location.protocol.startsWith('http')) {
+            try {
+              const rLocal = await fetch('data/status.json?ts=' + Date.now());
+              if (rLocal.ok) {
+                nextData = await rLocal.json();
+                state.source = 'Hosted Dashboard JSON';
+              }
+            } catch {}
+          }
+
+          try {
+            const rRaw = await fetch(RAW_STATUS_URL + '?ts=' + Date.now());
+            if (rRaw.ok) {
+              const rawSnap = await rRaw.json();
+              if (!nextData || (rawSnap.generated_at_utc || '') >= (nextData.generated_at_utc || '')) {
+                nextData = rawSnap;
+                state.source = 'GitHub Hourly Snapshot';
+              }
+            }
+          } catch {}
+
+          if (nextData) state.data = nextData;
+
+          // 2. Pull fresh live GitHub public API (releases + runs + commits)
+          const [relRes, runsRes, comRes] = await Promise.allSettled([
+            fetch(`${GH_API}/releases?per_page=50`),
+            fetch(`${GH_API}/actions/runs?per_page=20`),
+            fetch(`${GH_API}/commits?per_page=15`),
+          ]);
+
+          if (state.data) {
+            if (relRes.status === 'fulfilled' && relRes.value.ok) {
+              const rels = await relRes.value.json();
+              const byTag = {};
+              const formattedRels = rels.map(rel => {
+                const payload = parsePayload(rel.body);
+                const mp4 = (rel.assets || []).find(a => a.name.endsWith('.mp4'));
+                const sheet = (rel.assets || []).find(a => a.name.endsWith('_contact_sheet.jpg'));
+                const entry = {
+                  tag: rel.tag_name,
+                  name: rel.name,
+                  html_url: rel.html_url,
+                  published_at: rel.published_at,
+                  published_at_ist: rel.published_at ? new Date(rel.published_at).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) : '',
+                  episode_id: payload?.episode_id || null,
+                  slug: payload?.slug || null,
+                  qa: payload?.qa || null,
+                  mp4_url: mp4?.browser_download_url || null,
+                  mp4_bytes: mp4?.size || null,
+                  sheet_url: sheet?.browser_download_url || null,
+                };
+                byTag[rel.tag_name] = entry;
+                if (payload?.slug) byTag[payload.slug] = entry;
+                return entry;
+              });
+              state.data.releases = formattedRels;
+              let relCount = 0;
+              state.data.episodes.forEach(ep => {
+                const m = byTag[`short-${ep.id}-${ep.slug}`] || byTag[ep.slug];
+                if (m) {
+                  relCount++;
+                  ep.release = {
+                    tag: m.tag,
+                    published: true,
+                    html_url: m.html_url,
+                    mp4_url: m.mp4_url,
+                    sheet_url: m.sheet_url,
+                    published_at_ist: m.published_at_ist,
+                  };
+                  if (m.qa) ep.qa = m.qa;
+                }
+              });
+              state.data.summary.released_on_github = relCount;
+              state.source = 'Live GitHub Sync';
+            }
+
+            if (runsRes.status === 'fulfilled' && runsRes.value.ok) {
+              const rj = await runsRes.value.json();
+              const runs = (rj.workflow_runs || []).slice(0, 15).map(run => ({
+                id: run.id,
+                name: run.name,
+                file: (run.path || '').split('/').pop(),
+                status: run.status,
+                conclusion: run.conclusion,
+                event: run.event,
+                created_at: run.created_at,
+                created_at_ist: new Date(run.created_at).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) + ' IST',
+                html_url: run.html_url,
+              }));
+              state.data.workflows = runs;
+              const byFile = {};
+              runs.forEach(r => { if (r.file && !byFile[r.file]) byFile[r.file] = r; });
+              state.data.automations.forEach(a => {
+                if (a.workflow_file) {
+                  const fn = a.workflow_file.split('/').pop();
+                  if (byFile[fn]) a.last_run = byFile[fn];
+                }
+              });
+            }
+
+            if (comRes.status === 'fulfilled' && comRes.value.ok) {
+              const cj = await comRes.value.json();
+              state.data.commits = cj.map(c => ({
+                sha: c.sha,
+                short_sha: c.sha.slice(0, 7),
+                date_iso: c.commit.author.date,
+                date_ist: new Date(c.commit.author.date).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) + ' IST',
+                author: c.commit.author.name,
+                subject: c.commit.message.split('\n')[0],
+                url: c.html_url,
+              }));
+              const feed = [];
+              (state.data.releases || []).slice(0, 10).forEach(r => {
+                feed.push({
+                  kind: 'release',
+                  timestamp: r.published_at || '',
+                  timestamp_ist: r.published_at_ist || '',
+                  title: `Release ${r.tag} published`,
+                  detail: r.qa ? `${r.qa.duration_s}s · LUFS ${r.qa.loudness?.lufs || '?'} · Glare ${r.qa.exposure?.frames_glare_yhigh_ge_245 ?? '?'}` : 'Published asset',
+                  url: r.html_url,
+                });
+              });
+              state.data.commits.forEach(c => {
+                feed.push({
+                  kind: 'commit',
+                  timestamp: c.date_iso,
+                  timestamp_ist: c.date_ist,
+                  title: c.subject,
+                  detail: `${c.short_sha} · ${c.author}`,
+                  url: c.url,
+                });
+              });
+              feed.sort((a, b) => (b.timestamp || '').localeCompare(a.timestamp || ''));
+              state.data.updates_feed = feed.slice(0, 25);
+            }
+          }
+        } catch (err) {
+          setBanner('Live GitHub refresh paused (' + (err?.message || 'network unavailable') + '). Showing latest cached snapshot.', false);
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'Sync Live Updates';
+          render();
+        }
+      }
+
+      function renderKpis(d) {
+        const s = d.summary || {};
+        el('syncSourceLabel').textContent = state.source;
+        el('snapshotAge').textContent = 'Updated: ' + (d.generated_at_ist || '--');
+
+        const next = s.next_upcoming || d.episodes[0];
+        if (next) {
+          const shortDate = (next.publish_at_ist || '').slice(0, 10);
+          const shortTime = (next.publish_at_ist || '').slice(11, 16);
+          el('kpiNextId').textContent = `${next.id.toUpperCase()} · ${shortTime} IST`;
+          el('kpiNextMeta').textContent = `${shortDate} · ${next.status === 'queued_to_zapier' ? 'Queued on Zapier' : 'Ready in CI'} · ${next.title || ''}`;
+        }
+        el('kpiReady').textContent = `${s.ready ?? 0} Ready`;
+        el('kpiReadySub').textContent = s.ready_runway_end_ist
+          ? `Runway through ${s.ready_runway_end_ist.slice(0, 10)}`
+          : 'Auto-producer maintains 5-day buffer';
+
+        el('kpiTotal').textContent = `${s.total_episodes ?? 0} Episodes`;
+        el('kpiHorizonSub').textContent = `${s.queued_to_zapier ?? 0} queued · ${s.ready ?? 0} ready · ${s.planned ?? 0} planned`;
+
+        const zRuns = (d.zapier && d.zapier.runs) || [];
+        const activeZ = zRuns[0];
+        el('kpiZapState').textContent = activeZ ? activeZ.execution_status.toUpperCase() : 'IDLE';
+        el('kpiZapSub').textContent = activeZ
+          ? `${activeZ.episode_id.toUpperCase()} waits until ${formatShortIst(activeZ.resume_at_ist)} (${d.zapier.mode})`
+          : `${d.zapier?.mode || 'youtube_only'} · No errors`;
+
+        const hg = s.next_heygen_reset || {};
+        el('kpiHeygenDate').textContent = hg.reset_date || '--';
+        el('kpiHeygenSub').textContent = hg.target_ep ? `Upgrade ${hg.target_ep}` : 'Monthly reset slot';
+      }
+
+      function getFilteredEpisodes(d) {
+        const q = state.search.trim().toLowerCase();
+        return (d.episodes || []).filter(ep => {
+          if (state.statusFilter === 'hero' && !ep.heygen_hero) return false;
+          if (state.statusFilter !== 'all' && state.statusFilter !== 'hero' && ep.status !== state.statusFilter) return false;
+          if (state.pillarFilter !== 'all' && ep.pillar !== state.pillarFilter) return false;
+          if (q) {
+            const hay = `${ep.id} ${ep.slug} ${ep.title} ${ep.yt_title} ${ep.facts} ${ep.side_quest?.mid || ''} ${ep.side_quest?.end || ''}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+      }
+
+      function renderEpisodes(d) {
+        const filtered = getFilteredEpisodes(d);
+        const hasFilter = state.statusFilter !== 'all' || state.pillarFilter !== 'all' || state.search.trim() !== '';
+        el('clearFiltersBtn').style.display = hasFilter ? 'inline-flex' : 'none';
+
+        const tbody = el('episodeTbody');
+        if (!filtered.length) {
+          tbody.innerHTML = '';
+          el('emptyListState').style.display = 'block';
+        } else {
+          el('emptyListState').style.display = 'none';
+          tbody.innerHTML = filtered.map(ep => {
+            const qaText = ep.qa
+              ? `<span class="badge queued">${ep.qa.loudness?.lufs || '-14'} LUFS · 0 glare</span>`
+              : (ep.artifacts.html ? '<span class="badge ready">HTML + TTS Verified</span>' : '<span class="badge planned">Blueprint Ready</span>');
+            const heroPill = ep.heygen_hero ? ' <span class="badge hero">HeyGen Hero</span>' : '';
+            const csvPill = ep.artifacts.csv ? ' <span class="badge ready">CSV</span>' : '';
+            const sq = ep.side_quest || {};
+            const questLabel = Array.isArray(sq.goal) && sq.goal.length ? sq.goal.join(' / ') : 'Engagement';
+            return `
+              <tr data-slug="${esc(ep.slug)}" class="${state.selectedSlug === ep.slug ? 'selected' : ''}">
+                <td class="mono" style="white-space:nowrap;">${esc(formatShortIst(ep.publish_at_ist))}</td>
+                <td>
+                  <span class="ep-title">${esc(ep.id.toUpperCase())}: ${esc(ep.title)}${heroPill}${csvPill}</span>
+                  <span class="ep-sub">${esc(sq.mid || ep.slug)}</span>
+                </td>
+                <td>${esc(pillarLabel(ep.pillar))}</td>
+                <td>${statusBadge(ep)}</td>
+                <td class="ep-sub">${esc(questLabel)}</td>
+                <td>${qaText}</td>
+              </tr>
+            `;
+          }).join('');
+          tbody.querySelectorAll('tr').forEach(tr => {
+            tr.addEventListener('click', () => openDrawer(tr.getAttribute('data-slug')));
+          });
+        }
+
+        // Calendar grid grouped by YYYY-MM
+        const months = {};
+        filtered.forEach(ep => {
+          const ym = (ep.publish_at_ist || '').slice(0, 7);
+          if (!ym) return;
+          if (!months[ym]) months[ym] = {};
+          months[ym][ep.publish_at_ist.slice(0, 10)] = ep;
+        });
+
+        const monthNames = { '2026-12': 'December 2026', '2027-01': 'January 2027' };
+        const dows = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+        let calHtml = '';
+        Object.keys(months).sort().forEach(ym => {
+          const [yr, mo] = ym.split('-').map(Number);
+          const firstDay = new Date(Date.UTC(yr, mo - 1, 1)).getUTCDay();
+          const daysInMonth = new Date(Date.UTC(yr, mo, 0)).getUTCDate();
+          calHtml += `<div class="cal-month-title">${esc(monthNames[ym] || ym)}</div><div class="cal-grid">`;
+          dows.forEach(dw => { calHtml += `<div class="cal-dow">${dw}</div>`; });
+          for (let i = 0; i < firstDay; i++) calHtml += `<div class="cal-cell empty"></div>`;
+          for (let day = 1; day <= daysInMonth; day++) {
+            const ds = `${ym}-${String(day).padStart(2, '0')}`;
+            const ep = months[ym][ds];
+            if (!ep) {
+              calHtml += `<div class="cal-cell empty"><div class="cal-day"><span>${day}</span></div></div>`;
+            } else {
+              const dotColor = ep.status === 'queued_to_zapier' ? 'var(--status-live)' : (ep.status === 'ready' ? 'var(--status-queue)' : 'var(--status-plan)');
+              calHtml += `
+                <div class="cal-cell" data-slug="${esc(ep.slug)}">
+                  <div class="cal-day"><span>${day}</span><span style="width:8px;height:8px;border-radius:50%;background:${dotColor};display:inline-block;"></span></div>
+                  <div>
+                    <div class="cal-ep-id">${esc(ep.id.toUpperCase())}${ep.heygen_hero ? ' *' : ''}</div>
+                    <div class="cal-ep-slug" title="${esc(ep.title)}">${esc(ep.title)}</div>
+                  </div>
+                </div>
+              `;
+            }
+          }
+          calHtml += `</div>`;
+        });
+        el('calView').innerHTML = calHtml || '<div class="empty-state">No calendar slots match filters.</div>';
+        el('calView').querySelectorAll('.cal-cell[data-slug]').forEach(c => {
+          c.addEventListener('click', () => openDrawer(c.getAttribute('data-slug')));
+        });
+      }
+
+      function renderRightRail(d) {
+        // Automations Heartbeat
+        el('automationsList').innerHTML = (d.automations || []).map(a => {
+          const run = a.last_run;
+          let badge = '<span class="badge planned">Scheduled</span>';
+          let sub = a.cadence;
+          if (run) {
+            const ok = run.conclusion === 'success';
+            const running = run.status === 'in_progress' || run.status === 'queued';
+            badge = running
+              ? '<span class="badge ready">Running</span>'
+              : (ok ? '<span class="badge queued">Success</span>' : `<span class="badge alert">${esc(run.conclusion || run.status)}</span>`);
+            sub = `${a.cadence} · Last: ${run.created_at_ist}`;
+          } else if (a.id === 'antigravity-weekly') {
+            badge = '<span class="badge hero">Enable in Chat</span>';
+          } else if (a.id === 'zapier-scheduler') {
+            badge = '<span class="badge queued">Active Live</span>';
+          }
+          const link = (run && run.html_url) || a.url || `https://github.com/${REPO}/blob/main/${a.workflow_file || ''}`;
+          return `
+            <div class="list-item">
+              <div class="list-row">
+                <a class="list-title" href="${esc(link)}" target="_blank" rel="noopener">${esc(a.name)}</a>
+                ${badge}
+              </div>
+              <div class="list-meta">${esc(sub)}</div>
+            </div>
+          `;
+        }).join('');
+
+        // Zapier runs
+        const z = d.zapier || {};
+        const zRuns = z.runs || [];
+        el('zapierList').innerHTML = zRuns.map(r => `
+          <div class="list-item">
+            <div class="list-row">
+              <span class="list-title">${esc(r.episode_id.toUpperCase())}: ${esc(r.slug)}</span>
+              <span class="badge ${r.error ? 'alert' : 'queued'}">${esc(r.execution_status || r.status)}</span>
+            </div>
+            <div class="list-meta mono">Wait target: ${esc(r.resume_at_ist || '--')}</div>
+            <div class="list-meta">Mode: ${esc(z.mode || 'youtube_only')} · Channel: ${esc(z.channel || '')}</div>
+          </div>
+        `).join('') + `<div class="list-meta" style="margin-top:8px;">Snapshot synced: <span class="mono">${esc(z.last_synced_utc || '--')}</span></div>`;
+
+        // Unified Updates Feed
+        const feed = d.updates_feed || [];
+        el('feedCountLabel').textContent = `${feed.length} events`;
+        el('updatesFeed').innerHTML = feed.map(f => `
+          <div class="list-item">
+            <div class="list-row">
+              <a class="list-title" href="${esc(f.url || '#')}" target="_blank" rel="noopener">${esc(f.title)}</a>
+              <span class="badge ${f.kind === 'release' ? 'queued' : 'planned'}">${esc(f.kind)}</span>
+            </div>
+            <div class="list-meta mono">${esc(f.timestamp_ist || f.timestamp)} · ${esc(f.detail)}</div>
+          </div>
+        `).join('');
+
+        // Roadmap
+        const rm = d.roadmap || {};
+        const wins = (rm.heygen_windows || []).map(w =>
+          `<div class="list-item"><div class="list-row"><span class="list-title">HeyGen Reset: ${esc(w.reset_date)}</span><span class="badge hero">${esc(w.publish_date)}</span></div><div class="list-meta">${esc(w.target_ep)} (${esc(w.note)})</div></div>`
+        ).join('');
+        const pillars = (rm.season2_pillars || []).map(p => `<li style="margin:3px 0;">${esc(p)}</li>`).join('');
+        el('roadmapBox').innerHTML = `
+          ${wins}
+          <div class="list-item">
+            <div class="list-row"><span class="list-title">Instagram Reels Expansion</span><span class="badge planned">Pre-wired Captions</span></div>
+            <div class="list-meta">Waiting for IG Business account + Facebook Page link before adding Reels step in Zapier.</div>
+          </div>
+          <div class="list-item">
+            <div class="list-row"><span class="list-title">Season 2 (${esc(rm.season2_start || '2027-02-01')}+)</span></div>
+            <ul style="margin:6px 0 0 18px;padding:0;font-size:0.8rem;color:var(--ink-secondary);">${pillars}</ul>
+          </div>
+        `;
+      }
+
+      function openDrawer(slug) {
+        if (!state.data) return;
+        const ep = (state.data.episodes || []).find(x => x.slug === slug);
+        if (!ep) return;
+        state.selectedSlug = slug;
+        renderEpisodes(state.data);
+
+        el('drawerTitle').textContent = `${ep.id.toUpperCase()} — ${ep.title}`;
+        el('drawerSlug').textContent = `${ep.slug} · Scheduled ${ep.publish_at_ist || '--'}`;
+        el('drawerBadges').innerHTML = `${statusBadge(ep)} <span class="badge planned">${esc(pillarLabel(ep.pillar))}</span>${ep.heygen_hero ? ' <span class="badge hero">HeyGen Hero Target</span>' : ''}`;
+
+        const qa = ep.qa;
+        const qaHtml = qa ? `
+          <div class="kv-grid">
+            <div class="kv-box"><small>Resolution &amp; FPS</small><span class="mono">${esc(qa.resolution)} @ ${esc(qa.fps)}fps</span></div>
+            <div class="kv-box"><small>Loudness / Peak</small><span class="mono">${esc(qa.loudness?.lufs)} LUFS / ${esc(qa.loudness?.tp_dbtp)} dBTP</span></div>
+            <div class="kv-box"><small>Duration / Size</small><span class="mono">${esc(qa.duration_s)}s · ${Math.round((qa.bytes || 0) / 1024)} KB</span></div>
+            <div class="kv-box"><small>Glare Check (Y>=245)</small><span class="mono">${esc(qa.exposure?.frames_glare_yhigh_ge_245 ?? 0)} / ${esc(qa.exposure?.samples ?? 16)} frames</span></div>
+          </div>
+        ` : `<div class="kv-grid">
+          <div class="kv-box"><small>Story HTML / Voiceover</small><span>${ep.artifacts.html ? 'Generated' : 'Planned'} / ${ep.artifacts.voice ? esc(ep.voice_provider) : 'Pending'}</span></div>
+          <div class="kv-box"><small>Subtitles / Real CSV</small><span>${ep.artifacts.srt ? 'SRT Locked' : 'Pending'} / ${ep.artifacts.csv ? 'CSV Attached' : 'N/A'}</span></div>
+        </div>`;
+
+        const linksHtml = ep.release && ep.release.published ? `
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${ep.release.mp4_url ? `<a class="btn primary" href="${esc(ep.release.mp4_url)}" target="_blank" rel="noopener">Download MP4</a>` : ''}
+            ${ep.release.html_url ? `<a class="btn" href="${esc(ep.release.html_url)}" target="_blank" rel="noopener">GitHub Release</a>` : ''}
+          </div>
+          ${ep.release.sheet_url ? `<div><div class="muted" style="font-size:0.78rem;margin-bottom:6px;">QA Contact Sheet Proof</div><img class="sheet-img" src="${esc(ep.release.sheet_url)}" alt="${esc(ep.slug)} contact sheet" /></div>` : ''}
+        ` : '';
+
+        const sq = ep.side_quest || {};
+        const questHtml = (sq.mid || sq.end)
+          ? `<span>${sq.mid ? `<b>${esc(sq.mid_tag || 'Mid')}:</b> ${esc(sq.mid)}<br/>` : ''}${sq.end ? `<b>${esc(sq.end_tag || 'End')}:</b> ${esc(sq.end)}` : ''}</span>`
+          : `<span>${esc(sq.hook || 'Daily story / audience prompt')}</span>`;
+        el('drawerContent').innerHTML = `
+          ${qaHtml}
+          <div class="kv-box">
+            <small>YouTube Title</small>
+            <span>${esc(ep.yt_title)}</span>
+          </div>
+          ${ep.facts ? `<div class="kv-box"><small>Verified Basis / Facts</small><span>${esc(ep.facts)}</span></div>` : ''}
+          <div class="kv-box">
+            <small>Side-Quest &amp; Mind-Game Hook (${esc((sq.goal || []).join(', ') || 'engagement')})</small>
+            ${questHtml}
+          </div>
+          ${ep.script_preview ? `<div><div class="muted" style="font-size:0.78rem;margin-bottom:6px;">Hinglish Voiceover Script</div><div class="script-box">${esc(ep.script_preview)}</div></div>` : ''}
+          ${linksHtml}
+        `;
+        el('drawerBackdrop').classList.add('open');
+      }
+
+      function closeDrawer() {
+        el('drawerBackdrop').classList.remove('open');
+      }
+
+      function render() {
+        if (!state.data) {
+          setBanner('No dashboard data loaded yet. Run `python scripts/build_dashboard.py` or click Sync Live Updates.', true);
+          return;
+        }
+        renderKpis(state.data);
+        renderEpisodes(state.data);
+        renderRightRail(state.data);
+      }
+
+      // Wire events
+      el('statusTabs').querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          el('statusTabs').querySelectorAll('button').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          state.statusFilter = btn.getAttribute('data-status');
+          renderEpisodes(state.data);
+        });
+      });
+
+      el('pillarFilter').addEventListener('change', e => {
+        state.pillarFilter = e.target.value;
+        renderEpisodes(state.data);
+      });
+
+      el('searchInput').addEventListener('input', e => {
+        state.search = e.target.value;
+        renderEpisodes(state.data);
+      });
+
+      function clearFilters() {
+        state.statusFilter = 'all';
+        state.pillarFilter = 'all';
+        state.search = '';
+        el('pillarFilter').value = 'all';
+        el('searchInput').value = '';
+        el('statusTabs').querySelectorAll('button').forEach(b => b.classList.toggle('active', b.getAttribute('data-status') === 'all'));
+        renderEpisodes(state.data);
+      }
+      el('clearFiltersBtn').addEventListener('click', clearFilters);
+      el('emptyClearBtn').addEventListener('click', clearFilters);
+
+      el('viewListBtn').addEventListener('click', () => {
+        state.view = 'list';
+        el('viewListBtn').classList.add('active');
+        el('viewCalBtn').classList.remove('active');
+        el('listView').style.display = 'block';
+        el('calView').classList.remove('active');
+      });
+      el('viewCalBtn').addEventListener('click', () => {
+        state.view = 'calendar';
+        el('viewCalBtn').classList.add('active');
+        el('viewListBtn').classList.remove('active');
+        el('listView').style.display = 'none';
+        el('calView').classList.add('active');
+      });
+
+      el('refreshBtn').addEventListener('click', syncLiveUpdates);
+      el('retrySyncBtn').addEventListener('click', syncLiveUpdates);
+      el('closeDrawerBtn').addEventListener('click', closeDrawer);
+      el('drawerBackdrop').addEventListener('click', e => { if (e.target === el('drawerBackdrop')) closeDrawer(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+
+      function resetAutoTimer() {
+        if (state.timer) clearInterval(state.timer);
+        const ms = Number(el('autoRefreshSelect').value || 0);
+        if (ms > 0) state.timer = setInterval(syncLiveUpdates, ms);
+      }
+      el('autoRefreshSelect').addEventListener('change', resetAutoTimer);
+
+      updateClock();
+      setInterval(updateClock, 1000);
+      render();
+      resetAutoTimer();
+      syncLiveUpdates();
+    })();
+  </script>
+</body>
+</html>

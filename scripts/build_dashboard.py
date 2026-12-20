@@ -1,0 +1,408 @@
+#!/usr/bin/env python3
+"""
+build_dashboard.py — Aggregates Shorts Factory episode queue, slate facts, QA telemetry,
+GitHub Releases, GitHub Actions workflow runs, git updates, Zapier run state, and roadmap
+milestones into docs/data/status.json and docs/data/status.js (zero-CORS local + Cloud Pages).
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import pathlib
+import re
+import subprocess
+import urllib.error
+import urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+EPISODES_DIR = ROOT / 'episodes'
+DOCS_DATA_DIR = ROOT / 'docs' / 'data'
+DIST_DIR = ROOT / 'dist'
+IST_TZ = dt.timezone(dt.timedelta(hours=5, minutes=30))
+REPO = os.environ.get('GITHUB_REPOSITORY', 'DonGamer9107/shorts-factory')
+
+
+def to_ist_str(utc_iso):
+    if not utc_iso:
+        return None
+    try:
+        t = dt.datetime.fromisoformat(utc_iso.replace('Z', '+00:00'))
+        return t.astimezone(IST_TZ).strftime('%Y-%m-%d %H:%M:%S IST')
+    except ValueError:
+        return utc_iso
+
+
+def github_get(path, token=None):
+    url = f'https://api.github.com/repos/{REPO}/{path.lstrip("/")}'
+    headers = {
+        'Accept': 'application/vnd.github+json',
+        'User-Agent': 'shorts-factory-dashboard-builder/1.0',
+    }
+    if token:
+        headers['Authorization'] = f'Bearer {token}'
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode('utf-8'))
+
+
+def parse_release_payload(body):
+    if not body:
+        return None
+    m = re.search(r'<!-- SHORTS_PAYLOAD_START -->\s*(\{.*?\})\s*<!-- SHORTS_PAYLOAD_END -->', body, re.S)
+    if not m:
+        return None
+    try:
+        return json.loads(m.group(1))
+    except json.JSONDecodeError:
+        return None
+
+
+def read_git_commits(limit=25):
+    try:
+        out = subprocess.check_output(
+            ['git', 'log', f'-n{limit}', '--date=iso-strict', '--pretty=format:%H%x1f%h%x1f%aI%x1f%an%x1f%s'],
+            cwd=str(ROOT),
+            text=True,
+            encoding='utf-8',
+            stderr=subprocess.DEVNULL,
+        )
+    except Exception:
+        return []
+    commits = []
+    for line in out.splitlines():
+        parts = line.split('\x1f')
+        if len(parts) != 5:
+            continue
+        sha, short_sha, date_iso, author, subject = parts
+        date_ist = to_ist_str(date_iso) or date_iso
+        commits.append({
+            'sha': sha,
+            'short_sha': short_sha,
+            'date_iso': date_iso,
+            'date_ist': date_ist,
+            'author': author,
+            'subject': subject,
+            'url': f'https://github.com/{REPO}/commit/{sha}',
+        })
+    return commits
+
+
+def read_json(path, default=None):
+    if not path.exists():
+        return {} if default is None else default
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def build_snapshot(fetch_github=True):
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    now_ist = now_utc.astimezone(IST_TZ)
+    token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN') or None
+
+    sched = read_json(EPISODES_DIR / 'schedule.json', {'queue': []})
+    slate = read_json(EPISODES_DIR / 'next_month_slate.json', {'episodes': []})
+    zapier = read_json(EPISODES_DIR / 'zapier_status.json', {'runs': []})
+    slate_by_slug = {ep['slug']: ep for ep in slate.get('episodes', [])}
+    zap_by_slug = {r['slug']: r for r in zapier.get('runs', []) if r.get('slug')}
+
+    gh_errors = []
+    releases_raw = []
+    runs_raw = []
+    if fetch_github:
+        try:
+            releases_raw = github_get('releases?per_page=100', token=token)
+        except Exception as exc:
+            gh_errors.append(f'releases: {exc}')
+        try:
+            runs_resp = github_get('actions/runs?per_page=30', token=token)
+            runs_raw = runs_resp.get('workflow_runs', [])
+        except Exception as exc:
+            gh_errors.append(f'actions/runs: {exc}')
+
+    releases_by_tag = {}
+    releases_list = []
+    for rel in releases_raw:
+        tag = rel.get('tag_name', '')
+        payload = parse_release_payload(rel.get('body', ''))
+        assets = {}
+        for a in rel.get('assets', []):
+            name = a.get('name', '')
+            if name.endswith('.mp4'):
+                assets['mp4_url'] = a.get('browser_download_url')
+                assets['mp4_bytes'] = a.get('size')
+            elif name.endswith('_contact_sheet.jpg'):
+                assets['sheet_url'] = a.get('browser_download_url')
+        qa_obj = payload.get('qa') if isinstance(payload, dict) else None
+        rel_entry = {
+            'tag': tag,
+            'name': rel.get('name'),
+            'html_url': rel.get('html_url'),
+            'published_at': rel.get('published_at'),
+            'published_at_ist': to_ist_str(rel.get('published_at')),
+            'episode_id': payload.get('episode_id') if isinstance(payload, dict) else None,
+            'slug': payload.get('slug') if isinstance(payload, dict) else None,
+            'publish_at_ist': payload.get('publish_at_ist') if isinstance(payload, dict) else None,
+            'qa': qa_obj,
+            **assets,
+        }
+        releases_by_tag[tag] = rel_entry
+        if payload and payload.get('slug'):
+            releases_by_tag[payload['slug']] = rel_entry
+        releases_list.append(rel_entry)
+
+    # Local episodes + merged queue records
+    episodes_out = []
+    counts = {'queued_to_zapier': 0, 'ready': 0, 'planned': 0, 'other': 0}
+    released_count = 0
+    ready_dates = []
+    next_upcoming = None
+
+    for item in sched.get('queue', []):
+        ep_id = item.get('id', '')
+        slug = item.get('slug', '')
+        status = item.get('status', 'planned')
+        if status in counts:
+            counts[status] += 1
+        else:
+            counts['other'] += 1
+
+        ep_dir = EPISODES_DIR / slug
+        ep_cfg = read_json(ep_dir / 'episode.json', {})
+        slate_ep = slate_by_slug.get(slug, {})
+        rel_tag = f'short-{ep_id}-{slug}'
+        rel_info = releases_by_tag.get(rel_tag) or releases_by_tag.get(slug)
+        zap_run = zap_by_slug.get(slug)
+        local_qa = read_json(DIST_DIR / f'{slug}_qa.json', None)
+
+        has_html = (ep_dir / 'story.html').exists()
+        has_vo = (ep_dir / 'audio' / 'vo_raw.wav').exists()
+        has_srt = (ep_dir / 'story.srt').exists()
+        has_csv = any((ep_dir / 'data').glob('*.csv')) if (ep_dir / 'data').exists() else False
+
+        qa_summary = None
+        if rel_info and isinstance(rel_info.get('qa'), dict):
+            qa_summary = rel_info['qa']
+        elif isinstance(local_qa, dict) and 'passed' in local_qa:
+            qa_summary = local_qa
+
+        if rel_info:
+            released_count += 1
+        if status == 'ready' and item.get('publish_at_ist'):
+            ready_dates.append(item['publish_at_ist'])
+
+        pub_utc_str = item.get('publish_at_utc')
+        if next_upcoming is None and pub_utc_str:
+            try:
+                pub_dt = dt.datetime.fromisoformat(pub_utc_str.replace('Z', '+00:00'))
+                if pub_dt >= now_utc - dt.timedelta(minutes=5):
+                    next_upcoming = {
+                        'id': ep_id,
+                        'slug': slug,
+                        'title': item.get('title'),
+                        'publish_at_ist': item.get('publish_at_ist'),
+                        'status': status,
+                    }
+            except ValueError:
+                pass
+
+        script_preview = ''
+        if (ep_dir / 'script.txt').exists():
+            script_preview = (ep_dir / 'script.txt').read_text(encoding='utf-8').strip()
+        elif slate_ep.get('beats'):
+            script_preview = ' | '.join(b.get('rom', '') for b in slate_ep['beats'])
+
+        episodes_out.append({
+            'id': ep_id,
+            'slug': slug,
+            'title': item.get('title') or ep_cfg.get('title') or slate_ep.get('title'),
+            'yt_title': (ep_cfg.get('youtube') or {}).get('title') or slate_ep.get('yt_title') or item.get('title'),
+            'status': status,
+            'publish_at_ist': item.get('publish_at_ist'),
+            'publish_at_utc': item.get('publish_at_utc'),
+            'pillar': item.get('pillar') or slate_ep.get('pillar') or ('science' if (ep_cfg.get('youtube') or {}).get('category_id') == '27' else 'story'),
+            'heygen_hero': bool(item.get('heygen_hero', False) or ep_cfg.get('voice_provider', '').startswith('heygen')),
+            'voice_provider': ep_cfg.get('voice_provider') or ('heygen-swap-target' if item.get('heygen_hero') else 'edge-tts-madhur'),
+            'duration_s': ep_cfg.get('duration_s'),
+            'side_quest': item.get('side_quest') or slate_ep.get('quest') or {},
+            'facts': slate_ep.get('facts') or '',
+            'visual_mode': slate_ep.get('visual') or ('custom-scene' if has_html else 'planned'),
+            'script_preview': script_preview,
+            'artifacts': {
+                'html': has_html,
+                'voice': has_vo,
+                'srt': has_srt,
+                'csv': has_csv,
+            },
+            'release': {
+                'tag': rel_tag,
+                'published': bool(rel_info),
+                'html_url': rel_info.get('html_url') if rel_info else None,
+                'mp4_url': rel_info.get('mp4_url') if rel_info else None,
+                'sheet_url': rel_info.get('sheet_url') if rel_info else None,
+                'published_at_ist': rel_info.get('published_at_ist') if rel_info else None,
+            },
+            'qa': qa_summary,
+            'zapier': zap_run,
+        })
+
+    # Group recent workflow runs
+    wf_map = {}
+    recent_runs = []
+    for run in runs_raw:
+        wf_name = run.get('name') or 'Workflow'
+        wf_path = pathlib.Path(run.get('path') or '').name
+        rec = {
+            'id': run.get('id'),
+            'name': wf_name,
+            'file': wf_path,
+            'status': run.get('status'),
+            'conclusion': run.get('conclusion'),
+            'event': run.get('event'),
+            'created_at': run.get('created_at'),
+            'created_at_ist': to_ist_str(run.get('created_at')),
+            'updated_at_ist': to_ist_str(run.get('updated_at')),
+            'html_url': run.get('html_url'),
+        }
+        recent_runs.append(rec)
+        if wf_path and wf_path not in wf_map:
+            wf_map[wf_path] = rec
+
+    commits = read_git_commits(25)
+
+    # HeyGen credit reset targets
+    today_ist_date = now_ist.date()
+    heygen_windows = [
+        {'reset_date': '2026-12-31', 'target_ep': 'ep12-papa-ki-purani-cycle', 'publish_date': '2027-01-01', 'note': 'New Year Special (Rajan voice swap)'},
+        {'reset_date': '2027-01-31', 'target_ep': 'ep42-jan-finale-blank-cheque / Season 2 Day 1', 'publish_date': '2027-01-31 / 2027-02-01', 'note': 'Month-end reset hero upgrade'},
+    ]
+    next_reset = next((w for w in heygen_windows if dt.date.fromisoformat(w['reset_date']) >= today_ist_date), heygen_windows[-1])
+
+    # Activity timeline merging recent commits & GitHub Releases
+    updates_feed = []
+    for r in releases_list[:10]:
+        qa = r.get('qa') or {}
+        updates_feed.append({
+            'kind': 'release',
+            'timestamp': r.get('published_at') or '',
+            'timestamp_ist': r.get('published_at_ist') or '',
+            'title': f"Release {r.get('tag')} published",
+            'detail': f"{qa.get('duration_s', '?')}s · LUFS {((qa.get('loudness') or {}).get('lufs')) or '?'} · Glare {((qa.get('exposure') or {}).get('frames_glare_yhigh_ge_245')) if qa else '?'}",
+            'url': r.get('html_url'),
+        })
+    for c in commits[:15]:
+        updates_feed.append({
+            'kind': 'commit',
+            'timestamp': c['date_iso'],
+            'timestamp_ist': c['date_ist'],
+            'title': c['subject'],
+            'detail': f"{c['short_sha']} · {c['author']}",
+            'url': c['url'],
+        })
+    updates_feed.sort(key=lambda x: x.get('timestamp', ''), reverse=True)
+
+    snapshot = {
+        'schema_version': 1,
+        'repo': REPO,
+        'repo_url': f'https://github.com/{REPO}',
+        'generated_at_utc': now_utc.strftime('%Y-%m-%dT%H:%M:%SZ'),
+        'generated_at_ist': now_ist.strftime('%Y-%m-%d %H:%M:%S IST'),
+        'timezone': sched.get('timezone', 'Asia/Kolkata (+05:30)'),
+        'default_publish_time_ist': sched.get('default_publish_time_ist', '19:30'),
+        'horizon_end_ist': sched.get('horizon_end_ist'),
+        'summary': {
+            'total_episodes': len(episodes_out),
+            'queued_to_zapier': counts['queued_to_zapier'],
+            'ready': counts['ready'],
+            'planned': counts['planned'],
+            'released_on_github': released_count,
+            'heygen_hero_count': sum(1 for e in episodes_out if e['heygen_hero']),
+            'ready_runway_end_ist': max(ready_dates) if ready_dates else None,
+            'next_upcoming': next_upcoming,
+            'next_heygen_reset': next_reset,
+        },
+        'automations': [
+            {
+                'id': 'hourly-dashboard',
+                'name': 'Hourly Dashboard Sync',
+                'cadence': 'Every hour (:00) + on push/release',
+                'layer': 'GitHub Actions (Cloud)',
+                'workflow_file': '.github/workflows/update-dashboard.yml',
+                'last_run': wf_map.get('update-dashboard.yml'),
+            },
+            {
+                'id': 'daily-producer',
+                'name': 'Daily Auto-Producer (5-Day Buffer)',
+                'cadence': '09:00 UTC (14:30 IST) daily',
+                'layer': 'GitHub Actions (Cloud)',
+                'workflow_file': '.github/workflows/auto-produce-episodes.yml',
+                'last_run': wf_map.get('auto-produce-episodes.yml'),
+            },
+            {
+                'id': 'daily-release',
+                'name': 'Daily Build, QA & Release Publisher',
+                'cadence': '12:00 UTC (17:30 IST) daily',
+                'layer': 'GitHub Actions (Cloud)',
+                'workflow_file': '.github/workflows/shorts-factory.yml',
+                'last_run': wf_map.get('shorts-factory.yml'),
+            },
+            {
+                'id': 'zapier-scheduler',
+                'name': zapier.get('workflow_name', 'YouTube Shorts Scheduler'),
+                'cadence': 'On GitHub Release -> waits to 19:30 IST',
+                'layer': f"Zapier ({zapier.get('channel', '@divy_kakadiya_official')})",
+                'url': zapier.get('workflow_url'),
+                'mode': zapier.get('mode', 'youtube_only'),
+                'last_synced_utc': zapier.get('last_synced_utc'),
+            },
+            {
+                'id': 'antigravity-weekly',
+                'name': 'Weekly Shorts Producer & Month-Ahead Planner',
+                'cadence': 'Sundays 10:00 IST (enable on card in chat)',
+                'layer': 'Antigravity Scheduled Automation',
+                'sidecar_id': 'shorts-factory-monthly-maker',
+            },
+        ],
+        'zapier': zapier,
+        'workflows': recent_runs[:15],
+        'releases': releases_list,
+        'commits': commits,
+        'updates_feed': updates_feed[:25],
+        'roadmap': {
+            'heygen_windows': heygen_windows,
+            'instagram_status': zapier.get('instagram_status', 'prewired_pending_business_page_link'),
+            'season2_start': '2027-02-01',
+            'season2_pillars': [
+                'Mon: Emotional Story Twist',
+                'Tue: Verified Everyday Science',
+                'Wed: Mind-Game & Optical Test',
+                'Thu: India History & ISRO Pride',
+                'Fri: Real CSV Habit Math Proof',
+                'Sat: Household Chemistry Myth',
+                'Sun: 2-Part Cliffhanger -> Mon Reveal',
+            ],
+        },
+        'episodes': episodes_out,
+        'github_fetch_warnings': gh_errors,
+    }
+    return snapshot
+
+
+def main():
+    ap = argparse.ArgumentParser(description='Generate Shorts Factory hourly status JSON/JS bundle for docs/index.html.')
+    ap.add_argument('--fetch-github', action='store_true', help='Fetch live GitHub Releases & Actions runs via GitHub REST API')
+    args = ap.parse_args()
+
+    DOCS_DATA_DIR.mkdir(parents=True, exist_ok=True)
+    snap = build_snapshot(fetch_github=args.fetch_github)
+    json_text = json.dumps(snap, ensure_ascii=False, indent=2)
+    (DOCS_DATA_DIR / 'status.json').write_text(json_text + '\n', encoding='utf-8')
+    (DOCS_DATA_DIR / 'status.js').write_text(f'window.__SHORTS_DASHBOARD_DATA__ = {json_text};\n', encoding='utf-8')
+    print(
+        f"[DASHBOARD] {snap['summary']['total_episodes']} episodes "
+        f"(queued={snap['summary']['queued_to_zapier']}, ready={snap['summary']['ready']}, planned={snap['summary']['planned']}) | "
+        f"releases={len(snap['releases'])} | runs={len(snap['workflows'])} | commits={len(snap['commits'])} "
+        f"-> docs/data/status.json + status.js"
+    )
+
+
+if __name__ == '__main__':
+    main()
