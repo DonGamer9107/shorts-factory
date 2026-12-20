@@ -80,6 +80,21 @@ function drawStatMeter(id, label, valueText, ratio, accent, x, y, w, h, p) {
   claim(id, 'text', x - 8, y - 8, w + 16, h + 16);
 }
 
+function drawQuestPill(id, tag, promptText, bg, accent, x, y, w, h, p = 1) {
+  ctx.save();
+  ctx.translate(x + w / 2, y + h / 2); ctx.scale(0.88 + 0.12 * p, 0.88 + 0.12 * p); ctx.translate(-(x + w / 2), -(y + h / 2));
+  pillPath(ctx, x + 4, y + 6, w, h, 18); ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 18); ctx.fillStyle = bg; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 10, y + 10, 148, h - 20, 12); ctx.fillStyle = accent; ctx.fill();
+  ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = FONT_UI.replace('{s}', 20); ctx.fillText(tag, x + 84, y + h / 2 + 1);
+  let fs = 24; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 15 && ctx.measureText(promptText).width > w - 186) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = '#F1F5F9'; ctx.textAlign = 'left'; ctx.fillText(promptText, x + 170, y + h / 2 + 1);
+  ctx.restore();
+  claim(id, 'text', x - 6, y - 6, w + 12, h + 12);
+}
+
 function drawTornPaperCaptions(t) {
   const page = CAPTION_PAGES.find(p => t >= p.start && t < p.end);
   if (!page) return;
@@ -234,6 +249,9 @@ function draw(frame) {
     }
     ctx.beginPath(); ctx.arc(sx, sy, 16, 0, Math.PI * 2); ctx.fillStyle = GOLD_BRIGHT; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
     claim('orbit_diagram', 'keep', 140, 420, 800, 620);
+    if (t >= 22.8) {
+      drawQuestPill('quest_ep07_boost', 'THRUSTER', 'DOUBLE-TAP SCREEN FOR SLINGSHOT BOOST!', '#1E293B', '#FACC15', 100, 1135, 880, 68, back(prog(t, 22.8, 23.2)));
+    }
 
   } else {
     // SHOT 5: Sept 24, 2014 World Record + Closing Card
@@ -250,6 +268,8 @@ function draw(frame) {
     drawStatMeter('record_meter', '1ST ATTEMPT MARS', '1ST IN ASIA', 1.0, SAFFRON, 150, 1020, 780, 126, easeOut(prog(t, CUES[3] + 0.2, 34.5)));
 
     if (t >= 35.92) {
+      drawQuestPill('quest_ep07_end', 'COMMENT', 'TYPE "JAI HIND" · SUB FOR 1963 ISRO STORY!', '#1E1B4B', '#10B981', 100, 1250, 880, 68, back(prog(t, 35.92, 36.32)));
+
       const p = back(prog(t, 35.92, 36.42));
       const bw = 820, bh = 96, bx = W / 2 - bw / 2, by = 1440;
       ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));

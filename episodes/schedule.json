@@ -22,7 +22,11 @@
       "status": "ready",
       "publish_at_ist": "2026-12-21T19:30:00+05:30",
       "publish_at_utc": "2026-12-21T14:00:00Z",
-      "engine": "story-shorts-studio"
+      "engine": "story-shorts-studio",
+      "side_quest": {
+        "goal": ["comment", "subscribe"],
+        "hook": "Pre-twist 10:10 guess HUD + end-card Like/Sub bridge to Ep02 Chalk Box"
+      }
     },
     {
       "id": "ep02",
@@ -40,7 +44,11 @@
       "status": "ready",
       "publish_at_ist": "2026-12-23T19:30:00+05:30",
       "publish_at_utc": "2026-12-23T14:00:00Z",
-      "engine": "story-shorts-studio"
+      "engine": "story-shorts-studio",
+      "side_quest": {
+        "goal": ["like", "comment", "subscribe"],
+        "hook": "Double-tap strength HUD during bag reveal + kindness comment & next-story Subscribe card"
+      }
     },
     {
       "id": "ep05",
@@ -49,7 +57,11 @@
       "status": "ready",
       "publish_at_ist": "2026-12-24T19:30:00+05:30",
       "publish_at_utc": "2026-12-24T14:00:00Z",
-      "engine": "story-shorts-studio"
+      "engine": "story-shorts-studio",
+      "side_quest": {
+        "goal": ["like", "subscribe"],
+        "hook": "Mid-cutaway Outer vs Middle layer quiz + closing Double-Tap/Sub bridge to Ep07 ISRO"
+      }
     },
     {
       "id": "ep07",
@@ -58,7 +70,11 @@
       "status": "ready",
       "publish_at_ist": "2026-12-25T19:30:00+05:30",
       "publish_at_utc": "2026-12-25T14:00:00Z",
-      "engine": "story-shorts-studio"
+      "engine": "story-shorts-studio",
+      "side_quest": {
+        "goal": ["like", "comment", "subscribe"],
+        "hook": "Double-tap slingshot thruster boost + 'JAI HIND' comment & Sub bridge to 1963 ISRO story"
+      }
     },
     {
       "id": "ep04",
@@ -67,7 +83,11 @@
       "status": "planned",
       "publish_at_ist": "2026-12-26T19:30:00+05:30",
       "publish_at_utc": "2026-12-26T14:00:00Z",
-      "engine": "story-shorts-studio"
+      "engine": "story-shorts-studio",
+      "side_quest": {
+        "goal": ["comment", "subscribe"],
+        "planned_hook": "Ask viewers what secret entry 1 Re column holds + Subscribe for ISRO cycle story"
+      }
     },
     {
       "id": "ep06",
@@ -76,7 +96,11 @@
       "status": "planned",
       "publish_at_ist": "2026-12-27T19:30:00+05:30",
       "publish_at_utc": "2026-12-27T14:00:00Z",
-      "engine": "zero-keyframe-director"
+      "engine": "zero-keyframe-director",
+      "side_quest": {
+        "goal": ["like", "comment"],
+        "planned_hook": "Double-tap to salute ISRO pioneers at liftoff + comment favourite Indian mission"
+      }
     },
     {
       "id": "ep08",
@@ -85,7 +109,11 @@
       "status": "planned",
       "publish_at_ist": "2026-12-28T19:30:00+05:30",
       "publish_at_utc": "2026-12-28T14:00:00Z",
-      "engine": "story-shorts-studio"
+      "engine": "story-shorts-studio",
+      "side_quest": {
+        "goal": ["comment", "like"],
+        "planned_hook": "Vote HUD: Kitni copies fadi hain bachpan mein? Double-tap + comment count"
+      }
     },
     {
       "id": "ep09",
@@ -94,7 +122,11 @@
       "status": "planned",
       "publish_at_ist": "2026-12-29T19:30:00+05:30",
       "publish_at_utc": "2026-12-29T14:00:00Z",
-      "engine": "zero-keyframe-director"
+      "engine": "zero-keyframe-director",
+      "side_quest": {
+        "goal": ["comment", "subscribe"],
+        "planned_hook": "3-second vault-clue spotter HUD + Subscribe for final Dec 30 CSV Time Leak proof"
+      }
     },
     {
       "id": "ep10",
@@ -103,7 +135,11 @@
       "status": "planned",
       "publish_at_ist": "2026-12-30T19:30:00+05:30",
       "publish_at_utc": "2026-12-30T14:00:00Z",
-      "engine": "story-shorts-studio"
+      "engine": "story-shorts-studio",
+      "side_quest": {
+        "goal": ["comment", "like", "subscribe"],
+        "planned_hook": "Challenge viewers to calculate & comment their daily scroll minutes + Subscribe for Season 2"
+      }
     }
   ]
 }

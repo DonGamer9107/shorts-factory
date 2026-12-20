@@ -263,6 +263,21 @@ function drawStudent(c, opts = {}) {
   }
 }
 
+function drawQuestPill(id, tag, promptText, bg, accent, x, y, w, h, p = 1) {
+  ctx.save();
+  ctx.translate(x + w / 2, y + h / 2); ctx.scale(0.88 + 0.12 * p, 0.88 + 0.12 * p); ctx.translate(-(x + w / 2), -(y + h / 2));
+  pillPath(ctx, x + 4, y + 6, w, h, 18); ctx.fillStyle = 'rgba(15,23,42,0.34)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 18); ctx.fillStyle = bg; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 10, y + 10, 148, h - 20, 12); ctx.fillStyle = accent; ctx.fill();
+  ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = FONT_UI.replace('{s}', 20); ctx.fillText(tag, x + 84, y + h / 2 + 1);
+  let fs = 24; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 15 && ctx.measureText(promptText).width > w - 186) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = '#F1F5F9'; ctx.textAlign = 'left'; ctx.fillText(promptText, x + 170, y + h / 2 + 1);
+  ctx.restore();
+  claim(id, 'text', x - 6, y - 6, w + 12, h + 12);
+}
+
 function drawFactBadge(id, text, x, y, bg = '#FACC15', fg = INK, rot = -0.025) {
   ctx.save();
   ctx.font = FONT_UI.replace('{s}', 34);
@@ -440,6 +455,9 @@ function draw(frame) {
       ctx.save(); ctx.translate(W / 2, 1210); ctx.scale(p2, p2); ctx.translate(-W / 2, -1210);
       drawFactBadge('badge_mock', 'CELL BHI NAHI BADALTE?', W / 2, 1210, '#FACC15', INK, 0.025);
       ctx.restore();
+
+      const pq = back(prog(t, 7.45, 7.85));
+      drawQuestPill('quest_ep01_clue', 'SIDE QUEST', 'WHY 10:10? COMMENT GUESS BEFORE END!', '#1E293B', '#FACC15', 110, 342, 860, 64, pq);
     }
 
   } else if (t < CUES[2]) {
@@ -579,6 +597,9 @@ function draw(frame) {
 
     // Closing Card fades in cleanly AFTER the last caption disappears (27.76s -> 27.95s+)
     if (t >= 27.95) {
+      const pqEnd = back(prog(t, 27.95, 28.35));
+      drawQuestPill('quest_ep01_sub', 'NEXT QUEST', 'LIKE + SUB FOR KAL KI CHALK BOX STORY!', '#0F172A', '#10B981', 100, 1325, 880, 68, pqEnd);
+
       const p = back(prog(t, 27.95, 28.45));
       const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
       ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));

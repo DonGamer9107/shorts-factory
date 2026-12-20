@@ -80,6 +80,21 @@ function drawStatMeter(id, label, valueText, ratio, accent, x, y, w, h, p) {
   claim(id, 'text', x - 8, y - 8, w + 16, h + 16);
 }
 
+function drawQuestPill(id, tag, promptText, bg, accent, x, y, w, h, p = 1) {
+  ctx.save();
+  ctx.translate(x + w / 2, y + h / 2); ctx.scale(0.88 + 0.12 * p, 0.88 + 0.12 * p); ctx.translate(-(x + w / 2), -(y + h / 2));
+  pillPath(ctx, x + 4, y + 6, w, h, 18); ctx.fillStyle = 'rgba(15,23,42,0.34)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 18); ctx.fillStyle = bg; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 10, y + 10, 148, h - 20, 12); ctx.fillStyle = accent; ctx.fill();
+  ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = FONT_UI.replace('{s}', 20); ctx.fillText(tag, x + 84, y + h / 2 + 1);
+  let fs = 24; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 15 && ctx.measureText(promptText).width > w - 186) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = '#F1F5F9'; ctx.textAlign = 'left'; ctx.fillText(promptText, x + 170, y + h / 2 + 1);
+  ctx.restore();
+  claim(id, 'text', x - 6, y - 6, w + 12, h + 12);
+}
+
 function drawTornPaperCaptions(t) {
   const page = CAPTION_PAGES.find(p => t >= p.start && t < p.end);
   if (!page) return;
@@ -194,6 +209,9 @@ function draw(frame) {
     const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#020617'); g.addColorStop(1, '#0F172A');
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     drawFactBadge('badge_acrylic', '3 LAYERS · STRETCHED ACRYLIC', W / 2, 235, SKY, WHITE, -0.015);
+    if (t >= 8.2) {
+      drawQuestPill('quest_ep05_quiz', 'SIDE QUEST', 'GUESS HOLE LAYER: OUTER OR MIDDLE? (SUB!)', '#1E293B', '#FACC15', 100, 342, 880, 66, back(prog(t, 8.2, 8.6)));
+    }
     const sp = lerp(40, 260, easeOut(prog(t, CUES[0], CUES[0] + 1.2)));
     drawThreeLayerCutaway(t, sp, false, true, false, false);
     drawFactBadge('badge_notglass', 'NOT ORDINARY GLASS!', W / 2, 1210, '#FACC15', INK, 0.02);
@@ -229,6 +247,8 @@ function draw(frame) {
     drawStatMeter('clarity_meter', 'FOG & FROST', '0% CLEAR VIEW', 0.96, SKY, 170, 1185, 740, 122, easeOut(prog(t, CUES[3] + 0.2, 33.5)));
 
     if (t >= 34.72) {
+      drawQuestPill('quest_ep05_end', 'LIKE + SUB', 'DOUBLE-TAP IF NEW FACT · SUB FOR ISRO MARS!', '#0F172A', '#38BDF8', 100, 1568, 880, 68, back(prog(t, 34.72, 35.12)));
+
       const p = back(prog(t, 34.72, 35.22));
       const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
       ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));
