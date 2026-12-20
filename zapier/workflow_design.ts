@@ -5,8 +5,6 @@ import { z } from "zod";
 const sdk = createZapierSdk();
 
 const YOUTUBE_CONNECTION = "youtube_channel";
-const INSTAGRAM_CONNECTION = "instagram_business";
-const DEFAULT_INSTAGRAM_PAGE_ID = "";
 
 const InputSchema = z
   .object({
@@ -28,11 +26,14 @@ const InputSchema = z
       default_language: z.string().nullable().optional(),
       default_audio_language: z.string().nullable().optional(),
     }),
-    instagram: z.object({
-      caption: z.string(),
-      page_id: z.string().nullable().optional(),
-      location: z.string().nullable().optional(),
-    }),
+    instagram: z
+      .object({
+        caption: z.string().nullable().optional(),
+        page_id: z.string().nullable().optional(),
+        location: z.string().nullable().optional(),
+      })
+      .nullable()
+      .optional(),
   })
   .loose();
 
@@ -45,6 +46,7 @@ export default defineDurable({
     if (input.dry_run) {
       return {
         status: "dry_run_ok",
+        mode: "youtube_only",
         episode_id: input.episode_id,
         slug: input.slug,
         scheduled_ist: input.publish_at_ist ?? "IMMEDIATE",
@@ -86,34 +88,11 @@ export default defineDurable({
       }),
     );
 
-    const igPageId = input.instagram.page_id ?? DEFAULT_INSTAGRAM_PAGE_ID;
-    let instagramResult: unknown = {
-      skipped: true,
-      reason: "Instagram Business Page ID not set yet — link a Facebook Page to your Instagram Business account and set DEFAULT_INSTAGRAM_PAGE_ID.",
-    };
-
-    if (igPageId) {
-      instagramResult = await ctx.step("publish-instagram-reel", async () =>
-        sdk.runAction({
-          appKey: "InstagramBusinessCLIAPI",
-          actionType: "write",
-          actionKey: "publish_video",
-          connection: INSTAGRAM_CONNECTION,
-          inputs: {
-            instagramPageId: igPageId,
-            video: input.video_url,
-            caption: input.instagram.caption,
-            ...(input.instagram.location ? { location: input.instagram.location } : {}),
-          },
-        }),
-      );
-    }
-
     return {
       status: "published",
+      mode: "youtube_only",
       episode_id: input.episode_id,
       youtube: youtubeResult,
-      instagram: instagramResult,
     };
   },
 });
