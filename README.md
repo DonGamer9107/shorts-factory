@@ -1,13 +1,10 @@
-# Shorts Factory — Automated YouTube Shorts + Instagram Reels Pipeline
+# Shorts Factory — Automated YouTube Shorts (+ Optional Reels) Pipeline
 
-Built with **story-shorts-studio** (deterministic 1080×1920 @ 30fps HTML5 Canvas + `-14.0 LUFS` audio master) + **zero-keyframe-director** QA gates, automated via **GitHub Actions** and **Zapier Workflows**.
+Built with **story-shorts-studio** (deterministic 1080×1920 @ 30fps HTML5 Canvas + `-14.0 LUFS` audio master) + **zero-keyframe-director** QA gates, automated cleanly via **GitHub Releases** and **Zapier Workflows**.
 
-> Creative synthesis (optional HeyGen Hinglish voices & music/SFX) happens cleanly during episode authoring; **all uploading and scheduling happens through GitHub Releases + Zapier Workflows**.
+> Creative synthesis (HeyGen `Rajan` on `Ep 00–02`, free neural Hinglish `scripts/tts_free.py` on `Ep 03+`) happens at build time; **all uploading and scheduling runs through GitHub Releases + Zapier Workflows with zero manual secrets**.
 
-## Repository Structure
+## How It Runs Automatically
 
-- `episodes/schedule.json` — IST (`+05:30`) upload queue & publish slots
-- `episodes/<slug>/` — Self-contained episode bundle (`episode.json`, `story.html`, `script.txt`, `storyboard.md`, `audio/`)
-- `scripts/build_episode.py` — Runs `asset-audit`, `layout-check`, Playwright Canvas `render`, `-14 LUFS` `master_audio`, `qa_verify`, and emits `dist/publish_payload.json`
-- `.github/workflows/shorts-factory.yml` — Runs on manual dispatch or daily cron (`17:30 IST`), attaches verified MP4s to a GitHub Release, and sends metadata + direct release MP4 URL to Zapier (`ZAPIER_WEBHOOK_URL`)
-- `zapier/workflow_design.ts` — Reference Next Gen Zapier Durable Workflow (`Webhooks by Zapier Catch Hook` -> `ctx.wait` until IST slot -> `YouTube Upload Video` + `Instagram for Business Publish Video`)
+1. **GitHub Actions** ([shorts-factory.yml](.github/workflows/shorts-factory.yml)) runs on `push` to `episodes/` or daily at `12:00 UTC` (`17:30 IST`), renders & QA-verifies the next unreleased Short in [episodes/schedule.json](episodes/schedule.json), and publishes a **GitHub Release** attaching `<slug>.mp4` + JSON metadata in the release body.
+2. **Zapier Workflow** ([zapier/workflow_design.ts](zapier/workflow_design.ts)) triggers automatically on **GitHub → New Release**, waits cleanly via `ctx.wait` until the target `19:30 IST` timestamp, and uploads the Short to YouTube.

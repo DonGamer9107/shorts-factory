@@ -1,6 +1,14 @@
-name: Build & Schedule Short via Zapier
+name: Build & Release Short for Zapier
 
 on:
+  push:
+    branches: ["main"]
+    paths:
+      - "episodes/**"
+      - ".github/workflows/shorts-factory.yml"
+  schedule:
+    # 12:00 UTC = 17:30 IST daily queue runner (builds next ready unreleased episode)
+    - cron: "0 12 * * *"
   workflow_dispatch:
     inputs:
       episode_slug:
@@ -12,18 +20,16 @@ on:
         type: boolean
         default: false
       dry_run:
-        description: "Test webhook payload without uploading live videos"
+        description: "Mark release payload dry_run=true for safe Zapier testing"
         type: boolean
         default: false
-  schedule:
-    # 12:00 UTC = 17:30 IST daily queue runner (builds & arms next ready unreleased episode)
-    - cron: "0 12 * * *"
 
 permissions:
   contents: write
 
 jobs:
-  build-and-trigger:
+  build-and-release:
+    if: ${{ !contains(github.event.head_commit.message, '[skip ci]') }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -76,17 +82,33 @@ jobs:
             python scripts/build_episode.py --episode "$EP" $EXTRA
           fi
 
-      - name: Read build metadata
+      - name: Prepare Release Metadata & Direct Asset URL
         id: meta
+        env:
+          REPO: ${{ github.repository }}
         run: |
           python - <<'PY'
           import json, os, pathlib
           p = json.loads(pathlib.Path('dist/publish_payload.json').read_text(encoding='utf-8'))
+          tag = p['release_tag']
+          fn = p['video_filename']
+          p['video_url'] = f"https://github.com/{os.environ['REPO']}/releases/download/{tag}/{fn}"
+          pathlib.Path('dist/publish_payload.json').write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding='utf-8')
+          body = (
+              f"## {p['title']}\n\n"
+              f"- **Episode:** `{p['episode_id']}` (`{p['slug']}`)\n"
+              f"- **Scheduled IST:** `{p['publish_at_ist']}`\n"
+              f"- **QA:** `passed={p['qa']['passed']}`, `{p['qa']['resolution']} @ {p['qa']['fps']}fps`, `{p['qa']['duration_s']}s`, `LUFS={p['qa']['loudness']['lufs']}`\n\n"
+              "<!-- SHORTS_PAYLOAD_START -->\n"
+              + json.dumps(p, ensure_ascii=False, indent=2)
+              + "\n<!-- SHORTS_PAYLOAD_END -->\n"
+          )
+          pathlib.Path('dist/release_body.md').write_text(body, encoding='utf-8')
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
-              f.write(f"tag={p['release_tag']}\n")
+              f.write(f"tag={tag}\n")
               f.write(f"slug={p['slug']}\n")
               f.write(f"title={p['title']}\n")
-              f.write(f"video_file=dist/{p['video_filename']}\n")
+              f.write(f"video_file=dist/{fn}\n")
               f.write(f"sheet_file=dist/{p['slug']}_contact_sheet.jpg\n")
           PY
 
@@ -99,53 +121,21 @@ jobs:
             dist/*.jpg
             dist/*.json
 
-      - name: Publish MP4 to GitHub Release (Public HTTPS Asset for Zapier)
+      - name: Publish MP4 & Metadata to GitHub Release (Triggers Zapier Automatically)
         if: ${{ github.event.inputs.dry_run != true }}
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.meta.outputs.tag }}
           name: "${{ steps.meta.outputs.title }}"
+          body_path: dist/release_body.md
           files: |
             ${{ steps.meta.outputs.video_file }}
             ${{ steps.meta.outputs.sheet_file }}
           draft: false
           prerelease: false
 
-      - name: Inject Direct Video URL & POST to Zapier Webhook
-        id: webhook
-        env:
-          ZAPIER_WEBHOOK_URL: ${{ secrets.ZAPIER_WEBHOOK_URL }}
-          REPO: ${{ github.repository }}
-        run: |
-          python - <<'PY'
-          import json, os, pathlib, urllib.request, sys
-          if not os.environ.get('ZAPIER_WEBHOOK_URL'):
-              print('::warning::ZAPIER_WEBHOOK_URL secret is not configured; skipping Zapier trigger.')
-              sys.exit(0)
-          p_path = pathlib.Path('dist/publish_payload.json')
-          payload = json.loads(p_path.read_text(encoding='utf-8'))
-          if not payload.get('dry_run'):
-              tag = payload['release_tag']
-              fn = payload['video_filename']
-              payload['video_url'] = f"https://github.com/{os.environ['REPO']}/releases/download/{tag}/{fn}"
-          else:
-              payload['video_url'] = "https://example.com/dry-run-placeholder.mp4"
-          p_path.write_text(json.dumps(payload, indent=2), encoding='utf-8')
-          req = urllib.request.Request(
-              os.environ['ZAPIER_WEBHOOK_URL'],
-              data=json.dumps(payload).encode('utf-8'),
-              headers={'Content-Type': 'application/json', 'User-Agent': 'ShortsFactory-CI/1.0'},
-              method='POST',
-          )
-          with urllib.request.urlopen(req, timeout=30) as resp:
-              print('Zapier webhook status:', resp.status, resp.read().decode('utf-8', 'replace'))
-          if not payload.get('dry_run'):
-              with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
-                  f.write("sent=true\n")
-          PY
-
       - name: Mark Dispatched in schedule.json
-        if: ${{ steps.webhook.outputs.sent == 'true' }}
+        if: ${{ github.event.inputs.dry_run != true }}
         run: |
           python - <<'PY'
           import json, pathlib
@@ -163,4 +153,4 @@ jobs:
           git config user.name "shorts-factory-bot"
           git config user.email "shorts-factory-bot@users.noreply.github.com"
           git add episodes/schedule.json
-          git diff --cached --quiet || (git commit -m "chore(schedule): mark ${{ steps.meta.outputs.slug }} queued_to_zapier [skip ci]" && git push) || echo "::warning::Could not push schedule.json update (protected branch?); existing GitHub Release tag still prevents duplicate cron runs."
+          git diff --cached --quiet || (git commit -m "chore(schedule): mark ${{ steps.meta.outputs.slug }} queued_to_zapier [skip ci]" && git pull --rebase origin main && git push) || echo "::warning::Could not push schedule.json update; release tag check still prevents duplicates."
