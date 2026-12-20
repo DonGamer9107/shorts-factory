@@ -1,13 +1,16 @@
 {
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "19:30",
-  "platforms": ["youtube_shorts", "instagram_reels"],
+  "platforms": [
+    "youtube_shorts",
+    "instagram_reels"
+  ],
   "queue": [
     {
       "id": "ep00",
       "slug": "ep00-kabir-hidden-truth",
       "title": "Bina Sach Jaane Judge Mat Karo | Kabir Ka Asli Sach",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-20T19:30:00+05:30",
       "publish_at_utc": "2026-12-20T14:00:00Z",
       "engine": "story-shorts-studio"
