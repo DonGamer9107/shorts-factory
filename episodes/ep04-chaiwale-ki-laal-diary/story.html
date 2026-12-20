@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chaiwale Ki Laal Diary — Ep 04 Hinglish Animated Short</title>
+<style>
+  html, body { margin: 0; background: #0f172a; display: grid; place-items: center; height: 100vh; overflow: hidden; }
+  canvas { height: min(100vh, 177.78vw); width: auto; max-width: 100vw; box-shadow: 0 24px 80px rgba(0,0,0,0.6); }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Chaiwale Ki 1 Rupee Laal Diary (Ep 04) — 1080x1920 @ 30fps, 38.2s, zero external assets
+const W = 1080, H = 1920, FPS = 30, DUR = 38.4, FRAMES = Math.round(FPS * DUR);
+const cv = document.getElementById('c'); cv.width = W; cv.height = H;
+const ctx = cv.getContext('2d');
+
+const INK = '#0F172A', PAPER = '#F1F5F9', CARD = '#E2E8F0', CRIMSON = '#E11D48', GOLD = '#F59E0B', GOLD_BRIGHT = '#FACC15', TEAL = '#0D9488';
+const FONT_UI = '900 {s}px "Arial Black", "Segoe UI", Arial, sans-serif';
+const CUES = [7.51, 14.58, 19.71, 28.15];
+const CAPTION_PAGES = [{"start":0.094,"end":1.004,"words":[{"text":"Station","start":0.094,"end":0.478,"hi":"GOLD"},{"text":"ke","start":0.511,"end":0.653,"hi":null},{"text":"bahar","start":0.653,"end":1.004,"hi":null}]},{"start":1.004,"end":2.298,"words":[{"text":"Raju","start":1.004,"end":1.333,"hi":"GOLD"},{"text":"Chaiwale","start":1.366,"end":1.87,"hi":"GOLD"},{"text":"ki","start":1.87,"end":2.024,"hi":null},{"text":"ek","start":2.079,"end":2.298,"hi":null}]},{"start":2.298,"end":3.943,"words":[{"text":"purani","start":2.298,"end":2.714,"hi":null},{"text":"LAAL","start":2.747,"end":3.032,"hi":"CRIMSON"},{"text":"DIARY","start":3.032,"end":3.35,"hi":"CRIMSON"},{"text":"thi,","start":3.372,"end":3.636,"hi":null}]},{"start":3.943,"end":4.951,"words":[{"text":"har","start":3.943,"end":4.096,"hi":null},{"text":"raat","start":4.096,"end":4.392,"hi":null},{"text":"vo","start":4.392,"end":4.611,"hi":null},{"text":"usme","start":4.633,"end":4.951,"hi":null}]},{"start":4.951,"end":5.905,"words":[{"text":"kisi","start":4.951,"end":5.225,"hi":null},{"text":"ka","start":5.247,"end":5.412,"hi":null},{"text":"naam","start":5.412,"end":5.73,"hi":"GOLD"},{"text":"aur","start":5.752,"end":5.894,"hi":null}]},{"start":5.905,"end":6.761,"words":[{"text":"bas","start":5.905,"end":6.179,"hi":null},{"text":"1","start":6.245,"end":6.41,"hi":"GOLD"},{"text":"rupaya","start":6.41,"end":6.761,"hi":"GOLD"}]},{"start":6.761,"end":7.49,"words":[{"text":"likhta","start":6.761,"end":7.111,"hi":null},{"text":"tha.","start":7.133,"end":7.364,"hi":null}]},{"start":7.908,"end":9.114,"words":[{"text":"Mohalle","start":7.908,"end":8.346,"hi":null},{"text":"walon","start":8.346,"end":8.653,"hi":null},{"text":"ko","start":8.675,"end":8.774,"hi":null},{"text":"laga","start":8.774,"end":9.114,"hi":null}]},{"start":9.114,"end":10.2,"words":[{"text":"vo","start":9.114,"end":9.289,"hi":null},{"text":"logon","start":9.289,"end":9.64,"hi":null},{"text":"ka","start":9.64,"end":9.783,"hi":null},{"text":"udhaar","start":9.816,"end":10.178,"hi":"CRIMSON"}]},{"start":10.2,"end":11.592,"words":[{"text":"chupke","start":10.2,"end":10.561,"hi":null},{"text":"se","start":10.561,"end":10.726,"hi":null},{"text":"jodta","start":10.726,"end":11.153,"hi":"CRIMSON"},{"text":"hai,","start":11.153,"end":11.384,"hi":null}]},{"start":11.592,"end":12.721,"words":[{"text":"kyunki","start":11.592,"end":11.965,"hi":null},{"text":"har","start":11.965,"end":12.184,"hi":null},{"text":"panne","start":12.184,"end":12.524,"hi":null},{"text":"par","start":12.524,"end":12.721,"hi":null}]},{"start":12.721,"end":13.686,"words":[{"text":"bas","start":12.721,"end":12.974,"hi":null},{"text":"1","start":13.039,"end":13.204,"hi":"GOLD"},{"text":"rupaye","start":13.204,"end":13.511,"hi":"GOLD"},{"text":"ka","start":13.522,"end":13.686,"hi":null}]},{"start":13.686,"end":14.56,"words":[{"text":"hisaab","start":13.686,"end":14.07,"hi":"GOLD"},{"text":"hota.","start":14.07,"end":14.432,"hi":null}]},{"start":14.976,"end":16.018,"words":[{"text":"Par","start":14.976,"end":15.118,"hi":null},{"text":"ek","start":15.217,"end":15.436,"hi":null},{"text":"shaam","start":15.436,"end":15.776,"hi":"GOLD"},{"text":"jab","start":15.776,"end":16.017,"hi":null}]},{"start":16.018,"end":17.476,"words":[{"text":"uski","start":16.018,"end":16.368,"hi":null},{"text":"laal","start":16.368,"end":16.664,"hi":"CRIMSON"},{"text":"diary","start":16.664,"end":16.993,"hi":"CRIMSON"},{"text":"khuli,","start":16.993,"end":17.366,"hi":null}]},{"start":17.476,"end":18.485,"words":[{"text":"toh","start":17.476,"end":17.673,"hi":null},{"text":"usme","start":17.695,"end":18.013,"hi":null},{"text":"kisi","start":18.024,"end":18.309,"hi":null},{"text":"ka","start":18.32,"end":18.485,"hi":null}]},{"start":18.485,"end":19.69,"words":[{"text":"karz","start":18.485,"end":18.792,"hi":"CRIMSON"},{"text":"NAHI","start":18.792,"end":19.033,"hi":null},{"text":"likha","start":19.055,"end":19.318,"hi":null},{"text":"tha.","start":19.318,"end":19.559,"hi":null}]},{"start":20.103,"end":21.123,"words":[{"text":"Vo","start":20.103,"end":20.311,"hi":null},{"text":"har","start":20.311,"end":20.487,"hi":null},{"text":"us","start":20.574,"end":20.761,"hi":null},{"text":"grahak","start":20.761,"end":21.123,"hi":"GOLD"}]},{"start":21.123,"end":21.287,"words":[{"text":"ka","start":21.123,"end":21.287,"hi":null}]},{"start":21.287,"end":22.416,"words":[{"text":"SHUKRIYA","start":21.287,"end":21.77,"hi":"GOLD"},{"text":"likhta","start":21.77,"end":22.164,"hi":null},{"text":"tha","start":22.175,"end":22.416,"hi":null}]},{"start":22.416,"end":23.392,"words":[{"text":"jisne","start":22.416,"end":22.756,"hi":null},{"text":"1","start":22.844,"end":23.041,"hi":"GOLD"},{"text":"rupaya","start":23.041,"end":23.392,"hi":"GOLD"}]},{"start":23.392,"end":24.357,"words":[{"text":"zyada","start":23.392,"end":23.754,"hi":null},{"text":"diya,","start":23.754,"end":24.072,"hi":null}]},{"start":24.357,"end":25.454,"words":[{"text":"aur","start":24.357,"end":24.489,"hi":null},{"text":"mahine","start":24.511,"end":24.895,"hi":null},{"text":"ke","start":24.895,"end":25.059,"hi":null},{"text":"aakhir","start":25.136,"end":25.454,"hi":null}]},{"start":25.454,"end":25.596,"words":[{"text":"mein","start":25.454,"end":25.596,"hi":null}]},{"start":25.596,"end":26.452,"words":[{"text":"saare","start":25.596,"end":25.925,"hi":null},{"text":"sikkon","start":25.925,"end":26.276,"hi":"GOLD"},{"text":"se","start":26.276,"end":26.441,"hi":null}]},{"start":26.452,"end":27.427,"words":[{"text":"bachchon","start":26.452,"end":26.791,"hi":"GOLD"},{"text":"ki","start":26.813,"end":26.956,"hi":null},{"text":"COPIYAN","start":26.956,"end":27.405,"hi":"GOLD"}]},{"start":27.427,"end":28.13,"words":[{"text":"khareedta.","start":27.427,"end":27.998,"hi":null}]},{"start":28.542,"end":29.77,"words":[{"text":"Sach","start":28.542,"end":28.783,"hi":null},{"text":"batao,","start":28.805,"end":29.233,"hi":null},{"text":"tumne","start":29.266,"end":29.616,"hi":null},{"text":"bhi","start":29.616,"end":29.77,"hi":null}]},{"start":29.77,"end":30.95,"words":[{"text":"pehle","start":29.77,"end":30.11,"hi":null},{"text":"SHAK","start":30.11,"end":30.318,"hi":"CRIMSON"},{"text":"kiya","start":30.318,"end":30.581,"hi":null},{"text":"na?","start":30.581,"end":30.79,"hi":null}]},{"start":31.65,"end":32.845,"words":[{"text":"Agar","start":31.65,"end":31.891,"hi":null},{"text":"kahani","start":31.891,"end":32.264,"hi":null},{"text":"ne","start":32.308,"end":32.45,"hi":null},{"text":"DIMAAG","start":32.45,"end":32.845,"hi":"GOLD"}]},{"start":32.845,"end":33.634,"words":[{"text":"ghuma","start":32.845,"end":33.163,"hi":"GOLD"},{"text":"diya,","start":33.163,"end":33.459,"hi":null}]},{"start":33.634,"end":34.72,"words":[{"text":"toh","start":33.634,"end":33.81,"hi":null},{"text":"COMMENT","start":33.81,"end":34.183,"hi":"CRIMSON"},{"text":"mein","start":34.183,"end":34.38,"hi":null},{"text":"ek","start":34.457,"end":34.676,"hi":null}]},{"start":34.72,"end":35.104,"words":[{"text":"CHAI","start":34.72,"end":35.016,"hi":"GOLD"}]},{"start":35.104,"end":36.255,"words":[{"text":"aur","start":35.104,"end":35.279,"hi":null},{"text":"SUBSCRIBE","start":35.279,"end":35.904,"hi":"CRIMSON"},{"text":"karke","start":35.915,"end":36.255,"hi":null}]},{"start":36.255,"end":36.846,"words":[{"text":"jaana!","start":36.255,"end":36.606,"hi":null}]}];
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const back = t => { t = clamp(t); const c = 1.7; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+function hash2(a, b) {
+  let n = Math.imul(a | 0, 374761393) + Math.imul(b | 0, 668265263);
+  n = Math.imul(n ^ (n >>> 13), 1274126177);
+  return ((n ^ (n >>> 16)) >>> 0) / 4294967295;
+}
+
+let LAYOUT = [];
+function claim(id, kind, x, y, w, h) {
+  const m = ctx.getTransform();
+  const P = [[x, y], [x + w, y], [x, y + h], [x + w, y + h]].map(([px, py]) => [m.a * px + m.c * py + m.e, m.b * px + m.d * py + m.f]);
+  const xs = P.map(p => p[0]), ys = P.map(p => p[1]);
+  LAYOUT.push({ id, kind, x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) });
+}
+
+function pillPath(c, x, y, w, h, r) {
+  r = Math.min(r, w / 2, h / 2);
+  c.beginPath(); c.moveTo(x + r, y); c.lineTo(x + w - r, y);
+  c.quadraticCurveTo(x + w, y, x + w, y + r); c.lineTo(x + w, y + h - r);
+  c.quadraticCurveTo(x + w, y + h, x + w - r, y + h); c.lineTo(x + r, y + h);
+  c.quadraticCurveTo(x, y + h, x, y + h - r); c.lineTo(x, y + r);
+  c.quadraticCurveTo(x, y, x + r, y); c.closePath();
+}
+
+function drawFactBadge(id, text, x, y, bg = '#FACC15', fg = INK, rot = -0.02) {
+  ctx.save(); ctx.font = FONT_UI.replace('{s}', 32);
+  const w = Math.max(250, ctx.measureText(text).width + 64), h = 68;
+  ctx.translate(x, y); ctx.rotate(rot);
+  ctx.fillStyle = 'rgba(15,23,42,0.3)'; ctx.fillRect(-w / 2 + 5, -h / 2 + 7, w, h);
+  ctx.fillStyle = bg; ctx.fillRect(-w / 2, -h / 2, w, h);
+  ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.strokeRect(-w / 2, -h / 2, w, h);
+  ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 2);
+  ctx.restore();
+  claim(id, 'text', x - w / 2 - 8, y - h / 2 - 8, w + 16, h + 16);
+}
+
+function drawQuestPill(id, tag, promptText, bg, accent, x, y, w, h, p = 1) {
+  ctx.save();
+  ctx.translate(x + w / 2, y + h / 2); ctx.scale(0.88 + 0.12 * p, 0.88 + 0.12 * p); ctx.translate(-(x + w / 2), -(y + h / 2));
+  pillPath(ctx, x + 4, y + 6, w, h, 18); ctx.fillStyle = 'rgba(15,23,42,0.34)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 18); ctx.fillStyle = bg; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 10, y + 10, 148, h - 20, 12); ctx.fillStyle = accent; ctx.fill();
+  ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = FONT_UI.replace('{s}', 20); ctx.fillText(tag, x + 84, y + h / 2 + 1);
+  let fs = 24; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 15 && ctx.measureText(promptText).width > w - 186) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = PAPER; ctx.textAlign = 'left'; ctx.fillText(promptText, x + 170, y + h / 2 + 1);
+  ctx.restore();
+  claim(id, 'text', x - 6, y - 6, w + 12, h + 12);
+}
+
+function drawStatMeter(id, label, valueText, ratio, accent, x, y, w, h, p) {
+  ctx.save();
+  pillPath(ctx, x + 5, y + 7, w, h, 20); ctx.fillStyle = 'rgba(15,23,42,0.3)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 20); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 24, y + 66, w - 48, 34, 14); ctx.fillStyle = '#CBD5E1'; ctx.fill();
+  pillPath(ctx, x + 24, y + 66, Math.max(28, (w - 48) * clamp(ratio * p)), 34, 14); ctx.fillStyle = accent; ctx.fill();
+  let fs = 26; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 18 && ctx.measureText(label + '    ' + valueText).width > w - 54) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = INK; ctx.textBaseline = 'middle';
+  ctx.textAlign = 'left'; ctx.fillText(label, x + 26, y + 36);
+  ctx.textAlign = 'right'; ctx.fillStyle = accent === TEAL ? '#047857' : CRIMSON; ctx.fillText(valueText, x + w - 26, y + 36);
+  ctx.restore();
+  claim(id, 'text', x - 8, y - 8, w + 16, h + 16);
+}
+
+function drawRaju(x, y, s, t, mood = 'calm', holdDiary = false, holdChai = false) {
+  const bob = Math.sin(t * 3.5) * 5;
+  ctx.save(); ctx.translate(x, y + bob); ctx.scale(s, s);
+  ctx.beginPath(); ctx.ellipse(0, 140 - bob, 82, 18, 0, 0, Math.PI * 2); ctx.fillStyle = 'rgba(0,0,0,0.28)'; ctx.fill();
+  // Legs
+  pillPath(ctx, -40, 62, 32, 74, 12); ctx.fillStyle = '#334155'; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, 8, 62, 32, 74, 12); ctx.fill(); ctx.stroke();
+  // Kurta + Khaki Apron
+  pillPath(ctx, -64, -52, 128, 126, 28); ctx.fillStyle = '#F59E0B'; ctx.fill(); ctx.stroke();
+  pillPath(ctx, -42, -32, 84, 96, 16); ctx.fillStyle = '#78350F'; ctx.fill(); ctx.stroke();
+  // Head
+  ctx.beginPath(); ctx.arc(0, -108, 62, 0, Math.PI * 2); ctx.fillStyle = '#D99B66'; ctx.fill(); ctx.stroke();
+  // Hair & Mustache
+  ctx.beginPath(); ctx.arc(0, -124, 64, Math.PI * 0.95, Math.PI * 2.05); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.stroke();
+  [-20, 20].forEach(ex => {
+    ctx.beginPath(); ctx.arc(ex, -112, 8.5, 0, Math.PI * 2); ctx.fillStyle = INK; ctx.fill();
+    ctx.beginPath(); ctx.arc(ex - 2, -115, 3, 0, Math.PI * 2); ctx.fillStyle = PAPER; ctx.fill();
+  });
+  ctx.beginPath(); ctx.moveTo(-24, -84); ctx.quadraticCurveTo(0, -96, 24, -84); ctx.lineWidth = 6; ctx.strokeStyle = '#1E293B'; ctx.stroke();
+  if (mood === 'smile') {
+    ctx.beginPath(); ctx.arc(0, -76, 14, 0.1, Math.PI - 0.1); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 3.5; ctx.strokeStyle = INK; ctx.stroke();
+  }
+  // Holding Red Diary
+  if (holdDiary) {
+    ctx.save(); ctx.translate(64, 18); ctx.rotate(0.15);
+    pillPath(ctx, -28, -36, 62, 78, 8); ctx.fillStyle = '#B91C1C'; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 22); ctx.textAlign = 'center'; ctx.fillText('₹1', 3, 8);
+    ctx.restore();
+  }
+  // Offering Steaming Chai Glass
+  if (holdChai) {
+    ctx.save(); ctx.translate(-74, 10);
+    pillPath(ctx, -22, -24, 44, 52, 8); ctx.fillStyle = '#92400E'; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = '#FDE68A'; ctx.fillRect(-16, -22, 32, 10);
+    for (let k = 0; k < 2; k++) {
+      ctx.beginPath(); ctx.moveTo(-8 + k * 14, -30); ctx.quadraticCurveTo(-14 + k * 14, -46, -6 + k * 14, -62);
+      ctx.lineWidth = 3.5; ctx.strokeStyle = 'rgba(241,245,249,0.75)'; ctx.stroke();
+    }
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+function drawGossipPeer(x, y, s, t) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.beginPath(); ctx.ellipse(0, 140, 74, 16, 0, 0, Math.PI * 2); ctx.fillStyle = 'rgba(0,0,0,0.28)'; ctx.fill();
+  pillPath(ctx, -56, -46, 112, 118, 26); ctx.fillStyle = '#475569'; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  // Pointing arm toward Raju/diary
+  ctx.save(); ctx.translate(-52, -16); ctx.rotate(0.4 + Math.sin(t * 7) * 0.08);
+  pillPath(ctx, -68, -12, 72, 24, 12); ctx.fillStyle = '#475569'; ctx.fill(); ctx.stroke();
+  ctx.restore();
+  ctx.beginPath(); ctx.arc(0, -98, 56, 0, Math.PI * 2); ctx.fillStyle = '#E2A77A'; ctx.fill(); ctx.stroke();
+  ctx.beginPath(); ctx.arc(0, -114, 58, Math.PI * 0.95, Math.PI * 2.05); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.stroke();
+  [-18, 18].forEach(ex => { ctx.beginPath(); ctx.arc(ex, -100, 7.5, 0, Math.PI * 2); ctx.fillStyle = INK; ctx.fill(); });
+  ctx.beginPath(); ctx.ellipse(0, -72, 13, 9, 0, 0, Math.PI * 2); ctx.fillStyle = CRIMSON; ctx.fill(); ctx.stroke();
+  ctx.restore();
+}
+
+function drawRedDiarySpread(cx, cy, openFactor, showThanks = false) {
+  ctx.save(); ctx.translate(cx, cy);
+  const w = lerp(220, 620, openFactor), h = 370;
+  // Red leather cover backing
+  pillPath(ctx, -w / 2 - 14, -h / 2 - 14, w + 28, h + 28, 20); ctx.fillStyle = '#991B1B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
+  // Cream pages
+  pillPath(ctx, -w / 2, -h / 2, w, h, 12); ctx.fillStyle = '#FEF3C7'; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+  if (openFactor > 0.3) {
+    ctx.beginPath(); ctx.moveTo(0, -h / 2); ctx.lineTo(0, h / 2); ctx.lineWidth = 4; ctx.strokeStyle = '#94A3B8'; ctx.stroke();
+    ctx.font = FONT_UI.replace('{s}', 25); ctx.textAlign = 'left';
+    const entries = showThanks
+      ? ['THANK YOU VERMA +₹1', 'SHUKRIYA DIDI   +₹1', 'SHUKRIYA BHAI   +₹1', 'NOTEBOOK FUND   ₹300']
+      : ['SURESH CHAI      +₹1', 'RAMU KAKA        +₹1', 'MONU BHAI        +₹1', 'TOTAL HISAB      ???'];
+    entries.forEach((ln, idx) => {
+      ctx.fillStyle = showThanks && idx === 3 ? '#047857' : INK;
+      ctx.fillText(ln, -w / 2 + 26, -110 + idx * 66);
+      ctx.fillStyle = 'rgba(148,163,184,0.45)'; ctx.fillRect(-w / 2 + 24, -84 + idx * 66, w - 48, 3);
+    });
+  }
+  ctx.restore();
+}
+
+function drawTornPaperCaptions(t) {
+  const page = CAPTION_PAGES.find(p => t >= p.start && t < p.end);
+  if (!page) return;
+  const capY = 1485; let fs = 45, spaceW = 22;
+  ctx.save(); ctx.font = FONT_UI.replace('{s}', fs);
+  let ww = page.words.map(w => ctx.measureText(w.text.toUpperCase()).width);
+  let tot = ww.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, page.words.length - 1);
+  if (tot > 800) {
+    const s = 800 / tot; fs = Math.floor(fs * s); spaceW = Math.max(15, Math.round(spaceW * s));
+    ctx.font = FONT_UI.replace('{s}', fs); ww = page.words.map(w => ctx.measureText(w.text.toUpperCase()).width);
+    tot = ww.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, page.words.length - 1);
+  }
+  const boxW = tot + 90, boxH = fs + 48, bx = W / 2 - boxW / 2, by = capY - boxH / 2;
+  const ep = back(prog(t, page.start, page.start + 0.13));
+  ctx.translate(W / 2, capY); ctx.rotate(-0.015); ctx.scale(0.92 + 0.08 * ep, 0.92 + 0.08 * ep); ctx.translate(-W / 2, -capY);
+  const torn = (ox, oy) => {
+    ctx.beginPath(); ctx.moveTo(bx + ox, by + oy); ctx.lineTo(bx + boxW + ox, by + oy);
+    for (let k = 1; k <= 5; k++) ctx.lineTo(bx + boxW + ox + (k % 2 ? 7 : -9), by + (boxH * k) / 6 + oy);
+    ctx.lineTo(bx + boxW + ox, by + boxH + oy); ctx.lineTo(bx + ox, by + boxH + oy);
+    for (let k = 5; k >= 1; k--) ctx.lineTo(bx + ox + (k % 2 ? -7 : 9), by + (boxH * k) / 6 + oy);
+    ctx.closePath();
+  };
+  torn(6, 10); ctx.fillStyle = 'rgba(15,23,42,0.34)'; ctx.fill();
+  torn(0, 0); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  let cx = W / 2 - tot / 2; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+  for (let i = 0; i < page.words.length; i++) {
+    const w = page.words[i], active = t >= w.start && t <= w.end + 0.06, spoken = t >= w.start;
+    ctx.fillStyle = active ? (w.hi === 'GOLD' ? GOLD : CRIMSON) : (spoken ? INK : '#64748B');
+    ctx.fillText(w.text.toUpperCase(), cx, capY + 2); cx += ww[i] + spaceW;
+  }
+  ctx.restore();
+  claim('caption', 'text', bx - 14, by - 12, boxW + 28, boxH + 24);
+}
+
+function draw(frame) {
+  const t = frame / FPS;
+  LAYOUT = [];
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+
+  if (t < CUES[0]) {
+    // SHOT 1: Station Tea Tapri Night + Red Diary ₹1 Hook
+    const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0F172A'); g.addColorStop(1, '#1E293B');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    const bulb = ctx.createRadialGradient(540, 320, 20, 540, 800, 620);
+    bulb.addColorStop(0, 'rgba(250,204,21,0.30)'); bulb.addColorStop(1, 'rgba(15,23,42,0)');
+    ctx.fillStyle = bulb; ctx.fillRect(0, 200, W, 1080);
+
+    drawFactBadge('badge_tapri', 'STATION CHAI TAPRI · LAAL DIARY', W / 2, 238, GOLD_BRIGHT, INK, -0.02);
+    ctx.fillStyle = '#334155'; ctx.fillRect(0, 1140, W, H - 1140);
+    // Wooden Tapri Counter + Kettle
+    pillPath(ctx, 180, 960, 720, 180, 16); ctx.fillStyle = '#78350F'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    pillPath(ctx, 250, 865, 130, 95, 22); ctx.fillStyle = '#94A3B8'; ctx.fill(); ctx.stroke();
+    drawRaju(690, 910, 1.15, t, 'calm', true, true);
+    claim('tapri_hero', 'keep', 160, 640, 760, 520);
+
+    if (t >= 2.2) {
+      drawQuestPill('quest_ep04_mind', 'MIND TEST', 'UDHAAR YA CHORI? GUESS BEFORE REVEAL!', '#1E293B', GOLD_BRIGHT, 100, 342, 880, 66, back(prog(t, 2.2, 2.6)));
+    }
+
+  } else if (t < CUES[1]) {
+    // SHOT 2: Mohalle Suspicion + Diary Entry Zoom
+    const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1E1B4B'); g.addColorStop(1, '#312E81');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_doubt', 'SABKO LAGA UDHAAR JODTA HAI!', W / 2, 238, CRIMSON, PAPER, 0.02);
+    drawRedDiarySpread(420, 640, easeOut(prog(t, CUES[0], CUES[0] + 0.8)), false);
+    claim('diary_open1', 'keep', 80, 420, 680, 420);
+    drawGossipPeer(830, 820, 1.05, t);
+    claim('gossip', 'keep', 670, 630, 310, 380);
+    drawStatMeter('doubt_meter', 'LOGON KA SHAK', 'CHORI / GREED?', 0.88, CRIMSON, 150, 1050, 780, 124, easeOut(prog(t, CUES[0] + 0.3, 12.2)));
+
+  } else if (t < CUES[2]) {
+    // SHOT 3: Truth Reveal — No Debt Was Ever Written!
+    const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#451A03'); g.addColorStop(1, '#1C1917');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_nodebt', 'DIARY KHULI: ZERO KARZ LIKHA THA!', W / 2, 238, GOLD_BRIGHT, INK, -0.015);
+    drawRedDiarySpread(W / 2, 690, 1.0, true);
+    claim('diary_sach', 'keep', 180, 460, 720, 440);
+    drawFactBadge('badge_flip', 'GALAT SHAK THA!', W / 2, 1060, TEAL, PAPER, 0.02);
+
+  } else if (t < CUES[3]) {
+    // SHOT 4: ₹1 Coins -> School Notebooks Stack
+    const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#042F2E'); g.addColorStop(1, '#0F172A');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_nb', '₹1 SHUKRIYA -> BACHCHON KI COPIYAN', W / 2, 238, TEAL, PAPER, -0.015);
+
+    // Coin column on left -> arrow -> colorful Notebooks stack on right
+    const fillP = easeOut(prog(t, CUES[2] + 0.4, 26.5));
+    for (let k = 0; k < 6; k++) {
+      if (fillP > k / 6) {
+        ctx.beginPath(); ctx.ellipse(270, 880 - k * 28, 52, 18, 0, 0, Math.PI * 2);
+        ctx.fillStyle = GOLD_BRIGHT; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+      }
+    }
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 48); ctx.textAlign = 'center';
+    ctx.fillText('→', 460, 760);
+
+    const nbCols = ['#38BDF8', '#F43F5E', '#FACC15', '#10B981'];
+    for (let k = 0; k < 4; k++) {
+      if (fillP > k / 4) {
+        pillPath(ctx, 560, 830 - k * 66, 260, 56, 10);
+        ctx.fillStyle = nbCols[k]; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+        ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{s}', 20); ctx.fillText('SCHOOL COPY', 690, 859 - k * 66);
+      }
+    }
+    claim('coin_to_nb', 'keep', 180, 520, 680, 410);
+    drawStatMeter('fund_meter', 'FREE SCHOOL NOTEBOOKS', '50+ KIDS HELPED', 1.0, TEAL, 150, 1050, 780, 124, fillP);
+
+  } else {
+    // SHOT 5: Smiling Raju + Steaming Chai Mind-Game Confession + Comment/Sub CTA
+    const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#FEF3C7'); g.addColorStop(1, '#FDE68A');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#D6D3D1'; ctx.fillRect(0, 1180, W, H - 1180);
+    ctx.beginPath(); ctx.moveTo(0, 1180); ctx.lineTo(W, 1180); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+
+    drawFactBadge('badge_twist_end', 'TUMNE BHI SHAK KIYA THA NA?', W / 2, 240, CRIMSON, PAPER, -0.015);
+    drawRaju(W / 2, 920, 1.45, t, 'smile', true, true);
+    claim('raju_end', 'keep', W / 2 - 220, 540, 440, 640);
+
+    if (t >= 36.98) {
+      drawQuestPill('quest_ep04_end', 'CHAI + SUB', 'COMMENT "CHAI" · SUB FOR 1963 ISRO ROCKET!', '#0F172A', GOLD_BRIGHT, 95, 1320, 890, 68, back(prog(t, 36.98, 37.38)));
+      const p = back(prog(t, 36.98, 37.48));
+      const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
+      ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));
+      pillPath(ctx, bx + 6, by + 10, bw, bh, 24); ctx.fillStyle = 'rgba(15,23,42,0.34)'; ctx.fill();
+      pillPath(ctx, bx, by, bw, bh, 24); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+      ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 33); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('CHHOTI NEKI, BADI KHUSHI DETI HAI', W / 2, by + bh / 2 + 2);
+      ctx.restore();
+      claim('closing_badge', 'text', bx, by, bw, bh);
+    }
+  }
+  drawTornPaperCaptions(t);
+  window.LAYOUT = LAYOUT;
+}
+
+window.draw = draw; window.FRAMES = FRAMES; window.FPS = FPS; window.CUES = CUES;
+function buildScore(ac) {
+  const T0 = ac.currentTime + (ac instanceof OfflineAudioContext ? 0 : 0.05);
+  const g = ac.createGain(); g.gain.setValueAtTime(0.05, T0); g.gain.linearRampToValueAtTime(0, T0 + DUR); g.connect(ac.destination);
+  [220, 261.63, 329.63].forEach(f => { const o = ac.createOscillator(); o.type = 'sine'; o.frequency.value = f; o.connect(g); o.start(T0); o.stop(T0 + DUR); });
+}
+window.SCORE = buildScore;
+if (!new URLSearchParams(location.search).has('render')) {
+  let start = performance.now();
+  const loop = () => { draw(Math.floor(((performance.now() - start) / 1000) * FPS) % FRAMES); requestAnimationFrame(loop); }; loop();
+  addEventListener('click', () => { const ac = new AudioContext(); window.SCORE(ac); start = performance.now() + 50; }, { once: true });
+}
+</script>
+</body>
+</html>

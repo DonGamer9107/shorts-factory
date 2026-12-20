@@ -1,0 +1,980 @@
+[
+  {
+    "start": 0.094,
+    "end": 1.541,
+    "words": [
+      {
+        "text": "90%",
+        "start": 0.094,
+        "end": 0.456,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "percent",
+        "start": 0.456,
+        "end": 0.883,
+        "hi": null
+      },
+      {
+        "text": "log",
+        "start": 0.883,
+        "end": 1.19,
+        "hi": null
+      },
+      {
+        "text": "aaj",
+        "start": 1.256,
+        "end": 1.541,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.541,
+    "end": 1.75,
+    "words": [
+      {
+        "text": "bhi",
+        "start": 1.541,
+        "end": 1.75,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.75,
+    "end": 2.956,
+    "words": [
+      {
+        "text": "ye",
+        "start": 1.75,
+        "end": 1.958,
+        "hi": null
+      },
+      {
+        "text": "JHOOTH",
+        "start": 1.969,
+        "end": 2.298,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "sach",
+        "start": 2.298,
+        "end": 2.572,
+        "hi": null
+      },
+      {
+        "text": "maante",
+        "start": 2.572,
+        "end": 2.956,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 2.956,
+    "end": 3.285,
+    "words": [
+      {
+        "text": "hain",
+        "start": 2.956,
+        "end": 3.208,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 3.285,
+    "end": 4.184,
+    "words": [
+      {
+        "text": "ki",
+        "start": 3.285,
+        "end": 3.394,
+        "hi": null
+      },
+      {
+        "text": "eraser",
+        "start": 3.394,
+        "end": 3.69,
+        "hi": null
+      },
+      {
+        "text": "ka",
+        "start": 3.69,
+        "end": 3.866,
+        "hi": null
+      },
+      {
+        "text": "BLUE",
+        "start": 3.866,
+        "end": 4.184,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 4.184,
+    "end": 4.546,
+    "words": [
+      {
+        "text": "hissa",
+        "start": 4.184,
+        "end": 4.546,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 4.546,
+    "end": 5.631,
+    "words": [
+      {
+        "text": "PEN",
+        "start": 4.546,
+        "end": 4.82,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "ki",
+        "start": 4.853,
+        "end": 5.006,
+        "hi": null
+      },
+      {
+        "text": "INK",
+        "start": 5.061,
+        "end": 5.214,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "mitaane",
+        "start": 5.225,
+        "end": 5.631,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 5.631,
+    "end": 6.717,
+    "words": [
+      {
+        "text": "ke",
+        "start": 5.631,
+        "end": 5.774,
+        "hi": null
+      },
+      {
+        "text": "liye",
+        "start": 5.807,
+        "end": 6.004,
+        "hi": null
+      },
+      {
+        "text": "hota",
+        "start": 6.004,
+        "end": 6.344,
+        "hi": null
+      },
+      {
+        "text": "hai,",
+        "start": 6.344,
+        "end": 6.552,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 6.717,
+    "end": 7.879,
+    "words": [
+      {
+        "text": "tumne",
+        "start": 6.717,
+        "end": 7.046,
+        "hi": null
+      },
+      {
+        "text": "bhi",
+        "start": 7.046,
+        "end": 7.177,
+        "hi": null
+      },
+      {
+        "text": "COPY",
+        "start": 7.177,
+        "end": 7.495,
+        "hi": "GOLD"
+      },
+      {
+        "text": "phaadi",
+        "start": 7.528,
+        "end": 7.879,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 7.879,
+    "end": 8.42,
+    "words": [
+      {
+        "text": "hai",
+        "start": 7.879,
+        "end": 8.065,
+        "hi": null
+      },
+      {
+        "text": "na?",
+        "start": 8.065,
+        "end": 8.285,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 8.829,
+    "end": 9.728,
+    "words": [
+      {
+        "text": "Dhyaan",
+        "start": 8.829,
+        "end": 9.191,
+        "hi": null
+      },
+      {
+        "text": "se",
+        "start": 9.191,
+        "end": 9.355,
+        "hi": null
+      },
+      {
+        "text": "DIMAAG",
+        "start": 9.355,
+        "end": 9.728,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 9.728,
+    "end": 10.287,
+    "words": [
+      {
+        "text": "lagao,",
+        "start": 9.728,
+        "end": 10.178,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 10.287,
+    "end": 11.362,
+    "words": [
+      {
+        "text": "PINK",
+        "start": 10.287,
+        "end": 10.517,
+        "hi": "GOLD"
+      },
+      {
+        "text": "side",
+        "start": 10.517,
+        "end": 10.813,
+        "hi": null
+      },
+      {
+        "text": "toh",
+        "start": 10.814,
+        "end": 10.967,
+        "hi": null
+      },
+      {
+        "text": "paper",
+        "start": 10.967,
+        "end": 11.362,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 11.362,
+    "end": 11.504,
+    "words": [
+      {
+        "text": "se",
+        "start": 11.362,
+        "end": 11.504,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 11.504,
+    "end": 12.853,
+    "words": [
+      {
+        "text": "pencil",
+        "start": 11.504,
+        "end": 11.921,
+        "hi": null
+      },
+      {
+        "text": "aaram",
+        "start": 11.998,
+        "end": 12.392,
+        "hi": null
+      },
+      {
+        "text": "se",
+        "start": 12.392,
+        "end": 12.535,
+        "hi": null
+      },
+      {
+        "text": "saaf",
+        "start": 12.535,
+        "end": 12.853,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 12.853,
+    "end": 13.642,
+    "words": [
+      {
+        "text": "karti",
+        "start": 12.853,
+        "end": 13.193,
+        "hi": null
+      },
+      {
+        "text": "hai,",
+        "start": 13.193,
+        "end": 13.412,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 13.642,
+    "end": 14.41,
+    "words": [
+      {
+        "text": "phir",
+        "start": 13.642,
+        "end": 13.785,
+        "hi": null
+      },
+      {
+        "text": "BLUE",
+        "start": 13.785,
+        "end": 14.092,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "hissa",
+        "start": 14.092,
+        "end": 14.41,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 14.41,
+    "end": 15.605,
+    "words": [
+      {
+        "text": "PAPER",
+        "start": 14.41,
+        "end": 14.75,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "kyun",
+        "start": 14.75,
+        "end": 14.991,
+        "hi": null
+      },
+      {
+        "text": "cheer",
+        "start": 15.002,
+        "end": 15.254,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "deta",
+        "start": 15.254,
+        "end": 15.605,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 15.605,
+    "end": 16.01,
+    "words": [
+      {
+        "text": "hai?",
+        "start": 15.605,
+        "end": 15.879,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 16.423,
+    "end": 17.673,
+    "words": [
+      {
+        "text": "ASLI",
+        "start": 16.423,
+        "end": 16.73,
+        "hi": null
+      },
+      {
+        "text": "SCIENCE",
+        "start": 16.73,
+        "end": 17.158,
+        "hi": "GOLD"
+      },
+      {
+        "text": "ye",
+        "start": 17.158,
+        "end": 17.333,
+        "hi": null
+      },
+      {
+        "text": "hai",
+        "start": 17.333,
+        "end": 17.585,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 17.673,
+    "end": 17.815,
+    "words": [
+      {
+        "text": "ki",
+        "start": 17.673,
+        "end": 17.804,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 17.815,
+    "end": 18.649,
+    "words": [
+      {
+        "text": "blue",
+        "start": 17.815,
+        "end": 18.155,
+        "hi": null
+      },
+      {
+        "text": "hisse",
+        "start": 18.155,
+        "end": 18.484,
+        "hi": null
+      },
+      {
+        "text": "mein",
+        "start": 18.484,
+        "end": 18.649,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 18.649,
+    "end": 20.052,
+    "words": [
+      {
+        "text": "sandpaper",
+        "start": 18.649,
+        "end": 19.274,
+        "hi": null
+      },
+      {
+        "text": "jaisa",
+        "start": 19.274,
+        "end": 19.679,
+        "hi": null
+      },
+      {
+        "text": "bareek",
+        "start": 19.679,
+        "end": 20.052,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 20.052,
+    "end": 21.401,
+    "words": [
+      {
+        "text": "PUMICE",
+        "start": 20.052,
+        "end": 20.436,
+        "hi": "GOLD"
+      },
+      {
+        "text": "GRIT",
+        "start": 20.436,
+        "end": 20.809,
+        "hi": "GOLD"
+      },
+      {
+        "text": "mila",
+        "start": 20.809,
+        "end": 21.083,
+        "hi": null
+      },
+      {
+        "text": "hota",
+        "start": 21.094,
+        "end": 21.401,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 21.401,
+    "end": 21.785,
+    "words": [
+      {
+        "text": "hai,",
+        "start": 21.401,
+        "end": 21.62,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 21.785,
+    "end": 23.19,
+    "words": [
+      {
+        "text": "koi",
+        "start": 21.785,
+        "end": 22.048,
+        "hi": null
+      },
+      {
+        "text": "ink",
+        "start": 22.103,
+        "end": 22.278,
+        "hi": null
+      },
+      {
+        "text": "magic",
+        "start": 22.278,
+        "end": 22.64,
+        "hi": null
+      },
+      {
+        "text": "nahi!",
+        "start": 22.64,
+        "end": 23.057,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 23.601,
+    "end": 24.84,
+    "words": [
+      {
+        "text": "Ise",
+        "start": 23.601,
+        "end": 23.853,
+        "hi": null
+      },
+      {
+        "text": "sirf",
+        "start": 23.853,
+        "end": 24.182,
+        "hi": null
+      },
+      {
+        "text": "MOTE",
+        "start": 24.182,
+        "end": 24.544,
+        "hi": "GOLD"
+      },
+      {
+        "text": "ART",
+        "start": 24.588,
+        "end": 24.84,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 24.84,
+    "end": 25.257,
+    "words": [
+      {
+        "text": "PAPER",
+        "start": 24.84,
+        "end": 25.246,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 25.257,
+    "end": 26.221,
+    "words": [
+      {
+        "text": "ya",
+        "start": 25.257,
+        "end": 25.432,
+        "hi": null
+      },
+      {
+        "text": "typewriter",
+        "start": 25.432,
+        "end": 26.068,
+        "hi": null
+      },
+      {
+        "text": "ki",
+        "start": 26.068,
+        "end": 26.221,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 26.221,
+    "end": 26.66,
+    "words": [
+      {
+        "text": "bhaari",
+        "start": 26.221,
+        "end": 26.583,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 26.66,
+    "end": 27.855,
+    "words": [
+      {
+        "text": "ink",
+        "start": 26.66,
+        "end": 26.814,
+        "hi": "GOLD"
+      },
+      {
+        "text": "ghiskar",
+        "start": 26.814,
+        "end": 27.241,
+        "hi": null
+      },
+      {
+        "text": "hataane",
+        "start": 27.252,
+        "end": 27.658,
+        "hi": null
+      },
+      {
+        "text": "ke",
+        "start": 27.658,
+        "end": 27.811,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 27.855,
+    "end": 28.031,
+    "words": [
+      {
+        "text": "liye",
+        "start": 27.855,
+        "end": 28.031,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 28.031,
+    "end": 29.127,
+    "words": [
+      {
+        "text": "banaya",
+        "start": 28.031,
+        "end": 28.414,
+        "hi": null
+      },
+      {
+        "text": "gaya",
+        "start": 28.414,
+        "end": 28.667,
+        "hi": null
+      },
+      {
+        "text": "tha,",
+        "start": 28.667,
+        "end": 28.919,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 29.127,
+    "end": 30.278,
+    "words": [
+      {
+        "text": "patli",
+        "start": 29.127,
+        "end": 29.412,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "school",
+        "start": 29.445,
+        "end": 29.752,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "copy",
+        "start": 29.796,
+        "end": 30.07,
+        "hi": null
+      },
+      {
+        "text": "ke",
+        "start": 30.081,
+        "end": 30.257,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 30.278,
+    "end": 31.01,
+    "words": [
+      {
+        "text": "liye",
+        "start": 30.278,
+        "end": 30.476,
+        "hi": null
+      },
+      {
+        "text": "nahi.",
+        "start": 30.476,
+        "end": 30.882,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 31.426,
+    "end": 32.599,
+    "words": [
+      {
+        "text": "Aaj",
+        "start": 31.426,
+        "end": 31.645,
+        "hi": null
+      },
+      {
+        "text": "bachpan",
+        "start": 31.667,
+        "end": 32.062,
+        "hi": null
+      },
+      {
+        "text": "ka",
+        "start": 32.106,
+        "end": 32.215,
+        "hi": null
+      },
+      {
+        "text": "sabse",
+        "start": 32.215,
+        "end": 32.599,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 32.599,
+    "end": 32.884,
+    "words": [
+      {
+        "text": "bada",
+        "start": 32.599,
+        "end": 32.884,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 32.884,
+    "end": 34.009,
+    "words": [
+      {
+        "text": "MYTH",
+        "start": 32.884,
+        "end": 33.147,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "toot",
+        "start": 33.147,
+        "end": 33.378,
+        "hi": null
+      },
+      {
+        "text": "gaya",
+        "start": 33.389,
+        "end": 33.619,
+        "hi": null
+      },
+      {
+        "text": "na?",
+        "start": 33.619,
+        "end": 33.849,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 34.731,
+    "end": 35.85,
+    "words": [
+      {
+        "text": "Agar",
+        "start": 34.731,
+        "end": 34.972,
+        "hi": null
+      },
+      {
+        "text": "maza",
+        "start": 34.972,
+        "end": 35.279,
+        "hi": null
+      },
+      {
+        "text": "aaya",
+        "start": 35.345,
+        "end": 35.652,
+        "hi": null
+      },
+      {
+        "text": "toh",
+        "start": 35.652,
+        "end": 35.85,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 35.85,
+    "end": 36.935,
+    "words": [
+      {
+        "text": "abhi",
+        "start": 35.85,
+        "end": 36.135,
+        "hi": null
+      },
+      {
+        "text": "LIKE",
+        "start": 36.157,
+        "end": 36.464,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "thoko",
+        "start": 36.475,
+        "end": 36.902,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 36.935,
+    "end": 37.637,
+    "words": [
+      {
+        "text": "aur",
+        "start": 36.935,
+        "end": 37.089,
+        "hi": null
+      },
+      {
+        "text": "COMMENT",
+        "start": 37.132,
+        "end": 37.483,
+        "hi": "GOLD"
+      },
+      {
+        "text": "mein",
+        "start": 37.483,
+        "end": 37.626,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 37.637,
+    "end": 38.075,
+    "words": [
+      {
+        "text": "likho,",
+        "start": 37.637,
+        "end": 37.999,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 38.075,
+    "end": 39.238,
+    "words": [
+      {
+        "text": "kitni",
+        "start": 38.075,
+        "end": 38.437,
+        "hi": null
+      },
+      {
+        "text": "copiyan",
+        "start": 38.437,
+        "end": 38.865,
+        "hi": "GOLD"
+      },
+      {
+        "text": "phaadi",
+        "start": 38.865,
+        "end": 39.216,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 39.238,
+    "end": 39.85,
+    "words": [
+      {
+        "text": "thin!",
+        "start": 39.238,
+        "end": 39.61,
+        "hi": null
+      }
+    ]
+  }
+]

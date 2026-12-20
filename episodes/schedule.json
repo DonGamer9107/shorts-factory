@@ -35,7 +35,11 @@
       "status": "ready",
       "publish_at_ist": "2026-12-22T19:30:00+05:30",
       "publish_at_utc": "2026-12-22T14:00:00Z",
-      "engine": "story-shorts-studio"
+      "engine": "story-shorts-studio",
+      "side_quest": {
+        "goal": ["comment", "subscribe"],
+        "hook": "50% chalk mystery mind-test + reverse-psychology Part 3 Subscribe dare"
+      }
     },
     {
       "id": "ep03",
@@ -80,65 +84,65 @@
       "id": "ep04",
       "slug": "ep04-chaiwale-ki-laal-diary",
       "title": "Chaiwale Ki 1 Rupee Laal Diary",
-      "status": "planned",
+      "status": "ready",
       "publish_at_ist": "2026-12-26T19:30:00+05:30",
       "publish_at_utc": "2026-12-26T14:00:00Z",
       "engine": "story-shorts-studio",
       "side_quest": {
         "goal": ["comment", "subscribe"],
-        "planned_hook": "Ask viewers what secret entry 1 Re column holds + Subscribe for ISRO cycle story"
+        "hook": "Udhaar ya chori assumption flip + 'CHAI' comment & Sub bridge to 1963 ISRO"
       }
     },
     {
       "id": "ep06",
       "slug": "ep06-thumba-cycle-rocket",
       "title": "1963: Cycle Par India Ka Pehla Rocket (ISRO)",
-      "status": "planned",
+      "status": "ready",
       "publish_at_ist": "2026-12-27T19:30:00+05:30",
       "publish_at_utc": "2026-12-27T14:00:00Z",
-      "engine": "zero-keyframe-director",
+      "engine": "story-shorts-studio",
       "side_quest": {
-        "goal": ["like", "comment"],
-        "planned_hook": "Double-tap to salute ISRO pioneers at liftoff + comment favourite Indian mission"
+        "goal": ["like", "comment", "subscribe"],
+        "hook": "Disbelief hook + double-tap ISRO launch salute + 'JAI HIND' comment & Sub bridge to Ep08"
       }
     },
     {
       "id": "ep08",
       "slug": "ep08-blue-eraser-myth",
       "title": "Blue Eraser Ka Jhooth: Copy Kyun Phatti Hai?",
-      "status": "planned",
+      "status": "ready",
       "publish_at_ist": "2026-12-28T19:30:00+05:30",
       "publish_at_utc": "2026-12-28T14:00:00Z",
       "engine": "story-shorts-studio",
       "side_quest": {
-        "goal": ["comment", "like"],
-        "planned_hook": "Vote HUD: Kitni copies fadi hain bachpan mein? Double-tap + comment count"
+        "goal": ["like", "comment"],
+        "hook": "Childhood torn-copy confession + myth-busted Like ask & pages-torn comment prompt"
       }
     },
     {
       "id": "ep09",
       "slug": "ep09-mona-lisa-theft-1911",
       "title": "1911 Mein Chor Ne Mona Lisa Ko Famous Kaise Banaya?",
-      "status": "planned",
+      "status": "ready",
       "publish_at_ist": "2026-12-29T19:30:00+05:30",
       "publish_at_utc": "2026-12-29T14:00:00Z",
-      "engine": "zero-keyframe-director",
+      "engine": "story-shorts-studio",
       "side_quest": {
         "goal": ["comment", "subscribe"],
-        "planned_hook": "3-second vault-clue spotter HUD + Subscribe for final Dec 30 CSV Time Leak proof"
+        "hook": "Heist-as-marketing paradox + YES/NO twist comment & Sub bridge to Ep10 CSV Proof"
       }
     },
     {
       "id": "ep10",
       "slug": "ep10-real-csv-15min-leak",
       "title": "15 Minute Roz = Saal Ke 91 Ghante Gayab (Real CSV Proof)",
-      "status": "planned",
+      "status": "ready",
       "publish_at_ist": "2026-12-30T19:30:00+05:30",
       "publish_at_utc": "2026-12-30T14:00:00Z",
       "engine": "story-shorts-studio",
       "side_quest": {
-        "goal": ["comment", "like", "subscribe"],
-        "planned_hook": "Challenge viewers to calculate & comment their daily scroll minutes + Subscribe for Season 2"
+        "goal": ["comment", "subscribe"],
+        "hook": "3-sec math mind-trap (10 vs 90 hrs) backed by real 365-row CSV + screen-time comment & Sub"
       }
     }
   ]

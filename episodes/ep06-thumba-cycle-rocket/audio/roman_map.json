@@ -1,0 +1,704 @@
+[
+  {
+    "deva": "साल",
+    "roman": "Saal",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "उन्नीस",
+    "roman": "19",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "सौ",
+    "roman": "63",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "तिरसठ",
+    "roman": "mein",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "में",
+    "roman": "India",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "भारत",
+    "roman": "ka",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "का",
+    "roman": "pehla",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "पहला",
+    "roman": "ROCKET",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "रॉकेट",
+    "roman": "ek",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "एक",
+    "roman": "CYCLE",
+    "hi": "CRIMSON",
+    "break": true
+  },
+  {
+    "deva": "साइकिल",
+    "roman": "par",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "पर",
+    "roman": "rakh",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "रखकर",
+    "roman": "kar",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "चर्च",
+    "roman": "CHURCH",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "ले",
+    "roman": "le",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "जाया",
+    "roman": "jaaya",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "गया",
+    "roman": "gaya,",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "सुनने",
+    "roman": "sunne",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "में",
+    "roman": "mein",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "मज़ाक",
+    "roman": "mazak",
+    "hi": "CRIMSON",
+    "break": true
+  },
+  {
+    "deva": "लगता",
+    "roman": "lagta",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "है",
+    "roman": "hai",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "ना",
+    "roman": "na?",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "पर",
+    "roman": "Par",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "केरल",
+    "roman": "Kerala",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "के",
+    "roman": "ke",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "थुंबा",
+    "roman": "THUMBA",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "गाँव",
+    "roman": "gaon",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "में",
+    "roman": "mein",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "न",
+    "roman": "na",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "लैब",
+    "roman": "lab",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "थी",
+    "roman": "thi,",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "न",
+    "roman": "na",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "बड़ी",
+    "roman": "badi",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "क्रेन",
+    "roman": "crane,",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "इसलिए",
+    "roman": "isliye",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "डॉ.",
+    "roman": "Dr.",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "विक्रम",
+    "roman": "Vikram",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "साराभाई",
+    "roman": "Sarabhai",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "और",
+    "roman": "aur",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "यंग",
+    "roman": "young",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "अब्दुल",
+    "roman": "Abdul",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "कलाम",
+    "roman": "Kalam",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "ने",
+    "roman": "ne",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "एक",
+    "roman": "ek",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "चर्च",
+    "roman": "CHURCH",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "को",
+    "roman": "ko",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "ही",
+    "roman": "hi",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "लैब",
+    "roman": "LAB",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "बनाया",
+    "roman": "banaya.",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "पृथ्वी",
+    "roman": "Prithvi",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "के",
+    "roman": "ke",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "मैग्नेटिक",
+    "roman": "magnetic",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "इक्वेटर",
+    "roman": "EQUATOR",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "के",
+    "roman": "ke",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "पास",
+    "roman": "paas",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "होने",
+    "roman": "hone",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "से",
+    "roman": "se",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "ये",
+    "roman": "ye",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "जगह",
+    "roman": "jagah",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "खास",
+    "roman": "khaas",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "थी",
+    "roman": "thi,",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "और",
+    "roman": "aur",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "साइकिल",
+    "roman": "CYCLE",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "पर",
+    "roman": "par",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "नाइक",
+    "roman": "Nike",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "अपाचे",
+    "roman": "Apache",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "रॉकेट",
+    "roman": "rocket",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "के",
+    "roman": "ke",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "हिस्से",
+    "roman": "hisse",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "ढोए",
+    "roman": "dhoye",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "गए",
+    "roman": "gaye.",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "इक्कीस",
+    "roman": "21",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "नवंबर",
+    "roman": "Nov",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "को",
+    "roman": "ko",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "शाम",
+    "roman": "shaam",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "छह",
+    "roman": "6",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "बजकर",
+    "roman": "bjkr",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "पच्चीस",
+    "roman": "25",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "मिनट",
+    "roman": "PM",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "पर",
+    "roman": "par",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "वही",
+    "roman": "vahi",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "रॉकेट",
+    "roman": "ROCKET",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "आसमान",
+    "roman": "aasmaan",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "चीरता",
+    "roman": "cheerta",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "हुआ",
+    "roman": "hua",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "अंतरिक्ष",
+    "roman": "SPACE",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "तक",
+    "roman": "tak",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "जा",
+    "roman": "jaa",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "पहुंचा",
+    "roman": "pahuncha!",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "दिमाग",
+    "roman": "Dimaag",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "मानता",
+    "roman": "maanta",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "ही",
+    "roman": "hi",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "नहीं",
+    "roman": "NAHI",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "ना",
+    "roman": "na?",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "पर",
+    "roman": "Par",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "सच",
+    "roman": "SACH",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "यही",
+    "roman": "yahi",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "है",
+    "roman": "hai!",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "अगर",
+    "roman": "Agar",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "गर्व",
+    "roman": "garv",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "हुआ",
+    "roman": "hua",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "तो",
+    "roman": "toh",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "कमेंट",
+    "roman": "COMMENT",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "में",
+    "roman": "mein",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "जय",
+    "roman": "JAI",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "हिंद",
+    "roman": "HIND",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "लिखो",
+    "roman": "likho,",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "और",
+    "roman": "aur",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "कल",
+    "roman": "kal",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "का",
+    "roman": "ka",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "नीला",
+    "roman": "BLUE",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "रबर",
+    "roman": "ERASER",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "सीक्रेट",
+    "roman": "secret",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "मिस",
+    "roman": "miss",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "मत",
+    "roman": "mat",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "करना",
+    "roman": "karna!",
+    "hi": null,
+    "break": true
+  }
+]

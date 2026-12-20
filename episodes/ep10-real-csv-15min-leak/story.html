@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>15 Min Real CSV Proof — Ep 10 Data Explainer</title>
+<style>
+  html, body { margin: 0; background: #0f172a; display: grid; place-items: center; height: 100vh; overflow: hidden; }
+  canvas { height: min(100vh, 177.78vw); width: auto; max-width: 100vw; box-shadow: 0 24px 80px rgba(0,0,0,0.6); }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Real CSV 15-Min/Day Leak (Ep 10) — 1080x1920 @ 30fps, 40.8s, zero external assets
+const W = 1080, H = 1920, FPS = 30, DUR = 40.8, FRAMES = Math.round(FPS * DUR);
+const cv = document.getElementById('c'); cv.width = W; cv.height = H;
+const ctx = cv.getContext('2d');
+
+const INK = '#0F172A', PAPER = '#F1F5F9', CARD = '#E2E8F0', CRIMSON = '#E11D48', GOLD = '#F59E0B', GOLD_BRIGHT = '#FACC15', CYAN = '#22D3EE', TEAL = '#10B981';
+const FONT_UI = '900 {s}px "Arial Black", "Segoe UI", Arial, sans-serif';
+const CUES = [8.15, 15.60, 22.82, 30.17];
+const CAPTION_PAGES = [{"start":0.094,"end":1.75,"words":[{"text":"3","start":0.094,"end":0.335,"hi":"GOLD"},{"text":"sec","start":0.335,"end":0.752,"hi":null},{"text":"DIMAAG","start":0.752,"end":1.147,"hi":"GOLD"},{"text":"lagao:","start":1.147,"end":1.618,"hi":null}]},{"start":1.75,"end":3.087,"words":[{"text":"roz","start":1.75,"end":2.078,"hi":null},{"text":"sirf","start":2.079,"end":2.407,"hi":null},{"text":"15","start":2.407,"end":2.747,"hi":"CRIMSON"},{"text":"MIN","start":2.747,"end":3.076,"hi":"CRIMSON"}]},{"start":3.087,"end":4.206,"words":[{"text":"Reels","start":3.087,"end":3.361,"hi":null},{"text":"dekhne","start":3.361,"end":3.745,"hi":null},{"text":"se","start":3.745,"end":3.921,"hi":null},{"text":"1","start":3.997,"end":4.206,"hi":null}]},{"start":4.206,"end":4.655,"words":[{"text":"YEAR","start":4.206,"end":4.502,"hi":null},{"text":"mein","start":4.502,"end":4.655,"hi":null}]},{"start":4.655,"end":6.015,"words":[{"text":"kitne","start":4.655,"end":5.039,"hi":null},{"text":"hours","start":5.039,"end":5.379,"hi":"GOLD"},{"text":"GAYAB","start":5.379,"end":5.697,"hi":"CRIMSON"},{"text":"hote","start":5.697,"end":6.015,"hi":null}]},{"start":6.015,"end":6.443,"words":[{"text":"hain,","start":6.015,"end":6.256,"hi":null}]},{"start":6.443,"end":7.572,"words":[{"text":"10","start":6.443,"end":6.717,"hi":"GOLD"},{"text":"hrs","start":6.717,"end":7.068,"hi":null},{"text":"ya","start":7.068,"end":7.199,"hi":null},{"text":"90","start":7.199,"end":7.572,"hi":"CRIMSON"}]},{"start":7.572,"end":8.13,"words":[{"text":"hrs?","start":7.572,"end":8.0,"hi":null}]},{"start":8.544,"end":9.904,"words":[{"text":"Humne","start":8.544,"end":8.895,"hi":null},{"text":"365","start":8.906,"end":9.202,"hi":"GOLD"},{"text":"days","start":9.202,"end":9.399,"hi":null},{"text":"ka","start":9.399,"end":9.871,"hi":null}]},{"start":9.904,"end":10.419,"words":[{"text":"ek","start":9.904,"end":10.09,"hi":null},{"text":"real","start":10.145,"end":10.331,"hi":null}]},{"start":10.419,"end":11.548,"words":[{"text":"CSV","start":10.419,"end":10.638,"hi":"GOLD"},{"text":"DATA","start":10.638,"end":10.989,"hi":"GOLD"},{"text":"log","start":11.011,"end":11.504,"hi":null}]},{"start":11.548,"end":12.919,"words":[{"text":"data","start":11.548,"end":11.877,"hi":null},{"text":"check","start":11.877,"end":12.162,"hi":null},{"text":"kiya","start":12.173,"end":12.414,"hi":null},{"text":"tha,","start":12.414,"end":12.765,"hi":null}]},{"start":12.919,"end":13.719,"words":[{"text":"jisme","start":12.919,"end":13.314,"hi":null},{"text":"har","start":13.314,"end":13.522,"hi":null},{"text":"din","start":13.522,"end":13.697,"hi":null}]},{"start":13.719,"end":14.925,"words":[{"text":"15","start":13.719,"end":14.07,"hi":"CRIMSON"},{"text":"MIN","start":14.07,"end":14.366,"hi":"CRIMSON"},{"text":"ka","start":14.41,"end":14.542,"hi":null},{"text":"scroll","start":14.553,"end":14.925,"hi":null}]},{"start":14.925,"end":15.58,"words":[{"text":"darj","start":14.925,"end":15.178,"hi":null},{"text":"tha.","start":15.189,"end":15.452,"hi":null}]},{"start":15.996,"end":17.224,"words":[{"text":"Calculation","start":15.996,"end":16.621,"hi":null},{"text":"dekh","start":16.643,"end":16.906,"hi":null},{"text":"kar","start":16.928,"end":17.136,"hi":null}]},{"start":17.224,"end":18.54,"words":[{"text":"aankhein","start":17.224,"end":17.586,"hi":null},{"text":"khul","start":17.586,"end":17.838,"hi":"GOLD"},{"text":"jayengi:","start":17.838,"end":18.342,"hi":null}]},{"start":18.54,"end":19.746,"words":[{"text":"15","start":18.54,"end":18.912,"hi":"GOLD"},{"text":"multiply","start":18.913,"end":19.231,"hi":null},{"text":"3","start":19.274,"end":19.538,"hi":"GOLD"},{"text":"6","start":19.549,"end":19.746,"hi":null}]},{"start":19.746,"end":20.239,"words":[{"text":"5","start":19.746,"end":20.217,"hi":"GOLD"}]},{"start":20.239,"end":21.621,"words":[{"text":"equals","start":20.239,"end":20.678,"hi":null},{"text":"5","start":20.678,"end":21.018,"hi":"CRIMSON"},{"text":"hazaar","start":21.018,"end":21.358,"hi":null},{"text":"475","start":21.358,"end":21.621,"hi":null}]},{"start":21.621,"end":22.8,"words":[{"text":"total","start":21.621,"end":21.818,"hi":null},{"text":"minutes","start":21.818,"end":22.312,"hi":null},{"text":"hai!","start":22.312,"end":22.673,"hi":null}]},{"start":23.217,"end":24.851,"words":[{"text":"Yani","start":23.217,"end":23.557,"hi":null},{"text":"poore","start":23.59,"end":23.897,"hi":null},{"text":"91+","start":23.973,"end":24.489,"hi":"CRIMSON"},{"text":"HOURS","start":24.489,"end":24.851,"hi":"CRIMSON"}]},{"start":24.851,"end":25.859,"words":[{"text":"se","start":24.851,"end":25.037,"hi":null},{"text":"bhi","start":25.037,"end":25.191,"hi":null},{"text":"zyada,","start":25.191,"end":25.629,"hi":null}]},{"start":25.859,"end":27.307,"words":[{"text":"matlab","start":25.859,"end":26.276,"hi":null},{"text":"approx","start":26.276,"end":26.682,"hi":null},{"text":"4","start":26.715,"end":26.967,"hi":"GOLD"},{"text":"POORE","start":26.978,"end":27.296,"hi":"GOLD"}]},{"start":27.307,"end":27.592,"words":[{"text":"DIN","start":27.307,"end":27.504,"hi":null}]},{"start":27.592,"end":28.644,"words":[{"text":"aur","start":27.592,"end":27.767,"hi":null},{"text":"RAAT","start":27.767,"end":28.063,"hi":null},{"text":"bina","start":28.063,"end":28.37,"hi":null},{"text":"ruke","start":28.37,"end":28.644,"hi":null}]},{"start":28.644,"end":29.708,"words":[{"text":"sirf","start":28.644,"end":28.952,"hi":null},{"text":"screen","start":28.952,"end":29.335,"hi":null},{"text":"dekhte","start":29.335,"end":29.708,"hi":null}]},{"start":29.708,"end":30.15,"words":[{"text":"hue!","start":29.708,"end":30.015,"hi":null}]},{"start":30.559,"end":31.513,"words":[{"text":"Ab","start":30.559,"end":30.723,"hi":null},{"text":"sach","start":30.734,"end":30.986,"hi":null},{"text":"batao,","start":30.997,"end":31.458,"hi":null}]},{"start":31.513,"end":32.851,"words":[{"text":"apna","start":31.513,"end":31.842,"hi":null},{"text":"daily","start":31.842,"end":32.149,"hi":null},{"text":"SCREEN","start":32.149,"end":32.543,"hi":"GOLD"},{"text":"TIME","start":32.544,"end":32.829,"hi":"GOLD"}]},{"start":32.851,"end":33.646,"words":[{"text":"kitna","start":32.851,"end":33.19,"hi":null},{"text":"hai?","start":33.19,"end":33.486,"hi":null}]},{"start":34.632,"end":35.454,"words":[{"text":"COMMENT","start":34.632,"end":34.939,"hi":"CRIMSON"},{"text":"mein","start":34.939,"end":35.103,"hi":null},{"text":"NUMBER","start":35.103,"end":35.454,"hi":"GOLD"}]},{"start":35.454,"end":36.002,"words":[{"text":"likho,","start":35.454,"end":35.805,"hi":null}]},{"start":36.002,"end":37.307,"words":[{"text":"aur","start":36.002,"end":36.167,"hi":null},{"text":"aise","start":36.244,"end":36.54,"hi":null},{"text":"smart","start":36.54,"end":36.912,"hi":null},{"text":"facts","start":36.912,"end":37.307,"hi":null}]},{"start":37.307,"end":37.713,"words":[{"text":"ke","start":37.307,"end":37.461,"hi":null},{"text":"liye","start":37.483,"end":37.691,"hi":null}]},{"start":37.713,"end":39.17,"words":[{"text":"ABHI","start":37.713,"end":37.987,"hi":null},{"text":"SUBSCRIBE","start":37.987,"end":38.59,"hi":"CRIMSON"},{"text":"karo!","start":38.612,"end":38.93,"hi":null}]}];
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const back = t => { t = clamp(t); const c = 1.7; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+
+let LAYOUT = [];
+function claim(id, kind, x, y, w, h) {
+  const m = ctx.getTransform();
+  const P = [[x, y], [x + w, y], [x, y + h], [x + w, y + h]].map(([px, py]) => [m.a * px + m.c * py + m.e, m.b * px + m.d * py + m.f]);
+  const xs = P.map(p => p[0]), ys = P.map(p => p[1]);
+  LAYOUT.push({ id, kind, x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) });
+}
+
+function pillPath(c, x, y, w, h, r) {
+  r = Math.min(r, w / 2, h / 2);
+  c.beginPath(); c.moveTo(x + r, y); c.lineTo(x + w - r, y);
+  c.quadraticCurveTo(x + w, y, x + w, y + r); c.lineTo(x + w, y + h - r);
+  c.quadraticCurveTo(x + w, y + h, x + w - r, y + h); c.lineTo(x + r, y + h);
+  c.quadraticCurveTo(x, y + h, x, y + h - r); c.lineTo(x, y + r);
+  c.quadraticCurveTo(x, y, x + r, y); c.closePath();
+}
+
+function drawFactBadge(id, text, x, y, bg = '#FACC15', fg = INK, rot = -0.02) {
+  ctx.save(); ctx.font = FONT_UI.replace('{s}', 32);
+  const w = Math.max(250, ctx.measureText(text).width + 64), h = 68;
+  ctx.translate(x, y); ctx.rotate(rot);
+  ctx.fillStyle = 'rgba(0,0,0,0.34)'; ctx.fillRect(-w / 2 + 5, -h / 2 + 7, w, h);
+  ctx.fillStyle = bg; ctx.fillRect(-w / 2, -h / 2, w, h);
+  ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.strokeRect(-w / 2, -h / 2, w, h);
+  ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 2);
+  ctx.restore();
+  claim(id, 'text', x - w / 2 - 8, y - h / 2 - 8, w + 16, h + 16);
+}
+
+function drawQuestPill(id, tag, promptText, bg, accent, x, y, w, h, p = 1) {
+  ctx.save();
+  ctx.translate(x + w / 2, y + h / 2); ctx.scale(0.88 + 0.12 * p, 0.88 + 0.12 * p); ctx.translate(-(x + w / 2), -(y + h / 2));
+  pillPath(ctx, x + 4, y + 6, w, h, 18); ctx.fillStyle = 'rgba(0,0,0,0.38)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 18); ctx.fillStyle = bg; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 10, y + 10, 148, h - 20, 12); ctx.fillStyle = accent; ctx.fill();
+  ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = FONT_UI.replace('{s}', 20); ctx.fillText(tag, x + 84, y + h / 2 + 1);
+  let fs = 24; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 15 && ctx.measureText(promptText).width > w - 186) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = PAPER; ctx.textAlign = 'left'; ctx.fillText(promptText, x + 170, y + h / 2 + 1);
+  ctx.restore();
+  claim(id, 'text', x - 6, y - 6, w + 12, h + 12);
+}
+
+function drawStatMeter(id, label, valueText, ratio, accent, x, y, w, h, p) {
+  ctx.save();
+  pillPath(ctx, x + 5, y + 7, w, h, 20); ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 20); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 24, y + 66, w - 48, 34, 14); ctx.fillStyle = '#CBD5E1'; ctx.fill();
+  pillPath(ctx, x + 24, y + 66, Math.max(28, (w - 48) * clamp(ratio * p)), 34, 14); ctx.fillStyle = accent; ctx.fill();
+  let fs = 26; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 18 && ctx.measureText(label + '    ' + valueText).width > w - 54) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = INK; ctx.textBaseline = 'middle';
+  ctx.textAlign = 'left'; ctx.fillText(label, x + 26, y + 36);
+  ctx.textAlign = 'right'; ctx.fillStyle = accent === CRIMSON ? CRIMSON : '#047857'; ctx.fillText(valueText, x + w - 26, y + 36);
+  ctx.restore();
+  claim(id, 'text', x - 8, y - 8, w + 16, h + 16);
+}
+
+function drawTornPaperCaptions(t) {
+  const page = CAPTION_PAGES.find(p => t >= p.start && t < p.end);
+  if (!page) return;
+  const capY = 1485; let fs = 45, spaceW = 22;
+  ctx.save(); ctx.font = FONT_UI.replace('{s}', fs);
+  let ww = page.words.map(w => ctx.measureText(w.text.toUpperCase()).width);
+  let tot = ww.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, page.words.length - 1);
+  if (tot > 800) {
+    const s = 800 / tot; fs = Math.floor(fs * s); spaceW = Math.max(15, Math.round(spaceW * s));
+    ctx.font = FONT_UI.replace('{s}', fs); ww = page.words.map(w => ctx.measureText(w.text.toUpperCase()).width);
+    tot = ww.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, page.words.length - 1);
+  }
+  const boxW = tot + 90, boxH = fs + 48, bx = W / 2 - boxW / 2, by = capY - boxH / 2;
+  const ep = back(prog(t, page.start, page.start + 0.13));
+  ctx.translate(W / 2, capY); ctx.rotate(-0.015); ctx.scale(0.92 + 0.08 * ep, 0.92 + 0.08 * ep); ctx.translate(-W / 2, -capY);
+  const torn = (ox, oy) => {
+    ctx.beginPath(); ctx.moveTo(bx + ox, by + oy); ctx.lineTo(bx + boxW + ox, by + oy);
+    for (let k = 1; k <= 5; k++) ctx.lineTo(bx + boxW + ox + (k % 2 ? 7 : -9), by + (boxH * k) / 6 + oy);
+    ctx.lineTo(bx + boxW + ox, by + boxH + oy); ctx.lineTo(bx + ox, by + boxH + oy);
+    for (let k = 5; k >= 1; k--) ctx.lineTo(bx + ox + (k % 2 ? -7 : 9), by + (boxH * k) / 6 + oy);
+    ctx.closePath();
+  };
+  torn(6, 10); ctx.fillStyle = 'rgba(0,0,0,0.38)'; ctx.fill();
+  torn(0, 0); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  let cx = W / 2 - tot / 2; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+  for (let i = 0; i < page.words.length; i++) {
+    const w = page.words[i], active = t >= w.start && t <= w.end + 0.06, spoken = t >= w.start;
+    ctx.fillStyle = active ? (w.hi === 'GOLD' ? GOLD : CRIMSON) : (spoken ? INK : '#64748B');
+    ctx.fillText(w.text.toUpperCase(), cx, capY + 2); cx += ww[i] + spaceW;
+  }
+  ctx.restore();
+  claim('caption', 'text', bx - 14, by - 12, boxW + 28, boxH + 24);
+}
+
+function draw(frame) {
+  const t = frame / FPS;
+  LAYOUT = [];
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+
+  const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#070B19'); bg.addColorStop(1, '#1E293B');
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+
+  if (t < CUES[0]) {
+    // SHOT 1: 3-Sec Math Mind-Trap (10 hrs vs 90 hrs?)
+    drawFactBadge('badge_q', '3 SEC DIMAAG LAGAO: 15 MIN / DAY', W / 2, 238, GOLD_BRIGHT, INK, -0.02);
+
+    // Big Stopwatch/Phone Screen Card showing 15:00/day
+    pillPath(ctx, 290, 460, 500, 320, 32); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = CYAN; ctx.stroke();
+    ctx.fillStyle = CYAN; ctx.font = FONT_UI.replace('{s}', 82); ctx.textAlign = 'center'; ctx.fillText('15 MIN', W / 2, 595);
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 28); ctx.fillText('ROZ × 365 DAYS = ???', W / 2, 695);
+    claim('phone_q', 'keep', 280, 450, 520, 340);
+
+    // Choice Cards A vs B
+    pillPath(ctx, 130, 860, 380, 150, 22); ctx.fillStyle = CARD; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{s}', 34); ctx.fillText('A: 10 HRS?', 320, 940);
+    pillPath(ctx, 570, 860, 380, 150, 22); ctx.fillStyle = CRIMSON; ctx.fill(); ctx.stroke();
+    ctx.fillStyle = PAPER; ctx.fillText('B: 90+ HRS?', 760, 940);
+    claim('choice_ab', 'text', 120, 850, 840, 170);
+
+    if (t >= 2.2) {
+      drawQuestPill('quest_ep10_mind', 'QUIZ', 'LOCK YOUR ANSWER BEFORE CSV SCAN!', '#0F172A', GOLD_BRIGHT, 100, 342, 880, 66, back(prog(t, 2.2, 2.6)));
+    }
+
+  } else if (t < CUES[1]) {
+    // SHOT 2: Real 365-row CSV Terminal Inspection!
+    drawFactBadge('badge_csv', 'REAL FILE: daily_scroll_log.csv', W / 2, 238, CYAN, INK, -0.015);
+    pillPath(ctx, 110, 420, 860, 490, 20); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = CYAN; ctx.stroke();
+    ctx.font = '700 26px monospace'; ctx.textAlign = 'left';
+    const rows = [
+      { txt: 'date       | minutes_lost | category', col: GOLD_BRIGHT },
+      { txt: '2026-01-01 | 11 min       | short_scroll', col: CARD },
+      { txt: '2026-01-02 | 13 min       | short_scroll', col: CARD },
+      { txt: '2026-01-03 | 15 min       | short_scroll', col: CARD },
+      { txt: '... (365 DAILY ROWS AUDITED)', col: TEAL },
+      { txt: 'MEAN: 15.00 MIN/DAY | SUM: 5,475 MIN', col: CRIMSON },
+    ];
+    rows.forEach((r, idx) => {
+      const pRow = prog(t, CUES[0] + idx * 0.45, CUES[0] + idx * 0.45 + 0.5);
+      if (pRow > 0.1) { ctx.fillStyle = r.col; ctx.fillText(r.txt, 155, 495 + idx * 72); }
+    });
+    claim('csv_panel', 'keep', 100, 410, 880, 510);
+    drawStatMeter('rows_meter', 'TOTAL CSV ROWS', '365 DAYS VERIFIED', 1.0, TEAL, 140, 1020, 800, 124, easeOut(prog(t, CUES[0] + 0.3, 14.2)));
+
+  } else if (t < CUES[2]) {
+    // SHOT 3: 15 × 365 = 5,475 MIN Live Counter!
+    drawFactBadge('badge_math', '15 × 365 = 5,475 MINUTES!', W / 2, 238, CRIMSON, PAPER, -0.015);
+    const mp = easeOut(prog(t, CUES[1] + 0.3, 21.0));
+    const curMin = Math.round(lerp(0, 5475, mp));
+    pillPath(ctx, 130, 480, 820, 340, 28); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 116); ctx.textAlign = 'center';
+    ctx.fillText(curMin.toLocaleString('en-US'), W / 2, 625);
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 34); ctx.fillText('MINUTES LOST IN ONE YEAR', W / 2, 745);
+    claim('calc_box', 'keep', 120, 470, 840, 360);
+    drawStatMeter('leak_bar', 'SMALL DAILY HABIT', '5,475 MIN TOTAL', 0.92, CRIMSON, 140, 960, 800, 126, mp);
+
+  } else if (t < CUES[3]) {
+    // SHOT 4: 91.25 Hours = ~4 Full Days & Nights Nonstop!
+    drawFactBadge('badge_hrs', '91.25 HOURS ≈ 4 FULL DAYS!', W / 2, 238, GOLD_BRIGHT, INK, -0.015);
+    pillPath(ctx, 120, 450, 390, 360, 24); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = CRIMSON; ctx.stroke();
+    ctx.fillStyle = CRIMSON; ctx.font = FONT_UI.replace('{s}', 78); ctx.textAlign = 'center'; ctx.fillText('91.25', 315, 600);
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 28); ctx.fillText('HOURS / YEAR', 315, 695);
+
+    pillPath(ctx, 570, 450, 390, 360, 24); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 78); ctx.fillText('3.8', 765, 600);
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 28); ctx.fillText('DAYS NONSTOP', 765, 695);
+    claim('hrs_cards', 'keep', 110, 440, 860, 380);
+
+    drawStatMeter('weekend_meter', 'NO SLEEP CONTINUOUS SCROLL', 'ZERO BREAKS!', 1.0, GOLD, 140, 960, 800, 126, easeOut(prog(t, CUES[2] + 0.3, 29.0)));
+
+  } else {
+    // SHOT 5: Mind Check Challenge — Comment Your Daily Screen Time + Subscribe!
+    drawFactBadge('badge_check', 'APNA SCREEN TIME CHECK KARO!', W / 2, 238, CYAN, INK, -0.015);
+    pillPath(ctx, 160, 480, 760, 310, 26); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = TEAL; ctx.stroke();
+    ctx.fillStyle = TEAL; ctx.font = FONT_UI.replace('{s}', 46); ctx.textAlign = 'center'; ctx.fillText('YOU SPENT 40s SMARTLY!', W / 2, 585);
+    ctx.fillStyle = CARD; ctx.font = FONT_UI.replace('{s}', 28); ctx.fillText('AVERAGE: 15 MIN -> 91.25 HRS/YR', W / 2, 680);
+    claim('smart_end', 'keep', 150, 470, 780, 330);
+    drawStatMeter('goal_meter', 'DAILY AUDIT CHALLENGE', 'COMMENT YOUR HRS!', 1.0, TEAL, 140, 940, 800, 124, easeOut(prog(t, CUES[3] + 0.2, 37.5)));
+
+    if (t >= 39.30) {
+      drawQuestPill('quest_ep10_end', 'ASK + SUB', 'COMMENT YOUR SCREEN TIME · SUBSCRIBE NOW!', '#1E1B4B', GOLD_BRIGHT, 95, 1295, 890, 68, back(prog(t, 39.30, 39.70)));
+      const p = back(prog(t, 39.30, 39.80));
+      const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
+      ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));
+      pillPath(ctx, bx + 6, by + 10, bw, bh, 24); ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fill();
+      pillPath(ctx, bx, by, bw, bh, 24); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+      ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 33); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('CHHOTE 15 MIN SE POORA SAAL BANTA HAI!', W / 2, by + bh / 2 + 2);
+      ctx.restore();
+      claim('closing_badge', 'text', bx, by, bw, bh);
+    }
+  }
+  drawTornPaperCaptions(t);
+  window.LAYOUT = LAYOUT;
+}
+
+window.draw = draw; window.FRAMES = FRAMES; window.FPS = FPS; window.CUES = CUES;
+function buildScore(ac) {
+  const T0 = ac.currentTime + (ac instanceof OfflineAudioContext ? 0 : 0.05);
+  const g = ac.createGain(); g.gain.setValueAtTime(0.05, T0); g.gain.linearRampToValueAtTime(0, T0 + DUR); g.connect(ac.destination);
+  [220, 261.63, 329.63].forEach(f => { const o = ac.createOscillator(); o.type = 'sine'; o.frequency.value = f; o.connect(g); o.start(T0); o.stop(T0 + DUR); });
+}
+window.SCORE = buildScore;
+if (!new URLSearchParams(location.search).has('render')) {
+  let start = performance.now();
+  const loop = () => { draw(Math.floor(((performance.now() - start) / 1000) * FPS) % FRAMES); requestAnimationFrame(loop); }; loop();
+  addEventListener('click', () => { const ac = new AudioContext(); window.SCORE(ac); start = performance.now() + 50; }, { once: true });
+}
+</script>
+</body>
+</html>

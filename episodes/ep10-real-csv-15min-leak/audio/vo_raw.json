@@ -1,0 +1,556 @@
+{
+  "duration": 39.08,
+  "model": "edge-tts:hi-IN-MadhurNeural",
+  "original_words": [
+    {
+      "text": "तीन",
+      "start_time": 0.094,
+      "end_time": 0.335
+    },
+    {
+      "text": "सेकंड",
+      "start_time": 0.335,
+      "end_time": 0.752
+    },
+    {
+      "text": "दिमाग",
+      "start_time": 0.752,
+      "end_time": 1.147
+    },
+    {
+      "text": "लगाओ",
+      "start_time": 1.147,
+      "end_time": 1.618
+    },
+    {
+      "text": "रोज़",
+      "start_time": 1.75,
+      "end_time": 2.078
+    },
+    {
+      "text": "सिर्फ",
+      "start_time": 2.079,
+      "end_time": 2.407
+    },
+    {
+      "text": "पंद्रह",
+      "start_time": 2.407,
+      "end_time": 2.747
+    },
+    {
+      "text": "मिनट",
+      "start_time": 2.747,
+      "end_time": 3.076
+    },
+    {
+      "text": "रील्स",
+      "start_time": 3.087,
+      "end_time": 3.361
+    },
+    {
+      "text": "देखने",
+      "start_time": 3.361,
+      "end_time": 3.745
+    },
+    {
+      "text": "से",
+      "start_time": 3.745,
+      "end_time": 3.921
+    },
+    {
+      "text": "एक",
+      "start_time": 3.997,
+      "end_time": 4.206
+    },
+    {
+      "text": "साल",
+      "start_time": 4.206,
+      "end_time": 4.502
+    },
+    {
+      "text": "में",
+      "start_time": 4.502,
+      "end_time": 4.655
+    },
+    {
+      "text": "कितने",
+      "start_time": 4.655,
+      "end_time": 5.039
+    },
+    {
+      "text": "घंटे",
+      "start_time": 5.039,
+      "end_time": 5.379
+    },
+    {
+      "text": "गायब",
+      "start_time": 5.379,
+      "end_time": 5.697
+    },
+    {
+      "text": "होते",
+      "start_time": 5.697,
+      "end_time": 6.015
+    },
+    {
+      "text": "हैं",
+      "start_time": 6.015,
+      "end_time": 6.256
+    },
+    {
+      "text": "दस",
+      "start_time": 6.443,
+      "end_time": 6.717
+    },
+    {
+      "text": "घंटे",
+      "start_time": 6.717,
+      "end_time": 7.068
+    },
+    {
+      "text": "या",
+      "start_time": 7.068,
+      "end_time": 7.199
+    },
+    {
+      "text": "नब्बे",
+      "start_time": 7.199,
+      "end_time": 7.572
+    },
+    {
+      "text": "घंटे",
+      "start_time": 7.572,
+      "end_time": 8.0
+    },
+    {
+      "text": "pause",
+      "start_time": 8.15,
+      "end_time": 8.15
+    },
+    {
+      "text": "हमने",
+      "start_time": 8.544,
+      "end_time": 8.895
+    },
+    {
+      "text": "तीन",
+      "start_time": 8.906,
+      "end_time": 9.202
+    },
+    {
+      "text": "सौ",
+      "start_time": 9.202,
+      "end_time": 9.399
+    },
+    {
+      "text": "पैंसठ",
+      "start_time": 9.399,
+      "end_time": 9.871
+    },
+    {
+      "text": "दिन",
+      "start_time": 9.904,
+      "end_time": 10.09
+    },
+    {
+      "text": "का",
+      "start_time": 10.145,
+      "end_time": 10.331
+    },
+    {
+      "text": "एक",
+      "start_time": 10.419,
+      "end_time": 10.638
+    },
+    {
+      "text": "असली",
+      "start_time": 10.638,
+      "end_time": 10.989
+    },
+    {
+      "text": "सीएसवी",
+      "start_time": 11.011,
+      "end_time": 11.504
+    },
+    {
+      "text": "डेटा",
+      "start_time": 11.548,
+      "end_time": 11.877
+    },
+    {
+      "text": "लॉग",
+      "start_time": 11.877,
+      "end_time": 12.162
+    },
+    {
+      "text": "चेक",
+      "start_time": 12.173,
+      "end_time": 12.414
+    },
+    {
+      "text": "किया",
+      "start_time": 12.414,
+      "end_time": 12.765
+    },
+    {
+      "text": "जिसमें",
+      "start_time": 12.919,
+      "end_time": 13.314
+    },
+    {
+      "text": "हर",
+      "start_time": 13.314,
+      "end_time": 13.522
+    },
+    {
+      "text": "दिन",
+      "start_time": 13.522,
+      "end_time": 13.697
+    },
+    {
+      "text": "पंद्रह",
+      "start_time": 13.719,
+      "end_time": 14.07
+    },
+    {
+      "text": "मिनट",
+      "start_time": 14.07,
+      "end_time": 14.366
+    },
+    {
+      "text": "का",
+      "start_time": 14.41,
+      "end_time": 14.542
+    },
+    {
+      "text": "स्क्रॉल",
+      "start_time": 14.553,
+      "end_time": 14.925
+    },
+    {
+      "text": "दर्ज",
+      "start_time": 14.925,
+      "end_time": 15.178
+    },
+    {
+      "text": "था",
+      "start_time": 15.189,
+      "end_time": 15.452
+    },
+    {
+      "text": "pause",
+      "start_time": 15.602,
+      "end_time": 15.602
+    },
+    {
+      "text": "कैलकुलेशन",
+      "start_time": 15.996,
+      "end_time": 16.621
+    },
+    {
+      "text": "देख",
+      "start_time": 16.643,
+      "end_time": 16.906
+    },
+    {
+      "text": "कर",
+      "start_time": 16.928,
+      "end_time": 17.136
+    },
+    {
+      "text": "आंखें",
+      "start_time": 17.224,
+      "end_time": 17.586
+    },
+    {
+      "text": "खुल",
+      "start_time": 17.586,
+      "end_time": 17.838
+    },
+    {
+      "text": "जाएंगी",
+      "start_time": 17.838,
+      "end_time": 18.342
+    },
+    {
+      "text": "पंद्रह",
+      "start_time": 18.54,
+      "end_time": 18.912
+    },
+    {
+      "text": "गुना",
+      "start_time": 18.913,
+      "end_time": 19.231
+    },
+    {
+      "text": "तीन",
+      "start_time": 19.274,
+      "end_time": 19.538
+    },
+    {
+      "text": "सौ",
+      "start_time": 19.549,
+      "end_time": 19.746
+    },
+    {
+      "text": "पैंसठ",
+      "start_time": 19.746,
+      "end_time": 20.217
+    },
+    {
+      "text": "बराबर",
+      "start_time": 20.239,
+      "end_time": 20.678
+    },
+    {
+      "text": "पाँच",
+      "start_time": 20.678,
+      "end_time": 21.018
+    },
+    {
+      "text": "हज़ार",
+      "start_time": 21.018,
+      "end_time": 21.358
+    },
+    {
+      "text": "चार",
+      "start_time": 21.358,
+      "end_time": 21.621
+    },
+    {
+      "text": "सौ",
+      "start_time": 21.621,
+      "end_time": 21.818
+    },
+    {
+      "text": "पिचहत्तर",
+      "start_time": 21.818,
+      "end_time": 22.312
+    },
+    {
+      "text": "मिनट",
+      "start_time": 22.312,
+      "end_time": 22.673
+    },
+    {
+      "text": "pause",
+      "start_time": 22.823,
+      "end_time": 22.823
+    },
+    {
+      "text": "यानी",
+      "start_time": 23.217,
+      "end_time": 23.557
+    },
+    {
+      "text": "पूरे",
+      "start_time": 23.59,
+      "end_time": 23.897
+    },
+    {
+      "text": "इक्यानवे",
+      "start_time": 23.973,
+      "end_time": 24.489
+    },
+    {
+      "text": "घंटे",
+      "start_time": 24.489,
+      "end_time": 24.851
+    },
+    {
+      "text": "से",
+      "start_time": 24.851,
+      "end_time": 25.037
+    },
+    {
+      "text": "भी",
+      "start_time": 25.037,
+      "end_time": 25.191
+    },
+    {
+      "text": "ज़्यादा",
+      "start_time": 25.191,
+      "end_time": 25.629
+    },
+    {
+      "text": "मतलब",
+      "start_time": 25.859,
+      "end_time": 26.276
+    },
+    {
+      "text": "लगभग",
+      "start_time": 26.276,
+      "end_time": 26.682
+    },
+    {
+      "text": "चार",
+      "start_time": 26.715,
+      "end_time": 26.967
+    },
+    {
+      "text": "पूरे",
+      "start_time": 26.978,
+      "end_time": 27.296
+    },
+    {
+      "text": "दिन",
+      "start_time": 27.307,
+      "end_time": 27.504
+    },
+    {
+      "text": "और",
+      "start_time": 27.592,
+      "end_time": 27.767
+    },
+    {
+      "text": "रात",
+      "start_time": 27.767,
+      "end_time": 28.063
+    },
+    {
+      "text": "बिना",
+      "start_time": 28.063,
+      "end_time": 28.37
+    },
+    {
+      "text": "रुके",
+      "start_time": 28.37,
+      "end_time": 28.644
+    },
+    {
+      "text": "सिर्फ",
+      "start_time": 28.644,
+      "end_time": 28.952
+    },
+    {
+      "text": "स्क्रीन",
+      "start_time": 28.952,
+      "end_time": 29.335
+    },
+    {
+      "text": "देखते",
+      "start_time": 29.335,
+      "end_time": 29.708
+    },
+    {
+      "text": "हुए",
+      "start_time": 29.708,
+      "end_time": 30.015
+    },
+    {
+      "text": "pause",
+      "start_time": 30.165,
+      "end_time": 30.165
+    },
+    {
+      "text": "अब",
+      "start_time": 30.559,
+      "end_time": 30.723
+    },
+    {
+      "text": "सच",
+      "start_time": 30.734,
+      "end_time": 30.986
+    },
+    {
+      "text": "बताओ",
+      "start_time": 30.997,
+      "end_time": 31.458
+    },
+    {
+      "text": "अपना",
+      "start_time": 31.513,
+      "end_time": 31.842
+    },
+    {
+      "text": "डेली",
+      "start_time": 31.842,
+      "end_time": 32.149
+    },
+    {
+      "text": "स्क्रीन",
+      "start_time": 32.149,
+      "end_time": 32.543
+    },
+    {
+      "text": "टाइम",
+      "start_time": 32.544,
+      "end_time": 32.829
+    },
+    {
+      "text": "कितना",
+      "start_time": 32.851,
+      "end_time": 33.19
+    },
+    {
+      "text": "है",
+      "start_time": 33.19,
+      "end_time": 33.486
+    },
+    {
+      "text": "कमेंट",
+      "start_time": 34.632,
+      "end_time": 34.939
+    },
+    {
+      "text": "में",
+      "start_time": 34.939,
+      "end_time": 35.103
+    },
+    {
+      "text": "नंबर",
+      "start_time": 35.103,
+      "end_time": 35.454
+    },
+    {
+      "text": "लिखो",
+      "start_time": 35.454,
+      "end_time": 35.805
+    },
+    {
+      "text": "और",
+      "start_time": 36.002,
+      "end_time": 36.167
+    },
+    {
+      "text": "ऐसे",
+      "start_time": 36.244,
+      "end_time": 36.54
+    },
+    {
+      "text": "स्मार्ट",
+      "start_time": 36.54,
+      "end_time": 36.912
+    },
+    {
+      "text": "फैक्ट्स",
+      "start_time": 36.912,
+      "end_time": 37.307
+    },
+    {
+      "text": "के",
+      "start_time": 37.307,
+      "end_time": 37.461
+    },
+    {
+      "text": "लिए",
+      "start_time": 37.483,
+      "end_time": 37.691
+    },
+    {
+      "text": "अभी",
+      "start_time": 37.713,
+      "end_time": 37.987
+    },
+    {
+      "text": "सब्सक्राइब",
+      "start_time": 37.987,
+      "end_time": 38.59
+    },
+    {
+      "text": "करो",
+      "start_time": 38.612,
+      "end_time": 38.93
+    }
+  ]
+}

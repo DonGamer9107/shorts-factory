@@ -1,0 +1,37 @@
+{
+  "id": "ep06",
+  "slug": "ep06-thumba-cycle-rocket",
+  "title": "1963: Cycle Par India Ka Pehla Rocket (ISRO)",
+  "duration_s": 42.2,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-madhur",
+  "tts": { "voice": "hi-IN-MadhurNeural", "rate": "+14%", "pitch": "-2Hz", "pause_ms": 300 },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 23.54,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.46,
+    "sfx": [
+      { "file": "audio/sfx_whoosh.wav", "at": 7.05, "gain": 0.16, "lp": 1600, "trim": 0.42 },
+      { "file": "audio/sfx_whoosh.wav", "at": 15.95, "gain": 0.16, "lp": 1600, "trim": 0.42 },
+      { "file": "audio/sfx_whoosh.wav", "at": 23.44, "gain": 0.16, "lp": 1500, "trim": 0.42 },
+      { "file": "audio/sfx_chime.wav", "at": 30.45, "gain": 0.24, "lp": 2200, "trim": 1.30 }
+    ]
+  },
+  "youtube": {
+    "title": "1963 Mein Cycle Par India Ka Pehla Rocket! | ISRO Thumba Real Story #shorts",
+    "description": "Nov 21, 1963 ko shaam 6:25 PM par Kerala ke Thumba gaon se India ka pehla Nike-Apache rocket launch hua—aur uske parts cycle par aur St. Mary Magdalene Church mein assemble kiye gaye the!\n\nDimaag maanta hi nahi na? Agar garv hua toh comment mein 'Jai Hind' likho aur kal ka Blue Eraser secret Subscribe karke dekho!\n\n#Shorts #ISRO #History #APJAbdulKalam #VikramSarabhai #IndiaFacts",
+    "tags": ["shorts", "isro 1963", "thumba", "cycle rocket", "apj abdul kalam", "vikram sarabhai", "indian history"],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "1963: Cycle par rocket ke hisse aur ek church mein ISRO ki pehli lab! 🚲🚀🇮🇳\n\nNov 21, 1963 ki is asli kahani par vishwas nahi hota na? Garv mehsoos hua toh Comment 'JAI HIND' aur Follow/Subscribe karo!\n\n#ISRO #IndianHistory #Thumba1963 #ScienceFacts #ReelsIndia #ProudIndian"
+  }
+}

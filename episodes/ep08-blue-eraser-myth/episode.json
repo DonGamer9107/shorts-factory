@@ -1,0 +1,37 @@
+{
+  "id": "ep08",
+  "slug": "ep08-blue-eraser-myth",
+  "title": "Blue Eraser Ka Jhooth: Copy Kyun Phatti Hai?",
+  "duration_s": 41.4,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-madhur",
+  "tts": { "voice": "hi-IN-MadhurNeural", "rate": "+14%", "pitch": "-2Hz", "pause_ms": 300 },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 23.21,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      { "file": "audio/sfx_whoosh.wav", "at": 8.34, "gain": 0.16, "lp": 1600, "trim": 0.42 },
+      { "file": "audio/sfx_whoosh.wav", "at": 15.93, "gain": 0.16, "lp": 1600, "trim": 0.42 },
+      { "file": "audio/sfx_whoosh.wav", "at": 23.11, "gain": 0.16, "lp": 1500, "trim": 0.42 },
+      { "file": "audio/sfx_chime.wav", "at": 30.95, "gain": 0.22, "lp": 2200, "trim": 1.30 }
+    ]
+  },
+  "youtube": {
+    "title": "Blue Eraser Pen Ke Liye Nahi Tha! Bachpan Ka Sabse Bada Jhooth | Science Fact #shorts",
+    "description": "90% log aaj bhi maante hain ki dual eraser ka blue side pen ki ink mitane ke liye hota hai—par asli science kuch aur hai!\n\nBlue rubber mein sandpaper jaisa pumice grit hota hai, jo moti art paper par chalta hai, patli school copy phaad deta hai! Like thoko agar myth toota aur comment karo kitni copies faadi thin!\n\n#Shorts #ScienceFacts #MythBusters #HinglishFacts #SchoolNostalgia #Engineering",
+    "tags": ["shorts", "blue eraser", "myth vs fact", "pumice grit", "science facts", "hinglish", "school nostalgia"],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "Blue eraser pen ki ink ke liye NAHI hota tha! 🤯✏️📄\n\n90% logon ka bachpan ka sabse bada myth aaj tootega! Tumne bhi school copy phaadi hai na? Comment mein count likho aur Like karo!\n\n#ScienceFacts #MythVsFact #HinglishFacts #ReelsIndia #SchoolDays #EducationalReel"
+  }
+}

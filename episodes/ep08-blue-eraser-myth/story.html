@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blue Eraser Myth — Ep 08 Science Explainer</title>
+<style>
+  html, body { margin: 0; background: #0f172a; display: grid; place-items: center; height: 100vh; overflow: hidden; }
+  canvas { height: min(100vh, 177.78vw); width: auto; max-width: 100vw; box-shadow: 0 24px 80px rgba(0,0,0,0.6); }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Blue Eraser Science Myth (Ep 08) — 1080x1920 @ 30fps, 41.4s, zero external assets
+const W = 1080, H = 1920, FPS = 30, DUR = 41.4, FRAMES = Math.round(FPS * DUR);
+const cv = document.getElementById('c'); cv.width = W; cv.height = H;
+const ctx = cv.getContext('2d');
+
+const INK = '#0F172A', PAPER = '#F1F5F9', CARD = '#E2E8F0', CRIMSON = '#E11D48', GOLD = '#F59E0B', GOLD_BRIGHT = '#FACC15', SKY = '#0284C7', TEAL = '#10B981', PINK = '#F472B6';
+const FONT_UI = '900 {s}px "Arial Black", "Segoe UI", Arial, sans-serif';
+const CUES = [8.44, 16.03, 23.21, 31.03];
+const CAPTION_PAGES = [{"start":0.094,"end":1.541,"words":[{"text":"90%","start":0.094,"end":0.456,"hi":"CRIMSON"},{"text":"percent","start":0.456,"end":0.883,"hi":null},{"text":"log","start":0.883,"end":1.19,"hi":null},{"text":"aaj","start":1.256,"end":1.541,"hi":null}]},{"start":1.541,"end":1.75,"words":[{"text":"bhi","start":1.541,"end":1.75,"hi":null}]},{"start":1.75,"end":2.956,"words":[{"text":"ye","start":1.75,"end":1.958,"hi":null},{"text":"JHOOTH","start":1.969,"end":2.298,"hi":"CRIMSON"},{"text":"sach","start":2.298,"end":2.572,"hi":null},{"text":"maante","start":2.572,"end":2.956,"hi":null}]},{"start":2.956,"end":3.285,"words":[{"text":"hain","start":2.956,"end":3.208,"hi":null}]},{"start":3.285,"end":4.184,"words":[{"text":"ki","start":3.285,"end":3.394,"hi":null},{"text":"eraser","start":3.394,"end":3.69,"hi":null},{"text":"ka","start":3.69,"end":3.866,"hi":null},{"text":"BLUE","start":3.866,"end":4.184,"hi":"GOLD"}]},{"start":4.184,"end":4.546,"words":[{"text":"hissa","start":4.184,"end":4.546,"hi":null}]},{"start":4.546,"end":5.631,"words":[{"text":"PEN","start":4.546,"end":4.82,"hi":"CRIMSON"},{"text":"ki","start":4.853,"end":5.006,"hi":null},{"text":"INK","start":5.061,"end":5.214,"hi":"CRIMSON"},{"text":"mitaane","start":5.225,"end":5.631,"hi":null}]},{"start":5.631,"end":6.717,"words":[{"text":"ke","start":5.631,"end":5.774,"hi":null},{"text":"liye","start":5.807,"end":6.004,"hi":null},{"text":"hota","start":6.004,"end":6.344,"hi":null},{"text":"hai,","start":6.344,"end":6.552,"hi":null}]},{"start":6.717,"end":7.879,"words":[{"text":"tumne","start":6.717,"end":7.046,"hi":null},{"text":"bhi","start":7.046,"end":7.177,"hi":null},{"text":"COPY","start":7.177,"end":7.495,"hi":"GOLD"},{"text":"phaadi","start":7.528,"end":7.879,"hi":"CRIMSON"}]},{"start":7.879,"end":8.42,"words":[{"text":"hai","start":7.879,"end":8.065,"hi":null},{"text":"na?","start":8.065,"end":8.285,"hi":null}]},{"start":8.829,"end":9.728,"words":[{"text":"Dhyaan","start":8.829,"end":9.191,"hi":null},{"text":"se","start":9.191,"end":9.355,"hi":null},{"text":"DIMAAG","start":9.355,"end":9.728,"hi":"GOLD"}]},{"start":9.728,"end":10.287,"words":[{"text":"lagao,","start":9.728,"end":10.178,"hi":null}]},{"start":10.287,"end":11.362,"words":[{"text":"PINK","start":10.287,"end":10.517,"hi":"GOLD"},{"text":"side","start":10.517,"end":10.813,"hi":null},{"text":"toh","start":10.814,"end":10.967,"hi":null},{"text":"paper","start":10.967,"end":11.362,"hi":null}]},{"start":11.362,"end":11.504,"words":[{"text":"se","start":11.362,"end":11.504,"hi":null}]},{"start":11.504,"end":12.853,"words":[{"text":"pencil","start":11.504,"end":11.921,"hi":null},{"text":"aaram","start":11.998,"end":12.392,"hi":null},{"text":"se","start":12.392,"end":12.535,"hi":null},{"text":"saaf","start":12.535,"end":12.853,"hi":null}]},{"start":12.853,"end":13.642,"words":[{"text":"karti","start":12.853,"end":13.193,"hi":null},{"text":"hai,","start":13.193,"end":13.412,"hi":null}]},{"start":13.642,"end":14.41,"words":[{"text":"phir","start":13.642,"end":13.785,"hi":null},{"text":"BLUE","start":13.785,"end":14.092,"hi":"CRIMSON"},{"text":"hissa","start":14.092,"end":14.41,"hi":null}]},{"start":14.41,"end":15.605,"words":[{"text":"PAPER","start":14.41,"end":14.75,"hi":"CRIMSON"},{"text":"kyun","start":14.75,"end":14.991,"hi":null},{"text":"cheer","start":15.002,"end":15.254,"hi":"CRIMSON"},{"text":"deta","start":15.254,"end":15.605,"hi":null}]},{"start":15.605,"end":16.01,"words":[{"text":"hai?","start":15.605,"end":15.879,"hi":null}]},{"start":16.423,"end":17.673,"words":[{"text":"ASLI","start":16.423,"end":16.73,"hi":null},{"text":"SCIENCE","start":16.73,"end":17.158,"hi":"GOLD"},{"text":"ye","start":17.158,"end":17.333,"hi":null},{"text":"hai","start":17.333,"end":17.585,"hi":null}]},{"start":17.673,"end":17.815,"words":[{"text":"ki","start":17.673,"end":17.804,"hi":null}]},{"start":17.815,"end":18.649,"words":[{"text":"blue","start":17.815,"end":18.155,"hi":null},{"text":"hisse","start":18.155,"end":18.484,"hi":null},{"text":"mein","start":18.484,"end":18.649,"hi":null}]},{"start":18.649,"end":20.052,"words":[{"text":"sandpaper","start":18.649,"end":19.274,"hi":null},{"text":"jaisa","start":19.274,"end":19.679,"hi":null},{"text":"bareek","start":19.679,"end":20.052,"hi":null}]},{"start":20.052,"end":21.401,"words":[{"text":"PUMICE","start":20.052,"end":20.436,"hi":"GOLD"},{"text":"GRIT","start":20.436,"end":20.809,"hi":"GOLD"},{"text":"mila","start":20.809,"end":21.083,"hi":null},{"text":"hota","start":21.094,"end":21.401,"hi":null}]},{"start":21.401,"end":21.785,"words":[{"text":"hai,","start":21.401,"end":21.62,"hi":null}]},{"start":21.785,"end":23.19,"words":[{"text":"koi","start":21.785,"end":22.048,"hi":null},{"text":"ink","start":22.103,"end":22.278,"hi":null},{"text":"magic","start":22.278,"end":22.64,"hi":null},{"text":"nahi!","start":22.64,"end":23.057,"hi":null}]},{"start":23.601,"end":24.84,"words":[{"text":"Ise","start":23.601,"end":23.853,"hi":null},{"text":"sirf","start":23.853,"end":24.182,"hi":null},{"text":"MOTE","start":24.182,"end":24.544,"hi":"GOLD"},{"text":"ART","start":24.588,"end":24.84,"hi":"GOLD"}]},{"start":24.84,"end":25.257,"words":[{"text":"PAPER","start":24.84,"end":25.246,"hi":null}]},{"start":25.257,"end":26.221,"words":[{"text":"ya","start":25.257,"end":25.432,"hi":null},{"text":"typewriter","start":25.432,"end":26.068,"hi":null},{"text":"ki","start":26.068,"end":26.221,"hi":null}]},{"start":26.221,"end":26.66,"words":[{"text":"bhaari","start":26.221,"end":26.583,"hi":null}]},{"start":26.66,"end":27.855,"words":[{"text":"ink","start":26.66,"end":26.814,"hi":"GOLD"},{"text":"ghiskar","start":26.814,"end":27.241,"hi":null},{"text":"hataane","start":27.252,"end":27.658,"hi":null},{"text":"ke","start":27.658,"end":27.811,"hi":null}]},{"start":27.855,"end":28.031,"words":[{"text":"liye","start":27.855,"end":28.031,"hi":null}]},{"start":28.031,"end":29.127,"words":[{"text":"banaya","start":28.031,"end":28.414,"hi":null},{"text":"gaya","start":28.414,"end":28.667,"hi":null},{"text":"tha,","start":28.667,"end":28.919,"hi":null}]},{"start":29.127,"end":30.278,"words":[{"text":"patli","start":29.127,"end":29.412,"hi":"CRIMSON"},{"text":"school","start":29.445,"end":29.752,"hi":"CRIMSON"},{"text":"copy","start":29.796,"end":30.07,"hi":null},{"text":"ke","start":30.081,"end":30.257,"hi":null}]},{"start":30.278,"end":31.01,"words":[{"text":"liye","start":30.278,"end":30.476,"hi":null},{"text":"nahi.","start":30.476,"end":30.882,"hi":null}]},{"start":31.426,"end":32.599,"words":[{"text":"Aaj","start":31.426,"end":31.645,"hi":null},{"text":"bachpan","start":31.667,"end":32.062,"hi":null},{"text":"ka","start":32.106,"end":32.215,"hi":null},{"text":"sabse","start":32.215,"end":32.599,"hi":null}]},{"start":32.599,"end":32.884,"words":[{"text":"bada","start":32.599,"end":32.884,"hi":null}]},{"start":32.884,"end":34.009,"words":[{"text":"MYTH","start":32.884,"end":33.147,"hi":"CRIMSON"},{"text":"toot","start":33.147,"end":33.378,"hi":null},{"text":"gaya","start":33.389,"end":33.619,"hi":null},{"text":"na?","start":33.619,"end":33.849,"hi":null}]},{"start":34.731,"end":35.85,"words":[{"text":"Agar","start":34.731,"end":34.972,"hi":null},{"text":"maza","start":34.972,"end":35.279,"hi":null},{"text":"aaya","start":35.345,"end":35.652,"hi":null},{"text":"toh","start":35.652,"end":35.85,"hi":null}]},{"start":35.85,"end":36.935,"words":[{"text":"abhi","start":35.85,"end":36.135,"hi":null},{"text":"LIKE","start":36.157,"end":36.464,"hi":"CRIMSON"},{"text":"thoko","start":36.475,"end":36.902,"hi":null}]},{"start":36.935,"end":37.637,"words":[{"text":"aur","start":36.935,"end":37.089,"hi":null},{"text":"COMMENT","start":37.132,"end":37.483,"hi":"GOLD"},{"text":"mein","start":37.483,"end":37.626,"hi":null}]},{"start":37.637,"end":38.075,"words":[{"text":"likho,","start":37.637,"end":37.999,"hi":null}]},{"start":38.075,"end":39.238,"words":[{"text":"kitni","start":38.075,"end":38.437,"hi":null},{"text":"copiyan","start":38.437,"end":38.865,"hi":"GOLD"},{"text":"phaadi","start":38.865,"end":39.216,"hi":"CRIMSON"}]},{"start":39.238,"end":39.85,"words":[{"text":"thin!","start":39.238,"end":39.61,"hi":null}]}];
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const back = t => { t = clamp(t); const c = 1.7; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+function hash2(a, b) {
+  let n = Math.imul(a | 0, 374761393) + Math.imul(b | 0, 668265263);
+  n = Math.imul(n ^ (n >>> 13), 1274126177);
+  return ((n ^ (n >>> 16)) >>> 0) / 4294967295;
+}
+
+let LAYOUT = [];
+function claim(id, kind, x, y, w, h) {
+  const m = ctx.getTransform();
+  const P = [[x, y], [x + w, y], [x, y + h], [x + w, y + h]].map(([px, py]) => [m.a * px + m.c * py + m.e, m.b * px + m.d * py + m.f]);
+  const xs = P.map(p => p[0]), ys = P.map(p => p[1]);
+  LAYOUT.push({ id, kind, x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) });
+}
+
+function pillPath(c, x, y, w, h, r) {
+  r = Math.min(r, w / 2, h / 2);
+  c.beginPath(); c.moveTo(x + r, y); c.lineTo(x + w - r, y);
+  c.quadraticCurveTo(x + w, y, x + w, y + r); c.lineTo(x + w, y + h - r);
+  c.quadraticCurveTo(x + w, y + h, x + w - r, y + h); c.lineTo(x + r, y + h);
+  c.quadraticCurveTo(x, y + h, x, y + h - r); c.lineTo(x, y + r);
+  c.quadraticCurveTo(x, y, x + r, y); c.closePath();
+}
+
+function drawFactBadge(id, text, x, y, bg = '#FACC15', fg = INK, rot = -0.02) {
+  ctx.save(); ctx.font = FONT_UI.replace('{s}', 32);
+  const w = Math.max(250, ctx.measureText(text).width + 64), h = 68;
+  ctx.translate(x, y); ctx.rotate(rot);
+  ctx.fillStyle = 'rgba(0,0,0,0.34)'; ctx.fillRect(-w / 2 + 5, -h / 2 + 7, w, h);
+  ctx.fillStyle = bg; ctx.fillRect(-w / 2, -h / 2, w, h);
+  ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.strokeRect(-w / 2, -h / 2, w, h);
+  ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 2);
+  ctx.restore();
+  claim(id, 'text', x - w / 2 - 8, y - h / 2 - 8, w + 16, h + 16);
+}
+
+function drawQuestPill(id, tag, promptText, bg, accent, x, y, w, h, p = 1) {
+  ctx.save();
+  ctx.translate(x + w / 2, y + h / 2); ctx.scale(0.88 + 0.12 * p, 0.88 + 0.12 * p); ctx.translate(-(x + w / 2), -(y + h / 2));
+  pillPath(ctx, x + 4, y + 6, w, h, 18); ctx.fillStyle = 'rgba(0,0,0,0.38)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 18); ctx.fillStyle = bg; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 10, y + 10, 148, h - 20, 12); ctx.fillStyle = accent; ctx.fill();
+  ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = FONT_UI.replace('{s}', 20); ctx.fillText(tag, x + 84, y + h / 2 + 1);
+  let fs = 24; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 15 && ctx.measureText(promptText).width > w - 186) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = PAPER; ctx.textAlign = 'left'; ctx.fillText(promptText, x + 170, y + h / 2 + 1);
+  ctx.restore();
+  claim(id, 'text', x - 6, y - 6, w + 12, h + 12);
+}
+
+function drawStatMeter(id, label, valueText, ratio, accent, x, y, w, h, p) {
+  ctx.save();
+  pillPath(ctx, x + 5, y + 7, w, h, 20); ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 20); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 24, y + 66, w - 48, 34, 14); ctx.fillStyle = '#CBD5E1'; ctx.fill();
+  pillPath(ctx, x + 24, y + 66, Math.max(28, (w - 48) * clamp(ratio * p)), 34, 14); ctx.fillStyle = accent; ctx.fill();
+  let fs = 26; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 18 && ctx.measureText(label + '    ' + valueText).width > w - 54) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = INK; ctx.textBaseline = 'middle';
+  ctx.textAlign = 'left'; ctx.fillText(label, x + 26, y + 36);
+  ctx.textAlign = 'right'; ctx.fillStyle = accent === CRIMSON ? CRIMSON : '#047857'; ctx.fillText(valueText, x + w - 26, y + 36);
+  ctx.restore();
+  claim(id, 'text', x - 8, y - 8, w + 16, h + 16);
+}
+
+function drawDualEraser(cx, cy, s, rot = -0.18, gritSpecks = false) {
+  ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot); ctx.scale(s, s);
+  // Drop shadow
+  ctx.fillStyle = 'rgba(0,0,0,0.28)'; ctx.fillRect(-162, -62, 340, 140);
+  // Pink bevel left half (2/3)
+  ctx.beginPath(); ctx.moveTo(-175, 68); ctx.lineTo(-140, -72); ctx.lineTo(50, -72); ctx.lineTo(50, 68); ctx.closePath();
+  ctx.fillStyle = PINK; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
+  // Blue grit bevel right half (1/3)
+  ctx.beginPath(); ctx.moveTo(50, -72); ctx.lineTo(175, -72); ctx.lineTo(140, 68); ctx.lineTo(50, 68); ctx.closePath();
+  ctx.fillStyle = SKY; ctx.fill(); ctx.stroke();
+  // Labels
+  ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{s}', 24); ctx.textAlign = 'center';
+  ctx.fillText('SOFT', -45, 8);
+  ctx.fillStyle = PAPER; ctx.fillText('GRIT', 105, 8);
+  if (gritSpecks) {
+    for (let i = 0; i < 18; i++) {
+      ctx.fillStyle = PAPER;
+      ctx.fillRect(62 + hash2(i, 3) * 85, -56 + hash2(i, 9) * 108, 5, 5);
+    }
+  }
+  ctx.restore();
+}
+
+function drawTornPaperCaptions(t) {
+  const page = CAPTION_PAGES.find(p => t >= p.start && t < p.end);
+  if (!page) return;
+  const capY = 1485; let fs = 45, spaceW = 22;
+  ctx.save(); ctx.font = FONT_UI.replace('{s}', fs);
+  let ww = page.words.map(w => ctx.measureText(w.text.toUpperCase()).width);
+  let tot = ww.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, page.words.length - 1);
+  if (tot > 800) {
+    const s = 800 / tot; fs = Math.floor(fs * s); spaceW = Math.max(15, Math.round(spaceW * s));
+    ctx.font = FONT_UI.replace('{s}', fs); ww = page.words.map(w => ctx.measureText(w.text.toUpperCase()).width);
+    tot = ww.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, page.words.length - 1);
+  }
+  const boxW = tot + 90, boxH = fs + 48, bx = W / 2 - boxW / 2, by = capY - boxH / 2;
+  const ep = back(prog(t, page.start, page.start + 0.13));
+  ctx.translate(W / 2, capY); ctx.rotate(-0.015); ctx.scale(0.92 + 0.08 * ep, 0.92 + 0.08 * ep); ctx.translate(-W / 2, -capY);
+  const torn = (ox, oy) => {
+    ctx.beginPath(); ctx.moveTo(bx + ox, by + oy); ctx.lineTo(bx + boxW + ox, by + oy);
+    for (let k = 1; k <= 5; k++) ctx.lineTo(bx + boxW + ox + (k % 2 ? 7 : -9), by + (boxH * k) / 6 + oy);
+    ctx.lineTo(bx + boxW + ox, by + boxH + oy); ctx.lineTo(bx + ox, by + boxH + oy);
+    for (let k = 5; k >= 1; k--) ctx.lineTo(bx + ox + (k % 2 ? -7 : 9), by + (boxH * k) / 6 + oy);
+    ctx.closePath();
+  };
+  torn(6, 10); ctx.fillStyle = 'rgba(0,0,0,0.38)'; ctx.fill();
+  torn(0, 0); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  let cx = W / 2 - tot / 2; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+  for (let i = 0; i < page.words.length; i++) {
+    const w = page.words[i], active = t >= w.start && t <= w.end + 0.06, spoken = t >= w.start;
+    ctx.fillStyle = active ? (w.hi === 'GOLD' ? GOLD : CRIMSON) : (spoken ? INK : '#64748B');
+    ctx.fillText(w.text.toUpperCase(), cx, capY + 2); cx += ww[i] + spaceW;
+  }
+  ctx.restore();
+  claim('caption', 'text', bx - 14, by - 12, boxW + 28, boxH + 24);
+}
+
+function draw(frame) {
+  const t = frame / FPS;
+  LAYOUT = [];
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+
+  if (t < CUES[0]) {
+    // SHOT 1: Giant Dual Eraser hovering over ripped notebook hole!
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#0F172A'); bg.addColorStop(1, '#1E293B');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_myth1', '90% LOG IS JHOOTH KO SACH MAANTE HAIN!', W / 2, 238, CRIMSON, PAPER, -0.02);
+
+    // Ruled Notebook Sheet with jagged hole in middle
+    pillPath(ctx, 200, 560, 680, 480, 18); ctx.fillStyle = CARD; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.strokeStyle = '#93C5FD'; ctx.lineWidth = 3;
+    for (let y = 620; y <= 980; y += 52) { ctx.beginPath(); ctx.moveTo(220, y); ctx.lineTo(860, y); ctx.stroke(); }
+    // Ripped jagged hole
+    ctx.beginPath();
+    ctx.moveTo(540, 740); ctx.lineTo(600, 760); ctx.lineTo(620, 825); ctx.lineTo(565, 865); ctx.lineTo(495, 845); ctx.lineTo(475, 780); ctx.closePath();
+    ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = CRIMSON; ctx.stroke();
+    drawDualEraser(540 + Math.sin(t * 5) * 18, 635, 1.18, -0.14, true);
+    claim('eraser_hook', 'keep', 180, 440, 720, 620);
+
+    if (t >= 2.2) {
+      drawQuestPill('quest_ep08_mind', 'CONFESS', 'TUMNE BHI COPY PHAADI HAI NA?', '#1E1B4B', GOLD_BRIGHT, 100, 342, 880, 66, back(prog(t, 2.2, 2.6)));
+    }
+
+  } else if (t < CUES[1]) {
+    // SHOT 2: Pink Safe Lift vs Blue Jagged Paper Tear
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#1E293B'); bg.addColorStop(1, '#0F172A');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_vs', 'DIMAAG LAGAO: PINK SAFE, BLUE TEAR?!', W / 2, 238, GOLD_BRIGHT, INK, -0.015);
+    drawStatMeter('pink_meter', 'PINK SIDE (PENCIL)', 'LIFTS GRAPHITE SAFELY', 0.25, TEAL, 140, 460, 800, 126, easeOut(prog(t, CUES[0] + 0.2, 12.0)));
+    drawStatMeter('blue_meter', 'BLUE SIDE ON NOTEBOOK', 'TEARS PAPER FIBERS!', 0.96, CRIMSON, 140, 650, 800, 126, easeOut(prog(t, CUES[0] + 0.6, 14.5)));
+    drawDualEraser(540, 965, 1.25, 0, true);
+    claim('eraser_comp', 'keep', 260, 820, 560, 290);
+
+  } else if (t < CUES[2]) {
+    // SHOT 3: 20X Zoom Microscope showing Abrasive Pumice Sandpaper Grit!
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#0C4A6E'); bg.addColorStop(1, '#0F172A');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_pumice', 'ASLI SCIENCE · PUMICE GRIT INSIDE!', W / 2, 238, SKY, PAPER, -0.015);
+
+    // Microscope circular lens showing rough sand/pumice crystals in blue rubber
+    ctx.save(); ctx.translate(540, 720);
+    ctx.beginPath(); ctx.arc(0, 0, 250, 0, Math.PI * 2); ctx.fillStyle = '#0369A1'; ctx.fill(); ctx.lineWidth = 14; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.beginPath(); ctx.arc(0, 0, 232, 0, Math.PI * 2); ctx.lineWidth = 5; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+    const rot = (t - CUES[1]) * 0.4;
+    for (let i = 0; i < 24; i++) {
+      const a = hash2(i, 5) * Math.PI * 2 + rot, dist = 35 + hash2(i, 13) * 165;
+      const gx = Math.cos(a) * dist, gy = Math.sin(a) * dist;
+      ctx.beginPath(); ctx.moveTo(gx, gy - 14); ctx.lineTo(gx + 14, gy + 8); ctx.lineTo(gx - 12, gy + 12); ctx.closePath();
+      ctx.fillStyle = i % 2 === 0 ? GOLD_BRIGHT : PAPER; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
+    }
+    ctx.restore();
+    claim('micro_scope', 'keep', 260, 440, 560, 560);
+    drawFactBadge('badge_sand', 'NO MAGIC — FINE SANDPAPER POWDER!', W / 2, 1095, GOLD_BRIGHT, INK, 0.02);
+
+  } else if (t < CUES[3]) {
+    // SHOT 4: Heavy Art/Typewriter Paper vs Thin School Copy
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#042F2E'); bg.addColorStop(1, '#0F172A');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_heavy', 'BUILT ONLY FOR HEAVY ART PAPER!', W / 2, 238, TEAL, PAPER, -0.015);
+    const p1 = easeOut(prog(t, CUES[2] + 0.2, 27.0));
+    const p2 = easeOut(prog(t, 26.5, 30.2));
+    drawStatMeter('heavy_card', 'THICK ART / TYPEWRITER PAPER', 'WORKS CLEANLY', 0.92, TEAL, 140, 480, 800, 128, p1);
+    drawStatMeter('thin_copy', 'THIN SCHOOL NOTEBOOK', '95% PAPER RIPS!', 0.95, CRIMSON, 140, 690, 800, 128, p2);
+    drawFactBadge('badge_notink', 'NOT FOR SCHOOL BALLPOINT INK!', W / 2, 990, CRIMSON, PAPER, 0.02);
+
+  } else {
+    // SHOT 5: Childhood Myth Shattered + Ask Like & Comment Count!
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#1E1B4B'); bg.addColorStop(1, '#0F172A');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_shatter', 'BACHPAN KA MYTH TOOTA NA?', W / 2, 238, GOLD_BRIGHT, INK, -0.015);
+    drawDualEraser(540, 680, 1.38, Math.sin(t * 2) * 0.06, true);
+    claim('eraser_end', 'keep', 240, 500, 600, 360);
+    drawStatMeter('myth_meter', 'CHILDHOOD MYTH BUSTED', '100% REAL SCIENCE', 1.0, TEAL, 140, 995, 800, 124, easeOut(prog(t, CUES[3] + 0.2, 38.0)));
+
+    if (t >= 39.98) {
+      drawQuestPill('quest_ep08_end', 'LIKE + SUB', 'LIKE THOKO · COMMENT KITNI COPIES FAADIN!', '#0F172A', PINK, 95, 1295, 890, 68, back(prog(t, 39.98, 40.38)));
+      const p = back(prog(t, 39.98, 40.48));
+      const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
+      ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));
+      pillPath(ctx, bx + 6, by + 10, bw, bh, 24); ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fill();
+      pillPath(ctx, bx, by, bw, bh, 24); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+      ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 33); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('INK MAGIC NAHI, PUMICE SANDPAPER THA!', W / 2, by + bh / 2 + 2);
+      ctx.restore();
+      claim('closing_badge', 'text', bx, by, bw, bh);
+    }
+  }
+  drawTornPaperCaptions(t);
+  window.LAYOUT = LAYOUT;
+}
+
+window.draw = draw; window.FRAMES = FRAMES; window.FPS = FPS; window.CUES = CUES;
+function buildScore(ac) {
+  const T0 = ac.currentTime + (ac instanceof OfflineAudioContext ? 0 : 0.05);
+  const g = ac.createGain(); g.gain.setValueAtTime(0.05, T0); g.gain.linearRampToValueAtTime(0, T0 + DUR); g.connect(ac.destination);
+  [220, 261.63, 329.63].forEach(f => { const o = ac.createOscillator(); o.type = 'sine'; o.frequency.value = f; o.connect(g); o.start(T0); o.stop(T0 + DUR); });
+}
+window.SCORE = buildScore;
+if (!new URLSearchParams(location.search).has('render')) {
+  let start = performance.now();
+  const loop = () => { draw(Math.floor(((performance.now() - start) / 1000) * FPS) % FRAMES); requestAnimationFrame(loop); }; loop();
+  addEventListener('click', () => { const ac = new AudioContext(); window.SCORE(ac); start = performance.now() + 50; }, { once: true });
+}
+</script>
+</body>
+</html>

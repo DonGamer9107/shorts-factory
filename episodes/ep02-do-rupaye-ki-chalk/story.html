@@ -191,6 +191,21 @@ function drawStudent(c, opts = {}) {
   else { c.moveTo(-16, headY + 28); c.quadraticCurveTo(0, headY + 40, 16, headY + 28); c.stroke(); }
 }
 
+function drawQuestPill(id, tag, promptText, bg, accent, x, y, w, h, p = 1) {
+  ctx.save();
+  ctx.translate(x + w / 2, y + h / 2); ctx.scale(0.88 + 0.12 * p, 0.88 + 0.12 * p); ctx.translate(-(x + w / 2), -(y + h / 2));
+  pillPath(ctx, x + 4, y + 6, w, h, 18); ctx.fillStyle = 'rgba(15,23,42,0.34)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 18); ctx.fillStyle = bg; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 10, y + 10, 148, h - 20, 12); ctx.fillStyle = accent; ctx.fill();
+  ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = FONT_UI.replace('{s}', 20); ctx.fillText(tag, x + 84, y + h / 2 + 1);
+  let fs = 24; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 15 && ctx.measureText(promptText).width > w - 186) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = '#F1F5F9'; ctx.textAlign = 'left'; ctx.fillText(promptText, x + 170, y + h / 2 + 1);
+  ctx.restore();
+  claim(id, 'text', x - 6, y - 6, w + 12, h + 12);
+}
+
 function drawFactBadge(id, text, x, y, bg = '#FACC15', fg = INK, rot = -0.02) {
   ctx.save();
   ctx.font = FONT_UI.replace('{s}', 33);
@@ -316,6 +331,9 @@ function draw(frame) {
     claim('chalk_prop', 'keep', 190, 370, 700, 400);
 
     drawStatMeter('chalk_meter', 'DAILY CHALK REMAINING', '50% GAYAB', 0.50, CRIMSON, 170, 880, 740, 128, easeOut(prog(t, CUES[0] + 0.2, 8.2)));
+    if (t >= 7.4) {
+      drawQuestPill('quest_ep02_mind', 'MIND TEST', 'GUESS WHY CHALK MISSING? (WAIT FOR REVEAL!)', '#1E293B', '#FACC15', 100, 1085, 880, 66, back(prog(t, 7.4, 7.8)));
+    }
 
   } else if (t < CUES[2]) {
     // SHOT 3 (11.62s - 18.12s): Night Station Flyover & Streetlight Class (50 Kids!)
@@ -407,6 +425,8 @@ function draw(frame) {
     }
 
     if (t >= 28.18) {
+      drawQuestPill('quest_ep02_end', 'DARE', 'SUB MAT KARNA JAB TAK PART 3 CHAHIYE!', '#0F172A', '#38BDF8', 100, 1325, 880, 66, back(prog(t, 28.18, 28.58)));
+
       const p = back(prog(t, 28.18, 28.68));
       const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
       ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));

@@ -1,0 +1,576 @@
+{
+  "duration": 36.756,
+  "model": "edge-tts:hi-IN-MadhurNeural",
+  "original_words": [
+    {
+      "text": "स्टेशन",
+      "start_time": 0.094,
+      "end_time": 0.478
+    },
+    {
+      "text": "के",
+      "start_time": 0.511,
+      "end_time": 0.653
+    },
+    {
+      "text": "बाहर",
+      "start_time": 0.653,
+      "end_time": 1.004
+    },
+    {
+      "text": "राजू",
+      "start_time": 1.004,
+      "end_time": 1.333
+    },
+    {
+      "text": "चायवाले",
+      "start_time": 1.366,
+      "end_time": 1.87
+    },
+    {
+      "text": "की",
+      "start_time": 1.87,
+      "end_time": 2.024
+    },
+    {
+      "text": "एक",
+      "start_time": 2.079,
+      "end_time": 2.298
+    },
+    {
+      "text": "पुरानी",
+      "start_time": 2.298,
+      "end_time": 2.714
+    },
+    {
+      "text": "लाल",
+      "start_time": 2.747,
+      "end_time": 3.032
+    },
+    {
+      "text": "डायरी",
+      "start_time": 3.032,
+      "end_time": 3.35
+    },
+    {
+      "text": "थी",
+      "start_time": 3.372,
+      "end_time": 3.636
+    },
+    {
+      "text": "हर",
+      "start_time": 3.943,
+      "end_time": 4.096
+    },
+    {
+      "text": "रात",
+      "start_time": 4.096,
+      "end_time": 4.392
+    },
+    {
+      "text": "वो",
+      "start_time": 4.392,
+      "end_time": 4.611
+    },
+    {
+      "text": "उसमें",
+      "start_time": 4.633,
+      "end_time": 4.951
+    },
+    {
+      "text": "किसी",
+      "start_time": 4.951,
+      "end_time": 5.225
+    },
+    {
+      "text": "का",
+      "start_time": 5.247,
+      "end_time": 5.412
+    },
+    {
+      "text": "नाम",
+      "start_time": 5.412,
+      "end_time": 5.73
+    },
+    {
+      "text": "और",
+      "start_time": 5.752,
+      "end_time": 5.894
+    },
+    {
+      "text": "बस",
+      "start_time": 5.905,
+      "end_time": 6.179
+    },
+    {
+      "text": "एक",
+      "start_time": 6.245,
+      "end_time": 6.41
+    },
+    {
+      "text": "रुपया",
+      "start_time": 6.41,
+      "end_time": 6.761
+    },
+    {
+      "text": "लिखता",
+      "start_time": 6.761,
+      "end_time": 7.111
+    },
+    {
+      "text": "था",
+      "start_time": 7.133,
+      "end_time": 7.364
+    },
+    {
+      "text": "pause",
+      "start_time": 7.514,
+      "end_time": 7.514
+    },
+    {
+      "text": "मोहल्ले",
+      "start_time": 7.908,
+      "end_time": 8.346
+    },
+    {
+      "text": "वालों",
+      "start_time": 8.346,
+      "end_time": 8.653
+    },
+    {
+      "text": "को",
+      "start_time": 8.675,
+      "end_time": 8.774
+    },
+    {
+      "text": "लगा",
+      "start_time": 8.774,
+      "end_time": 9.114
+    },
+    {
+      "text": "वो",
+      "start_time": 9.114,
+      "end_time": 9.289
+    },
+    {
+      "text": "लोगों",
+      "start_time": 9.289,
+      "end_time": 9.64
+    },
+    {
+      "text": "का",
+      "start_time": 9.64,
+      "end_time": 9.783
+    },
+    {
+      "text": "उधार",
+      "start_time": 9.816,
+      "end_time": 10.178
+    },
+    {
+      "text": "चुपके",
+      "start_time": 10.2,
+      "end_time": 10.561
+    },
+    {
+      "text": "से",
+      "start_time": 10.561,
+      "end_time": 10.726
+    },
+    {
+      "text": "जोड़ता",
+      "start_time": 10.726,
+      "end_time": 11.153
+    },
+    {
+      "text": "है",
+      "start_time": 11.153,
+      "end_time": 11.384
+    },
+    {
+      "text": "क्योंकि",
+      "start_time": 11.592,
+      "end_time": 11.965
+    },
+    {
+      "text": "हर",
+      "start_time": 11.965,
+      "end_time": 12.184
+    },
+    {
+      "text": "पन्ने",
+      "start_time": 12.184,
+      "end_time": 12.524
+    },
+    {
+      "text": "पर",
+      "start_time": 12.524,
+      "end_time": 12.721
+    },
+    {
+      "text": "बस",
+      "start_time": 12.721,
+      "end_time": 12.974
+    },
+    {
+      "text": "एक",
+      "start_time": 13.039,
+      "end_time": 13.204
+    },
+    {
+      "text": "रुपये",
+      "start_time": 13.204,
+      "end_time": 13.511
+    },
+    {
+      "text": "का",
+      "start_time": 13.522,
+      "end_time": 13.686
+    },
+    {
+      "text": "हिसाब",
+      "start_time": 13.686,
+      "end_time": 14.07
+    },
+    {
+      "text": "होता",
+      "start_time": 14.07,
+      "end_time": 14.432
+    },
+    {
+      "text": "pause",
+      "start_time": 14.582,
+      "end_time": 14.582
+    },
+    {
+      "text": "पर",
+      "start_time": 14.976,
+      "end_time": 15.118
+    },
+    {
+      "text": "एक",
+      "start_time": 15.217,
+      "end_time": 15.436
+    },
+    {
+      "text": "शाम",
+      "start_time": 15.436,
+      "end_time": 15.776
+    },
+    {
+      "text": "जब",
+      "start_time": 15.776,
+      "end_time": 16.017
+    },
+    {
+      "text": "उसकी",
+      "start_time": 16.018,
+      "end_time": 16.368
+    },
+    {
+      "text": "लाल",
+      "start_time": 16.368,
+      "end_time": 16.664
+    },
+    {
+      "text": "डायरी",
+      "start_time": 16.664,
+      "end_time": 16.993
+    },
+    {
+      "text": "खुली",
+      "start_time": 16.993,
+      "end_time": 17.366
+    },
+    {
+      "text": "तो",
+      "start_time": 17.476,
+      "end_time": 17.673
+    },
+    {
+      "text": "उसमें",
+      "start_time": 17.695,
+      "end_time": 18.013
+    },
+    {
+      "text": "किसी",
+      "start_time": 18.024,
+      "end_time": 18.309
+    },
+    {
+      "text": "का",
+      "start_time": 18.32,
+      "end_time": 18.485
+    },
+    {
+      "text": "कर्ज़",
+      "start_time": 18.485,
+      "end_time": 18.792
+    },
+    {
+      "text": "नहीं",
+      "start_time": 18.792,
+      "end_time": 19.033
+    },
+    {
+      "text": "लिखा",
+      "start_time": 19.055,
+      "end_time": 19.318
+    },
+    {
+      "text": "था",
+      "start_time": 19.318,
+      "end_time": 19.559
+    },
+    {
+      "text": "pause",
+      "start_time": 19.709,
+      "end_time": 19.709
+    },
+    {
+      "text": "वो",
+      "start_time": 20.103,
+      "end_time": 20.311
+    },
+    {
+      "text": "हर",
+      "start_time": 20.311,
+      "end_time": 20.487
+    },
+    {
+      "text": "उस",
+      "start_time": 20.574,
+      "end_time": 20.761
+    },
+    {
+      "text": "ग्राहक",
+      "start_time": 20.761,
+      "end_time": 21.123
+    },
+    {
+      "text": "का",
+      "start_time": 21.123,
+      "end_time": 21.287
+    },
+    {
+      "text": "शुक्रिया",
+      "start_time": 21.287,
+      "end_time": 21.77
+    },
+    {
+      "text": "लिखता",
+      "start_time": 21.77,
+      "end_time": 22.164
+    },
+    {
+      "text": "था",
+      "start_time": 22.175,
+      "end_time": 22.416
+    },
+    {
+      "text": "जिसने",
+      "start_time": 22.416,
+      "end_time": 22.756
+    },
+    {
+      "text": "एक",
+      "start_time": 22.844,
+      "end_time": 23.041
+    },
+    {
+      "text": "रुपया",
+      "start_time": 23.041,
+      "end_time": 23.392
+    },
+    {
+      "text": "ज़्यादा",
+      "start_time": 23.392,
+      "end_time": 23.754
+    },
+    {
+      "text": "दिया",
+      "start_time": 23.754,
+      "end_time": 24.072
+    },
+    {
+      "text": "और",
+      "start_time": 24.357,
+      "end_time": 24.489
+    },
+    {
+      "text": "महीने",
+      "start_time": 24.511,
+      "end_time": 24.895
+    },
+    {
+      "text": "के",
+      "start_time": 24.895,
+      "end_time": 25.059
+    },
+    {
+      "text": "आखिर",
+      "start_time": 25.136,
+      "end_time": 25.454
+    },
+    {
+      "text": "में",
+      "start_time": 25.454,
+      "end_time": 25.596
+    },
+    {
+      "text": "सारे",
+      "start_time": 25.596,
+      "end_time": 25.925
+    },
+    {
+      "text": "सिक्कों",
+      "start_time": 25.925,
+      "end_time": 26.276
+    },
+    {
+      "text": "से",
+      "start_time": 26.276,
+      "end_time": 26.441
+    },
+    {
+      "text": "बच्चों",
+      "start_time": 26.452,
+      "end_time": 26.791
+    },
+    {
+      "text": "की",
+      "start_time": 26.813,
+      "end_time": 26.956
+    },
+    {
+      "text": "कॉपियां",
+      "start_time": 26.956,
+      "end_time": 27.405
+    },
+    {
+      "text": "खरीदता",
+      "start_time": 27.427,
+      "end_time": 27.998
+    },
+    {
+      "text": "pause",
+      "start_time": 28.148,
+      "end_time": 28.148
+    },
+    {
+      "text": "सच",
+      "start_time": 28.542,
+      "end_time": 28.783
+    },
+    {
+      "text": "बताओ",
+      "start_time": 28.805,
+      "end_time": 29.233
+    },
+    {
+      "text": "तुमने",
+      "start_time": 29.266,
+      "end_time": 29.616
+    },
+    {
+      "text": "भी",
+      "start_time": 29.616,
+      "end_time": 29.77
+    },
+    {
+      "text": "पहले",
+      "start_time": 29.77,
+      "end_time": 30.11
+    },
+    {
+      "text": "शक",
+      "start_time": 30.11,
+      "end_time": 30.318
+    },
+    {
+      "text": "किया",
+      "start_time": 30.318,
+      "end_time": 30.581
+    },
+    {
+      "text": "ना",
+      "start_time": 30.581,
+      "end_time": 30.79
+    },
+    {
+      "text": "अगर",
+      "start_time": 31.65,
+      "end_time": 31.891
+    },
+    {
+      "text": "कहानी",
+      "start_time": 31.891,
+      "end_time": 32.264
+    },
+    {
+      "text": "ने",
+      "start_time": 32.308,
+      "end_time": 32.45
+    },
+    {
+      "text": "दिमाग",
+      "start_time": 32.45,
+      "end_time": 32.845
+    },
+    {
+      "text": "घुमा",
+      "start_time": 32.845,
+      "end_time": 33.163
+    },
+    {
+      "text": "दिया",
+      "start_time": 33.163,
+      "end_time": 33.459
+    },
+    {
+      "text": "तो",
+      "start_time": 33.634,
+      "end_time": 33.81
+    },
+    {
+      "text": "कमेंट",
+      "start_time": 33.81,
+      "end_time": 34.183
+    },
+    {
+      "text": "में",
+      "start_time": 34.183,
+      "end_time": 34.38
+    },
+    {
+      "text": "एक",
+      "start_time": 34.457,
+      "end_time": 34.676
+    },
+    {
+      "text": "चाय",
+      "start_time": 34.72,
+      "end_time": 35.016
+    },
+    {
+      "text": "और",
+      "start_time": 35.104,
+      "end_time": 35.279
+    },
+    {
+      "text": "सब्सक्राइब",
+      "start_time": 35.279,
+      "end_time": 35.904
+    },
+    {
+      "text": "करके",
+      "start_time": 35.915,
+      "end_time": 36.255
+    },
+    {
+      "text": "जाना",
+      "start_time": 36.255,
+      "end_time": 36.606
+    }
+  ]
+}

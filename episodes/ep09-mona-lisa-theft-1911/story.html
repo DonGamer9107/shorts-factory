@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mona Lisa 1911 Theft — Ep 09 History Short</title>
+<style>
+  html, body { margin: 0; background: #0f172a; display: grid; place-items: center; height: 100vh; overflow: hidden; }
+  canvas { height: min(100vh, 177.78vw); width: auto; max-width: 100vw; box-shadow: 0 24px 80px rgba(0,0,0,0.6); }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Mona Lisa 1911 Theft (Ep 09) — 1080x1920 @ 30fps, 43.2s, zero external assets
+const W = 1080, H = 1920, FPS = 30, DUR = 43.2, FRAMES = Math.round(FPS * DUR);
+const cv = document.getElementById('c'); cv.width = W; cv.height = H;
+const ctx = cv.getContext('2d');
+
+const INK = '#0F172A', PAPER = '#F1F5F9', CARD = '#E2E8F0', CRIMSON = '#E11D48', GOLD = '#F59E0B', GOLD_BRIGHT = '#FACC15', TEAL = '#10B981', WOOD = '#78350F';
+const FONT_UI = '900 {s}px "Arial Black", "Segoe UI", Arial, sans-serif';
+const CUES = [7.66, 15.90, 23.43, 31.70];
+const CAPTION_PAGES = [{"start":0.094,"end":1.497,"words":[{"text":"21","start":0.094,"end":0.521,"hi":"GOLD"},{"text":"Aug","start":0.521,"end":0.861,"hi":"GOLD"},{"text":"19","start":0.916,"end":1.3,"hi":"GOLD"},{"text":"11","start":1.3,"end":1.497,"hi":"GOLD"}]},{"start":1.497,"end":1.848,"words":[{"text":"tak","start":1.497,"end":1.848,"hi":null}]},{"start":1.848,"end":3.087,"words":[{"text":"Mona","start":1.848,"end":2.068,"hi":null},{"text":"Lisa","start":2.068,"end":2.396,"hi":null},{"text":"duniya","start":2.397,"end":2.736,"hi":null},{"text":"ki","start":2.736,"end":3.087,"hi":null}]},{"start":3.087,"end":4.03,"words":[{"text":"sabse","start":3.087,"end":3.241,"hi":null},{"text":"FAMOUS","start":3.241,"end":3.657,"hi":"GOLD"},{"text":"painting","start":3.657,"end":4.03,"hi":null}]},{"start":4.03,"end":4.644,"words":[{"text":"nahi","start":4.03,"end":4.381,"hi":null},{"text":"thi,","start":4.403,"end":4.644,"hi":null}]},{"start":4.644,"end":5.587,"words":[{"text":"phir","start":4.644,"end":4.918,"hi":null},{"text":"us","start":5.138,"end":5.28,"hi":null},{"text":"ek","start":5.357,"end":5.532,"hi":null}]},{"start":5.587,"end":6.3,"words":[{"text":"CHORI","start":5.587,"end":5.763,"hi":"CRIMSON"},{"text":"ne","start":5.807,"end":6.081,"hi":null},{"text":"history","start":6.081,"end":6.223,"hi":null}]},{"start":6.3,"end":7.64,"words":[{"text":"history","start":6.3,"end":6.793,"hi":null},{"text":"kaise","start":6.804,"end":7.089,"hi":null},{"text":"badla?","start":7.089,"end":7.506,"hi":null}]},{"start":8.05,"end":9.289,"words":[{"text":"Paris","start":8.05,"end":8.357,"hi":null},{"text":"ke","start":8.357,"end":8.467,"hi":null},{"text":"LOUVRE","start":8.499,"end":8.817,"hi":"GOLD"},{"text":"museum","start":8.817,"end":9.267,"hi":null}]},{"start":9.289,"end":10.166,"words":[{"text":"ka","start":9.289,"end":9.464,"hi":null},{"text":"ek","start":9.541,"end":9.738,"hi":null},{"text":"purana","start":9.738,"end":10.166,"hi":null}]},{"start":10.166,"end":11.306,"words":[{"text":"handyman","start":10.166,"end":10.736,"hi":null},{"text":"Vincenzo","start":10.736,"end":11.306,"hi":"GOLD"}]},{"start":11.306,"end":11.822,"words":[{"text":"Peruggia","start":11.306,"end":11.822,"hi":"GOLD"}]},{"start":11.822,"end":12.787,"words":[{"text":"raat","start":11.822,"end":12.118,"hi":null},{"text":"ko","start":12.129,"end":12.271,"hi":null},{"text":"wahin","start":12.271,"end":12.556,"hi":null},{"text":"chhup","start":12.567,"end":12.787,"hi":"CRIMSON"}]},{"start":12.787,"end":13.346,"words":[{"text":"gaya,","start":12.787,"end":13.116,"hi":null}]},{"start":13.346,"end":14.344,"words":[{"text":"aur","start":13.346,"end":13.499,"hi":null},{"text":"painting","start":13.499,"end":13.916,"hi":"GOLD"},{"text":"coat","start":13.916,"end":14.19,"hi":null},{"text":"mein","start":14.19,"end":14.344,"hi":null}]},{"start":14.344,"end":15.451,"words":[{"text":"daalkar","start":14.344,"end":14.771,"hi":null},{"text":"bahar","start":14.771,"end":15.133,"hi":null},{"text":"nikal","start":15.133,"end":15.451,"hi":null}]},{"start":15.451,"end":15.88,"words":[{"text":"aaya.","start":15.451,"end":15.747,"hi":null}]},{"start":16.291,"end":17.387,"words":[{"text":"Jab","start":16.291,"end":16.554,"hi":null},{"text":"chori","start":16.576,"end":16.883,"hi":"CRIMSON"},{"text":"ki","start":16.905,"end":17.036,"hi":null},{"text":"khabar","start":17.047,"end":17.387,"hi":null}]},{"start":17.387,"end":18.089,"words":[{"text":"duniya","start":17.387,"end":17.727,"hi":null},{"text":"bhar","start":17.727,"end":17.936,"hi":null},{"text":"ke","start":17.947,"end":18.089,"hi":null}]},{"start":18.089,"end":18.725,"words":[{"text":"newspapers","start":18.089,"end":18.572,"hi":"GOLD"},{"text":"mein","start":18.572,"end":18.714,"hi":null}]},{"start":18.725,"end":19.295,"words":[{"text":"chhapi,","start":18.725,"end":19.109,"hi":null}]},{"start":19.295,"end":20.216,"words":[{"text":"toh","start":19.295,"end":19.493,"hi":null},{"text":"hazaaron","start":19.493,"end":19.92,"hi":"GOLD"},{"text":"log","start":19.92,"end":20.205,"hi":null}]},{"start":20.216,"end":21.455,"words":[{"text":"sirf","start":20.216,"end":20.545,"hi":null},{"text":"vo","start":20.545,"end":20.743,"hi":null},{"text":"KHALI","start":20.743,"end":21.072,"hi":"CRIMSON"},{"text":"WALL","start":21.083,"end":21.455,"hi":"CRIMSON"}]},{"start":21.455,"end":21.828,"words":[{"text":"dekhne","start":21.455,"end":21.828,"hi":null}]},{"start":21.828,"end":22.782,"words":[{"text":"museum","start":21.828,"end":22.267,"hi":null},{"text":"ki","start":22.278,"end":22.409,"hi":null},{"text":"line","start":22.431,"end":22.64,"hi":null},{"text":"mein","start":22.672,"end":22.782,"hi":null}]},{"start":22.782,"end":23.41,"words":[{"text":"lag","start":22.782,"end":22.958,"hi":null},{"text":"gaye!","start":22.958,"end":23.276,"hi":null}]},{"start":23.82,"end":24.686,"words":[{"text":"2","start":23.82,"end":24.05,"hi":"GOLD"},{"text":"saal","start":24.05,"end":24.357,"hi":null},{"text":"baad","start":24.357,"end":24.653,"hi":null}]},{"start":24.686,"end":26.188,"words":[{"text":"Dec","start":24.686,"end":25.19,"hi":"GOLD"},{"text":"19","start":25.256,"end":25.673,"hi":"GOLD"},{"text":"13","start":25.673,"end":25.881,"hi":"GOLD"},{"text":"mein","start":25.881,"end":26.188,"hi":null}]},{"start":26.188,"end":26.649,"words":[{"text":"mein","start":26.188,"end":26.484,"hi":null}]},{"start":26.649,"end":27.833,"words":[{"text":"vo","start":26.649,"end":26.857,"hi":null},{"text":"Italy","start":26.912,"end":27.175,"hi":null},{"text":"ke","start":27.208,"end":27.362,"hi":null},{"text":"Florence","start":27.362,"end":27.833,"hi":null}]},{"start":27.833,"end":27.976,"words":[{"text":"mein","start":27.833,"end":27.976,"hi":null}]},{"start":27.976,"end":28.765,"words":[{"text":"pakda","start":27.976,"end":28.315,"hi":null},{"text":"gaya,","start":28.315,"end":28.611,"hi":null}]},{"start":28.765,"end":29.39,"words":[{"text":"par","start":28.765,"end":28.94,"hi":null},{"text":"tab","start":28.94,"end":29.171,"hi":null},{"text":"tak","start":29.171,"end":29.39,"hi":null}]},{"start":29.39,"end":30.739,"words":[{"text":"Mona","start":29.39,"end":29.708,"hi":"GOLD"},{"text":"Lisa","start":29.708,"end":30.026,"hi":"GOLD"},{"text":"GLOBAL","start":30.026,"end":30.421,"hi":null},{"text":"STAR","start":30.421,"end":30.739,"hi":"GOLD"}]},{"start":30.739,"end":31.68,"words":[{"text":"ban","start":30.739,"end":30.914,"hi":null},{"text":"chuki","start":30.947,"end":31.254,"hi":null},{"text":"thi.","start":31.254,"end":31.55,"hi":null}]},{"start":32.094,"end":33.059,"words":[{"text":"CRIME","start":32.094,"end":32.412,"hi":"CRIMSON"},{"text":"ne","start":32.412,"end":32.543,"hi":null},{"text":"duniya","start":32.543,"end":32.916,"hi":null},{"text":"ki","start":32.916,"end":33.059,"hi":null}]},{"start":33.059,"end":34.287,"words":[{"text":"sabse","start":33.059,"end":33.464,"hi":null},{"text":"badi","start":33.464,"end":33.739,"hi":null},{"text":"MARKETING","start":33.739,"end":34.265,"hi":"GOLD"}]},{"start":34.287,"end":34.885,"words":[{"text":"kar","start":34.287,"end":34.451,"hi":null},{"text":"di!","start":34.451,"end":34.725,"hi":null}]},{"start":35.575,"end":36.836,"words":[{"text":"Sach","start":35.575,"end":35.816,"hi":null},{"text":"batao,","start":35.838,"end":36.276,"hi":null},{"text":"ye","start":36.342,"end":36.507,"hi":null},{"text":"TWIST","start":36.518,"end":36.836,"hi":"CRIMSON"}]},{"start":36.836,"end":37.752,"words":[{"text":"pata","start":36.836,"end":37.132,"hi":null},{"text":"tha","start":37.132,"end":37.318,"hi":null},{"text":"kya?","start":37.318,"end":37.592,"hi":null}]},{"start":38.524,"end":39.368,"words":[{"text":"COMMENT","start":38.524,"end":38.809,"hi":"CRIMSON"},{"text":"karo","start":38.809,"end":39.149,"hi":null},{"text":"aur","start":39.171,"end":39.357,"hi":null}]},{"start":39.368,"end":40.355,"words":[{"text":"kal","start":39.368,"end":39.566,"hi":null},{"text":"ka","start":39.61,"end":39.741,"hi":null},{"text":"REAL","start":39.741,"end":40.037,"hi":"GOLD"},{"text":"CSV","start":40.037,"end":40.355,"hi":null}]},{"start":40.355,"end":40.662,"words":[{"text":"PROOF","start":40.355,"end":40.662,"hi":"GOLD"}]},{"start":40.662,"end":41.648,"words":[{"text":"zaroor","start":40.662,"end":40.936,"hi":null},{"text":"dekhna!","start":40.936,"end":41.408,"hi":null}]}];
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const back = t => { t = clamp(t); const c = 1.7; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+function hash2(a, b) {
+  let n = Math.imul(a | 0, 374761393) + Math.imul(b | 0, 668265263);
+  n = Math.imul(n ^ (n >>> 13), 1274126177);
+  return ((n ^ (n >>> 16)) >>> 0) / 4294967295;
+}
+
+let LAYOUT = [];
+function claim(id, kind, x, y, w, h) {
+  const m = ctx.getTransform();
+  const P = [[x, y], [x + w, y], [x, y + h], [x + w, y + h]].map(([px, py]) => [m.a * px + m.c * py + m.e, m.b * px + m.d * py + m.f]);
+  const xs = P.map(p => p[0]), ys = P.map(p => p[1]);
+  LAYOUT.push({ id, kind, x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) });
+}
+
+function pillPath(c, x, y, w, h, r) {
+  r = Math.min(r, w / 2, h / 2);
+  c.beginPath(); c.moveTo(x + r, y); c.lineTo(x + w - r, y);
+  c.quadraticCurveTo(x + w, y, x + w, y + r); c.lineTo(x + w, y + h - r);
+  c.quadraticCurveTo(x + w, y + h, x + w - r, y + h); c.lineTo(x + r, y + h);
+  c.quadraticCurveTo(x, y + h, x, y + h - r); c.lineTo(x, y + r);
+  c.quadraticCurveTo(x, y, x + r, y); c.closePath();
+}
+
+function drawFactBadge(id, text, x, y, bg = '#FACC15', fg = INK, rot = -0.02) {
+  ctx.save(); ctx.font = FONT_UI.replace('{s}', 32);
+  const w = Math.max(250, ctx.measureText(text).width + 64), h = 68;
+  ctx.translate(x, y); ctx.rotate(rot);
+  ctx.fillStyle = 'rgba(0,0,0,0.34)'; ctx.fillRect(-w / 2 + 5, -h / 2 + 7, w, h);
+  ctx.fillStyle = bg; ctx.fillRect(-w / 2, -h / 2, w, h);
+  ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.strokeRect(-w / 2, -h / 2, w, h);
+  ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 2);
+  ctx.restore();
+  claim(id, 'text', x - w / 2 - 8, y - h / 2 - 8, w + 16, h + 16);
+}
+
+function drawQuestPill(id, tag, promptText, bg, accent, x, y, w, h, p = 1) {
+  ctx.save();
+  ctx.translate(x + w / 2, y + h / 2); ctx.scale(0.88 + 0.12 * p, 0.88 + 0.12 * p); ctx.translate(-(x + w / 2), -(y + h / 2));
+  pillPath(ctx, x + 4, y + 6, w, h, 18); ctx.fillStyle = 'rgba(0,0,0,0.38)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 18); ctx.fillStyle = bg; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 10, y + 10, 148, h - 20, 12); ctx.fillStyle = accent; ctx.fill();
+  ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = FONT_UI.replace('{s}', 20); ctx.fillText(tag, x + 84, y + h / 2 + 1);
+  let fs = 24; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 15 && ctx.measureText(promptText).width > w - 186) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = PAPER; ctx.textAlign = 'left'; ctx.fillText(promptText, x + 170, y + h / 2 + 1);
+  ctx.restore();
+  claim(id, 'text', x - 6, y - 6, w + 12, h + 12);
+}
+
+function drawStatMeter(id, label, valueText, ratio, accent, x, y, w, h, p) {
+  ctx.save();
+  pillPath(ctx, x + 5, y + 7, w, h, 20); ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 20); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, x + 24, y + 66, w - 48, 34, 14); ctx.fillStyle = '#CBD5E1'; ctx.fill();
+  pillPath(ctx, x + 24, y + 66, Math.max(28, (w - 48) * clamp(ratio * p)), 34, 14); ctx.fillStyle = accent; ctx.fill();
+  let fs = 26; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 18 && ctx.measureText(label + '    ' + valueText).width > w - 54) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  ctx.fillStyle = INK; ctx.textBaseline = 'middle';
+  ctx.textAlign = 'left'; ctx.fillText(label, x + 26, y + 36);
+  ctx.textAlign = 'right'; ctx.fillStyle = accent === CRIMSON ? CRIMSON : '#047857'; ctx.fillText(valueText, x + w - 26, y + 36);
+  ctx.restore();
+  claim(id, 'text', x - 8, y - 8, w + 16, h + 16);
+}
+
+function drawPaintingFrame(cx, cy, s, empty = false) {
+  ctx.save(); ctx.translate(cx, cy); ctx.scale(s, s);
+  if (empty) {
+    ctx.setLineDash([14, 10]); ctx.strokeStyle = GOLD_BRIGHT; ctx.lineWidth = 5;
+    ctx.strokeRect(-140, -190, 280, 380);
+    ctx.setLineDash([]);
+    ctx.fillStyle = CRIMSON; ctx.font = FONT_UI.replace('{s}', 34); ctx.textAlign = 'center';
+    ctx.fillText('STOLEN!', 0, -12);
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 24);
+    ctx.fillText('EMPTY WALL', 0, 32);
+  } else {
+    // Ornate wooden gold frame + stylized Mona Lisa portrait silhouette
+    pillPath(ctx, -155, -205, 310, 410, 14); ctx.fillStyle = '#B45309'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
+    pillPath(ctx, -122, -172, 244, 344, 6); ctx.fillStyle = '#D97706'; ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#365314'; ctx.fillRect(-114, -164, 228, 328);
+    // Bust & Face
+    ctx.beginPath(); ctx.ellipse(0, 96, 76, 84, 0, Math.PI, Math.PI * 2); ctx.fillStyle = '#1C1917'; ctx.fill();
+    ctx.beginPath(); ctx.arc(0, -45, 50, 0, Math.PI * 2); ctx.fillStyle = '#FDBA74'; ctx.fill();
+    ctx.beginPath(); ctx.arc(0, -56, 56, Math.PI * 0.85, Math.PI * 2.15); ctx.fillStyle = '#292524'; ctx.fill();
+    ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(-16, -48, 5, 0, Math.PI * 2); ctx.arc(16, -48, 5, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(0, -28, 12, 0.15, Math.PI - 0.15); ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function drawTornPaperCaptions(t) {
+  const page = CAPTION_PAGES.find(p => t >= p.start && t < p.end);
+  if (!page) return;
+  const capY = 1485; let fs = 45, spaceW = 22;
+  ctx.save(); ctx.font = FONT_UI.replace('{s}', fs);
+  let ww = page.words.map(w => ctx.measureText(w.text.toUpperCase()).width);
+  let tot = ww.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, page.words.length - 1);
+  if (tot > 800) {
+    const s = 800 / tot; fs = Math.floor(fs * s); spaceW = Math.max(15, Math.round(spaceW * s));
+    ctx.font = FONT_UI.replace('{s}', fs); ww = page.words.map(w => ctx.measureText(w.text.toUpperCase()).width);
+    tot = ww.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, page.words.length - 1);
+  }
+  const boxW = tot + 90, boxH = fs + 48, bx = W / 2 - boxW / 2, by = capY - boxH / 2;
+  const ep = back(prog(t, page.start, page.start + 0.13));
+  ctx.translate(W / 2, capY); ctx.rotate(-0.015); ctx.scale(0.92 + 0.08 * ep, 0.92 + 0.08 * ep); ctx.translate(-W / 2, -capY);
+  const torn = (ox, oy) => {
+    ctx.beginPath(); ctx.moveTo(bx + ox, by + oy); ctx.lineTo(bx + boxW + ox, by + oy);
+    for (let k = 1; k <= 5; k++) ctx.lineTo(bx + boxW + ox + (k % 2 ? 7 : -9), by + (boxH * k) / 6 + oy);
+    ctx.lineTo(bx + boxW + ox, by + boxH + oy); ctx.lineTo(bx + ox, by + boxH + oy);
+    for (let k = 5; k >= 1; k--) ctx.lineTo(bx + ox + (k % 2 ? -7 : 9), by + (boxH * k) / 6 + oy);
+    ctx.closePath();
+  };
+  torn(6, 10); ctx.fillStyle = 'rgba(0,0,0,0.38)'; ctx.fill();
+  torn(0, 0); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  let cx = W / 2 - tot / 2; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+  for (let i = 0; i < page.words.length; i++) {
+    const w = page.words[i], active = t >= w.start && t <= w.end + 0.06, spoken = t >= w.start;
+    ctx.fillStyle = active ? (w.hi === 'GOLD' ? GOLD : CRIMSON) : (spoken ? INK : '#64748B');
+    ctx.fillText(w.text.toUpperCase(), cx, capY + 2); cx += ww[i] + spaceW;
+  }
+  ctx.restore();
+  claim('caption', 'text', bx - 14, by - 12, boxW + 28, boxH + 24);
+}
+
+function draw(frame) {
+  const t = frame / FPS;
+  LAYOUT = [];
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+
+  if (t < CUES[0]) {
+    // SHOT 1: Louvre 1911 before fame + sudden theft hook!
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#451A03'); bg.addColorStop(1, '#1E1B4B');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_1911', 'AUG 21, 1911 · LOUVRE MUSEUM', W / 2, 238, GOLD_BRIGHT, INK, -0.02);
+    const fadeOut = t >= 4.2 ? prog(t, 4.2, 5.2) : 0;
+    drawPaintingFrame(W / 2, 740, 1.32, fadeOut > 0.7);
+    claim('paint_s1', 'keep', 310, 440, 460, 600);
+    if (t >= 2.2) {
+      drawQuestPill('quest_ep09_mind', 'TWIST TEST', 'EK CHORI NE USE WORLD STAR KAISE BANAYA?', '#0F172A', CRIMSON, 95, 342, 890, 66, back(prog(t, 2.2, 2.6)));
+    }
+
+  } else if (t < CUES[1]) {
+    // SHOT 2: Vincenzo Peruggia Handyman sneaking out in white/dark smock
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#020617'); bg.addColorStop(1, '#1E293B');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_thief', 'VINCENZO PERUGGIA · HANDYMAN', W / 2, 238, CRIMSON, PAPER, 0.015);
+    const walkX = lerp(280, 740, easeOut(prog(t, CUES[0] + 0.3, 14.5)));
+    // Silhouette handyman slipping past Louvre pillars holding framed painting!
+    ctx.save(); ctx.translate(walkX, 820);
+    pillPath(ctx, -64, -100, 128, 220, 26); ctx.fillStyle = '#334155'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.beginPath(); ctx.arc(0, -155, 56, 0, Math.PI * 2); ctx.fillStyle = '#D99B66'; ctx.fill(); ctx.stroke();
+    ctx.fillStyle = '#1E293B'; ctx.fillRect(-52, -210, 104, 30);
+    // Painting tucked sideways under coat
+    ctx.save(); ctx.translate(45, 0); ctx.rotate(0.18);
+    pillPath(ctx, -30, -90, 95, 130, 8); ctx.fillStyle = '#B45309'; ctx.fill(); ctx.stroke();
+    ctx.restore();
+    ctx.restore();
+    claim('thief_walk', 'keep', 180, 560, 720, 440);
+    drawStatMeter('paris_heist', 'HID PAINTING IN PARIS', 'UNDER HIS COAT!', 1.0, CRIMSON, 150, 1050, 780, 124, easeOut(prog(t, CUES[0] + 0.4, 14.0)));
+
+  } else if (t < CUES[2]) {
+    // SHOT 3: Worldwide Newspaper Frenzy -> People Queueing to see Empty Wall!
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#1E293B'); bg.addColorStop(1, '#0F172A');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_crowd', 'KHALI DEEWAR DEKHNE HAZAARON LOG!', W / 2, 238, GOLD_BRIGHT, INK, -0.015);
+    // Stylized News Front Page on left + Empty Wall on right
+    ctx.save(); ctx.translate(290, 650); ctx.rotate(-0.08);
+    pillPath(ctx, -170, -210, 340, 420, 12); ctx.fillStyle = CARD; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = CRIMSON; ctx.font = FONT_UI.replace('{s}', 30); ctx.textAlign = 'center'; ctx.fillText('DAILY NEWS', 0, -145);
+    ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{s}', 26); ctx.fillText('MONA LISA', 0, -85); ctx.fillText('MISSING!', 0, -45);
+    ctx.fillStyle = '#64748B'; ctx.fillRect(-125, 10, 250, 160);
+    ctx.restore();
+    drawPaintingFrame(760, 650, 0.85, true);
+    claim('news_wall', 'keep', 100, 420, 860, 460);
+    drawStatMeter('fame_queue', 'GLOBAL NEWSPAPER HYPE', 'MILLIONS HOOKED!', 0.98, GOLD, 150, 1050, 780, 124, easeOut(prog(t, CUES[1] + 0.3, 21.8)));
+
+  } else if (t < CUES[3]) {
+    // SHOT 4: Dec 1913 Florence Recovery -> Global Icon
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#042F2E'); bg.addColorStop(1, '#0F172A');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_1913', 'DEC 1913 · CAUGHT IN FLORENCE, ITALY', W / 2, 238, TEAL, PAPER, -0.015);
+    drawPaintingFrame(W / 2, 650, 1.05, false);
+    claim('paint_rec', 'keep', 350, 410, 380, 480);
+    drawStatMeter('star_meter', '2 YEARS LATER · FAME', '100% GLOBAL ICON!', 1.0, TEAL, 150, 1020, 780, 126, easeOut(prog(t, CUES[2] + 0.3, 29.8)));
+
+  } else {
+    // SHOT 5: Marketing Twist + Comment & Subscribe for Real CSV Data Proof!
+    const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#1E1B4B'); bg.addColorStop(1, '#0F172A');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    drawFactBadge('badge_pr', 'CRIME = BIGGEST MARKETING?!', W / 2, 238, CRIMSON, PAPER, -0.015);
+    drawPaintingFrame(W / 2, 660, 1.15, false);
+    claim('paint_end', 'keep', 330, 400, 420, 520);
+    drawFactBadge('badge_ask9', 'KYA YE TWIST PATA THA?', W / 2, 1055, GOLD_BRIGHT, INK, 0.02);
+
+    if (t >= 41.78) {
+      drawQuestPill('quest_ep09_end', 'ASK + SUB', 'COMMENT YES/NO · SUB FOR REAL CSV PROOF!', '#0F172A', TEAL, 95, 1300, 890, 68, back(prog(t, 41.78, 42.18)));
+      const p = back(prog(t, 41.78, 42.28));
+      const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
+      ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));
+      pillPath(ctx, bx + 6, by + 10, bw, bh, 24); ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fill();
+      pillPath(ctx, bx, by, bw, bh, 24); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+      ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 33); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText('SCANDAL NE BANAYA WORLD ICON!', W / 2, by + bh / 2 + 2);
+      ctx.restore();
+      claim('closing_badge', 'text', bx, by, bw, bh);
+    }
+  }
+  drawTornPaperCaptions(t);
+  window.LAYOUT = LAYOUT;
+}
+
+window.draw = draw; window.FRAMES = FRAMES; window.FPS = FPS; window.CUES = CUES;
+function buildScore(ac) {
+  const T0 = ac.currentTime + (ac instanceof OfflineAudioContext ? 0 : 0.05);
+  const g = ac.createGain(); g.gain.setValueAtTime(0.05, T0); g.gain.linearRampToValueAtTime(0, T0 + DUR); g.connect(ac.destination);
+  [220, 261.63, 329.63].forEach(f => { const o = ac.createOscillator(); o.type = 'sine'; o.frequency.value = f; o.connect(g); o.start(T0); o.stop(T0 + DUR); });
+}
+window.SCORE = buildScore;
+if (!new URLSearchParams(location.search).has('render')) {
+  let start = performance.now();
+  const loop = () => { draw(Math.floor(((performance.now() - start) / 1000) * FPS) % FRAMES); requestAnimationFrame(loop); }; loop();
+  addEventListener('click', () => { const ac = new AudioContext(); window.SCORE(ac); start = performance.now() + 50; }, { once: true });
+}
+</script>
+</body>
+</html>
