@@ -1,0 +1,39 @@
+{
+  "id": "ep03",
+  "slug": "ep03-khali-school-bag",
+  "title": "Khali School Bag (The Empty Backpack)",
+  "duration_s": 36.8,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-madhur",
+  "tts": {"voice": "hi-IN-MadhurNeural", "rate": "+14%", "pitch": "-3Hz", "pause_ms": 300},
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 19.18,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "rain": "13.28-19.18",
+    "rain_vol": 0.16,
+    "sfx": [
+      {"file": "audio/sfx_whoosh.wav", "at": 7.42, "gain": 0.15, "lp": 1500, "trim": 0.42},
+      {"file": "audio/sfx_whoosh.wav", "at": 13.15, "gain": 0.16, "lp": 1500, "trim": 0.42},
+      {"file": "audio/sfx_whoosh.wav", "at": 19.05, "gain": 0.16, "lp": 1400, "trim": 0.42},
+      {"file": "audio/sfx_chime.wav", "at": 27.68, "gain": 0.22, "lp": 2200, "trim": 1.30}
+    ]
+  },
+  "youtube": {
+    "title": "Attitude Girl Ka Khali School Bag | Heart-Touching Hinglish Story #shorts",
+    "description": "Puri class Meera ko attitude girl bolti thi... par shaam ki local bus mein jo sach saamne aaya, usne sabka dil jeet liya.\n\nStyle nahi, uski thakan chhupi thi.\n\n#Shorts #HinglishStory #EmotionalStory #StudentStory #MoralStory #2DAnimation",
+    "tags": ["shorts", "hinglish story", "emotional short", "sister sacrifice", "moral story", "2d animation"],
+    "category_id": "24",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "Puri class use 'Attitude Girl' bolti thi, par kisi ne uska khali bag nahi dekha. 🎒💔➡️🥘\n\nAakhri 6 second dil chhoo lenge. Style nahi, uski thakan chhupi thi.\n\n#HinglishStories #EmotionalReel #ReelsIndia #ShortFilm #MoralStory #2DAnimation"
+  }
+}

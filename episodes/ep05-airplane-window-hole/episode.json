@@ -1,0 +1,37 @@
+{
+  "id": "ep05",
+  "slug": "ep05-airplane-window-hole",
+  "title": "Airplane Window Ka Tiny Hole Mystery",
+  "duration_s": 36.6,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-madhur",
+  "tts": {"voice": "hi-IN-MadhurNeural", "rate": "+14%", "pitch": "-3Hz", "pause_ms": 300},
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 20.82,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.44,
+    "sfx": [
+      {"file": "audio/sfx_whoosh.wav", "at": 6.86, "gain": 0.16, "lp": 1600, "trim": 0.42},
+      {"file": "audio/sfx_whoosh.wav", "at": 13.36, "gain": 0.16, "lp": 1600, "trim": 0.42},
+      {"file": "audio/sfx_whoosh.wav", "at": 20.69, "gain": 0.16, "lp": 1500, "trim": 0.42},
+      {"file": "audio/sfx_chime.wav", "at": 28.62, "gain": 0.22, "lp": 2200, "trim": 1.30}
+    ]
+  },
+  "youtube": {
+    "title": "Airplane Ki Khidki Mein Chhota Ched Kyun Hota Hai? | Real Science Facts #shorts",
+    "description": "35,000 feet par cabin pressure 8 PSI tak pahunchta hai—phir airplane ki window mein ye tiny bleed hole jaan kaise bachata hai?\n\n3 stretched acrylic layers aur pressure physics 35 seconds mein!\n\n#Shorts #ScienceFacts #Aviation #HinglishFacts #Engineering #Explainer",
+    "tags": ["shorts", "airplane window hole", "science facts", "hinglish facts", "aviation engineering", "animation"],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "35,000 ft upar hawa mein airplane ki khidki mein YE chhota sa ched kyun hota hai? ✈️🔍\n\nYe manufacturing defect nahi, ek brilliant safety failsafe hai!\n\n#ScienceFacts #Aviation #ReelsIndia #HinglishFacts #Engineering #EducationalReel"
+  }
+}

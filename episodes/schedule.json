@@ -34,9 +34,27 @@
       "id": "ep03",
       "slug": "ep03-khali-school-bag",
       "title": "Attitude Girl Ka Khali School Bag",
-      "status": "planned",
+      "status": "ready",
       "publish_at_ist": "2026-12-23T19:30:00+05:30",
       "publish_at_utc": "2026-12-23T14:00:00Z",
+      "engine": "story-shorts-studio"
+    },
+    {
+      "id": "ep05",
+      "slug": "ep05-airplane-window-hole",
+      "title": "Airplane Window Ka Tiny Hole Mystery",
+      "status": "ready",
+      "publish_at_ist": "2026-12-24T19:30:00+05:30",
+      "publish_at_utc": "2026-12-24T14:00:00Z",
+      "engine": "story-shorts-studio"
+    },
+    {
+      "id": "ep07",
+      "slug": "ep07-mangalyaan-450-crore",
+      "title": "450 Crore Mein Mars: Gravity Movie Se Sasta Mission",
+      "status": "ready",
+      "publish_at_ist": "2026-12-25T19:30:00+05:30",
+      "publish_at_utc": "2026-12-25T14:00:00Z",
       "engine": "story-shorts-studio"
     },
     {
@@ -44,36 +62,18 @@
       "slug": "ep04-chaiwale-ki-laal-diary",
       "title": "Chaiwale Ki 1 Rupee Laal Diary",
       "status": "planned",
-      "publish_at_ist": "2026-12-24T19:30:00+05:30",
-      "publish_at_utc": "2026-12-24T14:00:00Z",
+      "publish_at_ist": "2026-12-26T19:30:00+05:30",
+      "publish_at_utc": "2026-12-26T14:00:00Z",
       "engine": "story-shorts-studio"
-    },
-    {
-      "id": "ep05",
-      "slug": "ep05-airplane-window-hole",
-      "title": "Airplane Window Ka Tiny Hole Mystery",
-      "status": "planned",
-      "publish_at_ist": "2026-12-25T19:30:00+05:30",
-      "publish_at_utc": "2026-12-25T14:00:00Z",
-      "engine": "zero-keyframe-director"
     },
     {
       "id": "ep06",
       "slug": "ep06-thumba-cycle-rocket",
       "title": "1963: Cycle Par India Ka Pehla Rocket (ISRO)",
       "status": "planned",
-      "publish_at_ist": "2026-12-26T19:30:00+05:30",
-      "publish_at_utc": "2026-12-26T14:00:00Z",
-      "engine": "zero-keyframe-director"
-    },
-    {
-      "id": "ep07",
-      "slug": "ep07-mangalyaan-450-crore",
-      "title": "450 Crore Mein Mars: Gravity Movie Se Sasta Mission",
-      "status": "planned",
       "publish_at_ist": "2026-12-27T19:30:00+05:30",
       "publish_at_utc": "2026-12-27T14:00:00Z",
-      "engine": "story-shorts-studio"
+      "engine": "zero-keyframe-director"
     },
     {
       "id": "ep08",

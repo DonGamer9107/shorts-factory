@@ -1,0 +1,37 @@
+{
+  "id": "ep07",
+  "slug": "ep07-mangalyaan-450-crore",
+  "title": "450 Crore Mein Mars: Gravity Se Sasta Mission",
+  "duration_s": 37.8,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-madhur",
+  "tts": {"voice": "hi-IN-MadhurNeural", "rate": "+14%", "pitch": "-3Hz", "pause_ms": 300},
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 21.59,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.46,
+    "sfx": [
+      {"file": "audio/sfx_whoosh.wav", "at": 5.79, "gain": 0.16, "lp": 1600, "trim": 0.42},
+      {"file": "audio/sfx_whoosh.wav", "at": 13.84, "gain": 0.16, "lp": 1600, "trim": 0.42},
+      {"file": "audio/sfx_whoosh.wav", "at": 21.47, "gain": 0.16, "lp": 1500, "trim": 0.42},
+      {"file": "audio/sfx_chime.wav", "at": 29.04, "gain": 0.24, "lp": 2200, "trim": 1.30}
+    ]
+  },
+  "youtube": {
+    "title": "ISRO Ka Mars Mission Gravity Movie Se Sasta Kaise Tha? | ₹450 Cr Mangalyaan #shorts",
+    "description": "Nov 5, 2013 ko PSLV-C25 se launch hokar Sept 24, 2014 ko India pehli hi koshish mein Mars orbit pahuncha—sirf ₹450 crore (~$74M) mein, Hollywood ki Gravity ($100M) se bhi kam!\n\n#Shorts #ISRO #Mangalyaan #SpaceFacts #India #ScienceFacts",
+    "tags": ["shorts", "isro", "mangalyaan", "mars orbiter mission", "gravity movie", "hinglish facts", "indian space"],
+    "category_id": "28",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "Asli Mars par jaana Hollywood ki ek space movie se sasta kaise pada? 🚀🇮🇳🔴\n\nMangalyaan: ₹450 Crore (~$74M) vs Gravity: ~$100M! Gravity-assist science sirf 35 seconds mein.\n\n#ISRO #Mangalyaan #SpaceFacts #ProudIndian #ScienceFacts #ReelsIndia"
+  }
+}

@@ -94,7 +94,21 @@ def main():
     if not html_file.exists():
         raise SystemExit(f'Missing HTML composition: {html_file}')
     if not voice_path.exists():
-        raise SystemExit(f'Missing voiceover audio: {voice_path}')
+        script_path = ep_dir / 'script.txt'
+        if not script_path.exists():
+            raise SystemExit(f'Missing voiceover audio ({voice_path}) and script.txt fallback')
+        tts_cfg = ep_cfg.get('tts', {})
+        vo_json_path = ep_dir / audio_cfg.get('timestamps', 'audio/vo_raw.json')
+        run([
+            sys.executable, ROOT / 'scripts' / 'tts_free.py',
+            '--script', script_path,
+            '--out-wav', voice_path,
+            '--out-json', vo_json_path,
+            '--voice', tts_cfg.get('voice', 'hi-IN-MadhurNeural'),
+            '--rate', tts_cfg.get('rate', '+12%'),
+            '--pitch', tts_cfg.get('pitch', '-3Hz'),
+            '--pause-ms', str(tts_cfg.get('pause_ms', 340)),
+        ])
 
     out_dir = ROOT / args.out_dir
     work_dir = ROOT / 'work' / slug
