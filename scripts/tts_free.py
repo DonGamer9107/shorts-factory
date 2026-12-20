@@ -117,9 +117,9 @@ def main():
     ap.add_argument('--script', required=True, help='Path to script.txt with optional [pause] separators')
     ap.add_argument('--out-wav', required=True, help='Output 48kHz mono WAV path')
     ap.add_argument('--out-json', required=True, help='Output timestamp JSON path')
-    ap.add_argument('--voice', default='hi-IN-MadhurNeural', help='Edge TTS voice (default: hi-IN-MadhurNeural)')
-    ap.add_argument('--rate', default='+12%', help='Speech rate (default: +12%%)')
-    ap.add_argument('--pitch', default='-3Hz', help='Pitch adjustment (default: -3Hz)')
+    ap.add_argument('--voice', default='en-US-AndrewNeural', help='Edge TTS voice (default: en-US-AndrewNeural)')
+    ap.add_argument('--rate', default='+10%', help='Speech rate (default: +10%%)')
+    ap.add_argument('--pitch', default='+0Hz', help='Pitch adjustment (default: +0Hz)')
     ap.add_argument('--pause-ms', type=int, default=340, help='Silence inserted at each [pause] (default: 340ms)')
     args = ap.parse_args()
 

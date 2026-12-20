@@ -1,1 +1,501 @@
-{"audio_url":"https://heygen-resources-prod.s3.amazonaws.com/text_to_speech/e91443c9cbbb41389f9aa7957d8b0d85/5b2aa5d2a0e04e9a97116e44ce47ff1e/id%3D1e82689ad5dd4af59d4cb3d4c3fc252e.wav?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA3FLD4S3A4KKUO6OV%2F20261219%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20261219T162728Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=8a8fabf20184f932f98924198778cc46738c60c8c0c23781215d367ee9a61c8c","duration":27.86315192743764,"model":"heygen-voice-1","original_characters":[{"text":"क","start_time":0.251,"end_time":0.293},{"text":"ो","start_time":0.293,"end_time":0.418},{"text":"च","start_time":0.418,"end_time":0.502},{"text":"ि","start_time":0.502,"end_time":0.586},{"text":"ं","start_time":0.586,"end_time":0.627},{"text":"ग","start_time":0.627,"end_time":0.669},{"text":" ","start_time":0.669,"end_time":0.711},{"text":"क","start_time":0.711,"end_time":0.753},{"text":"े","start_time":0.753,"end_time":0.795},{"text":" ","start_time":0.795,"end_time":0.837},{"text":"ग","start_time":0.837,"end_time":0.878},{"text":"े","start_time":0.878,"end_time":1.004},{"text":"ट","start_time":1.004,"end_time":1.0458},{"text":" ","start_time":1.046,"end_time":1.129},{"text":"प","start_time":1.129,"end_time":1.171},{"text":"र","start_time":1.171,"end_time":1.2549},{"text":" ","start_time":1.255,"end_time":1.297},{"text":"र","start_time":1.297,"end_time":1.339},{"text":"ो","start_time":1.339,"end_time":1.464},{"text":"ज","start_time":1.464,"end_time":1.548},{"text":"़","start_time":1.548,"end_time":1.59},{"text":" ","start_time":1.59,"end_time":1.631},{"text":"स","start_time":1.631,"end_time":1.673},{"text":"ु","start_time":1.673,"end_time":1.799},{"text":"ब","start_time":1.799,"end_time":1.841},{"text":"ह","start_time":1.841,"end_time":1.924},{"text":",","start_time":1.924,"end_time":1.924},{"text":" ","start_time":1.924,"end_time":2.217},{"text":"[","start_time":2.217,"end_time":2.217},{"text":"p","start_time":2.217,"end_time":2.217},{"text":"a","start_time":2.217,"end_time":2.217},{"text":"u","start_time":2.217,"end_time":2.217},{"text":"s","start_time":2.217,"end_time":2.217},{"text":"e","start_time":2.217,"end_time":2.217},{"text":"]","start_time":2.217,"end_time":2.217},{"text":" ","start_time":2.217,"end_time":2.217},{"text":"ह","start_time":2.217,"end_time":2.259},{"text":"म","start_time":2.259,"end_time":2.342},{"text":" ","start_time":2.342,"end_time":2.384},{"text":"उ","start_time":2.384,"end_time":2.468},{"text":"स","start_time":2.468,"end_time":2.5098},{"text":" ","start_time":2.51,"end_time":2.552},{"text":"व","start_time":2.552,"end_time":2.594},{"text":"ॉ","start_time":2.594,"end_time":2.719},{"text":"च","start_time":2.719,"end_time":2.761},{"text":"म","start_time":2.761,"end_time":2.886},{"text":"ै","start_time":2.886,"end_time":2.97},{"text":"न","start_time":2.97,"end_time":3.012},{"text":" ","start_time":3.012,"end_time":3.054},{"text":"अ","start_time":3.054,"end_time":3.095},{"text":"ं","start_time":3.095,"end_time":3.137},{"text":"क","start_time":3.137,"end_time":3.179},{"text":"ल","start_time":3.179,"end_time":3.2627},{"text":" ","start_time":3.263,"end_time":3.346},{"text":"क","start_time":3.346,"end_time":3.388},{"text":"ी","start_time":3.388,"end_time":3.451},{"text":" ","start_time":3.451,"end_time":3.514},{"text":"र","start_time":3.514,"end_time":3.556},{"text":"ु","start_time":3.556,"end_time":3.597},{"text":"क","start_time":3.597,"end_time":3.639},{"text":"ी","start_time":3.639,"end_time":3.702},{"text":" ","start_time":3.702,"end_time":3.765},{"text":"ह","start_time":3.765,"end_time":3.807},{"text":"ु","start_time":3.807,"end_time":3.89},{"text":"ई","start_time":3.89,"end_time":3.932},{"text":" ","start_time":3.932,"end_time":3.974},{"text":"घ","start_time":3.974,"end_time":4.016},{"text":"ड","start_time":4.016,"end_time":4.099},{"text":"़","start_time":4.099,"end_time":4.155},{"text":"ी","start_time":4.155,"end_time":4.211},{"text":" ","start_time":4.211,"end_time":4.267},{"text":"द","start_time":4.267,"end_time":4.309},{"text":"े","start_time":4.309,"end_time":4.392},{"text":"ख","start_time":4.392,"end_time":4.434},{"text":" ","start_time":4.434,"end_time":4.476},{"text":"क","start_time":4.476,"end_time":4.518},{"text":"र","start_time":4.518,"end_time":4.601},{"text":" ","start_time":4.601,"end_time":4.643},{"text":"ह","start_time":4.643,"end_time":4.685},{"text":"ँ","start_time":4.685,"end_time":4.769},{"text":"स","start_time":4.769,"end_time":4.811},{"text":"त","start_time":4.811,"end_time":4.852},{"text":"े","start_time":4.852,"end_time":4.936},{"text":" ","start_time":4.936,"end_time":5.02},{"text":"थ","start_time":5.02,"end_time":5.061},{"text":"े","start_time":5.061,"end_time":5.173},{"text":"।","start_time":5.173,"end_time":5.285},{"text":" ","start_time":5.285,"end_time":5.396},{"text":"स","start_time":5.396,"end_time":5.438},{"text":"ब","start_time":5.438,"end_time":5.563},{"text":" ","start_time":5.563,"end_time":5.647},{"text":"क","start_time":5.647,"end_time":5.689},{"text":"ह","start_time":5.689,"end_time":5.731},{"text":"त","start_time":5.731,"end_time":5.814},{"text":"े","start_time":5.814,"end_time":5.877},{"text":" ","start_time":5.877,"end_time":5.94},{"text":"थ","start_time":5.94,"end_time":5.982},{"text":"े","start_time":5.982,"end_time":5.982},{"text":",","start_time":5.982,"end_time":5.982},{"text":" ","start_time":5.982,"end_time":6.274},{"text":"[","start_time":6.274,"end_time":6.274},{"text":"p","start_time":6.274,"end_time":6.274},{"text":"a","start_time":6.274,"end_time":6.274},{"text":"u","start_time":6.274,"end_time":6.274},{"text":"s","start_time":6.274,"end_time":6.274},{"text":"e","start_time":6.274,"end_time":6.274},{"text":"]","start_time":6.274,"end_time":6.274},{"text":" ","start_time":6.274,"end_time":6.274},{"text":"इ","start_time":6.274,"end_time":6.484},{"text":"त","start_time":6.484,"end_time":6.526},{"text":"न","start_time":6.526,"end_time":6.651},{"text":"ी","start_time":6.651,"end_time":6.714},{"text":" ","start_time":6.714,"end_time":6.777},{"text":"म","start_time":6.777,"end_time":6.818},{"text":"े","start_time":6.818,"end_time":6.86},{"text":"ह","start_time":6.86,"end_time":6.902},{"text":"न","start_time":6.902,"end_time":6.944},{"text":"त","start_time":6.944,"end_time":7.027},{"text":" ","start_time":7.027,"end_time":7.069},{"text":"क","start_time":7.069,"end_time":7.111},{"text":"र","start_time":7.111,"end_time":7.195},{"text":"त","start_time":7.195,"end_time":7.237},{"text":"े","start_time":7.237,"end_time":7.32},{"text":" ","start_time":7.32,"end_time":7.404},{"text":"ह","start_time":7.404,"end_time":7.446},{"text":"ो","start_time":7.446,"end_time":7.585},{"text":",","start_time":7.585,"end_time":7.725},{"text":" ","start_time":7.725,"end_time":7.864},{"text":"फ","start_time":7.864,"end_time":7.906},{"text":"ि","start_time":7.906,"end_time":7.989},{"text":"र","start_time":7.989,"end_time":8.031},{"text":" ","start_time":8.031,"end_time":8.073},{"text":"भ","start_time":8.073,"end_time":8.115},{"text":"ी","start_time":8.115,"end_time":8.178},{"text":" ","start_time":8.178,"end_time":8.241},{"text":"घ","start_time":8.241,"end_time":8.282},{"text":"ड","start_time":8.282,"end_time":8.366},{"text":"़","start_time":8.366,"end_time":8.408},{"text":"ी","start_time":8.408,"end_time":8.45},{"text":" ","start_time":8.45,"end_time":8.492},{"text":"द","start_time":8.492,"end_time":8.533},{"text":"स","start_time":8.533,"end_time":8.7007},{"text":" ","start_time":8.701,"end_time":8.784},{"text":"ब","start_time":8.784,"end_time":8.826},{"text":"ज","start_time":8.826,"end_time":8.91},{"text":"क","start_time":8.91,"end_time":8.993},{"text":"र","start_time":8.993,"end_time":9.077},{"text":" ","start_time":9.077,"end_time":9.119},{"text":"द","start_time":9.119,"end_time":9.161},{"text":"स","start_time":9.161,"end_time":9.286},{"text":" ","start_time":9.286,"end_time":9.37},{"text":"प","start_time":9.37,"end_time":9.412},{"text":"र","start_time":9.412,"end_time":9.495},{"text":" ","start_time":9.495,"end_time":9.537},{"text":"अ","start_time":9.537,"end_time":9.579},{"text":"ट","start_time":9.579,"end_time":9.621},{"text":"क","start_time":9.621,"end_time":9.663},{"text":"ी","start_time":9.663,"end_time":9.725},{"text":" ","start_time":9.725,"end_time":9.788},{"text":"ह","start_time":9.788,"end_time":9.83},{"text":"ै","start_time":9.83,"end_time":9.967},{"text":"!","start_time":9.967,"end_time":10.103},{"text":" ","start_time":10.103,"end_time":10.239},{"text":"प","start_time":10.239,"end_time":10.323},{"text":"र","start_time":10.323,"end_time":10.4067},{"text":" ","start_time":10.407,"end_time":10.49},{"text":"ए","start_time":10.49,"end_time":10.574},{"text":"क","start_time":10.574,"end_time":10.6158},{"text":" ","start_time":10.616,"end_time":10.658},{"text":"श","start_time":10.658,"end_time":10.7},{"text":"ा","start_time":10.7,"end_time":10.783},{"text":"म","start_time":10.783,"end_time":10.825},{"text":" ","start_time":10.825,"end_time":10.867},{"text":"ब","start_time":10.867,"end_time":10.909},{"text":"ा","start_time":10.909,"end_time":10.992},{"text":"र","start_time":10.992,"end_time":11.034},{"text":"ि","start_time":11.034,"end_time":11.076},{"text":"श","start_time":11.076,"end_time":11.1178},{"text":" ","start_time":11.118,"end_time":11.201},{"text":"म","start_time":11.201,"end_time":11.243},{"text":"े","start_time":11.243,"end_time":11.243},{"text":"ं","start_time":11.243,"end_time":11.243},{"text":",","start_time":11.243,"end_time":11.243},{"text":" ","start_time":11.243,"end_time":11.62},{"text":"[","start_time":11.62,"end_time":11.62},{"text":"p","start_time":11.62,"end_time":11.62},{"text":"a","start_time":11.62,"end_time":11.62},{"text":"u","start_time":11.62,"end_time":11.62},{"text":"s","start_time":11.62,"end_time":11.62},{"text":"e","start_time":11.62,"end_time":11.62},{"text":"]","start_time":11.62,"end_time":11.62},{"text":" ","start_time":11.62,"end_time":11.62},{"text":"अ","start_time":11.62,"end_time":11.745},{"text":"ं","start_time":11.745,"end_time":11.787},{"text":"क","start_time":11.787,"end_time":11.829},{"text":"ल","start_time":11.829,"end_time":11.954},{"text":" ","start_time":11.954,"end_time":11.996},{"text":"क","start_time":11.996,"end_time":12.038},{"text":"े","start_time":12.038,"end_time":12.101},{"text":" ","start_time":12.101,"end_time":12.164},{"text":"ब","start_time":12.164,"end_time":12.205},{"text":"ै","start_time":12.205,"end_time":12.331},{"text":"ग","start_time":12.331,"end_time":12.3727},{"text":" ","start_time":12.373,"end_time":12.456},{"text":"स","start_time":12.456,"end_time":12.498},{"text":"े","start_time":12.498,"end_time":12.561},{"text":" ","start_time":12.561,"end_time":12.624},{"text":"ए","start_time":12.624,"end_time":12.665},{"text":"क","start_time":12.665,"end_time":12.707},{"text":" ","start_time":12.707,"end_time":12.749},{"text":"प","start_time":12.749,"end_time":12.791},{"text":"ु","start_time":12.791,"end_time":12.833},{"text":"र","start_time":12.833,"end_time":12.875},{"text":"ा","start_time":12.875,"end_time":12.916},{"text":"न","start_time":12.916,"end_time":12.958},{"text":"ी","start_time":12.958,"end_time":13.042},{"text":" ","start_time":13.042,"end_time":13.126},{"text":"फ","start_time":13.126,"end_time":13.168},{"text":"ो","start_time":13.168,"end_time":13.251},{"text":"ट","start_time":13.251,"end_time":13.335},{"text":"ो","start_time":13.335,"end_time":13.439},{"text":" ","start_time":13.439,"end_time":13.544},{"text":"औ","start_time":13.544,"end_time":13.586},{"text":"र","start_time":13.586,"end_time":13.6276},{"text":" ","start_time":13.628,"end_time":13.669},{"text":"छ","start_time":13.669,"end_time":13.795},{"text":"ो","start_time":13.795,"end_time":13.879},{"text":"ट","start_time":13.879,"end_time":13.92},{"text":"ी","start_time":13.92,"end_time":14.004},{"text":" ","start_time":14.004,"end_time":14.088},{"text":"अ","start_time":14.088,"end_time":14.171},{"text":"ल","start_time":14.171,"end_time":14.213},{"text":"ा","start_time":14.213,"end_time":14.297},{"text":"र","start_time":14.297,"end_time":14.339},{"text":"्","start_time":14.339,"end_time":14.38},{"text":"म","start_time":14.38,"end_time":14.422},{"text":" ","start_time":14.422,"end_time":14.464},{"text":"घ","start_time":14.464,"end_time":14.506},{"text":"ड","start_time":14.506,"end_time":14.59},{"text":"़","start_time":14.59,"end_time":14.632},{"text":"ी","start_time":14.632,"end_time":14.673},{"text":" ","start_time":14.673,"end_time":14.715},{"text":"न","start_time":14.715,"end_time":14.757},{"text":"ी","start_time":14.757,"end_time":14.799},{"text":"च","start_time":14.799,"end_time":14.841},{"text":"े","start_time":14.841,"end_time":14.903},{"text":" ","start_time":14.903,"end_time":14.966},{"text":"ग","start_time":14.966,"end_time":15.008},{"text":"ि","start_time":15.008,"end_time":15.05},{"text":"र","start_time":15.05,"end_time":15.092},{"text":"ी","start_time":15.092,"end_time":15.255},{"text":"।","start_time":15.255,"end_time":15.419},{"text":" ","start_time":15.419,"end_time":15.583},{"text":"व","start_time":15.583,"end_time":15.625},{"text":"ो","start_time":15.625,"end_time":15.708},{"text":" ","start_time":15.708,"end_time":15.792},{"text":"क","start_time":15.792,"end_time":15.834},{"text":"ल","start_time":15.834,"end_time":15.918},{"text":"ा","start_time":15.918,"end_time":16.001},{"text":"ई","start_time":16.001,"end_time":16.0849},{"text":" ","start_time":16.085,"end_time":16.127},{"text":"घ","start_time":16.127,"end_time":16.21},{"text":"ड","start_time":16.21,"end_time":16.294},{"text":"़","start_time":16.294,"end_time":16.336},{"text":"ी","start_time":16.336,"end_time":16.378},{"text":" ","start_time":16.378,"end_time":16.42},{"text":"उ","start_time":16.42,"end_time":16.545},{"text":"स","start_time":16.545,"end_time":16.587},{"text":"ी","start_time":16.587,"end_time":16.691},{"text":" ","start_time":16.691,"end_time":16.796},{"text":"म","start_time":16.796,"end_time":16.838},{"text":"ि","start_time":16.838,"end_time":16.88},{"text":"न","start_time":16.88,"end_time":16.922},{"text":"ट","start_time":16.922,"end_time":17.005},{"text":" ","start_time":17.005,"end_time":17.047},{"text":"र","start_time":17.047,"end_time":17.089},{"text":"ु","start_time":17.089,"end_time":17.131},{"text":"क","start_time":17.131,"end_time":17.172},{"text":"ी","start_time":17.172,"end_time":17.235},{"text":" ","start_time":17.235,"end_time":17.298},{"text":"थ","start_time":17.298,"end_time":17.34},{"text":"ी","start_time":17.34,"end_time":17.403},{"text":" ","start_time":17.403,"end_time":17.465},{"text":"ज","start_time":17.465,"end_time":17.507},{"text":"ब","start_time":17.507,"end_time":17.549},{"text":" ","start_time":17.549,"end_time":17.591},{"text":"उ","start_time":17.591,"end_time":17.633},{"text":"न","start_time":17.633,"end_time":17.674},{"text":"क","start_time":17.674,"end_time":17.716},{"text":"ी","start_time":17.716,"end_time":17.779},{"text":" ","start_time":17.779,"end_time":17.842},{"text":"प","start_time":17.842,"end_time":17.884},{"text":"त","start_time":17.884,"end_time":17.925},{"text":"्","start_time":17.925,"end_time":17.967},{"text":"न","start_time":17.967,"end_time":18.051},{"text":"ी","start_time":18.051,"end_time":18.114},{"text":" ","start_time":18.114,"end_time":18.176},{"text":"च","start_time":18.176,"end_time":18.218},{"text":"ल","start_time":18.218,"end_time":18.26},{"text":"ी","start_time":18.26,"end_time":18.323},{"text":" ","start_time":18.323,"end_time":18.386},{"text":"ग","start_time":18.386,"end_time":18.427},{"text":"ई","start_time":18.427,"end_time":18.511},{"text":"ं","start_time":18.511,"end_time":18.511},{"text":",","start_time":18.511,"end_time":18.511},{"text":" ","start_time":18.511,"end_time":18.762},{"text":"[","start_time":18.762,"end_time":18.762},{"text":"p","start_time":18.762,"end_time":18.762},{"text":"a","start_time":18.762,"end_time":18.762},{"text":"u","start_time":18.762,"end_time":18.762},{"text":"s","start_time":18.762,"end_time":18.762},{"text":"e","start_time":18.762,"end_time":18.762},{"text":"]","start_time":18.762,"end_time":18.762},{"text":" ","start_time":18.762,"end_time":18.762},{"text":"औ","start_time":18.762,"end_time":18.929},{"text":"र","start_time":18.929,"end_time":18.971},{"text":" ","start_time":18.971,"end_time":19.013},{"text":"उ","start_time":19.013,"end_time":19.097},{"text":"न","start_time":19.097,"end_time":19.139},{"text":"्","start_time":19.139,"end_time":19.18},{"text":"ह","start_time":19.18,"end_time":19.222},{"text":"ो","start_time":19.222,"end_time":19.264},{"text":"ं","start_time":19.264,"end_time":19.306},{"text":"न","start_time":19.306,"end_time":19.348},{"text":"े","start_time":19.348,"end_time":19.389},{"text":" ","start_time":19.389,"end_time":19.431},{"text":"ब","start_time":19.431,"end_time":19.473},{"text":"े","start_time":19.473,"end_time":19.515},{"text":"ट","start_time":19.515,"end_time":19.557},{"text":"ी","start_time":19.557,"end_time":19.62},{"text":" ","start_time":19.62,"end_time":19.682},{"text":"क","start_time":19.682,"end_time":19.724},{"text":"ो","start_time":19.724,"end_time":19.766},{"text":" ","start_time":19.766,"end_time":19.808},{"text":"ड","start_time":19.808,"end_time":19.85},{"text":"ॉ","start_time":19.85,"end_time":19.933},{"text":"क","start_time":19.933,"end_time":19.975},{"text":"्","start_time":19.975,"end_time":20.017},{"text":"ट","start_time":20.017,"end_time":20.059},{"text":"र","start_time":20.059,"end_time":20.142},{"text":" ","start_time":20.142,"end_time":20.184},{"text":"ब","start_time":20.184,"end_time":20.226},{"text":"न","start_time":20.226,"end_time":20.268},{"text":"ा","start_time":20.268,"end_time":20.352},{"text":"न","start_time":20.352,"end_time":20.393},{"text":"े","start_time":20.393,"end_time":20.456},{"text":" ","start_time":20.456,"end_time":20.519},{"text":"क","start_time":20.519,"end_time":20.561},{"text":"ी","start_time":20.561,"end_time":20.603},{"text":" ","start_time":20.603,"end_time":20.644},{"text":"क","start_time":20.644,"end_time":20.686},{"text":"़","start_time":20.686,"end_time":20.728},{"text":"स","start_time":20.728,"end_time":20.77},{"text":"म","start_time":20.77,"end_time":20.8117},{"text":" ","start_time":20.812,"end_time":20.854},{"text":"ख","start_time":20.854,"end_time":20.895},{"text":"ा","start_time":20.895,"end_time":20.979},{"text":"ई","start_time":20.979,"end_time":21.063},{"text":"।","start_time":21.063,"end_time":21.307},{"text":" ","start_time":21.307,"end_time":21.551},{"text":"ज","start_time":21.551,"end_time":21.635},{"text":"े","start_time":21.635,"end_time":21.76},{"text":"ब","start_time":21.76,"end_time":21.844},{"text":" ","start_time":21.844,"end_time":21.928},{"text":"क","start_time":21.928,"end_time":21.969},{"text":"ी","start_time":21.969,"end_time":22.011},{"text":" ","start_time":22.011,"end_time":22.053},{"text":"अ","start_time":22.053,"end_time":22.095},{"text":"ल","start_time":22.095,"end_time":22.137},{"text":"ा","start_time":22.137,"end_time":22.22},{"text":"र","start_time":22.22,"end_time":22.262},{"text":"्","start_time":22.262,"end_time":22.304},{"text":"म","start_time":22.304,"end_time":22.3459},{"text":" ","start_time":22.346,"end_time":22.388},{"text":"घ","start_time":22.388,"end_time":22.43},{"text":"ड","start_time":22.43,"end_time":22.471},{"text":"़","start_time":22.471,"end_time":22.527},{"text":"ी","start_time":22.527,"end_time":22.583},{"text":" ","start_time":22.583,"end_time":22.639},{"text":"आ","start_time":22.639,"end_time":22.89},{"text":"ज","start_time":22.89,"end_time":23.015},{"text":" ","start_time":23.015,"end_time":23.141},{"text":"भ","start_time":23.141,"end_time":23.183},{"text":"ी","start_time":23.183,"end_time":23.266},{"text":" ","start_time":23.266,"end_time":23.35},{"text":"ह","start_time":23.35,"end_time":23.392},{"text":"र","start_time":23.392,"end_time":23.559},{"text":" ","start_time":23.559,"end_time":23.643},{"text":"ब","start_time":23.643,"end_time":23.684},{"text":"ै","start_time":23.684,"end_time":23.81},{"text":"च","start_time":23.81,"end_time":23.8518},{"text":" ","start_time":23.852,"end_time":23.935},{"text":"ज","start_time":23.935,"end_time":23.977},{"text":"ग","start_time":23.977,"end_time":24.019},{"text":"ा","start_time":24.019,"end_time":24.103},{"text":"त","start_time":24.103,"end_time":24.145},{"text":"ी","start_time":24.145,"end_time":24.228},{"text":" ","start_time":24.228,"end_time":24.312},{"text":"थ","start_time":24.312,"end_time":24.354},{"text":"ी","start_time":24.354,"end_time":24.354},{"text":"।","start_time":24.354,"end_time":24.354},{"text":" ","start_time":24.354,"end_time":24.814},{"text":"[","start_time":24.814,"end_time":24.814},{"text":"p","start_time":24.814,"end_time":24.814},{"text":"a","start_time":24.814,"end_time":24.814},{"text":"u","start_time":24.814,"end_time":24.814},{"text":"s","start_time":24.814,"end_time":24.814},{"text":"e","start_time":24.814,"end_time":24.814},{"text":"]","start_time":24.814,"end_time":24.814},{"text":" ","start_time":24.814,"end_time":24.814},{"text":"उ","start_time":24.814,"end_time":24.856},{"text":"न","start_time":24.856,"end_time":24.898},{"text":"क","start_time":24.898,"end_time":24.939},{"text":"ी","start_time":24.939,"end_time":25.002},{"text":" ","start_time":25.002,"end_time":25.065},{"text":"घ","start_time":25.065,"end_time":25.107},{"text":"ड","start_time":25.107,"end_time":25.19},{"text":"़","start_time":25.19,"end_time":25.232},{"text":"ी","start_time":25.232,"end_time":25.274},{"text":" ","start_time":25.274,"end_time":25.316},{"text":"र","start_time":25.316,"end_time":25.358},{"text":"ु","start_time":25.358,"end_time":25.399},{"text":"क","start_time":25.399,"end_time":25.441},{"text":"ी","start_time":25.441,"end_time":25.504},{"text":" ","start_time":25.504,"end_time":25.567},{"text":"थ","start_time":25.567,"end_time":25.609},{"text":"ी","start_time":25.609,"end_time":25.762},{"text":",","start_time":25.762,"end_time":25.915},{"text":" ","start_time":25.915,"end_time":26.069},{"text":"प","start_time":26.069,"end_time":26.111},{"text":"र","start_time":26.111,"end_time":26.194},{"text":" ","start_time":26.194,"end_time":26.236},{"text":"क","start_time":26.236,"end_time":26.278},{"text":"ि","start_time":26.278,"end_time":26.32},{"text":"स","start_time":26.32,"end_time":26.362},{"text":"ी","start_time":26.362,"end_time":26.424},{"text":" ","start_time":26.424,"end_time":26.487},{"text":"क","start_time":26.487,"end_time":26.529},{"text":"ा","start_time":26.529,"end_time":26.571},{"text":" ","start_time":26.571,"end_time":26.613},{"text":"क","start_time":26.613,"end_time":26.654},{"text":"ल","start_time":26.654,"end_time":26.7799},{"text":" ","start_time":26.78,"end_time":26.863},{"text":"च","start_time":26.863,"end_time":26.905},{"text":"ल","start_time":26.905,"end_time":26.989},{"text":"ा","start_time":26.989,"end_time":27.052},{"text":" ","start_time":27.052,"end_time":27.114},{"text":"र","start_time":27.114,"end_time":27.156},{"text":"ह","start_time":27.156,"end_time":27.198},{"text":"ी","start_time":27.198,"end_time":27.261},{"text":" ","start_time":27.261,"end_time":27.324},{"text":"थ","start_time":27.324,"end_time":27.366},{"text":"ी","start_time":27.366,"end_time":27.52},{"text":"।","start_time":27.52,"end_time":27.67358276643991}],"original_words":[{"text":"कोचिंग","start_time":0.251,"end_time":0.669},{"text":"के","start_time":0.711,"end_time":0.795},{"text":"गेट","start_time":0.837,"end_time":1.0458},{"text":"पर","start_time":1.129,"end_time":1.2549},{"text":"रोज़","start_time":1.297,"end_time":1.59},{"text":"सुबह","start_time":1.631,"end_time":1.924},{"text":"pause","start_time":2.217,"end_time":2.217},{"text":"हम","start_time":2.217,"end_time":2.342},{"text":"उस","start_time":2.384,"end_time":2.5098},{"text":"वॉचमैन","start_time":2.552,"end_time":3.012},{"text":"अंकल","start_time":3.054,"end_time":3.2627},{"text":"की","start_time":3.346,"end_time":3.451},{"text":"रुकी","start_time":3.514,"end_time":3.702},{"text":"हुई","start_time":3.765,"end_time":3.932},{"text":"घड़ी","start_time":3.974,"end_time":4.211},{"text":"देख","start_time":4.267,"end_time":4.434},{"text":"कर","start_time":4.476,"end_time":4.601},{"text":"हँसते","start_time":4.643,"end_time":4.936},{"text":"थे","start_time":5.02,"end_time":5.173},{"text":"सब","start_time":5.396,"end_time":5.563},{"text":"कहते","start_time":5.647,"end_time":5.877},{"text":"थे","start_time":5.94,"end_time":5.982},{"text":"pause","start_time":6.274,"end_time":6.274},{"text":"इतनी","start_time":6.274,"end_time":6.714},{"text":"मेहनत","start_time":6.777,"end_time":7.027},{"text":"करते","start_time":7.069,"end_time":7.32},{"text":"हो","start_time":7.404,"end_time":7.585},{"text":"फिर","start_time":7.864,"end_time":8.031},{"text":"भी","start_time":8.073,"end_time":8.178},{"text":"घड़ी","start_time":8.241,"end_time":8.45},{"text":"दस","start_time":8.492,"end_time":8.7007},{"text":"बजकर","start_time":8.784,"end_time":9.077},{"text":"दस","start_time":9.119,"end_time":9.286},{"text":"पर","start_time":9.37,"end_time":9.495},{"text":"अटकी","start_time":9.537,"end_time":9.725},{"text":"है","start_time":9.788,"end_time":9.967},{"text":"पर","start_time":10.239,"end_time":10.4067},{"text":"एक","start_time":10.49,"end_time":10.6158},{"text":"शाम","start_time":10.658,"end_time":10.825},{"text":"बारिश","start_time":10.867,"end_time":11.1178},{"text":"में","start_time":11.201,"end_time":11.243},{"text":"pause","start_time":11.62,"end_time":11.62},{"text":"अंकल","start_time":11.62,"end_time":11.954},{"text":"के","start_time":11.996,"end_time":12.101},{"text":"बैग","start_time":12.164,"end_time":12.3727},{"text":"से","start_time":12.456,"end_time":12.561},{"text":"एक","start_time":12.624,"end_time":12.707},{"text":"पुरानी","start_time":12.749,"end_time":13.042},{"text":"फोटो","start_time":13.126,"end_time":13.439},{"text":"और","start_time":13.544,"end_time":13.6276},{"text":"छोटी","start_time":13.669,"end_time":14.004},{"text":"अलार्म","start_time":14.088,"end_time":14.422},{"text":"घड़ी","start_time":14.464,"end_time":14.673},{"text":"नीचे","start_time":14.715,"end_time":14.903},{"text":"गिरी","start_time":14.966,"end_time":15.255},{"text":"वो","start_time":15.583,"end_time":15.708},{"text":"कलाई","start_time":15.792,"end_time":16.0849},{"text":"घड़ी","start_time":16.127,"end_time":16.378},{"text":"उसी","start_time":16.42,"end_time":16.691},{"text":"मिनट","start_time":16.796,"end_time":17.005},{"text":"रुकी","start_time":17.047,"end_time":17.235},{"text":"थी","start_time":17.298,"end_time":17.403},{"text":"जब","start_time":17.465,"end_time":17.549},{"text":"उनकी","start_time":17.591,"end_time":17.779},{"text":"पत्नी","start_time":17.842,"end_time":18.114},{"text":"चली","start_time":18.176,"end_time":18.323},{"text":"गईं","start_time":18.386,"end_time":18.511},{"text":"pause","start_time":18.762,"end_time":18.762},{"text":"और","start_time":18.762,"end_time":18.971},{"text":"उन्होंने","start_time":19.013,"end_time":19.389},{"text":"बेटी","start_time":19.431,"end_time":19.62},{"text":"को","start_time":19.682,"end_time":19.766},{"text":"डॉक्टर","start_time":19.808,"end_time":20.142},{"text":"बनाने","start_time":20.184,"end_time":20.456},{"text":"की","start_time":20.519,"end_time":20.603},{"text":"क़सम","start_time":20.644,"end_time":20.8117},{"text":"खाई","start_time":20.854,"end_time":21.063},{"text":"जेब","start_time":21.551,"end_time":21.844},{"text":"की","start_time":21.928,"end_time":22.011},{"text":"अलार्म","start_time":22.053,"end_time":22.3459},{"text":"घड़ी","start_time":22.388,"end_time":22.583},{"text":"आज","start_time":22.639,"end_time":23.015},{"text":"भी","start_time":23.141,"end_time":23.266},{"text":"हर","start_time":23.35,"end_time":23.559},{"text":"बैच","start_time":23.643,"end_time":23.8518},{"text":"जगाती","start_time":23.935,"end_time":24.228},{"text":"थी","start_time":24.312,"end_time":24.354},{"text":"pause","start_time":24.814,"end_time":24.814},{"text":"उनकी","start_time":24.814,"end_time":25.002},{"text":"घड़ी","start_time":25.065,"end_time":25.274},{"text":"रुकी","start_time":25.316,"end_time":25.504},{"text":"थी","start_time":25.567,"end_time":25.762},{"text":"पर","start_time":26.069,"end_time":26.194},{"text":"किसी","start_time":26.236,"end_time":26.424},{"text":"का","start_time":26.487,"end_time":26.571},{"text":"कल","start_time":26.613,"end_time":26.7799},{"text":"चला","start_time":26.863,"end_time":27.052},{"text":"रही","start_time":27.114,"end_time":27.261},{"text":"थी","start_time":27.324,"end_time":27.52}],"library_items":[{"item_id":"ef979302-c6ee-4ba0-afa3-9435dde1cf17"}],"version_hint":"To redo this file as a new version, pass item_id ef979302-c6ee-4ba0-afa3-9435dde1cf17 as revision_of_item_id on the create call. When the user iterates on it and it is in the Library, move it into the task's project with move_project_file first (create_project makes one named after the task when there is none), so the file and its later results stay together."}
+{
+  "duration": 28.409,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Every",
+      "start_time": 0.1,
+      "end_time": 0.384
+    },
+    {
+      "text": "morning",
+      "start_time": 0.395,
+      "end_time": 0.748
+    },
+    {
+      "text": "outside",
+      "start_time": 0.759,
+      "end_time": 1.145
+    },
+    {
+      "text": "the",
+      "start_time": 1.157,
+      "end_time": 1.225
+    },
+    {
+      "text": "prep",
+      "start_time": 1.236,
+      "end_time": 1.441
+    },
+    {
+      "text": "center",
+      "start_time": 1.452,
+      "end_time": 1.782
+    },
+    {
+      "text": "we",
+      "start_time": 2.077,
+      "end_time": 2.214
+    },
+    {
+      "text": "all",
+      "start_time": 2.225,
+      "end_time": 2.407
+    },
+    {
+      "text": "laughed",
+      "start_time": 2.418,
+      "end_time": 2.759
+    },
+    {
+      "text": "at",
+      "start_time": 2.77,
+      "end_time": 2.85
+    },
+    {
+      "text": "the",
+      "start_time": 2.861,
+      "end_time": 2.941
+    },
+    {
+      "text": "security",
+      "start_time": 2.952,
+      "end_time": 3.486
+    },
+    {
+      "text": "uncle's",
+      "start_time": 3.498,
+      "end_time": 3.77
+    },
+    {
+      "text": "frozen",
+      "start_time": 3.782,
+      "end_time": 4.1
+    },
+    {
+      "text": "wristwatch",
+      "start_time": 4.111,
+      "end_time": 4.634
+    },
+    {
+      "text": "pause",
+      "start_time": 4.784,
+      "end_time": 4.784
+    },
+    {
+      "text": "Everyone",
+      "start_time": 5.184,
+      "end_time": 5.593
+    },
+    {
+      "text": "teased",
+      "start_time": 5.604,
+      "end_time": 5.866
+    },
+    {
+      "text": "him",
+      "start_time": 5.877,
+      "end_time": 6.036
+    },
+    {
+      "text": "saying",
+      "start_time": 6.286,
+      "end_time": 6.502
+    },
+    {
+      "text": "he",
+      "start_time": 6.514,
+      "end_time": 6.582
+    },
+    {
+      "text": "worked",
+      "start_time": 6.593,
+      "end_time": 6.877
+    },
+    {
+      "text": "this",
+      "start_time": 6.889,
+      "end_time": 7.014
+    },
+    {
+      "text": "hard",
+      "start_time": 7.025,
+      "end_time": 7.286
+    },
+    {
+      "text": "every",
+      "start_time": 7.298,
+      "end_time": 7.514
+    },
+    {
+      "text": "day",
+      "start_time": 7.525,
+      "end_time": 7.866
+    },
+    {
+      "text": "yet",
+      "start_time": 8.127,
+      "end_time": 8.207
+    },
+    {
+      "text": "his",
+      "start_time": 8.218,
+      "end_time": 8.332
+    },
+    {
+      "text": "watch",
+      "start_time": 8.343,
+      "end_time": 8.548
+    },
+    {
+      "text": "stayed",
+      "start_time": 8.559,
+      "end_time": 8.854
+    },
+    {
+      "text": "stuck",
+      "start_time": 8.866,
+      "end_time": 9.173
+    },
+    {
+      "text": "at",
+      "start_time": 9.184,
+      "end_time": 9.264
+    },
+    {
+      "text": "ten",
+      "start_time": 9.275,
+      "end_time": 9.491
+    },
+    {
+      "text": "past",
+      "start_time": 9.502,
+      "end_time": 9.798
+    },
+    {
+      "text": "ten",
+      "start_time": 9.809,
+      "end_time": 10.082
+    },
+    {
+      "text": "pause",
+      "start_time": 10.232,
+      "end_time": 10.232
+    },
+    {
+      "text": "Then",
+      "start_time": 10.632,
+      "end_time": 10.859
+    },
+    {
+      "text": "one",
+      "start_time": 10.871,
+      "end_time": 11.064
+    },
+    {
+      "text": "rainy",
+      "start_time": 11.075,
+      "end_time": 11.371
+    },
+    {
+      "text": "evening",
+      "start_time": 11.382,
+      "end_time": 11.723
+    },
+    {
+      "text": "an",
+      "start_time": 11.939,
+      "end_time": 12.018
+    },
+    {
+      "text": "old",
+      "start_time": 12.03,
+      "end_time": 12.212
+    },
+    {
+      "text": "photograph",
+      "start_time": 12.223,
+      "end_time": 12.825
+    },
+    {
+      "text": "and",
+      "start_time": 12.927,
+      "end_time": 13.018
+    },
+    {
+      "text": "a",
+      "start_time": 13.03,
+      "end_time": 13.09
+    },
+    {
+      "text": "tiny",
+      "start_time": 13.098,
+      "end_time": 13.427
+    },
+    {
+      "text": "pocket",
+      "start_time": 13.439,
+      "end_time": 13.791
+    },
+    {
+      "text": "alarm",
+      "start_time": 13.814,
+      "end_time": 14.121
+    },
+    {
+      "text": "clock",
+      "start_time": 14.132,
+      "end_time": 14.427
+    },
+    {
+      "text": "tumbled",
+      "start_time": 14.439,
+      "end_time": 14.791
+    },
+    {
+      "text": "out",
+      "start_time": 14.859,
+      "end_time": 15.007
+    },
+    {
+      "text": "of",
+      "start_time": 15.018,
+      "end_time": 15.087
+    },
+    {
+      "text": "his",
+      "start_time": 15.098,
+      "end_time": 15.212
+    },
+    {
+      "text": "bag",
+      "start_time": 15.223,
+      "end_time": 15.541
+    },
+    {
+      "text": "pause",
+      "start_time": 15.691,
+      "end_time": 15.691
+    },
+    {
+      "text": "His",
+      "start_time": 16.091,
+      "end_time": 16.296
+    },
+    {
+      "text": "wristwatch",
+      "start_time": 16.307,
+      "end_time": 16.75
+    },
+    {
+      "text": "had",
+      "start_time": 16.761,
+      "end_time": 16.864
+    },
+    {
+      "text": "stopped",
+      "start_time": 16.875,
+      "end_time": 17.205
+    },
+    {
+      "text": "the",
+      "start_time": 17.216,
+      "end_time": 17.284
+    },
+    {
+      "text": "exact",
+      "start_time": 17.296,
+      "end_time": 17.761
+    },
+    {
+      "text": "minute",
+      "start_time": 17.773,
+      "end_time": 17.989
+    },
+    {
+      "text": "his",
+      "start_time": 18.0,
+      "end_time": 18.125
+    },
+    {
+      "text": "wife",
+      "start_time": 18.136,
+      "end_time": 18.443
+    },
+    {
+      "text": "passed",
+      "start_time": 18.455,
+      "end_time": 18.739
+    },
+    {
+      "text": "away",
+      "start_time": 18.75,
+      "end_time": 19.091
+    },
+    {
+      "text": "when",
+      "start_time": 19.432,
+      "end_time": 19.534
+    },
+    {
+      "text": "he",
+      "start_time": 19.546,
+      "end_time": 19.625
+    },
+    {
+      "text": "swore",
+      "start_time": 19.636,
+      "end_time": 19.943
+    },
+    {
+      "text": "to",
+      "start_time": 19.955,
+      "end_time": 20.034
+    },
+    {
+      "text": "make",
+      "start_time": 20.046,
+      "end_time": 20.25
+    },
+    {
+      "text": "his",
+      "start_time": 20.261,
+      "end_time": 20.375
+    },
+    {
+      "text": "daughter",
+      "start_time": 20.386,
+      "end_time": 20.693
+    },
+    {
+      "text": "a",
+      "start_time": 20.705,
+      "end_time": 20.765
+    },
+    {
+      "text": "doctor",
+      "start_time": 20.761,
+      "end_time": 21.193
+    },
+    {
+      "text": "pause",
+      "start_time": 21.343,
+      "end_time": 21.343
+    },
+    {
+      "text": "That",
+      "start_time": 21.743,
+      "end_time": 21.948
+    },
+    {
+      "text": "pocket",
+      "start_time": 21.959,
+      "end_time": 22.266
+    },
+    {
+      "text": "alarm",
+      "start_time": 22.277,
+      "end_time": 22.561
+    },
+    {
+      "text": "still",
+      "start_time": 22.573,
+      "end_time": 22.845
+    },
+    {
+      "text": "woke",
+      "start_time": 22.857,
+      "end_time": 23.073
+    },
+    {
+      "text": "every",
+      "start_time": 23.175,
+      "end_time": 23.379
+    },
+    {
+      "text": "single",
+      "start_time": 23.391,
+      "end_time": 23.675
+    },
+    {
+      "text": "morning",
+      "start_time": 23.686,
+      "end_time": 23.97
+    },
+    {
+      "text": "class",
+      "start_time": 23.982,
+      "end_time": 24.3
+    },
+    {
+      "text": "on",
+      "start_time": 24.311,
+      "end_time": 24.413
+    },
+    {
+      "text": "time",
+      "start_time": 24.425,
+      "end_time": 24.777
+    },
+    {
+      "text": "pause",
+      "start_time": 24.927,
+      "end_time": 24.927
+    },
+    {
+      "text": "His",
+      "start_time": 25.327,
+      "end_time": 25.52
+    },
+    {
+      "text": "watch",
+      "start_time": 25.532,
+      "end_time": 25.725
+    },
+    {
+      "text": "stood",
+      "start_time": 25.736,
+      "end_time": 25.929
+    },
+    {
+      "text": "still",
+      "start_time": 25.941,
+      "end_time": 26.293
+    },
+    {
+      "text": "only",
+      "start_time": 26.611,
+      "end_time": 26.77
+    },
+    {
+      "text": "to",
+      "start_time": 26.782,
+      "end_time": 26.842
+    },
+    {
+      "text": "keep",
+      "start_time": 26.85,
+      "end_time": 27.032
+    },
+    {
+      "text": "someone",
+      "start_time": 27.043,
+      "end_time": 27.327
+    },
+    {
+      "text": "else's",
+      "start_time": 27.338,
+      "end_time": 27.611
+    },
+    {
+      "text": "future",
+      "start_time": 27.622,
+      "end_time": 27.929
+    },
+    {
+      "text": "moving",
+      "start_time": 27.941,
+      "end_time": 28.259
+    }
+  ]
+}

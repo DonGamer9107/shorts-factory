@@ -1,39 +1,75 @@
 {
   "id": "ep03",
   "slug": "ep03-khali-school-bag",
-  "title": "Khali School Bag (The Empty Backpack)",
-  "duration_s": 36.8,
+  "title": "The Empty School Backpack",
+  "duration_s": 27.66,
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "html": "story.html",
-  "voice_provider": "edge-tts-madhur",
-  "tts": {"voice": "hi-IN-MadhurNeural", "rate": "+14%", "pitch": "-3Hz", "pause_ms": 300},
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
   "audio": {
     "voice": "audio/vo_raw.wav",
-    "switch_s": 19.18,
+    "switch_s": 15.03,
     "bgm1_vol": 0.48,
     "bgm2_vol": 0.45,
-    "rain": "13.28-19.18",
+    "rain": "10.28-15.03",
     "rain_vol": 0.16,
     "sfx": [
-      {"file": "audio/sfx_whoosh.wav", "at": 7.42, "gain": 0.15, "lp": 1500, "trim": 0.42},
-      {"file": "audio/sfx_whoosh.wav", "at": 13.15, "gain": 0.16, "lp": 1500, "trim": 0.42},
-      {"file": "audio/sfx_whoosh.wav", "at": 19.05, "gain": 0.16, "lp": 1400, "trim": 0.42},
-      {"file": "audio/sfx_chime.wav", "at": 27.68, "gain": 0.22, "lp": 2200, "trim": 1.30}
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 4.93,
+        "gain": 0.15,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 10.18,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 14.93,
+        "gain": 0.16,
+        "lp": 1400,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 20.81,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
     ]
   },
   "youtube": {
-    "title": "Attitude Girl Ka Khali School Bag | Heart-Touching Hinglish Story #shorts",
-    "description": "Puri class Meera ko attitude girl bolti thi... par shaam ki local bus mein jo sach saamne aaya, usne sabka dil jeet liya.\n\nStyle nahi, uski thakan chhupi thi. Meera ke liye comments mein ek pyaara shabd likho aur next kahani ke liye Subscribe karo!\n\n#Shorts #HinglishStory #EmotionalStory #StudentStory #MoralStory #2DAnimation",
-    "tags": ["shorts", "hinglish story", "emotional short", "sister sacrifice", "moral story", "2d animation"],
+    "title": "Everyone Called Her \"Attitude Girl\" Until Seeing Her Empty Backpack #shorts",
+    "description": "The whole class mocked Mira for wearing dark sunglasses indoors and skipping lunch break... until we saw her stitching clothes on a late bus.\n\nNot attitude—she was hiding tired eyes. Drop a kind word in comments and subscribe!\n\n#Shorts #Heartwarming #StudentStory #SisterSacrifice #2DAnimation #MoralStory",
+    "tags": [
+      "shorts",
+      "student story",
+      "emotional short",
+      "sister sacrifice",
+      "moral story",
+      "2d animation"
+    ],
     "category_id": "24",
     "privacy_status": "public",
     "made_for_kids": false,
-    "default_language": "hi",
-    "default_audio_language": "hi"
+    "default_language": "en",
+    "default_audio_language": "en"
   },
   "instagram": {
-    "caption": "Puri class use 'Attitude Girl' bolti thi, par kisi ne uska khali bag nahi dekha. 🎒💔➡️🥘\n\nAakhri 6 second dil chhoo lenge. Style nahi, uski thakan chhupi thi.\n\n#HinglishStories #EmotionalReel #ReelsIndia #ShortFilm #MoralStory #2DAnimation"
+    "caption": "Everyone called her 'Attitude Girl'—nobody noticed her empty backpack. 🎒💔➡️🥗\n\nWait for the late bus reveal. Not arrogance—just pure exhaustion and love.\n\n#Storytime #EmotionalReel #ShortFilm #MoralStory #2DAnimation"
   }
 }

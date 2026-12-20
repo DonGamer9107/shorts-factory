@@ -151,7 +151,7 @@ def build_snapshot(fetch_github=True):
 
     # Local episodes + merged queue records
     episodes_out = []
-    counts = {'queued_to_zapier': 0, 'ready': 0, 'planned': 0, 'other': 0}
+    counts = {'published': 0, 'queued_to_zapier': 0, 'ready': 0, 'planned': 0, 'other': 0}
     released_count = 0
     ready_dates = []
     next_upcoming = None
@@ -310,6 +310,7 @@ def build_snapshot(fetch_github=True):
         'horizon_end_ist': sched.get('horizon_end_ist'),
         'summary': {
             'total_episodes': len(episodes_out),
+            'published': counts['published'],
             'queued_to_zapier': counts['queued_to_zapier'],
             'ready': counts['ready'],
             'planned': counts['planned'],
@@ -374,7 +375,7 @@ def build_snapshot(fetch_github=True):
                 'Mon: Emotional Story Twist',
                 'Tue: Verified Everyday Science',
                 'Wed: Mind-Game & Optical Test',
-                'Thu: India History & ISRO Pride',
+                'Thu: Ancient Engineering & Space',
                 'Fri: Real CSV Habit Math Proof',
                 'Sat: Household Chemistry Myth',
                 'Sun: 2-Part Cliffhanger -> Mon Reveal',

@@ -1,611 +1,511 @@
 {
-  "duration": 40.648,
-  "model": "edge-tts:hi-IN-MadhurNeural",
+  "duration": 33.218,
+  "model": "edge-tts:en-US-AndrewNeural",
   "original_words": [
     {
-      "text": "साल",
-      "start_time": 0.094,
-      "end_time": 0.434
+      "text": "Back",
+      "start_time": 0.1,
+      "end_time": 0.373
     },
     {
-      "text": "उन्नीस",
-      "start_time": 0.5,
-      "end_time": 0.883
+      "text": "in",
+      "start_time": 0.384,
+      "end_time": 0.464
     },
     {
-      "text": "सौ",
-      "start_time": 0.883,
-      "end_time": 1.07
+      "text": "nineteen",
+      "start_time": 0.475,
+      "end_time": 0.895
     },
     {
-      "text": "तिरसठ",
-      "start_time": 1.07,
-      "end_time": 1.443
+      "text": "sixty",
+      "start_time": 0.907,
+      "end_time": 1.27
     },
     {
-      "text": "में",
-      "start_time": 1.464,
-      "end_time": 1.662
+      "text": "three",
+      "start_time": 1.282,
+      "end_time": 1.611
     },
     {
-      "text": "भारत",
-      "start_time": 1.662,
-      "end_time": 2.035
+      "text": "rocket",
+      "start_time": 1.827,
+      "end_time": 2.123
     },
     {
-      "text": "का",
-      "start_time": 2.057,
-      "end_time": 2.155
+      "text": "parts",
+      "start_time": 2.134,
+      "end_time": 2.43
     },
     {
-      "text": "पहला",
-      "start_time": 2.155,
-      "end_time": 2.517
+      "text": "for",
+      "start_time": 2.441,
+      "end_time": 2.566
     },
     {
-      "text": "रॉकेट",
-      "start_time": 2.517,
-      "end_time": 2.89
+      "text": "a",
+      "start_time": 2.577,
+      "end_time": 2.637
     },
     {
-      "text": "एक",
-      "start_time": 2.956,
-      "end_time": 3.142
+      "text": "national",
+      "start_time": 2.623,
+      "end_time": 3.089
     },
     {
-      "text": "साइकिल",
-      "start_time": 3.142,
-      "end_time": 3.537
+      "text": "space",
+      "start_time": 3.1,
+      "end_time": 3.464
     },
     {
-      "text": "पर",
-      "start_time": 3.559,
-      "end_time": 3.734
+      "text": "launch",
+      "start_time": 3.475,
+      "end_time": 3.782
     },
     {
-      "text": "रखकर",
-      "start_time": 3.734,
-      "end_time": 4.14
+      "text": "traveled",
+      "start_time": 3.793,
+      "end_time": 4.191
     },
     {
-      "text": "चर्च",
-      "start_time": 4.173,
-      "end_time": 4.436
+      "text": "by",
+      "start_time": 4.202,
+      "end_time": 4.35
     },
     {
-      "text": "ले",
-      "start_time": 4.48,
-      "end_time": 4.589
+      "text": "bicycle",
+      "start_time": 4.361,
+      "end_time": 4.873
     },
     {
-      "text": "जाया",
-      "start_time": 4.633,
-      "end_time": 4.875
+      "text": "to",
+      "start_time": 4.884,
+      "end_time": 5.009
     },
     {
-      "text": "गया",
-      "start_time": 4.875,
-      "end_time": 5.149
+      "text": "a",
+      "start_time": 5.02,
+      "end_time": 5.08
     },
     {
-      "text": "सुनने",
-      "start_time": 5.357,
-      "end_time": 5.719
+      "text": "church",
+      "start_time": 5.089,
+      "end_time": 5.395
     },
     {
-      "text": "में",
-      "start_time": 5.719,
-      "end_time": 5.85
+      "text": "sounds",
+      "start_time": 5.498,
+      "end_time": 5.782
     },
     {
-      "text": "मज़ाक",
-      "start_time": 5.85,
-      "end_time": 6.212
+      "text": "fake",
+      "start_time": 5.793,
+      "end_time": 6.077
     },
     {
-      "text": "लगता",
-      "start_time": 6.212,
-      "end_time": 6.574
-    },
-    {
-      "text": "है",
-      "start_time": 6.585,
-      "end_time": 6.771
-    },
-    {
-      "text": "ना",
-      "start_time": 6.771,
-      "end_time": 7.002
+      "text": "right",
+      "start_time": 6.407,
+      "end_time": 6.623
     },
     {
       "text": "pause",
-      "start_time": 7.152,
-      "end_time": 7.152
+      "start_time": 6.773,
+      "end_time": 6.773
     },
     {
-      "text": "पर",
-      "start_time": 7.546,
-      "end_time": 7.699
+      "text": "Yet",
+      "start_time": 7.173,
+      "end_time": 7.378
     },
     {
-      "text": "केरल",
-      "start_time": 7.699,
-      "end_time": 8.039
+      "text": "that",
+      "start_time": 7.389,
+      "end_time": 7.514
     },
     {
-      "text": "के",
-      "start_time": 8.116,
-      "end_time": 8.193
+      "text": "tiny",
+      "start_time": 7.525,
+      "end_time": 7.832
     },
     {
-      "text": "थुंबा",
-      "start_time": 8.215,
-      "end_time": 8.555
+      "text": "coastal",
+      "start_time": 7.843,
+      "end_time": 8.253
     },
     {
-      "text": "गाँव",
-      "start_time": 8.555,
-      "end_time": 8.829
+      "text": "fishing",
+      "start_time": 8.264,
+      "end_time": 8.605
     },
     {
-      "text": "में",
-      "start_time": 8.829,
-      "end_time": 9.004
+      "text": "village",
+      "start_time": 8.616,
+      "end_time": 8.889
     },
     {
-      "text": "न",
-      "start_time": 9.004,
-      "end_time": 9.202
+      "text": "had",
+      "start_time": 8.923,
+      "end_time": 9.082
     },
     {
-      "text": "लैब",
-      "start_time": 9.202,
-      "end_time": 9.476
+      "text": "zero",
+      "start_time": 9.093,
+      "end_time": 9.446
     },
     {
-      "text": "थी",
-      "start_time": 9.476,
-      "end_time": 9.761
+      "text": "cranes",
+      "start_time": 9.457,
+      "end_time": 9.855
     },
     {
-      "text": "न",
-      "start_time": 10.013,
-      "end_time": 10.199
+      "text": "or",
+      "start_time": 9.866,
+      "end_time": 9.934
     },
     {
-      "text": "बड़ी",
-      "start_time": 10.199,
-      "end_time": 10.474
+      "text": "labs",
+      "start_time": 9.946,
+      "end_time": 10.457
     },
     {
-      "text": "क्रेन",
-      "start_time": 10.495,
-      "end_time": 10.791
+      "text": "so",
+      "start_time": 10.673,
+      "end_time": 10.775
     },
     {
-      "text": "इसलिए",
-      "start_time": 11.0,
-      "end_time": 11.351
+      "text": "Vikram",
+      "start_time": 10.787,
+      "end_time": 11.116
     },
     {
-      "text": "डॉ.",
-      "start_time": 11.351,
-      "end_time": 11.767
+      "text": "Sarabhai",
+      "start_time": 11.128,
+      "end_time": 11.73
     },
     {
-      "text": "विक्रम",
-      "start_time": 11.778,
-      "end_time": 12.14
+      "text": "and",
+      "start_time": 11.741,
+      "end_time": 11.855
     },
     {
-      "text": "साराभाई",
-      "start_time": 12.14,
-      "end_time": 12.787
+      "text": "Abdul",
+      "start_time": 11.866,
+      "end_time": 12.275
     },
     {
-      "text": "और",
-      "start_time": 12.875,
-      "end_time": 13.072
+      "text": "Kalam",
+      "start_time": 12.287,
+      "end_time": 12.696
     },
     {
-      "text": "यंग",
-      "start_time": 13.105,
-      "end_time": 13.357
+      "text": "turned",
+      "start_time": 12.707,
+      "end_time": 12.946
     },
     {
-      "text": "अब्दुल",
-      "start_time": 13.368,
-      "end_time": 13.73
+      "text": "a",
+      "start_time": 12.957,
+      "end_time": 13.017
     },
     {
-      "text": "कलाम",
-      "start_time": 13.774,
-      "end_time": 14.114
+      "text": "church",
+      "start_time": 12.991,
+      "end_time": 13.275
     },
     {
-      "text": "ने",
-      "start_time": 14.114,
-      "end_time": 14.289
+      "text": "into",
+      "start_time": 13.287,
+      "end_time": 13.434
     },
     {
-      "text": "एक",
-      "start_time": 14.355,
-      "end_time": 14.541
-    },
-    {
-      "text": "चर्च",
-      "start_time": 14.574,
-      "end_time": 14.838
-    },
-    {
-      "text": "को",
-      "start_time": 14.892,
-      "end_time": 15.035
-    },
-    {
-      "text": "ही",
-      "start_time": 15.035,
-      "end_time": 15.188
-    },
-    {
-      "text": "लैब",
-      "start_time": 15.221,
-      "end_time": 15.462
-    },
-    {
-      "text": "बनाया",
-      "start_time": 15.463,
-      "end_time": 15.901
+      "text": "workspace",
+      "start_time": 13.446,
+      "end_time": 14.082
     },
     {
       "text": "pause",
-      "start_time": 16.051,
-      "end_time": 16.051
+      "start_time": 14.232,
+      "end_time": 14.232
     },
     {
-      "text": "पृथ्वी",
-      "start_time": 16.445,
-      "end_time": 16.774
+      "text": "Sitting",
+      "start_time": 14.632,
+      "end_time": 14.996
     },
     {
-      "text": "के",
-      "start_time": 16.796,
-      "end_time": 16.96
+      "text": "right",
+      "start_time": 15.007,
+      "end_time": 15.212
     },
     {
-      "text": "मैग्नेटिक",
-      "start_time": 16.96,
-      "end_time": 17.53
+      "text": "near",
+      "start_time": 15.223,
+      "end_time": 15.405
     },
     {
-      "text": "इक्वेटर",
-      "start_time": 17.552,
-      "end_time": 18.013
+      "text": "Earth's",
+      "start_time": 15.439,
+      "end_time": 15.7
     },
     {
-      "text": "के",
-      "start_time": 18.013,
-      "end_time": 18.166
+      "text": "magnetic",
+      "start_time": 15.712,
+      "end_time": 16.234
     },
     {
-      "text": "पास",
-      "start_time": 18.166,
-      "end_time": 18.495
+      "text": "equator",
+      "start_time": 16.246,
+      "end_time": 16.632
     },
     {
-      "text": "होने",
-      "start_time": 18.495,
-      "end_time": 18.758
+      "text": "made",
+      "start_time": 16.643,
+      "end_time": 16.837
     },
     {
-      "text": "से",
-      "start_time": 18.758,
-      "end_time": 18.967
+      "text": "the",
+      "start_time": 16.848,
+      "end_time": 16.908
     },
     {
-      "text": "ये",
-      "start_time": 18.967,
-      "end_time": 19.153
+      "text": "site",
+      "start_time": 16.916,
+      "end_time": 17.189
     },
     {
-      "text": "जगह",
-      "start_time": 19.175,
-      "end_time": 19.504
+      "text": "precious",
+      "start_time": 17.2,
+      "end_time": 17.677
     },
     {
-      "text": "खास",
-      "start_time": 19.548,
-      "end_time": 19.877
+      "text": "so",
+      "start_time": 17.95,
+      "end_time": 18.098
     },
     {
-      "text": "थी",
-      "start_time": 19.877,
-      "end_time": 20.151
+      "text": "engineers",
+      "start_time": 18.109,
+      "end_time": 18.53
     },
     {
-      "text": "और",
-      "start_time": 20.436,
-      "end_time": 20.59
+      "text": "wheeled",
+      "start_time": 18.541,
+      "end_time": 18.825
     },
     {
-      "text": "साइकिल",
-      "start_time": 20.59,
-      "end_time": 20.973
+      "text": "Nike-Apache",
+      "start_time": 18.837,
+      "end_time": 19.621
     },
     {
-      "text": "पर",
-      "start_time": 20.995,
-      "end_time": 21.171
+      "text": "rocket",
+      "start_time": 19.632,
+      "end_time": 19.962
     },
     {
-      "text": "नाइक",
-      "start_time": 21.171,
-      "end_time": 21.5
+      "text": "sections",
+      "start_time": 19.973,
+      "end_time": 20.382
     },
     {
-      "text": "अपाचे",
-      "start_time": 21.5,
-      "end_time": 21.971
+      "text": "on",
+      "start_time": 20.393,
+      "end_time": 20.496
     },
     {
-      "text": "रॉकेट",
-      "start_time": 21.971,
-      "end_time": 22.333
-    },
-    {
-      "text": "के",
-      "start_time": 22.366,
-      "end_time": 22.487
-    },
-    {
-      "text": "हिस्से",
-      "start_time": 22.487,
-      "end_time": 22.805
-    },
-    {
-      "text": "ढोए",
-      "start_time": 22.815,
-      "end_time": 23.068
-    },
-    {
-      "text": "गए",
-      "start_time": 23.068,
-      "end_time": 23.386
+      "text": "bicycles",
+      "start_time": 20.507,
+      "end_time": 21.177
     },
     {
       "text": "pause",
-      "start_time": 23.536,
-      "end_time": 23.536
+      "start_time": 21.327,
+      "end_time": 21.327
     },
     {
-      "text": "इक्कीस",
-      "start_time": 23.93,
-      "end_time": 24.368
+      "text": "On",
+      "start_time": 21.727,
+      "end_time": 21.909
     },
     {
-      "text": "नवंबर",
-      "start_time": 24.368,
-      "end_time": 24.785
+      "text": "November",
+      "start_time": 21.92,
+      "end_time": 22.25
     },
     {
-      "text": "को",
-      "start_time": 24.785,
-      "end_time": 24.961
+      "text": "twenty",
+      "start_time": 22.261,
+      "end_time": 22.511
     },
     {
-      "text": "शाम",
-      "start_time": 24.961,
-      "end_time": 25.3
+      "text": "first",
+      "start_time": 22.522,
+      "end_time": 22.886
     },
     {
-      "text": "छह",
-      "start_time": 25.322,
-      "end_time": 25.597
+      "text": "at",
+      "start_time": 22.897,
+      "end_time": 22.977
     },
     {
-      "text": "बजकर",
-      "start_time": 25.597,
-      "end_time": 26.002
+      "text": "six",
+      "start_time": 22.988,
+      "end_time": 23.261
     },
     {
-      "text": "पच्चीस",
-      "start_time": 26.068,
-      "end_time": 26.572
+      "text": "twenty",
+      "start_time": 23.272,
+      "end_time": 23.488
     },
     {
-      "text": "मिनट",
-      "start_time": 26.572,
-      "end_time": 26.847
+      "text": "five",
+      "start_time": 23.5,
+      "end_time": 23.795
     },
     {
-      "text": "पर",
-      "start_time": 26.847,
-      "end_time": 27.055
+      "text": "PM",
+      "start_time": 23.807,
+      "end_time": 24.25
     },
     {
-      "text": "वही",
-      "start_time": 27.055,
-      "end_time": 27.362
+      "text": "that",
+      "start_time": 24.466,
+      "end_time": 24.568
     },
     {
-      "text": "रॉकेट",
-      "start_time": 27.373,
-      "end_time": 27.735
+      "text": "exact",
+      "start_time": 24.579,
+      "end_time": 24.977
     },
     {
-      "text": "आसमान",
-      "start_time": 27.79,
-      "end_time": 28.283
+      "text": "rocket",
+      "start_time": 24.988,
+      "end_time": 25.352
     },
     {
-      "text": "चीरता",
-      "start_time": 28.305,
-      "end_time": 28.754
+      "text": "roared",
+      "start_time": 25.363,
+      "end_time": 25.568
     },
     {
-      "text": "हुआ",
-      "start_time": 28.765,
-      "end_time": 29.007
+      "text": "skyward",
+      "start_time": 25.579,
+      "end_time": 26.011
     },
     {
-      "text": "अंतरिक्ष",
-      "start_time": 29.061,
-      "end_time": 29.522
+      "text": "into",
+      "start_time": 26.022,
+      "end_time": 26.193
     },
     {
-      "text": "तक",
-      "start_time": 29.522,
-      "end_time": 29.708
+      "text": "upper",
+      "start_time": 26.204,
+      "end_time": 26.443
     },
     {
-      "text": "जा",
-      "start_time": 29.708,
-      "end_time": 29.884
-    },
-    {
-      "text": "पहुंचा",
-      "start_time": 29.895,
-      "end_time": 30.355
+      "text": "space",
+      "start_time": 26.454,
+      "end_time": 26.932
     },
     {
       "text": "pause",
-      "start_time": 30.505,
-      "end_time": 30.505
+      "start_time": 27.082,
+      "end_time": 27.082
     },
     {
-      "text": "दिमाग",
-      "start_time": 30.899,
-      "end_time": 31.305
+      "text": "You",
+      "start_time": 27.482,
+      "end_time": 27.641
     },
     {
-      "text": "मानता",
-      "start_time": 31.305,
-      "end_time": 31.699
+      "text": "do",
+      "start_time": 27.652,
+      "end_time": 27.743
     },
     {
-      "text": "ही",
-      "start_time": 31.699,
-      "end_time": 31.831
+      "text": "not",
+      "start_time": 27.755,
+      "end_time": 27.959
     },
     {
-      "text": "नहीं",
-      "start_time": 31.831,
-      "end_time": 32.072
+      "text": "need",
+      "start_time": 27.971,
+      "end_time": 28.13
     },
     {
-      "text": "ना",
-      "start_time": 32.072,
-      "end_time": 32.302
+      "text": "giant",
+      "start_time": 28.141,
+      "end_time": 28.437
     },
     {
-      "text": "पर",
-      "start_time": 33.184,
-      "end_time": 33.338
+      "text": "facilities",
+      "start_time": 28.448,
+      "end_time": 28.982
     },
     {
-      "text": "सच",
-      "start_time": 33.349,
-      "end_time": 33.623
+      "text": "to",
+      "start_time": 28.993,
+      "end_time": 29.073
     },
     {
-      "text": "यही",
-      "start_time": 33.634,
-      "end_time": 33.941
+      "text": "start",
+      "start_time": 29.084,
+      "end_time": 29.323
     },
     {
-      "text": "है",
-      "start_time": 33.941,
-      "end_time": 34.215
+      "text": "something",
+      "start_time": 29.334,
+      "end_time": 29.618
     },
     {
-      "text": "अगर",
-      "start_time": 35.443,
-      "end_time": 35.706
+      "text": "historic",
+      "start_time": 29.63,
+      "end_time": 30.152
     },
     {
-      "text": "गर्व",
-      "start_time": 35.717,
-      "end_time": 35.991
+      "text": "Hit",
+      "start_time": 30.477,
+      "end_time": 30.671
     },
     {
-      "text": "हुआ",
-      "start_time": 35.991,
-      "end_time": 36.276
+      "text": "like",
+      "start_time": 30.682,
+      "end_time": 30.875
     },
     {
-      "text": "तो",
-      "start_time": 36.276,
-      "end_time": 36.43
+      "text": "and",
+      "start_time": 30.887,
+      "end_time": 30.955
     },
     {
-      "text": "कमेंट",
-      "start_time": 36.43,
-      "end_time": 36.781
+      "text": "subscribe",
+      "start_time": 30.966,
+      "end_time": 31.466
     },
     {
-      "text": "में",
-      "start_time": 36.781,
-      "end_time": 36.956
+      "text": "for",
+      "start_time": 31.477,
+      "end_time": 31.591
     },
     {
-      "text": "जय",
-      "start_time": 36.956,
-      "end_time": 37.219
+      "text": "tomorrow's",
+      "start_time": 31.602,
+      "end_time": 32.057
     },
     {
-      "text": "हिंद",
-      "start_time": 37.219,
-      "end_time": 37.439
+      "text": "blue",
+      "start_time": 32.068,
+      "end_time": 32.296
     },
     {
-      "text": "लिखो",
-      "start_time": 37.45,
-      "end_time": 37.834
+      "text": "eraser",
+      "start_time": 32.307,
+      "end_time": 32.682
     },
     {
-      "text": "और",
-      "start_time": 38.097,
-      "end_time": 38.261
-    },
-    {
-      "text": "कल",
-      "start_time": 38.294,
-      "end_time": 38.513
-    },
-    {
-      "text": "का",
-      "start_time": 38.568,
-      "end_time": 38.678
-    },
-    {
-      "text": "नीला",
-      "start_time": 38.678,
-      "end_time": 39.007
-    },
-    {
-      "text": "रबर",
-      "start_time": 39.007,
-      "end_time": 39.281
-    },
-    {
-      "text": "सीक्रेट",
-      "start_time": 39.281,
-      "end_time": 39.73
-    },
-    {
-      "text": "मिस",
-      "start_time": 39.73,
-      "end_time": 39.961
-    },
-    {
-      "text": "मत",
-      "start_time": 39.961,
-      "end_time": 40.147
-    },
-    {
-      "text": "करना",
-      "start_time": 40.169,
-      "end_time": 40.498
+      "text": "truth",
+      "start_time": 32.693,
+      "end_time": 33.068
     }
   ]
 }

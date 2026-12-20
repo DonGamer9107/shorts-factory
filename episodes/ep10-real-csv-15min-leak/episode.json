@@ -1,37 +1,73 @@
 {
   "id": "ep10",
   "slug": "ep10-real-csv-15min-leak",
-  "title": "15 Minute Roz = Saal Ke 91 Ghante Gayab (Real CSV Proof)",
-  "duration_s": 40.8,
+  "title": "15 Minutes a Day = 91+ Hours Gone Every Year (Real CSV Proof)",
+  "duration_s": 35.26,
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "html": "story.html",
-  "voice_provider": "edge-tts-madhur",
-  "tts": { "voice": "hi-IN-MadhurNeural", "rate": "+14%", "pitch": "-2Hz", "pause_ms": 300 },
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
   "audio": {
     "voice": "audio/vo_raw.wav",
-    "switch_s": 22.82,
+    "switch_s": 21.14,
     "bgm1_vol": 0.48,
     "bgm2_vol": 0.45,
     "sfx": [
-      { "file": "audio/sfx_whoosh.wav", "at": 8.05, "gain": 0.16, "lp": 1600, "trim": 0.42 },
-      { "file": "audio/sfx_whoosh.wav", "at": 15.50, "gain": 0.16, "lp": 1600, "trim": 0.42 },
-      { "file": "audio/sfx_whoosh.wav", "at": 22.72, "gain": 0.16, "lp": 1500, "trim": 0.42 },
-      { "file": "audio/sfx_chime.wav", "at": 30.10, "gain": 0.22, "lp": 2200, "trim": 1.30 }
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 6.4,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 12.95,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 21.04,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 27.6,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
     ]
   },
   "youtube": {
-    "title": "15 Min Roz Scroll = Saal Ke 91+ Ghante Gayab! | Real CSV Math Proof #shorts",
-    "description": "Roz sirf 15 minute bina soche screen scroll karne se 365 dinon mein kitne ghante nikal jaate hain? 365-row CSV data proof: 15 × 365 = 5,475 minutes = 91.25 hours (~3.8 continuous days)!\n\nAb sach batao—tumhara daily screen time kitna hai? Comments mein number likho aur Subscribe karo!\n\n#Shorts #Productivity #ScreenTime #CSVData #HinglishFacts #TimeManagement",
-    "tags": ["shorts", "15 minutes rule", "91 hours", "screen time math", "hinglish", "productivity", "real csv"],
+    "title": "15 Minutes of Scrolling a Day = 91+ Lost Hours a Year! (Real CSV Math) #shorts",
+    "description": "How many hours disappear each year if you lose just 15 minutes a day scrolling? Real 365-row CSV data proof: 15 × 365 = 5,475 minutes = 91.25 hours (~4 continuous days)!\n\nComment your daily screen time and subscribe for Episode 11!\n\n#Shorts #Productivity #ScreenTime #CSVData #TimeManagement #MathFacts",
+    "tags": [
+      "shorts",
+      "15 minutes rule",
+      "91 hours",
+      "screen time math",
+      "productivity",
+      "real csv"
+    ],
     "category_id": "27",
     "privacy_status": "public",
     "made_for_kids": false,
-    "default_language": "hi",
-    "default_audio_language": "hi"
+    "default_language": "en",
+    "default_audio_language": "en"
   },
   "instagram": {
-    "caption": "Roz sirf 15 minute = saal ke 91.25 ghante (lagbhag 4 poore din) gayab! ⏳📱💥\n\n365-day CSV proof dekh kar aankhein khul jayengi! Sach batao, tumhara daily screen time kitna hai? Comment below & Follow!\n\n#Productivity #ScreenTime #HinglishFacts #MindBlown #ReelsIndia #DataProof"
+    "caption": "Just 15 minutes a day = 91.25 HOURS (nearly 4 straight days!) gone every year! ⏳📱💥\n\n365-row CSV proof! What is your daily screen time? Comment below & Follow!\n\n#Productivity #ScreenTime #MathFacts #MindBlown #DataProof"
   }
 }

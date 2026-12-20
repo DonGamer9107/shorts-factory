@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>1963 ISRO Cycle Rocket — Ep 06 Space History Short</title>
+<title>1963 Bicycle Rocket — Ep 06 Space History Short</title>
 <style>
   html, body { margin: 0; background: #0f172a; display: grid; place-items: center; height: 100vh; overflow: hidden; }
   canvas { height: min(100vh, 177.78vw); width: auto; max-width: 100vw; box-shadow: 0 24px 80px rgba(0,0,0,0.6); }
@@ -18,8 +18,8 @@ const ctx = cv.getContext('2d');
 
 const INK = '#0F172A', PAPER = '#F1F5F9', CARD = '#E2E8F0', CRIMSON = '#E11D48', GOLD = '#F59E0B', GOLD_BRIGHT = '#FACC15', TEAL = '#10B981', SAFFRON = '#EA580C', SKY = '#0284C7';
 const FONT_UI = '900 {s}px "Arial Black", "Segoe UI", Arial, sans-serif';
-const CUES = [7.15, 16.05, 23.54, 30.51];
-const CAPTION_PAGES = [{"start":0.094,"end":1.464,"words":[{"text":"Saal","start":0.094,"end":0.434,"hi":null},{"text":"19","start":0.5,"end":0.883,"hi":"GOLD"},{"text":"63","start":0.883,"end":1.07,"hi":"GOLD"},{"text":"mein","start":1.07,"end":1.443,"hi":null}]},{"start":1.464,"end":2.155,"words":[{"text":"India","start":1.464,"end":1.662,"hi":null},{"text":"ka","start":1.662,"end":2.035,"hi":null},{"text":"pehla","start":2.057,"end":2.155,"hi":"GOLD"}]},{"start":2.155,"end":3.142,"words":[{"text":"ROCKET","start":2.155,"end":2.517,"hi":"GOLD"},{"text":"ek","start":2.517,"end":2.89,"hi":null},{"text":"CYCLE","start":2.956,"end":3.142,"hi":"CRIMSON"}]},{"start":3.142,"end":4.173,"words":[{"text":"par","start":3.142,"end":3.537,"hi":null},{"text":"rakh","start":3.559,"end":3.734,"hi":null},{"text":"kar","start":3.734,"end":4.14,"hi":null}]},{"start":4.173,"end":5.357,"words":[{"text":"CHURCH","start":4.173,"end":4.436,"hi":"GOLD"},{"text":"le","start":4.48,"end":4.589,"hi":null},{"text":"jaaya","start":4.633,"end":4.875,"hi":null},{"text":"gaya,","start":4.875,"end":5.149,"hi":null}]},{"start":5.357,"end":6.212,"words":[{"text":"sunne","start":5.357,"end":5.719,"hi":null},{"text":"mein","start":5.719,"end":5.85,"hi":null},{"text":"mazak","start":5.85,"end":6.212,"hi":"CRIMSON"}]},{"start":6.212,"end":7.13,"words":[{"text":"lagta","start":6.212,"end":6.574,"hi":null},{"text":"hai","start":6.585,"end":6.771,"hi":null},{"text":"na?","start":6.771,"end":7.002,"hi":null}]},{"start":7.546,"end":8.215,"words":[{"text":"Par","start":7.546,"end":7.699,"hi":null},{"text":"Kerala","start":7.699,"end":8.039,"hi":"GOLD"},{"text":"ke","start":8.116,"end":8.193,"hi":null}]},{"start":8.215,"end":9.004,"words":[{"text":"THUMBA","start":8.215,"end":8.555,"hi":"GOLD"},{"text":"gaon","start":8.555,"end":8.829,"hi":null},{"text":"mein","start":8.829,"end":9.004,"hi":null}]},{"start":9.004,"end":10.013,"words":[{"text":"na","start":9.004,"end":9.202,"hi":null},{"text":"lab","start":9.202,"end":9.476,"hi":"CRIMSON"},{"text":"thi,","start":9.476,"end":9.761,"hi":null}]},{"start":10.013,"end":11.0,"words":[{"text":"na","start":10.013,"end":10.199,"hi":null},{"text":"badi","start":10.199,"end":10.474,"hi":null},{"text":"crane,","start":10.495,"end":10.791,"hi":null}]},{"start":11.0,"end":11.778,"words":[{"text":"isliye","start":11.0,"end":11.351,"hi":null},{"text":"Dr.","start":11.351,"end":11.767,"hi":null}]},{"start":11.778,"end":12.875,"words":[{"text":"Vikram","start":11.778,"end":12.14,"hi":"GOLD"},{"text":"Sarabhai","start":12.14,"end":12.787,"hi":"GOLD"}]},{"start":12.875,"end":14.114,"words":[{"text":"aur","start":12.875,"end":13.072,"hi":null},{"text":"young","start":13.105,"end":13.357,"hi":null},{"text":"Abdul","start":13.368,"end":13.73,"hi":"GOLD"},{"text":"Kalam","start":13.774,"end":14.114,"hi":"GOLD"}]},{"start":14.114,"end":14.355,"words":[{"text":"ne","start":14.114,"end":14.289,"hi":null}]},{"start":14.355,"end":15.221,"words":[{"text":"ek","start":14.355,"end":14.541,"hi":null},{"text":"CHURCH","start":14.574,"end":14.838,"hi":"GOLD"},{"text":"ko","start":14.892,"end":15.035,"hi":null},{"text":"hi","start":15.035,"end":15.188,"hi":null}]},{"start":15.221,"end":16.03,"words":[{"text":"LAB","start":15.221,"end":15.462,"hi":"GOLD"},{"text":"banaya.","start":15.463,"end":15.901,"hi":null}]},{"start":16.445,"end":17.552,"words":[{"text":"Prithvi","start":16.445,"end":16.774,"hi":null},{"text":"ke","start":16.796,"end":16.96,"hi":null},{"text":"magnetic","start":16.96,"end":17.53,"hi":"GOLD"}]},{"start":17.552,"end":18.495,"words":[{"text":"EQUATOR","start":17.552,"end":18.013,"hi":"GOLD"},{"text":"ke","start":18.013,"end":18.166,"hi":null},{"text":"paas","start":18.166,"end":18.495,"hi":null}]},{"start":18.495,"end":19.548,"words":[{"text":"hone","start":18.495,"end":18.758,"hi":null},{"text":"se","start":18.758,"end":18.967,"hi":null},{"text":"ye","start":18.967,"end":19.153,"hi":null},{"text":"jagah","start":19.175,"end":19.504,"hi":null}]},{"start":19.548,"end":20.436,"words":[{"text":"khaas","start":19.548,"end":19.877,"hi":"GOLD"},{"text":"thi,","start":19.877,"end":20.151,"hi":null}]},{"start":20.436,"end":21.171,"words":[{"text":"aur","start":20.436,"end":20.59,"hi":null},{"text":"CYCLE","start":20.59,"end":20.973,"hi":"CRIMSON"},{"text":"par","start":20.995,"end":21.171,"hi":null}]},{"start":21.171,"end":22.487,"words":[{"text":"Nike","start":21.171,"end":21.5,"hi":"GOLD"},{"text":"Apache","start":21.5,"end":21.971,"hi":"GOLD"},{"text":"rocket","start":21.971,"end":22.333,"hi":null},{"text":"ke","start":22.366,"end":22.487,"hi":null}]},{"start":22.487,"end":23.52,"words":[{"text":"hisse","start":22.487,"end":22.805,"hi":null},{"text":"dhoye","start":22.815,"end":23.068,"hi":null},{"text":"gaye.","start":23.068,"end":23.386,"hi":null}]},{"start":23.93,"end":25.322,"words":[{"text":"21","start":23.93,"end":24.368,"hi":"GOLD"},{"text":"Nov","start":24.368,"end":24.785,"hi":"GOLD"},{"text":"ko","start":24.785,"end":24.961,"hi":null},{"text":"shaam","start":24.961,"end":25.3,"hi":null}]},{"start":25.322,"end":26.847,"words":[{"text":"6","start":25.322,"end":25.597,"hi":"GOLD"},{"text":"bjkr","start":25.597,"end":26.002,"hi":null},{"text":"25","start":26.068,"end":26.572,"hi":"GOLD"},{"text":"PM","start":26.572,"end":26.847,"hi":null}]},{"start":26.847,"end":27.055,"words":[{"text":"par","start":26.847,"end":27.055,"hi":null}]},{"start":27.055,"end":28.305,"words":[{"text":"vahi","start":27.055,"end":27.362,"hi":null},{"text":"ROCKET","start":27.373,"end":27.735,"hi":"GOLD"},{"text":"aasmaan","start":27.79,"end":28.283,"hi":null}]},{"start":28.305,"end":29.522,"words":[{"text":"cheerta","start":28.305,"end":28.754,"hi":null},{"text":"hua","start":28.765,"end":29.007,"hi":null},{"text":"SPACE","start":29.061,"end":29.522,"hi":"GOLD"}]},{"start":29.522,"end":30.49,"words":[{"text":"tak","start":29.522,"end":29.708,"hi":null},{"text":"jaa","start":29.708,"end":29.884,"hi":null},{"text":"pahuncha!","start":29.895,"end":30.355,"hi":null}]},{"start":30.899,"end":32.072,"words":[{"text":"Dimaag","start":30.899,"end":31.305,"hi":null},{"text":"maanta","start":31.305,"end":31.699,"hi":null},{"text":"hi","start":31.699,"end":31.831,"hi":null},{"text":"NAHI","start":31.831,"end":32.072,"hi":null}]},{"start":32.072,"end":32.462,"words":[{"text":"na?","start":32.072,"end":32.302,"hi":null}]},{"start":33.184,"end":34.375,"words":[{"text":"Par","start":33.184,"end":33.338,"hi":null},{"text":"SACH","start":33.349,"end":33.623,"hi":"GOLD"},{"text":"yahi","start":33.634,"end":33.941,"hi":null},{"text":"hai!","start":33.941,"end":34.215,"hi":null}]},{"start":35.443,"end":36.43,"words":[{"text":"Agar","start":35.443,"end":35.706,"hi":null},{"text":"garv","start":35.717,"end":35.991,"hi":"GOLD"},{"text":"hua","start":35.991,"end":36.276,"hi":null},{"text":"toh","start":36.276,"end":36.43,"hi":null}]},{"start":36.43,"end":37.45,"words":[{"text":"COMMENT","start":36.43,"end":36.781,"hi":"CRIMSON"},{"text":"mein","start":36.781,"end":36.956,"hi":null},{"text":"JAI","start":36.956,"end":37.219,"hi":"GOLD"},{"text":"HIND","start":37.219,"end":37.439,"hi":"GOLD"}]},{"start":37.45,"end":38.097,"words":[{"text":"likho,","start":37.45,"end":37.834,"hi":null}]},{"start":38.097,"end":38.678,"words":[{"text":"aur","start":38.097,"end":38.261,"hi":null},{"text":"kal","start":38.294,"end":38.513,"hi":null},{"text":"ka","start":38.568,"end":38.678,"hi":null}]},{"start":38.678,"end":39.73,"words":[{"text":"BLUE","start":38.678,"end":39.007,"hi":"CRIMSON"},{"text":"ERASER","start":39.007,"end":39.281,"hi":"CRIMSON"},{"text":"secret","start":39.281,"end":39.73,"hi":null}]},{"start":39.73,"end":40.738,"words":[{"text":"miss","start":39.73,"end":39.961,"hi":null},{"text":"mat","start":39.961,"end":40.147,"hi":null},{"text":"karna!","start":40.169,"end":40.498,"hi":null}]}];
+const CUES = [6.77, 14.23, 21.33, 27.08];
+const CAPTION_PAGES = [{"start":0.1,"end":2.31,"words":[{"text":"In","start":0.1,"end":0.37,"hi":null},{"text":"1963,","start":0.4,"end":1.173,"hi":"CRIMSON"},{"text":"a","start":1.259,"end":1.529,"hi":null},{"text":"SPACE","start":1.559,"end":2.235,"hi":"GOLD"}]},{"start":2.31,"end":5.164,"words":[{"text":"ROCKET","start":2.31,"end":3.121,"hi":"GOLD"},{"text":"rode","start":3.211,"end":3.752,"hi":null},{"text":"a","start":3.812,"end":4.082,"hi":null},{"text":"BICYCLE","start":4.113,"end":5.059,"hi":"GOLD"}]},{"start":5.164,"end":6.667,"words":[{"text":"to","start":5.164,"end":5.434,"hi":null},{"text":"church?!","start":5.464,"end":6.507,"hi":null}]},{"start":7.173,"end":9.391,"words":[{"text":"No","start":7.173,"end":7.439,"hi":null},{"text":"cranes","start":7.469,"end":8.267,"hi":null},{"text":"existed","start":8.356,"end":9.288,"hi":null}]},{"start":9.391,"end":12.202,"words":[{"text":"SARABHAI","start":9.391,"end":10.456,"hi":"GOLD"},{"text":"&","start":10.575,"end":10.841,"hi":null},{"text":"KALAM","start":10.87,"end":11.536,"hi":"GOLD"},{"text":"used","start":11.61,"end":12.142,"hi":null}]},{"start":12.202,"end":14.128,"words":[{"text":"an","start":12.202,"end":12.468,"hi":null},{"text":"old","start":12.497,"end":12.897,"hi":null},{"text":"CHURCH!","start":12.941,"end":13.968,"hi":"GOLD"}]},{"start":14.632,"end":16.923,"words":[{"text":"Set","start":14.632,"end":14.976,"hi":null},{"text":"near","start":15.014,"end":15.472,"hi":null},{"text":"the","start":15.523,"end":15.866,"hi":null},{"text":"MAGNETIC","start":15.905,"end":16.821,"hi":"GOLD"}]},{"start":16.923,"end":19.559,"words":[{"text":"EQUATOR,","start":16.923,"end":17.921,"hi":"GOLD"},{"text":"teams","start":18.032,"end":18.604,"hi":null},{"text":"wheeled","start":18.668,"end":19.47,"hi":null}]},{"start":19.559,"end":21.264,"words":[{"text":"PARTS","start":19.559,"end":20.132,"hi":"GOLD"},{"text":"by","start":20.195,"end":20.424,"hi":null},{"text":"bike!","start":20.45,"end":21.104,"hi":null}]},{"start":21.727,"end":22.806,"words":[{"text":"On","start":21.727,"end":21.943,"hi":null},{"text":"NOV","start":21.967,"end":22.29,"hi":"GOLD"},{"text":"21","start":22.326,"end":22.542,"hi":"CRIMSON"},{"text":"at","start":22.566,"end":22.782,"hi":null}]},{"start":22.806,"end":24.809,"words":[{"text":"6:25","start":22.806,"end":23.129,"hi":"CRIMSON"},{"text":"PM,","start":23.165,"end":23.566,"hi":"GOLD"},{"text":"that","start":23.61,"end":24.042,"hi":null},{"text":"rocket","start":24.09,"end":24.737,"hi":null}]},{"start":24.809,"end":27.012,"words":[{"text":"BLASTED","start":24.809,"end":25.564,"hi":"GOLD"},{"text":"into","start":25.648,"end":26.079,"hi":null},{"text":"SPACE!","start":26.127,"end":26.852,"hi":"GOLD"}]},{"start":27.482,"end":28.951,"words":[{"text":"GRIT","start":27.482,"end":27.889,"hi":"GOLD"},{"text":"beats","start":27.934,"end":28.443,"hi":null},{"text":"huge","start":28.499,"end":28.906,"hi":null}]},{"start":28.951,"end":29.936,"words":[{"text":"budgets!","start":28.951,"end":29.837,"hi":null}]},{"start":29.936,"end":31.292,"words":[{"text":"LIKE","start":29.936,"end":30.343,"hi":"GOLD"},{"text":"&","start":30.388,"end":30.591,"hi":null},{"text":"SUB","start":30.614,"end":30.919,"hi":"GOLD"},{"text":"for","start":30.953,"end":31.258,"hi":null}]},{"start":31.292,"end":33.163,"words":[{"text":"Blue","start":31.292,"end":31.699,"hi":null},{"text":"Eraser","start":31.744,"end":32.354,"hi":null},{"text":"next!","start":32.422,"end":33.003,"hi":null}]}];
 
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -135,8 +135,8 @@ function drawChurchLab(cx, cy, s) {
   pillPath(ctx, -56, 20, 112, 130, 56); ctx.fillStyle = '#475569'; ctx.fill(); ctx.stroke();
   pillPath(ctx, -178, -85, 356, 56, 12); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.stroke();
   let cfs = 22; ctx.font = FONT_UI.replace('{s}', cfs);
-  while (cfs > 14 && ctx.measureText('ST. MARY CHURCH · ISRO LAB').width > 326) { cfs--; ctx.font = FONT_UI.replace('{s}', cfs); }
-  ctx.fillStyle = GOLD_BRIGHT; ctx.textAlign = 'center'; ctx.fillText('ST. MARY CHURCH · ISRO LAB', 0, -51);
+  while (cfs > 14 && ctx.measureText('CHURCH TURNED INTO ROCKET LAB').width > 326) { cfs--; ctx.font = FONT_UI.replace('{s}', cfs); }
+  ctx.fillStyle = GOLD_BRIGHT; ctx.textAlign = 'center'; ctx.fillText('CHURCH TURNED INTO ROCKET LAB', 0, -51);
   ctx.restore();
 }
 
@@ -202,13 +202,13 @@ function draw(frame) {
     const sky = ctx.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#0284C7'); sky.addColorStop(0.65, '#BAE6FD'); sky.addColorStop(1, '#FDE68A');
     ctx.fillStyle = sky; ctx.fillRect(0, 0, W, H);
     ctx.fillStyle = '#92400E'; ctx.fillRect(0, 1060, W, H - 1060);
-    drawFactBadge('badge_1963', 'NOV 1963 · CYCLE PAR ROCKET?!', W / 2, 238, GOLD_BRIGHT, INK, -0.02);
+    drawFactBadge('badge_1963', 'NOV 1963 · ROCKET ON A BICYCLE?!', W / 2, 238, GOLD_BRIGHT, INK, -0.02);
 
-    const rideX = lerp(240, 620, easeOut(prog(t, 0.2, 6.2)));
+    const rideX = lerp(240, 620, easeOut(prog(t, 0.2, CUES[0] - 0.4)));
     drawBicycleRocket(rideX, 945, 1.35, t);
     claim('cycle_prop', 'keep', 140, 680, 780, 410);
     if (t >= 2.2) {
-      drawQuestPill('quest_ep06_mind', 'MIND TEST', 'MAZAAK YA REAL HISTORY? (WAIT!)', '#0F172A', GOLD_BRIGHT, 100, 342, 880, 66, back(prog(t, 2.2, 2.6)));
+      drawQuestPill('quest_ep06_mind', 'MIND TEST', 'MYTH OR REAL HISTORY? (WAIT!)', '#0F172A', GOLD_BRIGHT, 100, 342, 880, 66, back(prog(t, 2.2, 2.6)));
     }
 
   } else if (t < CUES[1]) {
@@ -218,7 +218,7 @@ function draw(frame) {
     drawFactBadge('badge_church', 'THUMBA, KERALA · FIRST LAB IN CHURCH', W / 2, 238, GOLD_BRIGHT, INK, -0.015);
     drawChurchLab(W / 2, 735, 1.28);
     claim('church_keep', 'keep', 210, 360, 660, 560);
-    drawStatMeter('pioneer_meter', 'V. SARABHAI + A.P.J. KALAM', 'ZERO CRANE / ZERO BUDGET', 0.94, SAFFRON, 140, 1030, 800, 126, easeOut(prog(t, CUES[0] + 0.3, 14.5)));
+    drawStatMeter('pioneer_meter', 'V. SARABHAI + A.P.J. KALAM', 'ZERO CRANE / ZERO BUDGET', 0.94, SAFFRON, 140, 1030, 800, 126, easeOut(prog(t, CUES[0] + 0.3, CUES[1] - 0.5)));
 
   } else if (t < CUES[2]) {
     // SHOT 3: Magnetic Equator Globe + Bicycle Rocket Parts
@@ -248,28 +248,28 @@ function draw(frame) {
     const ry = lerp(890, 560, lp), rx = W / 2 + Math.sin(t * 20) * 3;
     drawSoundingRocket(rx, ry, 1.35, true, t);
     claim('rocket_fly', 'keep', 380, ry - 250, 320, 580);
-    if (t >= 25.0) {
-      drawQuestPill('quest_ep06_boost', 'SALUTE', 'DOUBLE-TAP TO CHEER INDIA\'S 1ST LAUNCH!', '#1E293B', GOLD_BRIGHT, 100, 1145, 880, 68, back(prog(t, 25.0, 25.4)));
+    if (t >= CUES[2] + 1.2) {
+      drawQuestPill('quest_ep06_boost', 'SALUTE', 'DOUBLE-TAP TO CHEER THE 1963 LAUNCH!', '#1E293B', GOLD_BRIGHT, 100, 1145, 880, 68, back(prog(t, CUES[2] + 1.2, CUES[2] + 1.6)));
     }
 
   } else {
     // SHOT 5: Resource Mindset Twist + Comment 'JAI HIND' & Subscribe Blue Eraser
     const sky = ctx.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#070B19'); sky.addColorStop(1, '#0F172A');
     ctx.fillStyle = sky; ctx.fillRect(0, 0, W, H);
-    drawFactBadge('badge_pride', 'DIMAAG MAANTA HI NAHI NA?', W / 2, 238, CRIMSON, PAPER, -0.015);
+    drawFactBadge('badge_pride', 'HARD TO BELIEVE IT ACTUALLY HAPPENED?', W / 2, 238, CRIMSON, PAPER, -0.015);
     drawSoundingRocket(W / 2, 650, 1.25, true, t);
     claim('rocket_end', 'keep', 360, 400, 360, 500);
-    drawStatMeter('india_space', 'FIRST LAUNCH RECORD', 'TERLS · NOV 21, 1963', 1.0, TEAL, 140, 1030, 800, 124, easeOut(prog(t, CUES[3] + 0.2, 38.0)));
+    drawStatMeter('india_space', 'FIRST LAUNCH RECORD', 'TERLS · NOV 21, 1963', 1.0, TEAL, 140, 1030, 800, 124, easeOut(prog(t, CUES[3] + 0.2, CUES[3] + 3.5)));
 
-    if (t >= 40.86) {
-      drawQuestPill('quest_ep06_end', 'ASK + SUB', 'COMMENT "JAI HIND" · SUB FOR BLUE ERASER!', '#1E1B4B', SAFFRON, 95, 1295, 890, 68, back(prog(t, 40.86, 41.26)));
-      const p = back(prog(t, 40.86, 41.36));
+    if (t >= 33.3) {
+      drawQuestPill('quest_ep06_end', 'ASK + SUB', 'COMMENT "AMAZING" · SUB FOR BLUE ERASER!', '#1E1B4B', SAFFRON, 95, 1295, 890, 68, back(prog(t, 33.3, 33.7)));
+      const p = back(prog(t, 33.3, 33.8));
       const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
       ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));
       pillPath(ctx, bx + 6, by + 10, bw, bh, 24); ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fill();
       pillPath(ctx, bx, by, bw, bh, 24); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
       ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 33); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillText('RESOURCES NAHI, BADA JAZBA CHAHIYE!', W / 2, by + bh / 2 + 2);
+      ctx.fillText('BIG DREAMS OUTSHINE TINY BUDGETS!', W / 2, by + bh / 2 + 2);
       ctx.restore();
       claim('closing_badge', 'text', bx, by, bw, bh);
     }

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>15 Min Real CSV Proof — Ep 10 Data Explainer</title>
+<title>15 Min Daily Leak — Ep 10 Data Explainer</title>
 <style>
   html, body { margin: 0; background: #0f172a; display: grid; place-items: center; height: 100vh; overflow: hidden; }
   canvas { height: min(100vh, 177.78vw); width: auto; max-width: 100vw; box-shadow: 0 24px 80px rgba(0,0,0,0.6); }
@@ -18,8 +18,8 @@ const ctx = cv.getContext('2d');
 
 const INK = '#0F172A', PAPER = '#F1F5F9', CARD = '#E2E8F0', CRIMSON = '#E11D48', GOLD = '#F59E0B', GOLD_BRIGHT = '#FACC15', CYAN = '#22D3EE', TEAL = '#10B981';
 const FONT_UI = '900 {s}px "Arial Black", "Segoe UI", Arial, sans-serif';
-const CUES = [8.15, 15.60, 22.82, 30.17];
-const CAPTION_PAGES = [{"start":0.094,"end":1.75,"words":[{"text":"3","start":0.094,"end":0.335,"hi":"GOLD"},{"text":"sec","start":0.335,"end":0.752,"hi":null},{"text":"DIMAAG","start":0.752,"end":1.147,"hi":"GOLD"},{"text":"lagao:","start":1.147,"end":1.618,"hi":null}]},{"start":1.75,"end":3.087,"words":[{"text":"roz","start":1.75,"end":2.078,"hi":null},{"text":"sirf","start":2.079,"end":2.407,"hi":null},{"text":"15","start":2.407,"end":2.747,"hi":"CRIMSON"},{"text":"MIN","start":2.747,"end":3.076,"hi":"CRIMSON"}]},{"start":3.087,"end":4.206,"words":[{"text":"Reels","start":3.087,"end":3.361,"hi":null},{"text":"dekhne","start":3.361,"end":3.745,"hi":null},{"text":"se","start":3.745,"end":3.921,"hi":null},{"text":"1","start":3.997,"end":4.206,"hi":null}]},{"start":4.206,"end":4.655,"words":[{"text":"YEAR","start":4.206,"end":4.502,"hi":null},{"text":"mein","start":4.502,"end":4.655,"hi":null}]},{"start":4.655,"end":6.015,"words":[{"text":"kitne","start":4.655,"end":5.039,"hi":null},{"text":"hours","start":5.039,"end":5.379,"hi":"GOLD"},{"text":"GAYAB","start":5.379,"end":5.697,"hi":"CRIMSON"},{"text":"hote","start":5.697,"end":6.015,"hi":null}]},{"start":6.015,"end":6.443,"words":[{"text":"hain,","start":6.015,"end":6.256,"hi":null}]},{"start":6.443,"end":7.572,"words":[{"text":"10","start":6.443,"end":6.717,"hi":"GOLD"},{"text":"hrs","start":6.717,"end":7.068,"hi":null},{"text":"ya","start":7.068,"end":7.199,"hi":null},{"text":"90","start":7.199,"end":7.572,"hi":"CRIMSON"}]},{"start":7.572,"end":8.13,"words":[{"text":"hrs?","start":7.572,"end":8.0,"hi":null}]},{"start":8.544,"end":9.904,"words":[{"text":"Humne","start":8.544,"end":8.895,"hi":null},{"text":"365","start":8.906,"end":9.202,"hi":"GOLD"},{"text":"days","start":9.202,"end":9.399,"hi":null},{"text":"ka","start":9.399,"end":9.871,"hi":null}]},{"start":9.904,"end":10.419,"words":[{"text":"ek","start":9.904,"end":10.09,"hi":null},{"text":"real","start":10.145,"end":10.331,"hi":null}]},{"start":10.419,"end":11.548,"words":[{"text":"CSV","start":10.419,"end":10.638,"hi":"GOLD"},{"text":"DATA","start":10.638,"end":10.989,"hi":"GOLD"},{"text":"log","start":11.011,"end":11.504,"hi":null}]},{"start":11.548,"end":12.919,"words":[{"text":"data","start":11.548,"end":11.877,"hi":null},{"text":"check","start":11.877,"end":12.162,"hi":null},{"text":"kiya","start":12.173,"end":12.414,"hi":null},{"text":"tha,","start":12.414,"end":12.765,"hi":null}]},{"start":12.919,"end":13.719,"words":[{"text":"jisme","start":12.919,"end":13.314,"hi":null},{"text":"har","start":13.314,"end":13.522,"hi":null},{"text":"din","start":13.522,"end":13.697,"hi":null}]},{"start":13.719,"end":14.925,"words":[{"text":"15","start":13.719,"end":14.07,"hi":"CRIMSON"},{"text":"MIN","start":14.07,"end":14.366,"hi":"CRIMSON"},{"text":"ka","start":14.41,"end":14.542,"hi":null},{"text":"scroll","start":14.553,"end":14.925,"hi":null}]},{"start":14.925,"end":15.58,"words":[{"text":"darj","start":14.925,"end":15.178,"hi":null},{"text":"tha.","start":15.189,"end":15.452,"hi":null}]},{"start":15.996,"end":17.224,"words":[{"text":"Calculation","start":15.996,"end":16.621,"hi":null},{"text":"dekh","start":16.643,"end":16.906,"hi":null},{"text":"kar","start":16.928,"end":17.136,"hi":null}]},{"start":17.224,"end":18.54,"words":[{"text":"aankhein","start":17.224,"end":17.586,"hi":null},{"text":"khul","start":17.586,"end":17.838,"hi":"GOLD"},{"text":"jayengi:","start":17.838,"end":18.342,"hi":null}]},{"start":18.54,"end":19.746,"words":[{"text":"15","start":18.54,"end":18.912,"hi":"GOLD"},{"text":"multiply","start":18.913,"end":19.231,"hi":null},{"text":"3","start":19.274,"end":19.538,"hi":"GOLD"},{"text":"6","start":19.549,"end":19.746,"hi":null}]},{"start":19.746,"end":20.239,"words":[{"text":"5","start":19.746,"end":20.217,"hi":"GOLD"}]},{"start":20.239,"end":21.621,"words":[{"text":"equals","start":20.239,"end":20.678,"hi":null},{"text":"5","start":20.678,"end":21.018,"hi":"CRIMSON"},{"text":"hazaar","start":21.018,"end":21.358,"hi":null},{"text":"475","start":21.358,"end":21.621,"hi":null}]},{"start":21.621,"end":22.8,"words":[{"text":"total","start":21.621,"end":21.818,"hi":null},{"text":"minutes","start":21.818,"end":22.312,"hi":null},{"text":"hai!","start":22.312,"end":22.673,"hi":null}]},{"start":23.217,"end":24.851,"words":[{"text":"Yani","start":23.217,"end":23.557,"hi":null},{"text":"poore","start":23.59,"end":23.897,"hi":null},{"text":"91+","start":23.973,"end":24.489,"hi":"CRIMSON"},{"text":"HOURS","start":24.489,"end":24.851,"hi":"CRIMSON"}]},{"start":24.851,"end":25.859,"words":[{"text":"se","start":24.851,"end":25.037,"hi":null},{"text":"bhi","start":25.037,"end":25.191,"hi":null},{"text":"zyada,","start":25.191,"end":25.629,"hi":null}]},{"start":25.859,"end":27.307,"words":[{"text":"matlab","start":25.859,"end":26.276,"hi":null},{"text":"approx","start":26.276,"end":26.682,"hi":null},{"text":"4","start":26.715,"end":26.967,"hi":"GOLD"},{"text":"POORE","start":26.978,"end":27.296,"hi":"GOLD"}]},{"start":27.307,"end":27.592,"words":[{"text":"DIN","start":27.307,"end":27.504,"hi":null}]},{"start":27.592,"end":28.644,"words":[{"text":"aur","start":27.592,"end":27.767,"hi":null},{"text":"RAAT","start":27.767,"end":28.063,"hi":null},{"text":"bina","start":28.063,"end":28.37,"hi":null},{"text":"ruke","start":28.37,"end":28.644,"hi":null}]},{"start":28.644,"end":29.708,"words":[{"text":"sirf","start":28.644,"end":28.952,"hi":null},{"text":"screen","start":28.952,"end":29.335,"hi":null},{"text":"dekhte","start":29.335,"end":29.708,"hi":null}]},{"start":29.708,"end":30.15,"words":[{"text":"hue!","start":29.708,"end":30.015,"hi":null}]},{"start":30.559,"end":31.513,"words":[{"text":"Ab","start":30.559,"end":30.723,"hi":null},{"text":"sach","start":30.734,"end":30.986,"hi":null},{"text":"batao,","start":30.997,"end":31.458,"hi":null}]},{"start":31.513,"end":32.851,"words":[{"text":"apna","start":31.513,"end":31.842,"hi":null},{"text":"daily","start":31.842,"end":32.149,"hi":null},{"text":"SCREEN","start":32.149,"end":32.543,"hi":"GOLD"},{"text":"TIME","start":32.544,"end":32.829,"hi":"GOLD"}]},{"start":32.851,"end":33.646,"words":[{"text":"kitna","start":32.851,"end":33.19,"hi":null},{"text":"hai?","start":33.19,"end":33.486,"hi":null}]},{"start":34.632,"end":35.454,"words":[{"text":"COMMENT","start":34.632,"end":34.939,"hi":"CRIMSON"},{"text":"mein","start":34.939,"end":35.103,"hi":null},{"text":"NUMBER","start":35.103,"end":35.454,"hi":"GOLD"}]},{"start":35.454,"end":36.002,"words":[{"text":"likho,","start":35.454,"end":35.805,"hi":null}]},{"start":36.002,"end":37.307,"words":[{"text":"aur","start":36.002,"end":36.167,"hi":null},{"text":"aise","start":36.244,"end":36.54,"hi":null},{"text":"smart","start":36.54,"end":36.912,"hi":null},{"text":"facts","start":36.912,"end":37.307,"hi":null}]},{"start":37.307,"end":37.713,"words":[{"text":"ke","start":37.307,"end":37.461,"hi":null},{"text":"liye","start":37.483,"end":37.691,"hi":null}]},{"start":37.713,"end":39.17,"words":[{"text":"ABHI","start":37.713,"end":37.987,"hi":null},{"text":"SUBSCRIBE","start":37.987,"end":38.59,"hi":"CRIMSON"},{"text":"karo!","start":38.612,"end":38.93,"hi":null}]}];
+const CUES = [6.5, 13.05, 21.14, 27.55];
+const CAPTION_PAGES = [{"start":0.1,"end":1.973,"words":[{"text":"3-sec","start":0.1,"end":0.582,"hi":"CRIMSON"},{"text":"QUIZ:","start":0.635,"end":1.117,"hi":"GOLD"},{"text":"lose","start":1.17,"end":1.652,"hi":null},{"text":"15","start":1.706,"end":1.946,"hi":"CRIMSON"}]},{"start":1.973,"end":4.248,"words":[{"text":"MIN/DAY","start":1.973,"end":2.696,"hi":"GOLD"},{"text":"scrolling","start":2.776,"end":3.86,"hi":null},{"text":"10","start":3.98,"end":4.221,"hi":"CRIMSON"}]},{"start":4.248,"end":6.393,"words":[{"text":"HRS","start":4.248,"end":4.609,"hi":"GOLD"},{"text":"or","start":4.649,"end":4.89,"hi":null},{"text":"90+","start":4.917,"end":5.157,"hi":"CRIMSON"},{"text":"HRS/YEAR?","start":5.184,"end":6.233,"hi":"GOLD"}]},{"start":6.9,"end":8.952,"words":[{"text":"We","start":6.9,"end":7.117,"hi":null},{"text":"audited","start":7.141,"end":7.902,"hi":null},{"text":"a","start":7.986,"end":8.203,"hi":null},{"text":"365-DAY","start":8.228,"end":8.879,"hi":"CRIMSON"}]},{"start":8.952,"end":11.003,"words":[{"text":"CSV","start":8.952,"end":9.278,"hi":"GOLD"},{"text":"file","start":9.314,"end":9.748,"hi":null},{"text":"tracking","start":9.797,"end":10.666,"hi":null},{"text":"15","start":10.762,"end":10.979,"hi":"CRIMSON"}]},{"start":11.003,"end":12.967,"words":[{"text":"MIN","start":11.003,"end":11.329,"hi":"GOLD"},{"text":"daily","start":11.366,"end":11.909,"hi":null},{"text":"scroll!","start":11.969,"end":12.807,"hi":null}]},{"start":13.45,"end":15.694,"words":[{"text":"Look","start":13.45,"end":14.071,"hi":null},{"text":"at","start":14.14,"end":14.451,"hi":null},{"text":"the","start":14.486,"end":14.952,"hi":null},{"text":"MATH:","start":15.003,"end":15.625,"hi":"GOLD"}]},{"start":15.694,"end":17.247,"words":[{"text":"15","start":15.694,"end":16.004,"hi":"CRIMSON"},{"text":"×","start":16.039,"end":16.35,"hi":null},{"text":"365","start":16.384,"end":16.85,"hi":"CRIMSON"},{"text":"=","start":16.902,"end":17.213,"hi":null}]},{"start":17.247,"end":20.009,"words":[{"text":"5,475","start":17.247,"end":17.869,"hi":"CRIMSON"},{"text":"TOTAL","start":17.938,"end":18.714,"hi":"GOLD"},{"text":"MINUTES","start":18.801,"end":19.888,"hi":"GOLD"}]},{"start":20.009,"end":21.056,"words":[{"text":"lost!","start":20.009,"end":20.896,"hi":null}]},{"start":21.545,"end":23.262,"words":[{"text":"That","start":21.545,"end":21.987,"hi":null},{"text":"equals","start":22.036,"end":22.698,"hi":null},{"text":"91.25","start":22.771,"end":23.213,"hi":"CRIMSON"}]},{"start":23.262,"end":24.856,"words":[{"text":"HOURS","start":23.262,"end":23.814,"hi":"GOLD"},{"text":"nearly","start":23.875,"end":24.538,"hi":null},{"text":"4","start":24.611,"end":24.832,"hi":"CRIMSON"}]},{"start":24.856,"end":27.45,"words":[{"text":"STRAIGHT","start":24.856,"end":25.74,"hi":"GOLD"},{"text":"DAYS","start":25.838,"end":26.279,"hi":"GOLD"},{"text":"nonstop!","start":26.328,"end":27.29,"hi":null}]},{"start":27.947,"end":30.109,"words":[{"text":"Check","start":27.947,"end":28.519,"hi":null},{"text":"yours:","start":28.583,"end":29.155,"hi":null},{"text":"COMMENT","start":29.219,"end":30.02,"hi":"GOLD"}]},{"start":30.109,"end":32.398,"words":[{"text":"SCREEN","start":30.109,"end":30.796,"hi":"GOLD"},{"text":"TIME","start":30.872,"end":31.33,"hi":"GOLD"},{"text":"below","start":31.381,"end":31.953,"hi":null},{"text":"and","start":32.017,"end":32.36,"hi":null}]},{"start":32.398,"end":33.785,"words":[{"text":"SUBSCRIBE!","start":32.398,"end":33.625,"hi":"GOLD"}]}];
 
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -130,12 +130,12 @@ function draw(frame) {
 
   if (t < CUES[0]) {
     // SHOT 1: 3-Sec Math Mind-Trap (10 hrs vs 90 hrs?)
-    drawFactBadge('badge_q', '3 SEC DIMAAG LAGAO: 15 MIN / DAY', W / 2, 238, GOLD_BRIGHT, INK, -0.02);
+    drawFactBadge('badge_q', '3-SECOND QUIZ: 15 MIN / DAY', W / 2, 238, GOLD_BRIGHT, INK, -0.02);
 
     // Big Stopwatch/Phone Screen Card showing 15:00/day
     pillPath(ctx, 290, 460, 500, 320, 32); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = CYAN; ctx.stroke();
     ctx.fillStyle = CYAN; ctx.font = FONT_UI.replace('{s}', 82); ctx.textAlign = 'center'; ctx.fillText('15 MIN', W / 2, 595);
-    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 28); ctx.fillText('ROZ × 365 DAYS = ???', W / 2, 695);
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 28); ctx.fillText('DAILY × 365 DAYS = ???', W / 2, 695);
     claim('phone_q', 'keep', 280, 450, 520, 340);
 
     // Choice Cards A vs B
@@ -167,12 +167,12 @@ function draw(frame) {
       if (pRow > 0.1) { ctx.fillStyle = r.col; ctx.fillText(r.txt, 155, 495 + idx * 72); }
     });
     claim('csv_panel', 'keep', 100, 410, 880, 510);
-    drawStatMeter('rows_meter', 'TOTAL CSV ROWS', '365 DAYS VERIFIED', 1.0, TEAL, 140, 1020, 800, 124, easeOut(prog(t, CUES[0] + 0.3, 14.2)));
+    drawStatMeter('rows_meter', 'TOTAL CSV ROWS', '365 DAYS VERIFIED', 1.0, TEAL, 140, 1020, 800, 124, easeOut(prog(t, CUES[0] + 0.3, CUES[1] - 0.5)));
 
   } else if (t < CUES[2]) {
     // SHOT 3: 15 × 365 = 5,475 MIN Live Counter!
     drawFactBadge('badge_math', '15 × 365 = 5,475 MINUTES!', W / 2, 238, CRIMSON, PAPER, -0.015);
-    const mp = easeOut(prog(t, CUES[1] + 0.3, 21.0));
+    const mp = easeOut(prog(t, CUES[1] + 0.3, CUES[2] - 0.5));
     const curMin = Math.round(lerp(0, 5475, mp));
     pillPath(ctx, 130, 480, 820, 340, 28); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
     ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 116); ctx.textAlign = 'center';
@@ -193,26 +193,26 @@ function draw(frame) {
     ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 28); ctx.fillText('DAYS NONSTOP', 765, 695);
     claim('hrs_cards', 'keep', 110, 440, 860, 380);
 
-    drawStatMeter('weekend_meter', 'NO SLEEP CONTINUOUS SCROLL', 'ZERO BREAKS!', 1.0, GOLD, 140, 960, 800, 126, easeOut(prog(t, CUES[2] + 0.3, 29.0)));
+    drawStatMeter('weekend_meter', 'NO SLEEP CONTINUOUS SCROLL', 'ZERO BREAKS!', 1.0, GOLD, 140, 960, 800, 126, easeOut(prog(t, CUES[2] + 0.3, CUES[3] - 0.5)));
 
   } else {
     // SHOT 5: Mind Check Challenge — Comment Your Daily Screen Time + Subscribe!
-    drawFactBadge('badge_check', 'APNA SCREEN TIME CHECK KARO!', W / 2, 238, CYAN, INK, -0.015);
+    drawFactBadge('badge_check', 'CHECK YOUR DAILY SCREEN TIME!', W / 2, 238, CYAN, INK, -0.015);
     pillPath(ctx, 160, 480, 760, 310, 26); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = TEAL; ctx.stroke();
     ctx.fillStyle = TEAL; ctx.font = FONT_UI.replace('{s}', 46); ctx.textAlign = 'center'; ctx.fillText('YOU SPENT 40s SMARTLY!', W / 2, 585);
     ctx.fillStyle = CARD; ctx.font = FONT_UI.replace('{s}', 28); ctx.fillText('AVERAGE: 15 MIN -> 91.25 HRS/YR', W / 2, 680);
     claim('smart_end', 'keep', 150, 470, 780, 330);
-    drawStatMeter('goal_meter', 'DAILY AUDIT CHALLENGE', 'COMMENT YOUR HRS!', 1.0, TEAL, 140, 940, 800, 124, easeOut(prog(t, CUES[3] + 0.2, 37.5)));
+    drawStatMeter('goal_meter', 'DAILY AUDIT CHALLENGE', 'COMMENT YOUR HRS!', 1.0, TEAL, 140, 940, 800, 124, easeOut(prog(t, CUES[3] + 0.2, CUES[3] + 3.2)));
 
-    if (t >= 39.30) {
-      drawQuestPill('quest_ep10_end', 'ASK + SUB', 'COMMENT YOUR SCREEN TIME · SUBSCRIBE NOW!', '#1E1B4B', GOLD_BRIGHT, 95, 1295, 890, 68, back(prog(t, 39.30, 39.70)));
-      const p = back(prog(t, 39.30, 39.80));
+    if (t >= 33.92) {
+      drawQuestPill('quest_ep10_end', 'ASK + SUB', 'COMMENT YOUR SCREEN TIME · SUBSCRIBE NOW!', '#1E1B4B', GOLD_BRIGHT, 95, 1295, 890, 68, back(prog(t, 33.92, 34.32)));
+      const p = back(prog(t, 33.92, 34.42));
       const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
       ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));
       pillPath(ctx, bx + 6, by + 10, bw, bh, 24); ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fill();
       pillPath(ctx, bx, by, bw, bh, 24); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
       ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 33); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillText('CHHOTE 15 MIN SE POORA SAAL BANTA HAI!', W / 2, by + bh / 2 + 2);
+      ctx.fillText('TINY 15-MIN HABITS SHAPE AN ENTIRE YEAR!', W / 2, by + bh / 2 + 2);
       ctx.restore();
       claim('closing_badge', 'text', bx, by, bw, bh);
     }

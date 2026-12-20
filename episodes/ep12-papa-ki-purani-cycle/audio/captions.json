@@ -1,637 +1,511 @@
 [
   {
-    "start": 0.094,
-    "end": 1.176,
+    "start": 0.1,
+    "end": 1.442,
     "words": [
       {
-        "text": "1",
-        "start": 0.094,
-        "end": 0.256,
-        "hi": "CRIMSON"
+        "text": "On",
+        "start": 0.1,
+        "end": 0.254,
+        "hi": null
       },
       {
         "text": "JAN",
-        "start": 0.274,
-        "end": 0.518,
+        "start": 0.271,
+        "end": 0.501,
         "hi": "GOLD"
       },
       {
-        "text": "ki",
-        "start": 0.545,
-        "end": 0.707,
-        "hi": null
+        "text": "1",
+        "start": 0.527,
+        "end": 0.681,
+        "hi": "CRIMSON"
       },
       {
-        "text": "subah",
-        "start": 0.725,
-        "end": 1.131,
+        "text": "morning,",
+        "start": 0.698,
+        "end": 1.367,
         "hi": null
       }
     ]
   },
   {
-    "start": 1.176,
-    "end": 2.618,
+    "start": 1.442,
+    "end": 3.211,
     "words": [
       {
-        "text": "sab",
-        "start": 1.176,
-        "end": 1.419,
+        "text": "neighbors",
+        "start": 1.442,
+        "end": 2.134,
         "hi": null
       },
       {
-        "text": "nayi",
-        "start": 1.446,
-        "end": 1.771,
+        "text": "washed",
+        "start": 2.21,
+        "end": 2.671,
         "hi": null
       },
       {
-        "text": "CAR",
-        "start": 1.807,
-        "end": 2.05,
+        "text": "CARS,",
+        "start": 2.723,
+        "end": 3.162,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 3.211,
+    "end": 4.748,
+    "words": [
+      {
+        "text": "while",
+        "start": 3.211,
+        "end": 3.595,
+        "hi": null
+      },
+      {
+        "text": "Dad",
+        "start": 3.638,
+        "end": 3.868,
+        "hi": null
+      },
+      {
+        "text": "cleaned",
+        "start": 3.894,
+        "end": 4.432,
+        "hi": null
+      },
+      {
+        "text": "his",
+        "start": 4.492,
+        "end": 4.722,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 4.748,
+    "end": 5.834,
+    "words": [
+      {
+        "text": "OLD",
+        "start": 4.748,
+        "end": 4.978,
         "hi": "GOLD"
       },
       {
-        "text": "chamka",
-        "start": 2.077,
-        "end": 2.564,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 2.618,
-    "end": 4.035,
-    "words": [
-      {
-        "text": "rahe",
-        "start": 2.618,
-        "end": 2.943,
-        "hi": null
-      },
-      {
-        "text": "the,",
-        "start": 2.979,
-        "end": 3.361,
-        "hi": null
-      },
-      {
-        "text": "par",
-        "start": 3.404,
-        "end": 3.647,
-        "hi": null
-      },
-      {
-        "text": "Papa",
-        "start": 3.674,
-        "end": 3.999,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 4.035,
-    "end": 5.657,
-    "words": [
-      {
-        "text": "purani",
-        "start": 4.035,
-        "end": 4.522,
-        "hi": null
-      },
-      {
-        "text": "CYCLE",
-        "start": 4.576,
-        "end": 4.981,
+        "text": "BICYCLE.",
+        "start": 5.004,
+        "end": 5.674,
         "hi": "GOLD"
-      },
+      }
+    ]
+  },
+  {
+    "start": 6.298,
+    "end": 7.427,
+    "words": [
       {
-        "text": "saaf",
-        "start": 5.026,
-        "end": 5.351,
+        "text": "His",
+        "start": 6.298,
+        "end": 6.505,
         "hi": null
       },
       {
-        "text": "kar",
-        "start": 5.387,
-        "end": 5.63,
+        "text": "son",
+        "start": 6.528,
+        "end": 6.735,
+        "hi": null
+      },
+      {
+        "text": "asked,",
+        "start": 6.758,
+        "end": 7.222,
+        "hi": null
+      },
+      {
+        "text": "I",
+        "start": 7.273,
+        "end": 7.411,
         "hi": null
       }
     ]
   },
   {
-    "start": 5.657,
-    "end": 6.55,
+    "start": 7.427,
+    "end": 8.479,
     "words": [
       {
-        "text": "rahe",
-        "start": 5.657,
-        "end": 5.982,
+        "text": "have",
+        "start": 7.427,
+        "end": 7.703,
         "hi": null
       },
       {
-        "text": "the.",
-        "start": 6.018,
-        "end": 6.401,
+        "text": "a",
+        "start": 7.734,
+        "end": 7.872,
         "hi": null
-      }
-    ]
-  },
-  {
-    "start": 6.987,
-    "end": 7.96,
-    "words": [
-      {
-        "text": "Bete",
-        "start": 6.987,
-        "end": 7.279,
-        "hi": null
-      },
-      {
-        "text": "ne",
-        "start": 7.311,
-        "end": 7.457,
-        "hi": null
-      },
-      {
-        "text": "kaha",
-        "start": 7.473,
-        "end": 7.765,
-        "hi": null
-      },
-      {
-        "text": "ab",
-        "start": 7.797,
-        "end": 7.943,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 7.96,
-    "end": 9.013,
-    "words": [
-      {
-        "text": "toh",
-        "start": 7.96,
-        "end": 8.178,
-        "hi": null
-      },
-      {
-        "text": "MERI",
-        "start": 8.203,
-        "end": 8.495,
-        "hi": "GOLD"
       },
       {
         "text": "JOB",
-        "start": 8.527,
-        "end": 8.746,
+        "start": 7.887,
+        "end": 8.094,
         "hi": "GOLD"
       },
       {
-        "text": "lag",
-        "start": 8.77,
-        "end": 8.989,
+        "text": "now,",
+        "start": 8.117,
+        "end": 8.443,
         "hi": null
       }
     ]
   },
   {
-    "start": 9.013,
-    "end": 10.368,
+    "start": 8.479,
+    "end": 9.553,
     "words": [
       {
-        "text": "gayi",
-        "start": 9.013,
-        "end": 9.305,
+        "text": "why",
+        "start": 8.479,
+        "end": 8.686,
         "hi": null
       },
       {
-        "text": "hai,",
-        "start": 9.337,
-        "end": 9.681,
+        "text": "not",
+        "start": 8.709,
+        "end": 8.916,
         "hi": null
       },
       {
-        "text": "is",
-        "start": 9.72,
-        "end": 9.865,
-        "hi": null
-      },
-      {
-        "text": "purani",
-        "start": 9.882,
-        "end": 10.319,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 10.368,
-    "end": 11.584,
-    "words": [
-      {
-        "text": "cycle",
-        "start": 10.368,
-        "end": 10.733,
-        "hi": null
-      },
-      {
-        "text": "ko",
-        "start": 10.773,
-        "end": 10.919,
-        "hi": null
-      },
-      {
-        "text": "BECH",
-        "start": 10.935,
-        "end": 11.227,
+        "text": "SELL",
+        "start": 8.939,
+        "end": 9.215,
         "hi": "GOLD"
       },
       {
-        "text": "kyun",
-        "start": 11.259,
-        "end": 11.551,
+        "text": "this",
+        "start": 9.246,
+        "end": 9.522,
         "hi": null
       }
     ]
   },
   {
-    "start": 11.584,
-    "end": 12.48,
+    "start": 9.553,
+    "end": 10.72,
     "words": [
       {
-        "text": "nahi",
-        "start": 11.584,
-        "end": 11.875,
+        "text": "old",
+        "start": 9.553,
+        "end": 9.76,
         "hi": null
       },
       {
-        "text": "dete?",
-        "start": 11.908,
-        "end": 12.325,
+        "text": "scrap",
+        "start": 9.783,
+        "end": 10.128,
+        "hi": null
+      },
+      {
+        "text": "bike?",
+        "start": 10.167,
+        "end": 10.561,
         "hi": null
       }
     ]
   },
   {
-    "start": 12.915,
-    "end": 14.621,
+    "start": 11.155,
+    "end": 12.495,
     "words": [
       {
-        "text": "Papa",
-        "start": 12.915,
-        "end": 13.262,
+        "text": "Dad",
+        "start": 11.155,
+        "end": 11.396,
         "hi": null
       },
       {
-        "text": "bole,",
-        "start": 13.3,
-        "end": 13.795,
+        "text": "smiled:",
+        "start": 11.423,
+        "end": 11.905,
         "hi": null
       },
       {
-        "text": "isi",
-        "start": 13.85,
-        "end": 14.11,
+        "text": "riding",
+        "start": 11.959,
+        "end": 12.441,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 12.495,
+    "end": 13.924,
+    "words": [
+      {
+        "text": "this",
+        "start": 12.495,
+        "end": 12.817,
         "hi": null
       },
       {
-        "text": "TOOTI",
-        "start": 14.139,
-        "end": 14.572,
+        "text": "WORN",
+        "start": 12.852,
+        "end": 13.174,
         "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 14.621,
-    "end": 16.161,
-    "words": [
+      },
       {
-        "text": "gaddi",
-        "start": 14.621,
-        "end": 15.054,
+        "text": "seat",
+        "start": 13.21,
+        "end": 13.531,
         "hi": null
       },
       {
-        "text": "par",
-        "start": 15.102,
-        "end": 15.362,
-        "hi": null
-      },
-      {
-        "text": "baithkar",
-        "start": 15.391,
-        "end": 16.084,
+        "text": "paid",
+        "start": 13.567,
+        "end": 13.889,
         "hi": null
       }
     ]
   },
   {
-    "start": 16.161,
-    "end": 17.702,
+    "start": 13.924,
+    "end": 15.354,
     "words": [
       {
-        "text": "maine",
-        "start": 16.161,
-        "end": 16.594,
+        "text": "your",
+        "start": 13.924,
+        "end": 14.246,
         "hi": null
       },
       {
-        "text": "teri",
-        "start": 16.642,
-        "end": 16.989,
-        "hi": null
+        "text": "FIRST",
+        "start": 14.282,
+        "end": 14.684,
+        "hi": "GOLD"
       },
       {
         "text": "COLLEGE",
-        "start": 17.028,
-        "end": 17.634,
+        "start": 14.728,
+        "end": 15.291,
         "hi": "GOLD"
       }
     ]
   },
   {
-    "start": 17.702,
-    "end": 19.13,
+    "start": 15.354,
+    "end": 16.214,
     "words": [
       {
-        "text": "FEES",
-        "start": 17.702,
-        "end": 18.048,
+        "text": "TUITION!",
+        "start": 15.354,
+        "end": 16.054,
         "hi": "GOLD"
-      },
-      {
-        "text": "bhari",
-        "start": 18.087,
-        "end": 18.52,
-        "hi": null
-      },
-      {
-        "text": "thi!",
-        "start": 18.568,
-        "end": 18.977,
-        "hi": null
       }
     ]
   },
   {
-    "start": 19.566,
-    "end": 21.223,
+    "start": 16.682,
+    "end": 17.968,
     "words": [
       {
-        "text": "Baarish",
-        "start": 19.566,
-        "end": 20.115,
+        "text": "When",
+        "start": 16.682,
+        "end": 16.926,
         "hi": null
       },
       {
-        "text": "mein",
-        "start": 20.177,
-        "end": 20.491,
-        "hi": null
-      },
-      {
-        "text": "jab",
-        "start": 20.525,
-        "end": 20.761,
+        "text": "the",
+        "start": 16.953,
+        "end": 17.135,
         "hi": null
       },
       {
         "text": "CHAIN",
-        "start": 20.787,
-        "end": 21.18,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 21.223,
-    "end": 22.681,
-    "words": [
-      {
-        "text": "utri,",
-        "start": 21.223,
-        "end": 21.672,
-        "hi": null
-      },
-      {
-        "text": "usi",
-        "start": 21.722,
-        "end": 21.957,
-        "hi": null
-      },
-      {
-        "text": "din",
-        "start": 21.983,
-        "end": 22.219,
-        "hi": null
-      },
-      {
-        "text": "kasam",
-        "start": 22.245,
-        "end": 22.637,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 22.681,
-    "end": 24.251,
-    "words": [
-      {
-        "text": "khaayi",
-        "start": 22.681,
-        "end": 23.152,
-        "hi": null
-      },
-      {
-        "text": "ki",
-        "start": 23.204,
-        "end": 23.361,
-        "hi": null
-      },
-      {
-        "text": "tujhe",
-        "start": 23.379,
-        "end": 23.771,
-        "hi": null
-      },
-      {
-        "text": "kabhi",
-        "start": 23.815,
-        "end": 24.207,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 24.251,
-    "end": 25.646,
-    "words": [
-      {
-        "text": "PAIDAL",
-        "start": 24.251,
-        "end": 24.722,
+        "start": 17.156,
+        "end": 17.46,
         "hi": "GOLD"
       },
       {
-        "text": "nahi",
-        "start": 24.774,
-        "end": 25.088,
-        "hi": null
-      },
-      {
-        "text": "chalne",
-        "start": 25.123,
-        "end": 25.594,
+        "text": "snapped",
+        "start": 17.494,
+        "end": 17.92,
         "hi": null
       }
     ]
   },
   {
-    "start": 25.646,
-    "end": 26.333,
+    "start": 17.968,
+    "end": 18.963,
     "words": [
       {
-        "text": "dunga.",
-        "start": 25.646,
-        "end": 26.173,
+        "text": "in",
+        "start": 17.968,
+        "end": 18.089,
+        "hi": null
+      },
+      {
+        "text": "rain,",
+        "start": 18.103,
+        "end": 18.451,
+        "hi": null
+      },
+      {
+        "text": "I",
+        "start": 18.49,
+        "end": 18.611,
+        "hi": null
+      },
+      {
+        "text": "swore",
+        "start": 18.625,
+        "end": 18.929,
         "hi": null
       }
     ]
   },
   {
-    "start": 26.776,
-    "end": 28.292,
+    "start": 18.963,
+    "end": 20.114,
     "words": [
       {
-        "text": "Tumne",
-        "start": 26.776,
-        "end": 27.177,
+        "text": "you",
+        "start": 18.963,
+        "end": 19.146,
         "hi": null
       },
       {
-        "text": "bhi",
-        "start": 27.222,
-        "end": 27.463,
+        "text": "would",
+        "start": 19.166,
+        "end": 19.471,
         "hi": null
       },
       {
-        "text": "shuru",
-        "start": 27.489,
-        "end": 27.891,
-        "hi": null
+        "text": "NEVER",
+        "start": 19.505,
+        "end": 19.809,
+        "hi": "GOLD"
       },
       {
-        "text": "mein",
-        "start": 27.935,
-        "end": 28.256,
+        "text": "walk",
+        "start": 19.843,
+        "end": 20.087,
         "hi": null
       }
     ]
   },
   {
-    "start": 28.292,
-    "end": 29.515,
+    "start": 20.114,
+    "end": 20.68,
     "words": [
       {
-        "text": "galat",
-        "start": 28.292,
-        "end": 28.694,
-        "hi": null
-      },
-      {
-        "text": "socha",
-        "start": 28.738,
-        "end": 29.139,
-        "hi": null
-      },
-      {
-        "text": "na?",
-        "start": 29.184,
-        "end": 29.482,
+        "text": "alone.",
+        "start": 20.114,
+        "end": 20.523,
         "hi": null
       }
     ]
   },
   {
-    "start": 29.515,
-    "end": 30.675,
+    "start": 21.118,
+    "end": 22.317,
     "words": [
       {
-        "text": "Aaj",
-        "start": 29.515,
-        "end": 29.756,
+        "text": "Did",
+        "start": 21.118,
+        "end": 21.349,
         "hi": null
       },
       {
-        "text": "Papa",
-        "start": 29.783,
-        "end": 30.104,
+        "text": "you",
+        "start": 21.375,
+        "end": 21.606,
         "hi": null
       },
       {
-        "text": "ke",
-        "start": 30.14,
-        "end": 30.3,
+        "text": "judge",
+        "start": 21.632,
+        "end": 22.017,
         "hi": null
       },
       {
-        "text": "liye",
-        "start": 30.318,
-        "end": 30.639,
+        "text": "too",
+        "start": 22.06,
+        "end": 22.291,
         "hi": null
       }
     ]
   },
   {
-    "start": 30.675,
-    "end": 32.102,
+    "start": 22.317,
+    "end": 22.807,
     "words": [
+      {
+        "text": "fast?",
+        "start": 22.317,
+        "end": 22.758,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 22.807,
+    "end": 23.663,
+    "words": [
+      {
+        "text": "Drop",
+        "start": 22.807,
+        "end": 23.115,
+        "hi": null
+      },
+      {
+        "text": "a",
+        "start": 23.149,
+        "end": 23.303,
+        "hi": null
+      },
       {
         "text": "❤️",
-        "start": 30.675,
-        "end": 30.835,
+        "start": 23.32,
+        "end": 23.475,
         "hi": null
       },
       {
-        "text": "COMMENT",
-        "start": 30.853,
-        "end": 31.415,
-        "hi": "GOLD"
-      },
-      {
-        "text": "karo",
-        "start": 31.477,
-        "end": 31.798,
-        "hi": null
-      },
-      {
-        "text": "aur",
-        "start": 31.834,
-        "end": 32.075,
+        "text": "in",
+        "start": 23.492,
+        "end": 23.646,
         "hi": null
       }
     ]
   },
   {
-    "start": 32.102,
-    "end": 33.523,
+    "start": 23.663,
+    "end": 24.605,
     "words": [
       {
-        "text": "SUBSCRIBE",
-        "start": 32.102,
-        "end": 32.824,
+        "text": "COMMENTS",
+        "start": 23.663,
+        "end": 24.28,
         "hi": "GOLD"
       },
       {
-        "text": "karo!",
-        "start": 32.904,
-        "end": 33.363,
+        "text": "and",
+        "start": 24.348,
+        "end": 24.58,
         "hi": null
+      }
+    ]
+  },
+  {
+    "start": 24.605,
+    "end": 25.591,
+    "words": [
+      {
+        "text": "SUBSCRIBE!",
+        "start": 24.605,
+        "end": 25.431,
+        "hi": "GOLD"
       }
     ]
   }

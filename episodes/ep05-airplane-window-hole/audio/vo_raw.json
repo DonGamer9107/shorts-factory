@@ -1,541 +1,471 @@
 {
-  "duration": 34.481,
-  "model": "edge-tts:hi-IN-MadhurNeural",
+  "duration": 29.29,
+  "model": "edge-tts:en-US-AndrewNeural",
   "original_words": [
     {
-      "text": "पैंतीस",
-      "start_time": 0.094,
-      "end_time": 0.554
+      "text": "Thirty",
+      "start_time": 0.1,
+      "end_time": 0.418
     },
     {
-      "text": "हज़ार",
-      "start_time": 0.554,
-      "end_time": 0.894
+      "text": "five",
+      "start_time": 0.43,
+      "end_time": 0.736
     },
     {
-      "text": "फीट",
-      "start_time": 0.894,
-      "end_time": 1.201
+      "text": "thousand",
+      "start_time": 0.748,
+      "end_time": 1.123
     },
     {
-      "text": "ऊपर",
-      "start_time": 1.245,
-      "end_time": 1.574
+      "text": "feet",
+      "start_time": 1.134,
+      "end_time": 1.316
     },
     {
-      "text": "हवा",
-      "start_time": 1.574,
-      "end_time": 1.87
+      "text": "above",
+      "start_time": 1.327,
+      "end_time": 1.566
     },
     {
-      "text": "का",
-      "start_time": 1.881,
-      "end_time": 2.035
+      "text": "ground",
+      "start_time": 1.577,
+      "end_time": 1.941
     },
     {
-      "text": "दबाव",
-      "start_time": 2.035,
-      "end_time": 2.44
+      "text": "air",
+      "start_time": 2.35,
+      "end_time": 2.43
     },
     {
-      "text": "जानलेवा",
-      "start_time": 2.44,
-      "end_time": 2.967
+      "text": "pressure",
+      "start_time": 2.441,
+      "end_time": 2.805
     },
     {
-      "text": "होता",
-      "start_time": 2.967,
-      "end_time": 3.274
+      "text": "outside",
+      "start_time": 2.816,
+      "end_time": 3.225
     },
     {
-      "text": "है",
-      "start_time": 3.274,
-      "end_time": 3.493
+      "text": "is",
+      "start_time": 3.236,
+      "end_time": 3.339
     },
     {
-      "text": "फिर",
-      "start_time": 3.756,
-      "end_time": 3.91
+      "text": "deadly",
+      "start_time": 3.35,
+      "end_time": 3.748
     },
     {
-      "text": "प्लेन",
-      "start_time": 3.921,
-      "end_time": 4.206
+      "text": "so",
+      "start_time": 4.055,
+      "end_time": 4.168
     },
     {
-      "text": "की",
-      "start_time": 4.239,
-      "end_time": 4.348
+      "text": "why",
+      "start_time": 4.18,
+      "end_time": 4.305
     },
     {
-      "text": "खिड़की",
-      "start_time": 4.348,
-      "end_time": 4.699
+      "text": "does",
+      "start_time": 4.316,
+      "end_time": 4.441
     },
     {
-      "text": "में",
-      "start_time": 4.743,
-      "end_time": 4.897
+      "text": "your",
+      "start_time": 4.452,
+      "end_time": 4.532
     },
     {
-      "text": "ये",
-      "start_time": 4.896,
-      "end_time": 5.061
+      "text": "plane",
+      "start_time": 4.543,
+      "end_time": 4.827
     },
     {
-      "text": "छोटा",
-      "start_time": 5.094,
-      "end_time": 5.434
+      "text": "window",
+      "start_time": 4.839,
+      "end_time": 5.157
     },
     {
-      "text": "सा",
-      "start_time": 5.434,
-      "end_time": 5.609
+      "text": "have",
+      "start_time": 5.168,
+      "end_time": 5.327
     },
     {
-      "text": "छेद",
-      "start_time": 5.642,
-      "end_time": 5.938
+      "text": "a",
+      "start_time": 5.339,
+      "end_time": 5.399
     },
     {
-      "text": "क्यों",
-      "start_time": 5.96,
-      "end_time": 6.125
+      "text": "tiny",
+      "start_time": 5.407,
+      "end_time": 5.714
     },
     {
-      "text": "होता",
-      "start_time": 6.125,
-      "end_time": 6.453
-    },
-    {
-      "text": "है",
-      "start_time": 6.454,
-      "end_time": 6.717
+      "text": "hole",
+      "start_time": 5.725,
+      "end_time": 6.077
     },
     {
       "text": "pause",
-      "start_time": 6.867,
-      "end_time": 6.867
+      "start_time": 6.227,
+      "end_time": 6.227
     },
     {
-      "text": "असल",
-      "start_time": 7.261,
-      "end_time": 7.546
+      "text": "Actually",
+      "start_time": 6.627,
+      "end_time": 7.195
     },
     {
-      "text": "में",
-      "start_time": 7.546,
-      "end_time": 7.699
+      "text": "airplane",
+      "start_time": 7.286,
+      "end_time": 7.661
     },
     {
-      "text": "हवाई",
-      "start_time": 7.699,
-      "end_time": 8.094
+      "text": "windows",
+      "start_time": 7.672,
+      "end_time": 8.036
     },
     {
-      "text": "जहाज़",
-      "start_time": 8.094,
-      "end_time": 8.533
+      "text": "are",
+      "start_time": 8.047,
+      "end_time": 8.138
     },
     {
-      "text": "की",
-      "start_time": 8.533,
-      "end_time": 8.664
+      "text": "not",
+      "start_time": 8.15,
+      "end_time": 8.354
     },
     {
-      "text": "खिड़की",
-      "start_time": 8.664,
-      "end_time": 9.015
+      "text": "glass",
+      "start_time": 8.366,
+      "end_time": 8.866
     },
     {
-      "text": "कांच",
-      "start_time": 9.048,
-      "end_time": 9.388
+      "text": "they",
+      "start_time": 9.104,
+      "end_time": 9.195
     },
     {
-      "text": "की",
-      "start_time": 9.388,
-      "end_time": 9.52
+      "text": "are",
+      "start_time": 9.207,
+      "end_time": 9.309
     },
     {
-      "text": "नहीं",
-      "start_time": 9.531,
-      "end_time": 9.925
+      "text": "built",
+      "start_time": 9.332,
+      "end_time": 9.525
     },
     {
-      "text": "बल्कि",
-      "start_time": 10.145,
-      "end_time": 10.517
+      "text": "from",
+      "start_time": 9.536,
+      "end_time": 9.672
     },
     {
-      "text": "स्ट्रेच्ड",
-      "start_time": 10.517,
-      "end_time": 10.923
+      "text": "three",
+      "start_time": 9.684,
+      "end_time": 9.934
     },
     {
-      "text": "एक्रिलिक",
-      "start_time": 10.989,
-      "end_time": 11.395
+      "text": "tough",
+      "start_time": 9.945,
+      "end_time": 10.195
     },
     {
-      "text": "की",
-      "start_time": 11.395,
-      "end_time": 11.537
+      "text": "layers",
+      "start_time": 10.207,
+      "end_time": 10.525
     },
     {
-      "text": "तीन",
-      "start_time": 11.603,
-      "end_time": 11.844
+      "text": "of",
+      "start_time": 10.536,
+      "end_time": 10.616
     },
     {
-      "text": "परतों",
-      "start_time": 11.855,
-      "end_time": 12.206
+      "text": "stretched",
+      "start_time": 10.627,
+      "end_time": 10.979
     },
     {
-      "text": "से",
-      "start_time": 12.206,
-      "end_time": 12.36
-    },
-    {
-      "text": "बनी",
-      "start_time": 12.36,
-      "end_time": 12.612
-    },
-    {
-      "text": "होती",
-      "start_time": 12.623,
-      "end_time": 12.941
-    },
-    {
-      "text": "है",
-      "start_time": 12.941,
-      "end_time": 13.215
+      "text": "acrylic",
+      "start_time": 10.991,
+      "end_time": 11.422
     },
     {
       "text": "pause",
-      "start_time": 13.365,
-      "end_time": 13.365
+      "start_time": 11.572,
+      "end_time": 11.572
     },
     {
-      "text": "बाहरी",
-      "start_time": 13.759,
-      "end_time": 14.121
+      "text": "The",
+      "start_time": 11.972,
+      "end_time": 12.165
     },
     {
-      "text": "परत",
-      "start_time": 14.132,
-      "end_time": 14.417
+      "text": "outer",
+      "start_time": 12.177,
+      "end_time": 12.427
     },
     {
-      "text": "कड़क",
-      "start_time": 14.439,
-      "end_time": 14.691
+      "text": "pane",
+      "start_time": 12.438,
+      "end_time": 12.677
     },
     {
-      "text": "ठंड",
-      "start_time": 14.702,
-      "end_time": 15.009
+      "text": "handles",
+      "start_time": 12.688,
+      "end_time": 13.142
     },
     {
-      "text": "और",
-      "start_time": 15.053,
-      "end_time": 15.184
+      "text": "freezing",
+      "start_time": 13.154,
+      "end_time": 13.506
     },
     {
-      "text": "आठ",
-      "start_time": 15.316,
-      "end_time": 15.557
+      "text": "temperatures",
+      "start_time": 13.517,
+      "end_time": 14.188
     },
     {
-      "text": "पीएसआई",
-      "start_time": 15.601,
-      "end_time": 16.259
+      "text": "and",
+      "start_time": 14.199,
+      "end_time": 14.336
     },
     {
-      "text": "प्रेशर",
-      "start_time": 16.259,
-      "end_time": 16.643
+      "text": "eight",
+      "start_time": 14.37,
+      "end_time": 14.529
     },
     {
-      "text": "झेलती",
-      "start_time": 16.643,
-      "end_time": 17.07
+      "text": "PSI",
+      "start_time": 14.54,
+      "end_time": 14.938
     },
     {
-      "text": "है",
-      "start_time": 17.07,
-      "end_time": 17.29
+      "text": "pressure",
+      "start_time": 14.949,
+      "end_time": 15.336
     },
     {
-      "text": "जबकि",
-      "start_time": 17.498,
-      "end_time": 17.893
+      "text": "while",
+      "start_time": 15.642,
+      "end_time": 15.756
     },
     {
-      "text": "ये",
-      "start_time": 17.893,
-      "end_time": 18.09
+      "text": "that",
+      "start_time": 15.767,
+      "end_time": 15.927
     },
     {
-      "text": "ब्लीड",
-      "start_time": 18.09,
-      "end_time": 18.408
+      "text": "bleed",
+      "start_time": 15.938,
+      "end_time": 16.188
     },
     {
-      "text": "होल",
-      "start_time": 18.419,
-      "end_time": 18.66
+      "text": "hole",
+      "start_time": 16.199,
+      "end_time": 16.449
     },
     {
-      "text": "बीच",
-      "start_time": 18.671,
-      "end_time": 18.945
+      "text": "sits",
+      "start_time": 16.461,
+      "end_time": 16.722
     },
     {
-      "text": "वाली",
-      "start_time": 18.945,
-      "end_time": 19.219
+      "text": "inside",
+      "start_time": 16.733,
+      "end_time": 17.142
     },
     {
-      "text": "परत",
-      "start_time": 19.263,
-      "end_time": 19.515
+      "text": "the",
+      "start_time": 17.154,
+      "end_time": 17.214
     },
     {
-      "text": "में",
-      "start_time": 19.515,
-      "end_time": 19.669
+      "text": "middle",
+      "start_time": 17.222,
+      "end_time": 17.438
     },
     {
-      "text": "बना",
-      "start_time": 19.669,
-      "end_time": 19.943
+      "text": "pane",
+      "start_time": 17.449,
+      "end_time": 17.779
     },
     {
-      "text": "होता",
-      "start_time": 19.943,
-      "end_time": 20.272
+      "text": "pause",
+      "start_time": 17.929,
+      "end_time": 17.929
     },
     {
-      "text": "है",
+      "text": "This",
+      "start_time": 18.329,
+      "end_time": 18.556
+    },
+    {
+      "text": "pinhole",
+      "start_time": 18.568,
+      "end_time": 18.988
+    },
+    {
+      "text": "equalizes",
+      "start_time": 19.022,
+      "end_time": 19.602
+    },
+    {
+      "text": "pressure",
+      "start_time": 19.613,
+      "end_time": 20.022
+    },
+    {
+      "text": "onto",
+      "start_time": 20.034,
+      "end_time": 20.261
+    },
+    {
+      "text": "the",
       "start_time": 20.272,
-      "end_time": 20.546
+      "end_time": 20.363
+    },
+    {
+      "text": "outer",
+      "start_time": 20.374,
+      "end_time": 20.659
+    },
+    {
+      "text": "wall",
+      "start_time": 20.67,
+      "end_time": 20.897
+    },
+    {
+      "text": "keeping",
+      "start_time": 21.136,
+      "end_time": 21.431
+    },
+    {
+      "text": "the",
+      "start_time": 21.443,
+      "end_time": 21.503
+    },
+    {
+      "text": "middle",
+      "start_time": 21.511,
+      "end_time": 21.761
+    },
+    {
+      "text": "pane",
+      "start_time": 21.772,
+      "end_time": 22.124
+    },
+    {
+      "text": "untouched",
+      "start_time": 22.147,
+      "end_time": 22.693
+    },
+    {
+      "text": "as",
+      "start_time": 22.749,
+      "end_time": 22.852
+    },
+    {
+      "text": "a",
+      "start_time": 22.863,
+      "end_time": 22.923
+    },
+    {
+      "text": "pressurized",
+      "start_time": 22.92,
+      "end_time": 23.499
+    },
+    {
+      "text": "backup",
+      "start_time": 23.511,
+      "end_time": 23.92
     },
     {
       "text": "pause",
-      "start_time": 20.696,
-      "end_time": 20.696
+      "start_time": 24.07,
+      "end_time": 24.07
     },
     {
-      "text": "इस",
-      "start_time": 21.09,
-      "end_time": 21.254
+      "text": "It",
+      "start_time": 24.47,
+      "end_time": 24.64
     },
     {
-      "text": "छेद",
-      "start_time": 21.287,
-      "end_time": 21.627
+      "text": "also",
+      "start_time": 24.652,
+      "end_time": 24.89
     },
     {
-      "text": "की",
-      "start_time": 21.638,
-      "end_time": 21.77
+      "text": "vents",
+      "start_time": 24.902,
+      "end_time": 25.129
     },
     {
-      "text": "वजह",
-      "start_time": 21.77,
-      "end_time": 22.099
+      "text": "trapped",
+      "start_time": 25.14,
+      "end_time": 25.447
     },
     {
-      "text": "से",
-      "start_time": 22.099,
-      "end_time": 22.329
+      "text": "moisture",
+      "start_time": 25.459,
+      "end_time": 25.834
     },
     {
-      "text": "हवा",
-      "start_time": 22.45,
-      "end_time": 22.746
+      "text": "smoothly",
+      "start_time": 25.845,
+      "end_time": 26.311
     },
     {
-      "text": "का",
-      "start_time": 22.746,
-      "end_time": 22.899
+      "text": "preventing",
+      "start_time": 26.447,
+      "end_time": 26.822
     },
     {
-      "text": "पूरा",
-      "start_time": 22.899,
-      "end_time": 23.217
+      "text": "fog",
+      "start_time": 26.834,
+      "end_time": 27.254
     },
     {
-      "text": "दबाव",
-      "start_time": 23.217,
-      "end_time": 23.623
+      "text": "or",
+      "start_time": 27.277,
+      "end_time": 27.356
     },
     {
-      "text": "बाहरी",
-      "start_time": 23.623,
-      "end_time": 24.018
+      "text": "frost",
+      "start_time": 27.368,
+      "end_time": 27.765
     },
     {
-      "text": "शीशे",
-      "start_time": 24.018,
-      "end_time": 24.346
+      "text": "from",
+      "start_time": 27.777,
+      "end_time": 27.913
     },
     {
-      "text": "पर",
-      "start_time": 24.357,
-      "end_time": 24.522
+      "text": "ever",
+      "start_time": 27.959,
+      "end_time": 28.129
     },
     {
-      "text": "रहता",
-      "start_time": 24.522,
-      "end_time": 24.895
+      "text": "blocking",
+      "start_time": 28.14,
+      "end_time": 28.493
     },
     {
-      "text": "है",
-      "start_time": 24.895,
-      "end_time": 25.125
+      "text": "your",
+      "start_time": 28.504,
+      "end_time": 28.618
     },
     {
-      "text": "और",
-      "start_time": 25.432,
-      "end_time": 25.596
+      "text": "window",
+      "start_time": 28.629,
+      "end_time": 28.902
     },
     {
-      "text": "बीच",
-      "start_time": 25.607,
-      "end_time": 25.903
-    },
-    {
-      "text": "वाली",
-      "start_time": 25.903,
-      "end_time": 26.156
-    },
-    {
-      "text": "परत",
-      "start_time": 26.189,
-      "end_time": 26.463
-    },
-    {
-      "text": "इमरजेंसी",
-      "start_time": 26.528,
-      "end_time": 27.132
-    },
-    {
-      "text": "बैकअप",
-      "start_time": 27.132,
-      "end_time": 27.515
-    },
-    {
-      "text": "बनी",
-      "start_time": 27.515,
-      "end_time": 27.756
-    },
-    {
-      "text": "रहती",
-      "start_time": 27.757,
-      "end_time": 28.107
-    },
-    {
-      "text": "है",
-      "start_time": 28.107,
-      "end_time": 28.392
-    },
-    {
-      "text": "pause",
-      "start_time": 28.542,
-      "end_time": 28.542
-    },
-    {
-      "text": "साथ",
-      "start_time": 28.936,
-      "end_time": 29.265
-    },
-    {
-      "text": "ही",
-      "start_time": 29.265,
-      "end_time": 29.473
-    },
-    {
-      "text": "ये",
-      "start_time": 29.473,
-      "end_time": 29.627
-    },
-    {
-      "text": "अंदर",
-      "start_time": 29.671,
-      "end_time": 29.999
-    },
-    {
-      "text": "की",
-      "start_time": 29.999,
-      "end_time": 30.153
-    },
-    {
-      "text": "नमी",
-      "start_time": 30.153,
-      "end_time": 30.416
-    },
-    {
-      "text": "बाहर",
-      "start_time": 30.416,
-      "end_time": 30.756
-    },
-    {
-      "text": "निकालता",
-      "start_time": 30.756,
-      "end_time": 31.304
-    },
-    {
-      "text": "है",
-      "start_time": 31.304,
-      "end_time": 31.535
-    },
-    {
-      "text": "ताकि",
-      "start_time": 31.787,
-      "end_time": 32.127
-    },
-    {
-      "text": "खिड़की",
-      "start_time": 32.127,
-      "end_time": 32.499
-    },
-    {
-      "text": "पर",
-      "start_time": 32.51,
-      "end_time": 32.697
-    },
-    {
-      "text": "कभी",
-      "start_time": 32.697,
-      "end_time": 33.004
-    },
-    {
-      "text": "भाप",
-      "start_time": 33.037,
-      "end_time": 33.355
-    },
-    {
-      "text": "या",
-      "start_time": 33.366,
-      "end_time": 33.541
-    },
-    {
-      "text": "बर्फ़",
-      "start_time": 33.541,
-      "end_time": 33.848
-    },
-    {
-      "text": "न",
-      "start_time": 33.848,
-      "end_time": 33.991
-    },
-    {
-      "text": "जमे",
-      "start_time": 33.991,
-      "end_time": 34.331
+      "text": "view",
+      "start_time": 28.913,
+      "end_time": 29.14
     }
   ]
 }

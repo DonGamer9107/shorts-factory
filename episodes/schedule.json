@@ -10,7 +10,7 @@
       "id": "ep00",
       "slug": "ep00-kabir-hidden-truth",
       "title": "Bina Sach Jaane Judge Mat Karo | Kabir Ka Asli Sach",
-      "status": "queued_to_zapier",
+      "status": "published",
       "publish_at_ist": "2026-12-20T19:30:00+05:30",
       "publish_at_utc": "2026-12-20T14:00:00Z",
       "engine": "story-shorts-studio"
@@ -18,7 +18,7 @@
     {
       "id": "ep01",
       "slug": "ep01-tuta-hua-watch",
-      "title": "Watchman Ki Ghadi 10:10 Par Kyun Ruki Thi?",
+      "title": "Broken Watch, Full Heart",
       "status": "ready",
       "publish_at_ist": "2026-12-21T19:30:00+05:30",
       "publish_at_utc": "2026-12-21T14:00:00Z",
@@ -28,13 +28,14 @@
           "comment",
           "subscribe"
         ],
-        "hook": "Pre-twist 10:10 guess HUD + end-card Like/Sub bridge to Ep02 Chalk Box"
-      }
+        "hook": "Pre-twist 10:10 guess prompt + end-card Like/Sub bridge to Ep02 Chalk Box"
+      },
+      "language": "en"
     },
     {
       "id": "ep02",
       "slug": "ep02-do-rupaye-ki-chalk",
-      "title": "Do Rupaye Ki Chalk Box",
+      "title": "The Two-Inch Chalk Box",
       "status": "ready",
       "publish_at_ist": "2026-12-22T19:30:00+05:30",
       "publish_at_utc": "2026-12-22T14:00:00Z",
@@ -44,13 +45,14 @@
           "comment",
           "subscribe"
         ],
-        "hook": "50% chalk mystery mind-test + reverse-psychology Part 3 Subscribe dare"
-      }
+        "hook": "Pre-reveal guess challenge + Comment if caught & Subscribe for Ep03 Empty Backpack"
+      },
+      "language": "en"
     },
     {
       "id": "ep03",
       "slug": "ep03-khali-school-bag",
-      "title": "Attitude Girl Ka Khali School Bag",
+      "title": "The Empty School Backpack",
       "status": "ready",
       "publish_at_ist": "2026-12-23T19:30:00+05:30",
       "publish_at_utc": "2026-12-23T14:00:00Z",
@@ -61,13 +63,14 @@
           "comment",
           "subscribe"
         ],
-        "hook": "Double-tap strength HUD during bag reveal + kindness comment & next-story Subscribe card"
-      }
+        "hook": "Pre-reveal double-tap strength quest + kind-word comment & Subscribe bridge"
+      },
+      "language": "en"
     },
     {
       "id": "ep05",
       "slug": "ep05-airplane-window-hole",
-      "title": "Airplane Window Ka Tiny Hole Mystery",
+      "title": "The Tiny Bleed Hole Mystery in Every Airplane Window",
       "status": "ready",
       "publish_at_ist": "2026-12-24T19:30:00+05:30",
       "publish_at_utc": "2026-12-24T14:00:00Z",
@@ -77,13 +80,14 @@
           "like",
           "subscribe"
         ],
-        "hook": "Mid-cutaway Outer vs Middle layer quiz + closing Double-Tap/Sub bridge to Ep07 ISRO"
-      }
+        "hook": "Middle/Outer layer quiz + Double-tap if new fact & Subscribe for Mars mission"
+      },
+      "language": "en"
     },
     {
       "id": "ep07",
       "slug": "ep07-mangalyaan-450-crore",
-      "title": "450 Crore Mein Mars: Gravity Movie Se Sasta Mission",
+      "title": "Mars Mission Cheaper Than a Hollywood Space Movie ($74M vs $100M)",
       "status": "ready",
       "publish_at_ist": "2026-12-25T19:30:00+05:30",
       "publish_at_utc": "2026-12-25T14:00:00Z",
@@ -94,13 +98,14 @@
           "comment",
           "subscribe"
         ],
-        "hook": "Double-tap slingshot thruster boost + 'JAI HIND' comment & Sub bridge to 1963 ISRO story"
-      }
+        "hook": "Tap thruster boost quest + comment favorite space mission & Subscribe"
+      },
+      "language": "en"
     },
     {
       "id": "ep04",
       "slug": "ep04-chaiwale-ki-laal-diary",
-      "title": "Chaiwale Ki 1 Rupee Laal Diary",
+      "title": "The Tea Seller's Red Pocket Notebook",
       "status": "ready",
       "publish_at_ist": "2026-12-26T19:30:00+05:30",
       "publish_at_utc": "2026-12-26T14:00:00Z",
@@ -110,13 +115,14 @@
           "comment",
           "subscribe"
         ],
-        "hook": "Udhaar ya chori assumption flip + 'CHAI' comment & Sub bridge to 1963 ISRO"
-      }
+        "hook": "Guess trap before flip + Coffee emoji comment & Subscribe bridge to 1963 rocket"
+      },
+      "language": "en"
     },
     {
       "id": "ep06",
       "slug": "ep06-thumba-cycle-rocket",
-      "title": "1963: Cycle Par India Ka Pehla Rocket (ISRO)",
+      "title": "1963: The First Rocket Carried on a Bicycle",
       "status": "ready",
       "publish_at_ist": "2026-12-27T19:30:00+05:30",
       "publish_at_utc": "2026-12-27T14:00:00Z",
@@ -127,13 +133,14 @@
           "comment",
           "subscribe"
         ],
-        "hook": "Disbelief hook + double-tap ISRO launch salute + 'JAI HIND' comment & Sub bridge to Ep08"
-      }
+        "hook": "True/False disbelief hook + launch cheer tap & Subscribe bridge to Blue Eraser"
+      },
+      "language": "en"
     },
     {
       "id": "ep08",
       "slug": "ep08-blue-eraser-myth",
-      "title": "Blue Eraser Ka Jhooth: Copy Kyun Phatti Hai?",
+      "title": "The Blue Eraser Lie: Why It Tore Every School Notebook",
       "status": "ready",
       "publish_at_ist": "2026-12-28T19:30:00+05:30",
       "publish_at_utc": "2026-12-28T14:00:00Z",
@@ -143,13 +150,14 @@
           "like",
           "comment"
         ],
-        "hook": "Childhood torn-copy confession + myth-busted Like ask & pages-torn comment prompt"
-      }
+        "hook": "Childhood torn-page confession + myth-busted Like ask & pages-torn comment"
+      },
+      "language": "en"
     },
     {
       "id": "ep09",
       "slug": "ep09-mona-lisa-theft-1911",
-      "title": "1911 Mein Chor Ne Mona Lisa Ko Famous Kaise Banaya?",
+      "title": "How One 1911 Thief Made the Mona Lisa World Famous",
       "status": "ready",
       "publish_at_ist": "2026-12-29T19:30:00+05:30",
       "publish_at_utc": "2026-12-29T14:00:00Z",
@@ -160,12 +168,13 @@
           "subscribe"
         ],
         "hook": "Heist-as-marketing paradox + YES/NO twist comment & Sub bridge to Ep10 CSV Proof"
-      }
+      },
+      "language": "en"
     },
     {
       "id": "ep10",
       "slug": "ep10-real-csv-15min-leak",
-      "title": "15 Minute Roz = Saal Ke 91 Ghante Gayab (Real CSV Proof)",
+      "title": "15 Minutes a Day = 91+ Hours Gone Every Year (Real CSV Proof)",
       "status": "ready",
       "publish_at_ist": "2026-12-30T19:30:00+05:30",
       "publish_at_utc": "2026-12-30T14:00:00Z",
@@ -176,12 +185,13 @@
           "subscribe"
         ],
         "hook": "3-sec math mind-trap (10 vs 90 hrs) backed by real 365-row CSV + screen-time comment & Sub"
-      }
+      },
+      "language": "en"
     },
     {
       "id": "ep11",
       "slug": "ep11-phone-battery-swell",
-      "title": "Phone Ki Battery Fool Kar Gussa Kyun Ho Jaati Hai?",
+      "title": "Why Do Phone Batteries Swell Up Like Pillows? (Safety Science)",
       "status": "ready",
       "publish_at_ist": "2026-12-31T19:30:00+05:30",
       "publish_at_utc": "2026-12-31T14:00:00Z",
@@ -194,15 +204,16 @@
           "comment"
         ],
         "mid_tag": "MIND CHECK",
-        "mid": "SUI SE PUNCH KARNA SAFE HAI YA BLAST?",
+        "mid": "IS POKING IT SAFE OR AN INSTANT FIRE RISK?",
         "end_tag": "SAFETY + LIKE",
-        "end": "LIKE IF USEFUL · COMMENT KYA TUMHARE PHONE MEIN HUA?"
-      }
+        "end": "LIKE TO SHARE SAFETY · COMMENT IF YOU SAW THIS!"
+      },
+      "language": "en"
     },
     {
       "id": "ep12",
       "slug": "ep12-papa-ki-purani-cycle",
-      "title": "New Year Special: Papa Ki Purani Cycle",
+      "title": "New Year Special: Dad's Rusty Old Bicycle",
       "status": "ready",
       "publish_at_ist": "2027-01-01T19:30:00+05:30",
       "publish_at_utc": "2027-01-01T14:00:00Z",
@@ -216,15 +227,16 @@
           "subscribe"
         ],
         "mid_tag": "MIND TEST",
-        "mid": "NEW BIKE LENE KE BAAD BHI CYCLE KYUN RAKHI?",
+        "mid": "WHY KEEP AN OLD BIKE AFTER BUYING A NEW CAR?",
         "end_tag": "NEW YEAR",
-        "end": "COMMENT LOVE YOU PAPA · SUB FOR JAN 2 STORY!"
-      }
+        "end": "COMMENT THANK YOU DAD · SUB FOR JAN 2 STORY!"
+      },
+      "language": "en"
     },
     {
       "id": "ep13",
       "slug": "ep13-phone-corner-crack-physics",
-      "title": "Flat Girne Par Bachta Hai, Corner Pe Phone Screen Kyun Tootati Hai?",
+      "title": "Why Phones Survive Flat Drops But Shatter on the Corner",
       "status": "ready",
       "publish_at_ist": "2027-01-02T19:30:00+05:30",
       "publish_at_utc": "2027-01-02T14:00:00Z",
@@ -237,15 +249,16 @@
           "comment"
         ],
         "mid_tag": "THINK FAST",
-        "mid": "SAME FLOOR PAR CORNER HIT 10X KHATARNAK KYUN?",
+        "mid": "WHY IS A CORNER HIT 10X WORSE ON THE SAME FLOOR?",
         "end_tag": "ASK + LIKE",
-        "end": "COMMENT KITNI SCREEN TODI HAIN · DOUBLE-TAP!"
-      }
+        "end": "COMMENT HOW MANY SCREENS YOU BROKE · DOUBLE-TAP!"
+      },
+      "language": "en"
     },
     {
       "id": "ep14",
       "slug": "ep14-contagious-yawn-brain",
-      "title": "Doosre Ko Dekh Kar Hamein Bhi Yawn (Ubaasi) Kyun Aati Hai?",
+      "title": "Why Watching Someone Yawn Forces Your Brain to Copy Them",
       "status": "ready",
       "publish_at_ist": "2027-01-03T19:30:00+05:30",
       "publish_at_utc": "2027-01-03T14:00:00Z",
@@ -258,15 +271,16 @@
           "like"
         ],
         "mid_tag": "MIND GAME",
-        "mid": "CHALLENGE: YE VIDEO DEKHTE WAQT YAWN MAT KARNA!",
+        "mid": "CHALLENGE: DO NOT YAWN BEFORE THIS VIDEO ENDS!",
         "end_tag": "CAUGHT YOU!",
-        "end": "SACH BATAO YAWN AAYA NA? COMMENT YES/NO!"
-      }
+        "end": "BE HONEST: DID YOU YAWN? COMMENT YES OR NO!"
+      },
+      "language": "en"
     },
     {
       "id": "ep15",
       "slug": "ep15-airplane-food-bland-science",
-      "title": "Flight Ka Khana Fika Kyun Lagta Hai? (Chef Ki Galti Nahi!)",
+      "title": "Why Airplane Food Tastes Bland (Not the Chef’s Fault!)",
       "status": "ready",
       "publish_at_ist": "2027-01-04T19:30:00+05:30",
       "publish_at_utc": "2027-01-04T14:00:00Z",
@@ -279,15 +293,16 @@
           "subscribe"
         ],
         "mid_tag": "QUIZ",
-        "mid": "SWEET/SALTY TASTE KITNA DROP HOTA HAI? 5% YA 30%?",
+        "mid": "HOW MUCH SWEET/SALTY TASTE DROPS: 5% OR 30%?",
         "end_tag": "LIKE + SUB",
-        "end": "DOUBLE-TAP FOR FLIGHT HACK · SUB FOR CHANDRAYAAN-3!"
-      }
+        "end": "DOUBLE-TAP FOR FLIGHT HACK · SUB FOR SPACE SPECIAL!"
+      },
+      "language": "en"
     },
     {
       "id": "ep16",
       "slug": "ep16-chandrayaan-3-budget",
-      "title": "615 Crore Mein Chand: Interstellar Movie Se Adha Budget!",
+      "title": "Moon Landing For Half the Budget of Interstellar Movie!",
       "status": "planned",
       "publish_at_ist": "2027-01-05T19:30:00+05:30",
       "publish_at_utc": "2027-01-05T14:00:00Z",
@@ -302,14 +317,15 @@
         ],
         "mid_tag": "SALUTE",
         "mid": "DOUBLE-TAP TO CHEER AUG 23 SOUTH POLE LANDING!",
-        "end_tag": "PROUD INDIA",
-        "end": "TYPE 'ISRO' IN COMMENTS · SUB FOR WI-FI SECRETS!"
-      }
+        "end_tag": "SPACE PRIDE",
+        "end": "TYPE 'MOON' IN COMMENTS · SUB FOR WI-FI SECRETS!"
+      },
+      "language": "en"
     },
     {
       "id": "ep17",
       "slug": "ep17-wifi-24-vs-5ghz-walls",
-      "title": "Wi-Fi 5GHz Fast Hai, Par Deewar Ke Paar Kyun Mar Jaata Hai?",
+      "title": "Why 5GHz Wi-Fi Is Blazing Fast Until You Walk Behind One Wall",
       "status": "planned",
       "publish_at_ist": "2027-01-06T19:30:00+05:30",
       "publish_at_utc": "2027-01-06T14:00:00Z",
@@ -322,15 +338,16 @@
           "comment"
         ],
         "mid_tag": "QUIZ",
-        "mid": "DOOR ROOM MEIN 2.4 GHZ YA 5 GHZ USE KARNA CHAHIYE?",
+        "mid": "BEDROOM FAR FROM ROUTER: PICK 2.4 GHZ OR 5 GHZ?",
         "end_tag": "TECH TIP",
-        "end": "LIKE TO SAVE · COMMENT KAUNSA BAND USE KARTE HO!"
-      }
+        "end": "LIKE TO SAVE · COMMENT WHICH WIFI BAND YOU USE!"
+      },
+      "language": "en"
     },
     {
       "id": "ep18",
       "slug": "ep18-tiffin-aadha-roti",
-      "title": "Dadi Ka Purana Tiffin Aur Do Aadhi Rotiyan",
+      "title": "Grandma's Old Lunchbox & The Secret of Two Half Sandwiches",
       "status": "planned",
       "publish_at_ist": "2027-01-07T19:30:00+05:30",
       "publish_at_utc": "2027-01-07T14:00:00Z",
@@ -343,15 +360,16 @@
           "subscribe"
         ],
         "mid_tag": "THINK",
-        "mid": "POORI ROTI KYUN NAHI BANATI THIN?",
+        "mid": "WHY DID SHE NEVER PACK A WHOLE UNBROKEN SLICE?",
         "end_tag": "COMMENT",
-        "end": "DROP A HEART FOR MOM/DADI · SUB FOR NEXT!"
-      }
+        "end": "DROP A HEART FOR YOUR FAMILY · SUB FOR NEXT!"
+      },
+      "language": "en"
     },
     {
       "id": "ep19",
       "slug": "ep19-twins-different-fingerprints",
-      "title": "DNA 100% Same, Phir Judwa Bhaiyon Ke Fingerprints Alag Kyun?",
+      "title": "Identical Twins Share 100% DNA, So Why Are Fingerprints Different?",
       "status": "planned",
       "publish_at_ist": "2027-01-08T19:30:00+05:30",
       "publish_at_utc": "2027-01-08T14:00:00Z",
@@ -364,15 +382,16 @@
           "like"
         ],
         "mid_tag": "DNA TRAP",
-        "mid": "PHONE UNLOCK HO SAKTA HAI KYA? YES YA NO?",
+        "mid": "CAN ONE TWIN UNLOCK THE OTHER PHONE? YES OR NO?",
         "end_tag": "ASK + LIKE",
         "end": "TAG YOUR TWIN FRIEND OR LIKE FOR SCIENCE!"
-      }
+      },
+      "language": "en"
     },
     {
       "id": "ep20",
       "slug": "ep20-aryabhata-zero-499ce",
-      "title": "499 AD: Aryabhata & Brahmagupta — Zero Ne Duniya Kaise Badli?",
+      "title": "499 AD: How Zero Built Every Modern Computer & Phone",
       "status": "planned",
       "publish_at_ist": "2027-01-09T19:30:00+05:30",
       "publish_at_utc": "2027-01-09T14:00:00Z",
@@ -386,15 +405,16 @@
           "subscribe"
         ],
         "mid_tag": "THINK!",
-        "mid": "AGAR ZERO NA HOTA TOH PHONE KA BINARY CHALTA?",
-        "end_tag": "JAI HIND",
-        "end": "LIKE + COMMENT ZERO INVENTORS · SUB FOR SKY QUIZ!"
-      }
+        "mid": "COULD 0 & 1 COMPUTER BINARY WORK WITHOUT ZERO?",
+        "end_tag": "HISTORY",
+        "end": "LIKE + COMMENT YOUR FAVORITE ANCIENT DISCOVERY!"
+      },
+      "language": "en"
     },
     {
       "id": "ep21",
       "slug": "ep21-sky-blue-not-violet",
-      "title": "Aasman Neela Kyun Hai — Violet Kyun Nahi Jabki Violet Zyada Scatter Hota Hai?!",
+      "title": "Physics Says the Sky Scatters More Violet, So Why Is It Blue?!",
       "status": "planned",
       "publish_at_ist": "2027-01-10T19:30:00+05:30",
       "publish_at_utc": "2027-01-10T14:00:00Z",
@@ -407,15 +427,16 @@
           "subscribe"
         ],
         "mid_tag": "PARADOX!",
-        "mid": "MATHS KEHTI HAI SKY VIOLET HONA CHAHIYE! KYUN NAHI?",
+        "mid": "PHYSICS SCATTERS MORE VIOLET—SO WHY BLUE SKY?",
         "end_tag": "BRAIN BLOWN",
         "end": "DOUBLE-TAP IF NEW · COMMENT YOUR GUESS!"
-      }
+      },
+      "language": "en"
     },
     {
       "id": "ep22",
       "slug": "ep22-auto-bhaiya-qr-sticker",
-      "title": "Auto Wale Bhaiya Ka Phatta QR Sticker",
+      "title": "The Cab Driver's Scratched QR Sticker Secret",
       "status": "planned",
       "publish_at_ist": "2027-01-11T19:30:00+05:30",
       "publish_at_utc": "2027-01-11T14:00:00Z",
@@ -428,15 +449,16 @@
           "comment"
         ],
         "mid_tag": "SCAN TRAP",
-        "mid": "QR SCAN NAHI HONE PAR BHAIYA MUSKURAYE KYUN?",
+        "mid": "WHY DID THE DRIVER SMILE EVEN THOUGH SCAN FAILED?",
         "end_tag": "KINDNESS",
-        "end": "LIKE IF YOU HELPED SOMEONE · COMMENT STORY RATING!"
-      }
+        "end": "LIKE IF YOU HELPED SOMEONE · COMMENT YOUR THOUGHT!"
+      },
+      "language": "en"
     },
     {
       "id": "ep23",
       "slug": "ep23-mosquito-bite-histamine",
-      "title": "Machhar Kaatne Par Khujli Kyun Hoti Hai? (Dant Nahi, Saliva Trap!)",
+      "title": "Why Mosquito Bites Itch (It Is Not the Needle!)",
       "status": "planned",
       "publish_at_ist": "2027-01-12T19:30:00+05:30",
       "publish_at_utc": "2027-01-12T14:00:00Z",
@@ -449,15 +471,16 @@
           "comment"
         ],
         "mid_tag": "MIND FACT",
-        "mid": "SOCHTE HO NEEDLE SE DARD HOTA HAI? FALSE!",
+        "mid": "IS THE NEEDLE CAUSING THAT ITCH? FALSE!",
         "end_tag": "TIP + ASK",
-        "end": "LIKE TO STOP SCRATCHING · COMMENT ALL-TIME ENEMY!"
-      }
+        "end": "LIKE TO STOP SCRATCHING · COMMENT YOUR BEST TIP!"
+      },
+      "language": "en"
     },
     {
       "id": "ep24",
       "slug": "ep24-why-steel-ship-floats",
-      "title": "Ek Kilo Loha Doob Jaata Hai, Lakhon Ton Ka Jahaz Kyun Tairta Hai?",
+      "title": "Why a Steel Bolt Sinks Immediately Yet a 100,000-Ton Ship Floats",
       "status": "planned",
       "publish_at_ist": "2027-01-13T19:30:00+05:30",
       "publish_at_utc": "2027-01-13T14:00:00Z",
@@ -470,15 +493,16 @@
           "subscribe"
         ],
         "mid_tag": "PUZZLE",
-        "mid": "SAME STEEL COIN SINKS · SAME STEEL SHIP FLOATS?",
+        "mid": "SAME METAL, DIFFERENT FATE: WHAT CHANGED?",
         "end_tag": "ARCHIMEDES",
-        "end": "COMMENT SINK/FLOAT · SUB FOR STATION STORY!"
-      }
+        "end": "COMMENT IF CLEAR · SUB FOR TOMORROW NIGHT STORY!"
+      },
+      "language": "en"
     },
     {
       "id": "ep25",
       "slug": "ep25-station-bench-coat",
-      "title": "Thand Ki Raat: Station Bench Par Chhoota Purana Coat",
+      "title": "Freezing Night: The Warm Coat Left Behind on a Train Bench",
       "status": "planned",
       "publish_at_ist": "2027-01-14T19:30:00+05:30",
       "publish_at_utc": "2027-01-14T14:00:00Z",
@@ -491,15 +515,16 @@
           "comment"
         ],
         "mid_tag": "OBSERVE",
-        "mid": "APNA GARAM COAT BENCH PAR KYUN CHHODA?",
+        "mid": "WHY DID HE LEAVE HIS WARM COAT ON THE BENCH?",
         "end_tag": "HUMANITY",
-        "end": "DOUBLE-TAP IF HEART TOUCHED · COMMENT YOUR THOUGHT!"
-      }
+        "end": "DOUBLE-TAP IF TOUCHED · COMMENT KINDNESS!"
+      },
+      "language": "en"
     },
     {
       "id": "ep26",
       "slug": "ep26-why-bananas-are-curved",
-      "title": "Kela Seedha Kyun Nahi Ugta? Banana Curve Ke Peeche Gravity Twist!",
+      "title": "Why Bananas Grow Curved Instead of Straight (Sun & Gravity Twist!)",
       "status": "planned",
       "publish_at_ist": "2027-01-15T19:30:00+05:30",
       "publish_at_utc": "2027-01-15T14:00:00Z",
@@ -512,15 +537,16 @@
           "subscribe"
         ],
         "mid_tag": "QUIZ",
-        "mid": "CHHOTE BANANAS SHURU MEIN SEEDHE HOTE HAIN YA ULTE?",
+        "mid": "DO BABY BANANAS START STRAIGHT OR ALREADY CURVED?",
         "end_tag": "SUBSCRIBE",
-        "end": "LIKE IF MIND BLOWN · SUB FOR KONARK MYSTERY!"
-      }
+        "end": "LIKE IF MIND BLOWN · SUB FOR ANCIENT CLOCK!"
+      },
+      "language": "en"
     },
     {
       "id": "ep27",
       "slug": "ep27-konark-stone-sundial",
-      "title": "13th Century Konark Stone Wheel: Bina Bijli Ke 3-Minute Accurate Ghadi!",
+      "title": "13th-Century Stone Chariot Wheel That Tells Time to 3 Minutes!",
       "status": "planned",
       "publish_at_ist": "2027-01-16T19:30:00+05:30",
       "publish_at_utc": "2027-01-16T14:00:00Z",
@@ -534,15 +560,16 @@
           "subscribe"
         ],
         "mid_tag": "TIME QUIZ",
-        "mid": "2 MAJOR SPOKES KE BEECH KITNE GHANTE? 1 YA 3 HRS?",
-        "end_tag": "PROUD INDIA",
-        "end": "COMMENT 'KONARK' IF AMAZED · LIKE FOR HERITAGE!"
-      }
+        "mid": "HOW MANY HOURS BETWEEN MAJOR SPOKES: 1 OR 3 HRS?",
+        "end_tag": "HISTORY",
+        "end": "COMMENT 'SUNDIAL' IF AMAZED · LIKE FOR HERITAGE!"
+      },
+      "language": "en"
     },
     {
       "id": "ep28",
       "slug": "ep28-onion-tears-enzyme",
-      "title": "Pyaaz Kaatne Par Aankh Kyun Roti Hai? Chemical Acid Reaction + Hack!",
+      "title": "The Chemical Defense Weapon Hiding Inside Every Onion (+ Kitchen Hack)",
       "status": "planned",
       "publish_at_ist": "2027-01-17T19:30:00+05:30",
       "publish_at_utc": "2027-01-17T14:00:00Z",
@@ -555,15 +582,16 @@
           "comment"
         ],
         "mid_tag": "KITCHEN QUIZ",
-        "mid": "CHHURI TEZ HONE SE TEARS KAM HOTE HAIN YA ZYADA?",
+        "mid": "DOES A SHARPER KNIFE MAKE FEWER OR MORE TEARS?",
         "end_tag": "SHARE + COMMENT",
-        "end": "LIKE FOR HACK · COMMENT APNA DESI PYAJ HACK!"
-      }
+        "end": "LIKE FOR THE HACK · COMMENT YOUR ONION TRICK!"
+      },
+      "language": "en"
     },
     {
       "id": "ep29",
       "slug": "ep29-watchman-result-letter",
-      "title": "Purani Postcard Mein Chhupa 10 Saal Purana Wada",
+      "title": "The Ten-Year-Old Envelope Kept Inside the Guard’s Uniform",
       "status": "planned",
       "publish_at_ist": "2027-01-18T19:30:00+05:30",
       "publish_at_utc": "2027-01-18T14:00:00Z",
@@ -576,15 +604,16 @@
           "subscribe"
         ],
         "mid_tag": "CALLBACK",
-        "mid": "KYA YE EPISODE 01 UNCLE KI BETI KA LETTER HAI?!",
+        "mid": "REMEMBER THE BROKEN WATCH FROM EPISODE 01?!",
         "end_tag": "SERIES QUEST",
         "end": "COMMENT 'EP01' IF REMEMBERED · SUB FOR THUNDER SCIENCE!"
-      }
+      },
+      "language": "en"
     },
     {
       "id": "ep30",
       "slug": "ep30-lightning-before-thunder",
-      "title": "Bijli Pehle Dikhti Hai, Aawaz Baad Mein Kyun? 3-Second Distance Trick!",
+      "title": "Why You See Lightning First & Hear Thunder Seconds Later (Distance Math!)",
       "status": "planned",
       "publish_at_ist": "2027-01-19T19:30:00+05:30",
       "publish_at_utc": "2027-01-19T14:00:00Z",
@@ -597,15 +626,16 @@
           "like"
         ],
         "mid_tag": "MATH QUIZ",
-        "mid": "6 SECOND BAAD THUNDER AAYI = BIJLI KITNE KM DOOR?",
+        "mid": "6 SECONDS BETWEEN FLASH AND BOOM = HOW FAR?",
         "end_tag": "COMMENT QUIZ",
-        "end": "COMMENT 6s ANSWER BELOW · LIKE FOR PHYSICS!"
-      }
+        "end": "COMMENT THE 6-SECOND DISTANCE · LIKE FOR PHYSICS!"
+      },
+      "language": "en"
     },
     {
       "id": "ep31",
       "slug": "ep31-why-honey-never-spoils",
-      "title": "3,000 Saal Purana Shahad Bhi Kharab Kyun Nahi Hota? (Bee Science!)",
+      "title": "Why 3,000-Year-Old Egyptian Tomb Honey Still Never Spoils!",
       "status": "planned",
       "publish_at_ist": "2027-01-20T19:30:00+05:30",
       "publish_at_utc": "2027-01-20T14:00:00Z",
@@ -618,15 +648,16 @@
           "comment"
         ],
         "mid_tag": "SURPRISE!",
-        "mid": "SHAHAD MEIN BACTERIA ZINDA KYUN NAHI REH PAATE?",
+        "mid": "WHY CAN NO BACTERIA SURVIVE INSIDE HONEY?",
         "end_tag": "COMMENT + LIKE",
-        "end": "LIKE IF SHOCKED · COMMENT PURE HONEY CHECK HACK!"
-      }
+        "end": "LIKE IF SHOCKED · COMMENT YOUR FAVORITE FOOD FACT!"
+      },
+      "language": "en"
     },
     {
       "id": "ep32",
       "slug": "ep32-library-phatti-kitab",
-      "title": "Library Ki Sabse Phatti Hui Kitab Ka Secret",
+      "title": "Why Every Student Fought Over the Most Tattered Book in the Library",
       "status": "planned",
       "publish_at_ist": "2027-01-21T19:30:00+05:30",
       "publish_at_utc": "2027-01-21T14:00:00Z",
@@ -639,15 +670,16 @@
           "comment"
         ],
         "mid_tag": "MYSTERY",
-        "mid": "NEW BOOKS CHHOD KAR OLD TORN BOOK KYUN?",
-        "end_tag": "TEACHERS + TOPPERS",
-        "end": "COMMENT TUMHARE BEST DOST KA NAAM · LIKE!"
-      }
+        "mid": "WHY IGNORE SHINY NEW BOOKS FOR ONE TORN COPY?",
+        "end_tag": "PAY IT FORWARD",
+        "end": "TAG OR COMMENT A FRIEND WHO HELPED YOU PASS!"
+      },
+      "language": "en"
     },
     {
       "id": "ep33",
       "slug": "ep33-why-manholes-are-round",
-      "title": "Gutter Ka Dhakkan Gol Kyun Hota Hai? Google Interview Question!",
+      "title": "Why Manhole Covers Are Round (Classic Tech Interview Question!)",
       "status": "planned",
       "publish_at_ist": "2027-01-22T19:30:00+05:30",
       "publish_at_utc": "2027-01-22T14:00:00Z",
@@ -660,15 +692,16 @@
           "like"
         ],
         "mid_tag": "INTERVIEW!",
-        "mid": "3 SEC SOCHO: SQUARE DHAKKAN ANDAR KAISE GIR SAKTA HAI?",
+        "mid": "HOW COULD A SQUARE COVER DROP DOWN ITS OWN HOLE?",
         "end_tag": "GENIUS QUIZ",
-        "end": "COMMENT IF PASS · LIKE FOR CONSTANT WIDTH MATH!"
-      }
+        "end": "COMMENT IF YOU KNEW · LIKE FOR GEOMETRY!"
+      },
+      "language": "en"
     },
     {
       "id": "ep34",
       "slug": "ep34-cat-land-on-feet",
-      "title": "Billi Ulta Girne Par Bhi Hamesha Pairo Par Kaise Utarti Hai?",
+      "title": "How Cats Spin Midair & Land on Their Feet Without Pushing Off Anything",
       "status": "planned",
       "publish_at_ist": "2027-01-23T19:30:00+05:30",
       "publish_at_utc": "2027-01-23T14:00:00Z",
@@ -681,15 +714,16 @@
           "subscribe"
         ],
         "mid_tag": "PHYSICS?!",
-        "mid": "HAWA MEIN BINA PUSH KIYE BODY ROTATE KAISE HUI?!",
+        "mid": "HOW CAN IT SPIN IN MIDAIR WITH ZERO PUSH?!",
         "end_tag": "CAT + SUB",
         "end": "DOUBLE-TAP FOR NINJA CAT · SUB FOR MIRROR TRICK!"
-      }
+      },
+      "language": "en"
     },
     {
       "id": "ep35",
       "slug": "ep35-mirror-front-back-illusion",
-      "title": "Mirror Left-Right Flip Karta Hai Ya Dimaag Ki Chaal Hai? (Try Now!)",
+      "title": "Mirrors Do Not Flip Left & Right—Your Brain Plays This Trick!",
       "status": "planned",
       "publish_at_ist": "2027-01-24T19:30:00+05:30",
       "publish_at_utc": "2027-01-24T14:00:00Z",
@@ -702,15 +736,16 @@
           "like"
         ],
         "mid_tag": "MIND TRICK",
-        "mid": "ABHI APNA RIGHT HAND UTHAO — MIRROR NE KYA KIYA?!",
+        "mid": "RAISE YOUR RIGHT HAND NOW—DID THE MIRROR SWAP IT?",
         "end_tag": "BLOWN UP!",
-        "end": "LIKE IF NEVER KNEW THIS · COMMENT 'Z-AXIS'!"
-      }
+        "end": "LIKE IF MIND BLOWN · COMMENT 'Z-AXIS'!"
+      },
+      "language": "en"
     },
     {
       "id": "ep36",
       "slug": "ep36-hundred-rupee-note-number",
-      "title": "100 Ke Note Par Likha Phone Number",
+      "title": "The Phone Number Handwritten on a Returned Twenty Dollar Bill",
       "status": "planned",
       "publish_at_ist": "2027-01-25T19:30:00+05:30",
       "publish_at_utc": "2027-01-25T14:00:00Z",
@@ -723,15 +758,16 @@
           "subscribe"
         ],
         "mid_tag": "WHY NUMBER?",
-        "mid": "NOTE PAR APNA NUMBER KYUN LIKH DIYA THA?",
-        "end_tag": "REPUBLIC EVE",
-        "end": "LIKE TO SHARE WARMTH · SUB FOR JAN 26 SPECIAL!"
-      }
+        "mid": "WHY WAS A PHONE NUMBER WRITTEN ON THAT BILL?",
+        "end_tag": "REUNITING",
+        "end": "LIKE TO SHARE WARMTH · SUB FOR JAN 26 SPACE SPECIAL!"
+      },
+      "language": "en"
     },
     {
       "id": "ep37",
       "slug": "ep37-republic-day-stars-vs-planets",
-      "title": "Republic Day Space Special: Taare Timtimate Hain, Planets Kyun Nahi?",
+      "title": "Night Sky Special: Why Stars Twinkle While Planets Shine Steady!",
       "status": "planned",
       "publish_at_ist": "2027-01-26T19:30:00+05:30",
       "publish_at_utc": "2027-01-26T14:00:00Z",
@@ -745,15 +781,16 @@
           "subscribe"
         ],
         "mid_tag": "NIGHT QUIZ",
-        "mid": "AASMAN MEIN KAUNSA CHHOTA POINT SHUKRA PLANET HAI?",
-        "end_tag": "REPUBLIC DAY",
-        "end": "COMMENT 'JAI HIND' · DOUBLE-TAP FOR NIGHT SKY HACK!"
-      }
+        "mid": "LOOK UP TONIGHT: STEADY GLOW = STAR OR PLANET?",
+        "end_tag": "STARGAZER",
+        "end": "COMMENT 'PLANET' IF SPOTTED · DOUBLE-TAP FOR SKY HACK!"
+      },
+      "language": "en"
     },
     {
       "id": "ep38",
       "slug": "ep38-chai-100-csv-10yr-proof",
-      "title": "₹100 Roz Chhoti Kharch vs 10 Saal SIP: 3,650 Din Ka Real CSV Proof!",
+      "title": "$5 a Day vs 10-Year Compounding (3,650-Day Real CSV Proof!)",
       "status": "planned",
       "publish_at_ist": "2027-01-27T19:30:00+05:30",
       "publish_at_utc": "2027-01-27T14:00:00Z",
@@ -766,15 +803,16 @@
           "subscribe"
         ],
         "mid_tag": "QUIZ",
-        "mid": "₹100 ROZ × 10 SAAL BINA INTEREST = KITNA? ₹3.65 LAKH YA ₹7 LAKH?",
+        "mid": "$5/DAY × 10 YEARS: $18,250 OR ~$35,287 AT 12%?",
         "end_tag": "MATH TRAP",
         "end": "COMMENT YOUR DAILY SAVING HABIT · SUB FOR POPCORN LAB!"
-      }
+      },
+      "language": "en"
     },
     {
       "id": "ep39",
       "slug": "ep39-why-popcorn-pops-180c",
-      "title": "Popcorn Phoot-ta Kyun Hai? Makki Ke Daane Mein 135 PSI Pressure Cooker!",
+      "title": "Inside Every Popcorn Kernel Is a 135 PSI Steam Bomb!",
       "status": "planned",
       "publish_at_ist": "2027-01-28T19:30:00+05:30",
       "publish_at_utc": "2027-01-28T14:00:00Z",
@@ -787,15 +825,16 @@
           "comment"
         ],
         "mid_tag": "FOOD LAB",
-        "mid": "SWEET CORN POP KYUN NAHI HOTA?",
+        "mid": "WHY DOES REGULAR SWEET CORN NEVER POP LIKE THIS?",
         "end_tag": "LIKE + COMMENT",
-        "end": "LIKE IF HUNGRY NOW · COMMENT CHEESE YA SALTED!"
-      }
+        "end": "LIKE IF HUNGRY NOW · COMMENT BUTTER OR CARAMEL!"
+      },
+      "language": "en"
     },
     {
       "id": "ep40",
       "slug": "ep40-exam-hall-chhata",
-      "title": "Exam Hall Ke Bahar Bheega Hua Chhata",
+      "title": "The Soaked Umbrella Outside the Final Exam Hall",
       "status": "planned",
       "publish_at_ist": "2027-01-29T19:30:00+05:30",
       "publish_at_utc": "2027-01-29T14:00:00Z",
@@ -809,15 +848,16 @@
           "subscribe"
         ],
         "mid_tag": "EXAM PANIC",
-        "mid": "CHHATA BACCHE KO DEKAR KHUD KYUN BHEEGE?",
+        "mid": "WHY STAND SOAKED IN RAIN FOR A STRANGER?",
         "end_tag": "REAL HERO",
-        "end": "COMMENT 'HERO' FOR PARENTS · SUB FOR EIFFEL FACT!"
-      }
+        "end": "COMMENT 'HERO' FOR SELFLESS HELP · SUB FOR EIFFEL FACT!"
+      },
+      "language": "en"
     },
     {
       "id": "ep41",
       "slug": "ep41-eiffel-tower-summer-growth",
-      "title": "Garmi Mein Eiffel Tower 15 CM Lamba Kaise Ho Jaata Hai? (Magic Nahi Physics!)",
+      "title": "Why the Eiffel Tower Grows 15 CM Taller Every Summer (Not Magic!)",
       "status": "planned",
       "publish_at_ist": "2027-01-30T19:30:00+05:30",
       "publish_at_utc": "2027-01-30T14:00:00Z",
@@ -830,15 +870,16 @@
           "comment"
         ],
         "mid_tag": "TRUE/FALSE?",
-        "mid": "KYA HAR WINTER AUR SUMMER MEIN HEIGHT BADALTI HAI?",
+        "mid": "DOES ITS HEIGHT ACTUALLY CHANGE BETWEEN SEASONS?",
         "end_tag": "REMEMBER?",
-        "end": "LIKE IF NEVER GUESSED · COMMENT PATRI GAP SECRET!"
-      }
+        "end": "LIKE IF NEVER GUESSED · COMMENT TRAIN TRACK SECRET!"
+      },
+      "language": "en"
     },
     {
       "id": "ep42",
       "slug": "ep42-jan-finale-blank-cheque",
-      "title": "January Finale: Dadi Ka Blank Cheque Aur 31 Din Ka Safar",
+      "title": "January Finale: Grandma’s Blank Checkbook & The First Digit Lesson",
       "status": "planned",
       "publish_at_ist": "2027-01-31T19:30:00+05:30",
       "publish_at_utc": "2027-01-31T14:00:00Z",
@@ -851,11 +892,13 @@
           "subscribe"
         ],
         "mid_tag": "FINALE TWIST",
-        "mid": "BLANK CHEQUE PAR ZERO LIKHNE KA ASLI MATLAB?",
+        "mid": "WHY WRITE JUST ONE ZERO ON A BLANK CHECK?",
         "end_tag": "SEASON 2 VOTE!",
         "end": "COMMENT NEXT TOPIC FOR FEB 2027 · SUBSCRIBE NOW!"
-      }
+      },
+      "language": "en"
     }
   ],
-  "horizon_end_ist": "2027-01-31T19:30:00+05:30"
+  "horizon_end_ist": "2027-01-31T19:30:00+05:30",
+  "language": "en"
 }

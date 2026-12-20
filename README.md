@@ -1,8 +1,8 @@
-# Shorts Factory — Automated Hinglish YouTube Shorts (+ Hourly Control Room & Season 2)
+# Shorts Factory — Automated English YouTube Shorts (+ Hourly Control Room & Season 2)
 
 Built with **story-shorts-studio** (deterministic `1080×1920 @ 30fps` HTML5 Canvas + `-14.0 LUFS` audio master + `YHIGH < 245` glare guard) and **zero-keyframe-director** Playwright collision audits, automated end-to-end via **GitHub Actions**, **GitHub Releases**, and **Zapier Workflows**.
 
-> **Zero-Secret Rule:** Creative voice synthesis (HeyGen `Rajan` on `ep00–ep02` and monthly-reset Hero specials, neural Hinglish `scripts/tts_free.py` on daily runs) happens at build/generation time. **All uploading and scheduling runs purely through GitHub Releases + Zapier Workflows with zero upload secrets.**
+> **Zero-Secret Rule:** Creative voice synthesis (natural English `en-US-AndrewNeural` via `scripts/tts_free.py`, plus optional monthly HeyGen English Hero swaps) happens at build/generation time. **All uploading and scheduling runs purely through GitHub Releases + Zapier Workflows with zero upload secrets.**
 
 ## Live Hourly Control Room Dashboard
 
@@ -20,6 +20,6 @@ Built with **story-shorts-studio** (deterministic `1080×1920 @ 30fps` HTML5 Can
 
 ## Next Month & Expansion Plans
 
-* **Dec 20 – Dec 30, 2026 (`ep00`–`ep10`):** Season 1 Launch Wave (`ep00` live-queued on Zapier; `ep01`–`ep10` ready).
+* **Dec 20 – Dec 30, 2026 (`ep00`–`ep10`):** Season 1 Launch Wave (`ep00` published live on YouTube; `ep01`–`ep10` converted to crisp English & ready).
 * **Dec 31, 2026 – Jan 31, 2027 (`ep11`–`ep42`):** 32 consecutive daily episodes planned in [episodes/next_month_slate.json](episodes/next_month_slate.json) with autonomous generation via [scripts/generate_episode.py](scripts/generate_episode.py).
 * **Future Roadmap & "Other Plans":** See [ROADMAP_OTHER_PLANS.md](ROADMAP_OTHER_PLANS.md) for HeyGen monthly hero quota upgrades (`2026-12-31` & `2027-01-31`), Instagram Reels reactivation steps, and February 2027 Season 2.

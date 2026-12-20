@@ -1,48 +1,89 @@
 {
   "id": "ep01",
   "slug": "ep01-tuta-hua-watch",
-  "title": "Tuta Hua Watch (Broken Watch, Full Heart)",
-  "duration_s": 30.0,
+  "title": "Broken Watch, Full Heart",
+  "duration_s": 29.82,
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "html": "story.html",
-  "voice_provider": "heygen-rajan",
+  "voice_provider": "edge-tts-andrew",
   "audio": {
     "voice": "audio/vo_raw.wav",
-    "switch_s": 15.42,
-    "bgm1_vol": 0.50,
+    "switch_s": 15.69,
+    "bgm1_vol": 0.5,
     "bgm2_vol": 0.45,
-    "rain": "10.10-15.42",
+    "rain": "10.23-15.69",
     "rain_vol": 0.24,
     "sfx": [
-      {"file": "audio/sfx_whoosh.wav", "at": 5.18, "gain": 0.15, "lp": 1600, "trim": 0.45},
-      {"file": "audio/sfx_whoosh.wav", "at": 9.98, "gain": 0.16, "lp": 1500, "trim": 0.45},
-      {"file": "audio/sfx_bag_thud.wav", "at": 12.15, "gain": 0.24, "lp": 650, "trim": 0.35},
-      {"file": "audio/sfx_whoosh.wav", "at": 15.32, "gain": 0.16, "lp": 1500, "trim": 0.45},
-      {"file": "audio/sfx_alarm_chime.wav", "at": 21.34, "gain": 0.22, "lp": 2200, "trim": 1.30},
-      {"file": "audio/sfx_whoosh.wav", "at": 24.48, "gain": 0.14, "lp": 1400, "trim": 0.45}
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 4.68,
+        "gain": 0.15,
+        "lp": 1600,
+        "trim": 0.45
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 10.13,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.45
+      },
+      {
+        "file": "audio/sfx_bag_thud.wav",
+        "at": 12.03,
+        "gain": 0.24,
+        "lp": 650,
+        "trim": 0.35
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 15.59,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.45
+      },
+      {
+        "file": "audio/sfx_alarm_chime.wav",
+        "at": 21.39,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 24.83,
+        "gain": 0.14,
+        "lp": 1400,
+        "trim": 0.45
+      }
     ]
   },
   "youtube": {
-    "title": "Watchman Ki Ghadi 10:10 Par Kyun Ruki Thi? | Emotional Hinglish Story #shorts",
-    "description": "Roz subah coaching ke gate par bacche unki ruki hui ghadi dekh kar hanste the... par baarish ki us shaam jab bag gira, sabki aankhein bhar aayin.\n\nHar khamoshi ke peeche ek waada hota hai. Comment karke batao aapko kab samajh aaya—aur kal ki Chalk Box kahani ke liye Subscribe karo!\n\n#Shorts #HinglishStory #EmotionalStory #MoralStory #2DAnimation #WatchmanUncle",
+    "title": "Why the Guard's Watch Stayed Stuck at 10:10 Every Day | Story #shorts",
+    "description": "Every morning outside the prep center, students laughed at the security uncle's broken watch... until a rainy evening revealed what fell out of his bag.\n\nBehind every silence lives a promise. Comment when you figured it out and subscribe for tomorrow's Chalk Box story!\n\n#Shorts #Heartwarming #EmotionalStory #MoralStory #2DAnimation #WatchStory",
     "tags": [
       "shorts",
-      "hinglish story",
-      "emotional short",
+      "emotional story",
       "father sacrifice",
       "moral story",
       "2d animation",
-      "hindi story"
+      "short film"
     ],
     "category_id": "24",
     "privacy_status": "public",
     "made_for_kids": false,
-    "default_language": "hi",
-    "default_audio_language": "hi"
+    "default_language": "en",
+    "default_audio_language": "en"
   },
   "instagram": {
-    "caption": "Watchman uncle ki ghadi hamesha 10:10 par kyun atki rehti thi? ⌚💔➡️🎓\n\nBaarish wali us shaam ne sabka nazariya badal diya. Har khamoshi ke peeche ek waada hota hai.\n\n#HinglishStories #EmotionalReel #ReelsIndia #ShortFilm #MoralStory #2DAnimation"
+    "caption": "Why was the security guard's watch stuck at 10:10 forever? ⌚💔➡️🎓\n\nOne rainy evening changed how every student looked at him. Behind every silence lives a promise.\n\n#Storytime #EmotionalReel #ShortFilm #MoralStory #2DAnimation"
+  },
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
   }
 }

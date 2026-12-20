@@ -1,37 +1,73 @@
 {
   "id": "ep08",
   "slug": "ep08-blue-eraser-myth",
-  "title": "Blue Eraser Ka Jhooth: Copy Kyun Phatti Hai?",
-  "duration_s": 41.4,
+  "title": "The Blue Eraser Lie: Why It Tore Every School Notebook",
+  "duration_s": 29.84,
   "width": 1080,
   "height": 1920,
   "fps": 30,
   "html": "story.html",
-  "voice_provider": "edge-tts-madhur",
-  "tts": { "voice": "hi-IN-MadhurNeural", "rate": "+14%", "pitch": "-2Hz", "pause_ms": 300 },
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
   "audio": {
     "voice": "audio/vo_raw.wav",
-    "switch_s": 23.21,
+    "switch_s": 17.35,
     "bgm1_vol": 0.48,
     "bgm2_vol": 0.45,
     "sfx": [
-      { "file": "audio/sfx_whoosh.wav", "at": 8.34, "gain": 0.16, "lp": 1600, "trim": 0.42 },
-      { "file": "audio/sfx_whoosh.wav", "at": 15.93, "gain": 0.16, "lp": 1600, "trim": 0.42 },
-      { "file": "audio/sfx_whoosh.wav", "at": 23.11, "gain": 0.16, "lp": 1500, "trim": 0.42 },
-      { "file": "audio/sfx_chime.wav", "at": 30.95, "gain": 0.22, "lp": 2200, "trim": 1.30 }
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 5.02,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 10.8,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 17.25,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 23.22,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
     ]
   },
   "youtube": {
-    "title": "Blue Eraser Pen Ke Liye Nahi Tha! Bachpan Ka Sabse Bada Jhooth | Science Fact #shorts",
-    "description": "90% log aaj bhi maante hain ki dual eraser ka blue side pen ki ink mitane ke liye hota hai—par asli science kuch aur hai!\n\nBlue rubber mein sandpaper jaisa pumice grit hota hai, jo moti art paper par chalta hai, patli school copy phaad deta hai! Like thoko agar myth toota aur comment karo kitni copies faadi thin!\n\n#Shorts #ScienceFacts #MythBusters #HinglishFacts #SchoolNostalgia #Engineering",
-    "tags": ["shorts", "blue eraser", "myth vs fact", "pumice grit", "science facts", "hinglish", "school nostalgia"],
+    "title": "The Blue Part of Your Eraser Was NEVER Meant for Pen Ink! #shorts",
+    "description": "90% of us believed the blue side of dual erasers erased ballpoint pen ink—only to shred thin notebook pages!\n\nReal pumice grit science busted! Hit like if you ruined pages too and comment your count!\n\n#Shorts #ScienceFacts #MythBusters #Nostalgia #Engineering #DidYouKnow",
+    "tags": [
+      "shorts",
+      "blue eraser",
+      "myth vs fact",
+      "pumice grit",
+      "science facts",
+      "childhood myth"
+    ],
     "category_id": "27",
     "privacy_status": "public",
     "made_for_kids": false,
-    "default_language": "hi",
-    "default_audio_language": "hi"
+    "default_language": "en",
+    "default_audio_language": "en"
   },
   "instagram": {
-    "caption": "Blue eraser pen ki ink ke liye NAHI hota tha! 🤯✏️📄\n\n90% logon ka bachpan ka sabse bada myth aaj tootega! Tumne bhi school copy phaadi hai na? Comment mein count likho aur Like karo!\n\n#ScienceFacts #MythVsFact #HinglishFacts #ReelsIndia #SchoolDays #EducationalReel"
+    "caption": "The blue side of your eraser was NEVER for pen ink! 🤯✏️📄\n\n90% of us shredded school notebooks learning this myth the hard way. Comment how many pages you tore!\n\n#MythBusters #ScienceFacts #Nostalgia #DidYouKnow #EducationalReel"
   }
 }

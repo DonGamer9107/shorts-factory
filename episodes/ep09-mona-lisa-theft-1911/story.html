@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Mona Lisa 1911 Theft — Ep 09 History Short</title>
+<title>1911 Mona Lisa Heist — Ep 09 History Short</title>
 <style>
   html, body { margin: 0; background: #0f172a; display: grid; place-items: center; height: 100vh; overflow: hidden; }
   canvas { height: min(100vh, 177.78vw); width: auto; max-width: 100vw; box-shadow: 0 24px 80px rgba(0,0,0,0.6); }
@@ -18,8 +18,8 @@ const ctx = cv.getContext('2d');
 
 const INK = '#0F172A', PAPER = '#F1F5F9', CARD = '#E2E8F0', CRIMSON = '#E11D48', GOLD = '#F59E0B', GOLD_BRIGHT = '#FACC15', TEAL = '#10B981', WOOD = '#78350F';
 const FONT_UI = '900 {s}px "Arial Black", "Segoe UI", Arial, sans-serif';
-const CUES = [7.66, 15.90, 23.43, 31.70];
-const CAPTION_PAGES = [{"start":0.094,"end":1.497,"words":[{"text":"21","start":0.094,"end":0.521,"hi":"GOLD"},{"text":"Aug","start":0.521,"end":0.861,"hi":"GOLD"},{"text":"19","start":0.916,"end":1.3,"hi":"GOLD"},{"text":"11","start":1.3,"end":1.497,"hi":"GOLD"}]},{"start":1.497,"end":1.848,"words":[{"text":"tak","start":1.497,"end":1.848,"hi":null}]},{"start":1.848,"end":3.087,"words":[{"text":"Mona","start":1.848,"end":2.068,"hi":null},{"text":"Lisa","start":2.068,"end":2.396,"hi":null},{"text":"duniya","start":2.397,"end":2.736,"hi":null},{"text":"ki","start":2.736,"end":3.087,"hi":null}]},{"start":3.087,"end":4.03,"words":[{"text":"sabse","start":3.087,"end":3.241,"hi":null},{"text":"FAMOUS","start":3.241,"end":3.657,"hi":"GOLD"},{"text":"painting","start":3.657,"end":4.03,"hi":null}]},{"start":4.03,"end":4.644,"words":[{"text":"nahi","start":4.03,"end":4.381,"hi":null},{"text":"thi,","start":4.403,"end":4.644,"hi":null}]},{"start":4.644,"end":5.587,"words":[{"text":"phir","start":4.644,"end":4.918,"hi":null},{"text":"us","start":5.138,"end":5.28,"hi":null},{"text":"ek","start":5.357,"end":5.532,"hi":null}]},{"start":5.587,"end":6.3,"words":[{"text":"CHORI","start":5.587,"end":5.763,"hi":"CRIMSON"},{"text":"ne","start":5.807,"end":6.081,"hi":null},{"text":"history","start":6.081,"end":6.223,"hi":null}]},{"start":6.3,"end":7.64,"words":[{"text":"history","start":6.3,"end":6.793,"hi":null},{"text":"kaise","start":6.804,"end":7.089,"hi":null},{"text":"badla?","start":7.089,"end":7.506,"hi":null}]},{"start":8.05,"end":9.289,"words":[{"text":"Paris","start":8.05,"end":8.357,"hi":null},{"text":"ke","start":8.357,"end":8.467,"hi":null},{"text":"LOUVRE","start":8.499,"end":8.817,"hi":"GOLD"},{"text":"museum","start":8.817,"end":9.267,"hi":null}]},{"start":9.289,"end":10.166,"words":[{"text":"ka","start":9.289,"end":9.464,"hi":null},{"text":"ek","start":9.541,"end":9.738,"hi":null},{"text":"purana","start":9.738,"end":10.166,"hi":null}]},{"start":10.166,"end":11.306,"words":[{"text":"handyman","start":10.166,"end":10.736,"hi":null},{"text":"Vincenzo","start":10.736,"end":11.306,"hi":"GOLD"}]},{"start":11.306,"end":11.822,"words":[{"text":"Peruggia","start":11.306,"end":11.822,"hi":"GOLD"}]},{"start":11.822,"end":12.787,"words":[{"text":"raat","start":11.822,"end":12.118,"hi":null},{"text":"ko","start":12.129,"end":12.271,"hi":null},{"text":"wahin","start":12.271,"end":12.556,"hi":null},{"text":"chhup","start":12.567,"end":12.787,"hi":"CRIMSON"}]},{"start":12.787,"end":13.346,"words":[{"text":"gaya,","start":12.787,"end":13.116,"hi":null}]},{"start":13.346,"end":14.344,"words":[{"text":"aur","start":13.346,"end":13.499,"hi":null},{"text":"painting","start":13.499,"end":13.916,"hi":"GOLD"},{"text":"coat","start":13.916,"end":14.19,"hi":null},{"text":"mein","start":14.19,"end":14.344,"hi":null}]},{"start":14.344,"end":15.451,"words":[{"text":"daalkar","start":14.344,"end":14.771,"hi":null},{"text":"bahar","start":14.771,"end":15.133,"hi":null},{"text":"nikal","start":15.133,"end":15.451,"hi":null}]},{"start":15.451,"end":15.88,"words":[{"text":"aaya.","start":15.451,"end":15.747,"hi":null}]},{"start":16.291,"end":17.387,"words":[{"text":"Jab","start":16.291,"end":16.554,"hi":null},{"text":"chori","start":16.576,"end":16.883,"hi":"CRIMSON"},{"text":"ki","start":16.905,"end":17.036,"hi":null},{"text":"khabar","start":17.047,"end":17.387,"hi":null}]},{"start":17.387,"end":18.089,"words":[{"text":"duniya","start":17.387,"end":17.727,"hi":null},{"text":"bhar","start":17.727,"end":17.936,"hi":null},{"text":"ke","start":17.947,"end":18.089,"hi":null}]},{"start":18.089,"end":18.725,"words":[{"text":"newspapers","start":18.089,"end":18.572,"hi":"GOLD"},{"text":"mein","start":18.572,"end":18.714,"hi":null}]},{"start":18.725,"end":19.295,"words":[{"text":"chhapi,","start":18.725,"end":19.109,"hi":null}]},{"start":19.295,"end":20.216,"words":[{"text":"toh","start":19.295,"end":19.493,"hi":null},{"text":"hazaaron","start":19.493,"end":19.92,"hi":"GOLD"},{"text":"log","start":19.92,"end":20.205,"hi":null}]},{"start":20.216,"end":21.455,"words":[{"text":"sirf","start":20.216,"end":20.545,"hi":null},{"text":"vo","start":20.545,"end":20.743,"hi":null},{"text":"KHALI","start":20.743,"end":21.072,"hi":"CRIMSON"},{"text":"WALL","start":21.083,"end":21.455,"hi":"CRIMSON"}]},{"start":21.455,"end":21.828,"words":[{"text":"dekhne","start":21.455,"end":21.828,"hi":null}]},{"start":21.828,"end":22.782,"words":[{"text":"museum","start":21.828,"end":22.267,"hi":null},{"text":"ki","start":22.278,"end":22.409,"hi":null},{"text":"line","start":22.431,"end":22.64,"hi":null},{"text":"mein","start":22.672,"end":22.782,"hi":null}]},{"start":22.782,"end":23.41,"words":[{"text":"lag","start":22.782,"end":22.958,"hi":null},{"text":"gaye!","start":22.958,"end":23.276,"hi":null}]},{"start":23.82,"end":24.686,"words":[{"text":"2","start":23.82,"end":24.05,"hi":"GOLD"},{"text":"saal","start":24.05,"end":24.357,"hi":null},{"text":"baad","start":24.357,"end":24.653,"hi":null}]},{"start":24.686,"end":26.188,"words":[{"text":"Dec","start":24.686,"end":25.19,"hi":"GOLD"},{"text":"19","start":25.256,"end":25.673,"hi":"GOLD"},{"text":"13","start":25.673,"end":25.881,"hi":"GOLD"},{"text":"mein","start":25.881,"end":26.188,"hi":null}]},{"start":26.188,"end":26.649,"words":[{"text":"mein","start":26.188,"end":26.484,"hi":null}]},{"start":26.649,"end":27.833,"words":[{"text":"vo","start":26.649,"end":26.857,"hi":null},{"text":"Italy","start":26.912,"end":27.175,"hi":null},{"text":"ke","start":27.208,"end":27.362,"hi":null},{"text":"Florence","start":27.362,"end":27.833,"hi":null}]},{"start":27.833,"end":27.976,"words":[{"text":"mein","start":27.833,"end":27.976,"hi":null}]},{"start":27.976,"end":28.765,"words":[{"text":"pakda","start":27.976,"end":28.315,"hi":null},{"text":"gaya,","start":28.315,"end":28.611,"hi":null}]},{"start":28.765,"end":29.39,"words":[{"text":"par","start":28.765,"end":28.94,"hi":null},{"text":"tab","start":28.94,"end":29.171,"hi":null},{"text":"tak","start":29.171,"end":29.39,"hi":null}]},{"start":29.39,"end":30.739,"words":[{"text":"Mona","start":29.39,"end":29.708,"hi":"GOLD"},{"text":"Lisa","start":29.708,"end":30.026,"hi":"GOLD"},{"text":"GLOBAL","start":30.026,"end":30.421,"hi":null},{"text":"STAR","start":30.421,"end":30.739,"hi":"GOLD"}]},{"start":30.739,"end":31.68,"words":[{"text":"ban","start":30.739,"end":30.914,"hi":null},{"text":"chuki","start":30.947,"end":31.254,"hi":null},{"text":"thi.","start":31.254,"end":31.55,"hi":null}]},{"start":32.094,"end":33.059,"words":[{"text":"CRIME","start":32.094,"end":32.412,"hi":"CRIMSON"},{"text":"ne","start":32.412,"end":32.543,"hi":null},{"text":"duniya","start":32.543,"end":32.916,"hi":null},{"text":"ki","start":32.916,"end":33.059,"hi":null}]},{"start":33.059,"end":34.287,"words":[{"text":"sabse","start":33.059,"end":33.464,"hi":null},{"text":"badi","start":33.464,"end":33.739,"hi":null},{"text":"MARKETING","start":33.739,"end":34.265,"hi":"GOLD"}]},{"start":34.287,"end":34.885,"words":[{"text":"kar","start":34.287,"end":34.451,"hi":null},{"text":"di!","start":34.451,"end":34.725,"hi":null}]},{"start":35.575,"end":36.836,"words":[{"text":"Sach","start":35.575,"end":35.816,"hi":null},{"text":"batao,","start":35.838,"end":36.276,"hi":null},{"text":"ye","start":36.342,"end":36.507,"hi":null},{"text":"TWIST","start":36.518,"end":36.836,"hi":"CRIMSON"}]},{"start":36.836,"end":37.752,"words":[{"text":"pata","start":36.836,"end":37.132,"hi":null},{"text":"tha","start":37.132,"end":37.318,"hi":null},{"text":"kya?","start":37.318,"end":37.592,"hi":null}]},{"start":38.524,"end":39.368,"words":[{"text":"COMMENT","start":38.524,"end":38.809,"hi":"CRIMSON"},{"text":"karo","start":38.809,"end":39.149,"hi":null},{"text":"aur","start":39.171,"end":39.357,"hi":null}]},{"start":39.368,"end":40.355,"words":[{"text":"kal","start":39.368,"end":39.566,"hi":null},{"text":"ka","start":39.61,"end":39.741,"hi":null},{"text":"REAL","start":39.741,"end":40.037,"hi":"GOLD"},{"text":"CSV","start":40.037,"end":40.355,"hi":null}]},{"start":40.355,"end":40.662,"words":[{"text":"PROOF","start":40.355,"end":40.662,"hi":"GOLD"}]},{"start":40.662,"end":41.648,"words":[{"text":"zaroor","start":40.662,"end":40.936,"hi":null},{"text":"dekhna!","start":40.936,"end":41.408,"hi":null}]}];
+const CUES = [5.92, 12.62, 18.95, 25.31];
+const CAPTION_PAGES = [{"start":0.1,"end":2.339,"words":[{"text":"Until","start":0.1,"end":0.678,"hi":null},{"text":"AUG","start":0.742,"end":1.089,"hi":"GOLD"},{"text":"21,","start":1.128,"end":1.557,"hi":"CRIMSON"},{"text":"1911,","start":1.605,"end":2.265,"hi":"CRIMSON"}]},{"start":2.339,"end":4.394,"words":[{"text":"the","start":2.339,"end":2.685,"hi":null},{"text":"MONA","start":2.724,"end":3.186,"hi":"GOLD"},{"text":"LISA","start":3.238,"end":3.7,"hi":"GOLD"},{"text":"wasn't","start":3.752,"end":4.33,"hi":null}]},{"start":4.394,"end":5.869,"words":[{"text":"famous","start":4.394,"end":5.087,"hi":null},{"text":"why?!","start":5.164,"end":5.709,"hi":null}]},{"start":6.32,"end":8.118,"words":[{"text":"Handyman","start":6.32,"end":7.129,"hi":null},{"text":"VINCENZO","start":7.219,"end":8.028,"hi":"GOLD"}]},{"start":8.118,"end":10.028,"words":[{"text":"PERUGGIA","start":8.118,"end":8.927,"hi":"GOLD"},{"text":"walked","start":9.017,"end":9.624,"hi":null},{"text":"out","start":9.691,"end":9.994,"hi":null}]},{"start":10.028,"end":11.826,"words":[{"text":"hiding","start":10.028,"end":10.635,"hi":null},{"text":"it","start":10.702,"end":10.905,"hi":null},{"text":"under","start":10.927,"end":11.433,"hi":null},{"text":"his","start":11.489,"end":11.792,"hi":null}]},{"start":11.826,"end":12.564,"words":[{"text":"COAT!","start":11.826,"end":12.404,"hi":"GOLD"}]},{"start":13.018,"end":15.422,"words":[{"text":"Soon","start":13.018,"end":13.473,"hi":null},{"text":"THOUSANDS","start":13.524,"end":14.549,"hi":"GOLD"},{"text":"queued","start":14.663,"end":15.346,"hi":null}]},{"start":15.422,"end":17.067,"words":[{"text":"just","start":15.422,"end":15.877,"hi":null},{"text":"to","start":15.928,"end":16.156,"hi":null},{"text":"stare","start":16.181,"end":16.75,"hi":null},{"text":"at","start":16.814,"end":17.041,"hi":null}]},{"start":17.067,"end":18.89,"words":[{"text":"the","start":17.067,"end":17.408,"hi":null},{"text":"EMPTY","start":17.446,"end":18.016,"hi":"GOLD"},{"text":"WALL!","start":18.079,"end":18.73,"hi":"GOLD"}]},{"start":19.352,"end":21.257,"words":[{"text":"Caught","start":19.352,"end":20.038,"hi":null},{"text":"in","start":20.114,"end":20.343,"hi":null},{"text":"DEC","start":20.368,"end":20.711,"hi":"GOLD"},{"text":"1913","start":20.749,"end":21.207,"hi":"CRIMSON"}]},{"start":21.257,"end":23.036,"words":[{"text":"yet","start":21.257,"end":21.6,"hi":null},{"text":"MONA","start":21.639,"end":22.096,"hi":"GOLD"},{"text":"LISA","start":22.147,"end":22.604,"hi":"GOLD"},{"text":"was","start":22.655,"end":22.998,"hi":null}]},{"start":23.036,"end":25.246,"words":[{"text":"now","start":23.036,"end":23.379,"hi":null},{"text":"a","start":23.417,"end":23.646,"hi":null},{"text":"GLOBAL","start":23.671,"end":24.357,"hi":"GOLD"},{"text":"ICON!","start":24.433,"end":25.086,"hi":"GOLD"}]},{"start":25.709,"end":27.172,"words":[{"text":"History's","start":25.709,"end":26.411,"hi":null},{"text":"biggest","start":26.489,"end":27.103,"hi":null}]},{"start":27.172,"end":28.704,"words":[{"text":"MARKETING","start":27.172,"end":27.962,"hi":"GOLD"},{"text":"stunt!","start":28.049,"end":28.639,"hi":null}]},{"start":28.704,"end":30.069,"words":[{"text":"COMMENT","start":28.704,"end":29.318,"hi":"GOLD"},{"text":"yes/no","start":29.387,"end":29.825,"hi":null},{"text":"&","start":29.874,"end":30.05,"hi":null}]},{"start":30.069,"end":31.17,"words":[{"text":"SUBSCRIBE!","start":30.069,"end":31.01,"hi":"GOLD"}]}];
 
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -160,11 +160,11 @@ function draw(frame) {
     const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#451A03'); bg.addColorStop(1, '#1E1B4B');
     ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
     drawFactBadge('badge_1911', 'AUG 21, 1911 · LOUVRE MUSEUM', W / 2, 238, GOLD_BRIGHT, INK, -0.02);
-    const fadeOut = t >= 4.2 ? prog(t, 4.2, 5.2) : 0;
+    const fadeOut = t >= 4.2 ? prog(t, CUES[0] - 1.5, CUES[0] - 0.5) : 0;
     drawPaintingFrame(W / 2, 740, 1.32, fadeOut > 0.7);
     claim('paint_s1', 'keep', 310, 440, 460, 600);
     if (t >= 2.2) {
-      drawQuestPill('quest_ep09_mind', 'TWIST TEST', 'EK CHORI NE USE WORLD STAR KAISE BANAYA?', '#0F172A', CRIMSON, 95, 342, 890, 66, back(prog(t, 2.2, 2.6)));
+      drawQuestPill('quest_ep09_mind', 'TWIST TEST', 'HOW DID ONE THEFT MAKE IT WORLD FAMOUS?', '#0F172A', CRIMSON, 95, 342, 890, 66, back(prog(t, 2.2, 2.6)));
     }
 
   } else if (t < CUES[1]) {
@@ -172,7 +172,7 @@ function draw(frame) {
     const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#020617'); bg.addColorStop(1, '#1E293B');
     ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
     drawFactBadge('badge_thief', 'VINCENZO PERUGGIA · HANDYMAN', W / 2, 238, CRIMSON, PAPER, 0.015);
-    const walkX = lerp(280, 740, easeOut(prog(t, CUES[0] + 0.3, 14.5)));
+    const walkX = lerp(280, 740, easeOut(prog(t, CUES[0] + 0.3, CUES[1] - 0.5)));
     // Silhouette handyman slipping past Louvre pillars holding framed painting!
     ctx.save(); ctx.translate(walkX, 820);
     pillPath(ctx, -64, -100, 128, 220, 26); ctx.fillStyle = '#334155'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
@@ -184,13 +184,13 @@ function draw(frame) {
     ctx.restore();
     ctx.restore();
     claim('thief_walk', 'keep', 180, 560, 720, 440);
-    drawStatMeter('paris_heist', 'HID PAINTING IN PARIS', 'UNDER HIS COAT!', 1.0, CRIMSON, 150, 1050, 780, 124, easeOut(prog(t, CUES[0] + 0.4, 14.0)));
+    drawStatMeter('paris_heist', 'HID PAINTING IN PARIS', 'UNDER HIS COAT!', 1.0, CRIMSON, 150, 1050, 780, 124, easeOut(prog(t, CUES[0] + 0.4, CUES[1] - 0.6)));
 
   } else if (t < CUES[2]) {
     // SHOT 3: Worldwide Newspaper Frenzy -> People Queueing to see Empty Wall!
     const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#1E293B'); bg.addColorStop(1, '#0F172A');
     ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
-    drawFactBadge('badge_crowd', 'KHALI DEEWAR DEKHNE HAZAARON LOG!', W / 2, 238, GOLD_BRIGHT, INK, -0.015);
+    drawFactBadge('badge_crowd', 'THOUSANDS LINED UP TO SEE AN EMPTY WALL!', W / 2, 238, GOLD_BRIGHT, INK, -0.015);
     // Stylized News Front Page on left + Empty Wall on right
     ctx.save(); ctx.translate(290, 650); ctx.rotate(-0.08);
     pillPath(ctx, -170, -210, 340, 420, 12); ctx.fillStyle = CARD; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
@@ -200,7 +200,7 @@ function draw(frame) {
     ctx.restore();
     drawPaintingFrame(760, 650, 0.85, true);
     claim('news_wall', 'keep', 100, 420, 860, 460);
-    drawStatMeter('fame_queue', 'GLOBAL NEWSPAPER HYPE', 'MILLIONS HOOKED!', 0.98, GOLD, 150, 1050, 780, 124, easeOut(prog(t, CUES[1] + 0.3, 21.8)));
+    drawStatMeter('fame_queue', 'GLOBAL NEWSPAPER HYPE', 'MILLIONS HOOKED!', 0.98, GOLD, 150, 1050, 780, 124, easeOut(prog(t, CUES[1] + 0.3, CUES[2] - 0.5)));
 
   } else if (t < CUES[3]) {
     // SHOT 4: Dec 1913 Florence Recovery -> Global Icon
@@ -209,7 +209,7 @@ function draw(frame) {
     drawFactBadge('badge_1913', 'DEC 1913 · CAUGHT IN FLORENCE, ITALY', W / 2, 238, TEAL, PAPER, -0.015);
     drawPaintingFrame(W / 2, 650, 1.05, false);
     claim('paint_rec', 'keep', 350, 410, 380, 480);
-    drawStatMeter('star_meter', '2 YEARS LATER · FAME', '100% GLOBAL ICON!', 1.0, TEAL, 150, 1020, 780, 126, easeOut(prog(t, CUES[2] + 0.3, 29.8)));
+    drawStatMeter('star_meter', '2 YEARS LATER · FAME', '100% GLOBAL ICON!', 1.0, TEAL, 150, 1020, 780, 126, easeOut(prog(t, CUES[2] + 0.3, CUES[3] - 0.5)));
 
   } else {
     // SHOT 5: Marketing Twist + Comment & Subscribe for Real CSV Data Proof!
@@ -218,17 +218,17 @@ function draw(frame) {
     drawFactBadge('badge_pr', 'CRIME = BIGGEST MARKETING?!', W / 2, 238, CRIMSON, PAPER, -0.015);
     drawPaintingFrame(W / 2, 660, 1.15, false);
     claim('paint_end', 'keep', 330, 400, 420, 520);
-    drawFactBadge('badge_ask9', 'KYA YE TWIST PATA THA?', W / 2, 1055, GOLD_BRIGHT, INK, 0.02);
+    drawFactBadge('badge_ask9', 'DID YOU KNOW THIS TWIST?', W / 2, 1055, GOLD_BRIGHT, INK, 0.02);
 
-    if (t >= 41.78) {
-      drawQuestPill('quest_ep09_end', 'ASK + SUB', 'COMMENT YES/NO · SUB FOR REAL CSV PROOF!', '#0F172A', TEAL, 95, 1300, 890, 68, back(prog(t, 41.78, 42.18)));
-      const p = back(prog(t, 41.78, 42.28));
+    if (t >= 31.31) {
+      drawQuestPill('quest_ep09_end', 'ASK + SUB', 'COMMENT YES/NO · SUB FOR REAL CSV PROOF!', '#0F172A', TEAL, 95, 1300, 890, 68, back(prog(t, 31.31, 31.71)));
+      const p = back(prog(t, 31.31, 31.81));
       const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
       ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));
       pillPath(ctx, bx + 6, by + 10, bw, bh, 24); ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fill();
       pillPath(ctx, bx, by, bw, bh, 24); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
       ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 33); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillText('SCANDAL NE BANAYA WORLD ICON!', W / 2, by + bh / 2 + 2);
+      ctx.fillText('ONE HEIST CREATED A WORLD ICON!', W / 2, by + bh / 2 + 2);
       ctx.restore();
       claim('closing_badge', 'text', bx, by, bw, bh);
     }

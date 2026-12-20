@@ -104,9 +104,9 @@ def main():
             '--script', script_path,
             '--out-wav', voice_path,
             '--out-json', vo_json_path,
-            '--voice', tts_cfg.get('voice', 'hi-IN-MadhurNeural'),
-            '--rate', tts_cfg.get('rate', '+12%'),
-            '--pitch', tts_cfg.get('pitch', '-3Hz'),
+            '--voice', tts_cfg.get('voice', 'en-US-AndrewNeural'),
+            '--rate', tts_cfg.get('rate', '+10%'),
+            '--pitch', tts_cfg.get('pitch', '+0Hz'),
             '--pause-ms', str(tts_cfg.get('pause_ms', 340)),
         ])
 

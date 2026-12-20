@@ -1,531 +1,486 @@
 {
-  "duration": 35.665,
-  "model": "edge-tts:hi-IN-MadhurNeural",
+  "duration": 29.541,
+  "model": "edge-tts:en-US-AndrewNeural",
   "original_words": [
     {
-      "text": "असली",
-      "start_time": 0.094,
-      "end_time": 0.401
+      "text": "How",
+      "start_time": 0.1,
+      "end_time": 0.248
     },
     {
-      "text": "मंगल",
-      "start_time": 0.401,
-      "end_time": 0.741
+      "text": "did",
+      "start_time": 0.259,
+      "end_time": 0.395
     },
     {
-      "text": "ग्रह",
-      "start_time": 0.741,
-      "end_time": 0.949
+      "text": "sending",
+      "start_time": 0.407,
+      "end_time": 0.668
     },
     {
-      "text": "पर",
-      "start_time": 0.949,
-      "end_time": 1.157
+      "text": "a",
+      "start_time": 0.68,
+      "end_time": 0.74
     },
     {
-      "text": "यान",
-      "start_time": 1.157,
-      "end_time": 1.432
+      "text": "real",
+      "start_time": 0.736,
+      "end_time": 0.975
     },
     {
-      "text": "भेजना",
-      "start_time": 1.443,
-      "end_time": 1.958
+      "text": "spacecraft",
+      "start_time": 0.986,
+      "end_time": 1.589
     },
     {
-      "text": "हॉलीवुड",
-      "start_time": 2.221,
-      "end_time": 2.605
+      "text": "to",
+      "start_time": 1.6,
+      "end_time": 1.68
     },
     {
-      "text": "की",
-      "start_time": 2.616,
-      "end_time": 2.769
+      "text": "Mars",
+      "start_time": 1.691,
+      "end_time": 1.986
     },
     {
-      "text": "एक",
-      "start_time": 2.835,
-      "end_time": 3.043
+      "text": "cost",
+      "start_time": 1.998,
+      "end_time": 2.327
     },
     {
-      "text": "नक़ली",
-      "start_time": 3.065,
-      "end_time": 3.405
+      "text": "less",
+      "start_time": 2.339,
+      "end_time": 2.498
     },
     {
-      "text": "स्पेस",
-      "start_time": 3.427,
-      "end_time": 3.8
+      "text": "than",
+      "start_time": 2.509,
+      "end_time": 2.634
     },
     {
-      "text": "मूवी",
-      "start_time": 3.8,
-      "end_time": 4.107
+      "text": "filming",
+      "start_time": 2.645,
+      "end_time": 2.998
     },
     {
-      "text": "बनाने",
-      "start_time": 4.118,
-      "end_time": 4.491
+      "text": "one",
+      "start_time": 3.009,
+      "end_time": 3.123
     },
     {
-      "text": "से",
-      "start_time": 4.491,
-      "end_time": 4.633
+      "text": "Hollywood",
+      "start_time": 3.134,
+      "end_time": 3.543
     },
     {
-      "text": "सस्ता",
-      "start_time": 4.633,
-      "end_time": 5.006
+      "text": "space",
+      "start_time": 3.555,
+      "end_time": 3.85
     },
     {
-      "text": "कैसे",
-      "start_time": 5.006,
-      "end_time": 5.335
-    },
-    {
-      "text": "पड़ा",
-      "start_time": 5.335,
-      "end_time": 5.642
+      "text": "movie",
+      "start_time": 3.861,
+      "end_time": 4.18
     },
     {
       "text": "pause",
-      "start_time": 5.792,
-      "end_time": 5.792
+      "start_time": 4.33,
+      "end_time": 4.33
     },
     {
-      "text": "नवंबर",
-      "start_time": 6.186,
-      "end_time": 6.635
+      "text": "In",
+      "start_time": 4.73,
+      "end_time": 4.9
     },
     {
-      "text": "दो",
-      "start_time": 6.635,
-      "end_time": 6.855
+      "text": "November",
+      "start_time": 4.912,
+      "end_time": 5.275
     },
     {
-      "text": "हज़ार",
-      "start_time": 6.855,
-      "end_time": 7.195
+      "text": "twenty",
+      "start_time": 5.287,
+      "end_time": 5.525
     },
     {
-      "text": "तेरह",
-      "start_time": 7.195,
-      "end_time": 7.524
+      "text": "thirteen",
+      "start_time": 5.537,
+      "end_time": 6.105
     },
     {
-      "text": "में",
-      "start_time": 7.524,
-      "end_time": 7.831
+      "text": "engineers",
+      "start_time": 6.4,
+      "end_time": 6.81
     },
     {
-      "text": "इसरो",
-      "start_time": 7.885,
-      "end_time": 8.192
+      "text": "launched",
+      "start_time": 6.821,
+      "end_time": 7.128
     },
     {
-      "text": "ने",
-      "start_time": 8.192,
-      "end_time": 8.368
+      "text": "the",
+      "start_time": 7.139,
+      "end_time": 7.199
     },
     {
-      "text": "पीएसएलवी",
-      "start_time": 8.368,
-      "end_time": 9.103
+      "text": "Mars",
+      "start_time": 7.207,
+      "end_time": 7.525
     },
     {
-      "text": "से",
-      "start_time": 9.103,
-      "end_time": 9.278
+      "text": "Orbiter",
+      "start_time": 7.548,
+      "end_time": 7.866
     },
     {
-      "text": "मंगलयान",
-      "start_time": 9.278,
-      "end_time": 9.826
+      "text": "Mission",
+      "start_time": 7.878,
+      "end_time": 8.173
     },
     {
-      "text": "लॉन्च",
-      "start_time": 9.826,
-      "end_time": 10.122
+      "text": "on",
+      "start_time": 8.185,
+      "end_time": 8.275
     },
     {
-      "text": "किया",
-      "start_time": 10.122,
-      "end_time": 10.44
+      "text": "a",
+      "start_time": 8.287,
+      "end_time": 8.355
     },
     {
-      "text": "जिसका",
-      "start_time": 10.649,
-      "end_time": 10.988
+      "text": "lean",
+      "start_time": 8.366,
+      "end_time": 8.639
     },
     {
-      "text": "पूरा",
-      "start_time": 11.01,
-      "end_time": 11.317
+      "text": "seventy",
+      "start_time": 8.65,
+      "end_time": 9.071
     },
     {
-      "text": "बजट",
-      "start_time": 11.317,
-      "end_time": 11.635
+      "text": "four",
+      "start_time": 9.082,
+      "end_time": 9.355
     },
     {
-      "text": "सिर्फ़",
-      "start_time": 11.635,
-      "end_time": 11.942
+      "text": "million",
+      "start_time": 9.366,
+      "end_time": 9.685
     },
     {
-      "text": "साढ़े",
-      "start_time": 11.942,
-      "end_time": 12.304
+      "text": "dollar",
+      "start_time": 9.696,
+      "end_time": 9.957
     },
     {
-      "text": "चार",
-      "start_time": 12.348,
-      "end_time": 12.578
+      "text": "total",
+      "start_time": 9.969,
+      "end_time": 10.23
     },
     {
-      "text": "सौ",
-      "start_time": 12.578,
-      "end_time": 12.776
-    },
-    {
-      "text": "करोड़",
-      "start_time": 12.776,
-      "end_time": 13.116
-    },
-    {
-      "text": "रुपये",
-      "start_time": 13.116,
-      "end_time": 13.412
-    },
-    {
-      "text": "था",
-      "start_time": 13.412,
-      "end_time": 13.686
+      "text": "budget",
+      "start_time": 10.241,
+      "end_time": 10.582
     },
     {
       "text": "pause",
-      "start_time": 13.836,
-      "end_time": 13.836
+      "start_time": 10.732,
+      "end_time": 10.732
     },
     {
-      "text": "जहाँ",
-      "start_time": 14.23,
-      "end_time": 14.559
+      "text": "While",
+      "start_time": 11.132,
+      "end_time": 11.348
     },
     {
-      "text": "हॉलीवुड",
-      "start_time": 14.559,
-      "end_time": 15.019
+      "text": "the",
+      "start_time": 11.359,
+      "end_time": 11.427
     },
     {
-      "text": "फिल्म",
-      "start_time": 15.019,
-      "end_time": 15.337
+      "text": "sci-fi",
+      "start_time": 11.439,
+      "end_time": 11.893
     },
     {
-      "text": "ग्रेविटी",
-      "start_time": 15.337,
-      "end_time": 15.842
+      "text": "film",
+      "start_time": 11.905,
+      "end_time": 12.166
     },
     {
-      "text": "सौ",
-      "start_time": 15.842,
-      "end_time": 16.061
+      "text": "Gravity",
+      "start_time": 12.177,
+      "end_time": 12.621
     },
     {
-      "text": "मिलियन",
-      "start_time": 16.061,
-      "end_time": 16.423
+      "text": "cost",
+      "start_time": 12.632,
+      "end_time": 12.973
     },
     {
-      "text": "डॉलर",
-      "start_time": 16.445,
-      "end_time": 16.774
+      "text": "around",
+      "start_time": 12.984,
+      "end_time": 13.212
     },
     {
-      "text": "में",
-      "start_time": 16.774,
-      "end_time": 16.894
+      "text": "one",
+      "start_time": 13.223,
+      "end_time": 13.371
     },
     {
-      "text": "बनी",
-      "start_time": 16.894,
-      "end_time": 17.19
+      "text": "hundred",
+      "start_time": 13.382,
+      "end_time": 13.677
     },
     {
-      "text": "वहीं",
-      "start_time": 17.432,
-      "end_time": 17.728
+      "text": "million",
+      "start_time": 13.689,
+      "end_time": 13.973
     },
     {
-      "text": "भारत",
-      "start_time": 17.728,
-      "end_time": 18.089
+      "text": "dollars",
+      "start_time": 13.984,
+      "end_time": 14.416
     },
     {
-      "text": "का",
-      "start_time": 18.133,
-      "end_time": 18.243
+      "text": "an",
+      "start_time": 14.609,
+      "end_time": 14.689
     },
     {
-      "text": "पूरा",
-      "start_time": 18.254,
-      "end_time": 18.55
+      "text": "actual",
+      "start_time": 14.7,
+      "end_time": 15.075
     },
     {
-      "text": "मार्स",
-      "start_time": 18.55,
-      "end_time": 18.879
+      "text": "interplanetary",
+      "start_time": 15.087,
+      "end_time": 15.802
     },
     {
-      "text": "मिशन",
-      "start_time": 18.879,
-      "end_time": 19.186
+      "text": "mission",
+      "start_time": 15.814,
+      "end_time": 16.166
     },
     {
-      "text": "चौहत्तर",
-      "start_time": 19.197,
-      "end_time": 19.679
+      "text": "beat",
+      "start_time": 16.177,
+      "end_time": 16.382
     },
     {
-      "text": "मिलियन",
-      "start_time": 19.679,
-      "end_time": 20.041
+      "text": "it",
+      "start_time": 16.393,
+      "end_time": 16.462
     },
     {
-      "text": "डॉलर",
-      "start_time": 20.063,
-      "end_time": 20.359
+      "text": "by",
+      "start_time": 16.473,
+      "end_time": 16.609
     },
     {
-      "text": "में",
-      "start_time": 20.359,
-      "end_time": 20.502
+      "text": "twenty",
+      "start_time": 16.621,
+      "end_time": 16.939
     },
     {
-      "text": "तैयार",
-      "start_time": 20.502,
-      "end_time": 20.886
+      "text": "six",
+      "start_time": 16.95,
+      "end_time": 17.155
     },
     {
-      "text": "हो",
-      "start_time": 20.886,
-      "end_time": 21.028
-    },
-    {
-      "text": "गया",
-      "start_time": 21.028,
-      "end_time": 21.324
+      "text": "percent",
+      "start_time": 17.166,
+      "end_time": 17.632
     },
     {
       "text": "pause",
-      "start_time": 21.474,
-      "end_time": 21.474
+      "start_time": 17.782,
+      "end_time": 17.782
     },
     {
-      "text": "खर्चा",
-      "start_time": 21.868,
-      "end_time": 22.197
+      "text": "Instead",
+      "start_time": 18.182,
+      "end_time": 18.568
     },
     {
-      "text": "बचाने",
-      "start_time": 22.208,
-      "end_time": 22.602
+      "text": "of",
+      "start_time": 18.58,
+      "end_time": 18.671
     },
     {
-      "text": "के",
-      "start_time": 22.603,
-      "end_time": 22.756
+      "text": "building",
+      "start_time": 18.682,
+      "end_time": 18.943
     },
     {
-      "text": "लिए",
-      "start_time": 22.778,
-      "end_time": 23.063
+      "text": "a",
+      "start_time": 18.955,
+      "end_time": 19.015
     },
     {
-      "text": "इसरो",
-      "start_time": 23.129,
-      "end_time": 23.436
+      "text": "massive",
+      "start_time": 19.0,
+      "end_time": 19.398
     },
     {
-      "text": "ने",
-      "start_time": 23.436,
-      "end_time": 23.6
+      "text": "rocket",
+      "start_time": 19.409,
+      "end_time": 19.807
     },
     {
-      "text": "भारी",
-      "start_time": 23.6,
-      "end_time": 23.929
+      "text": "the",
+      "start_time": 20.023,
+      "end_time": 20.102
     },
     {
-      "text": "रॉकेट",
-      "start_time": 23.94,
-      "end_time": 24.335
+      "text": "craft",
+      "start_time": 20.114,
+      "end_time": 20.489
     },
     {
-      "text": "नहीं",
-      "start_time": 24.335,
-      "end_time": 24.598
+      "text": "orbited",
+      "start_time": 20.5,
+      "end_time": 20.852
     },
     {
-      "text": "बनाया",
-      "start_time": 24.598,
-      "end_time": 25.059
+      "text": "Earth",
+      "start_time": 20.909,
+      "end_time": 21.125
     },
     {
-      "text": "बल्कि",
-      "start_time": 25.234,
-      "end_time": 25.585
+      "text": "repeatedly",
+      "start_time": 21.137,
+      "end_time": 21.682
     },
     {
-      "text": "धरती",
-      "start_time": 25.585,
-      "end_time": 25.936
+      "text": "to",
+      "start_time": 21.693,
+      "end_time": 21.773
     },
     {
-      "text": "के",
-      "start_time": 25.958,
-      "end_time": 26.089
+      "text": "build",
+      "start_time": 21.784,
+      "end_time": 22.057
     },
     {
-      "text": "चक्कर",
-      "start_time": 26.122,
-      "end_time": 26.451
+      "text": "slingshot",
+      "start_time": 22.068,
+      "end_time": 22.671
     },
     {
-      "text": "लगाकर",
-      "start_time": 26.451,
-      "end_time": 26.901
+      "text": "gravity",
+      "start_time": 22.682,
+      "end_time": 23.057
     },
     {
-      "text": "गुलेल",
-      "start_time": 26.912,
-      "end_time": 27.263
-    },
-    {
-      "text": "जैसी",
-      "start_time": 27.295,
-      "end_time": 27.581
-    },
-    {
-      "text": "ग्रैविटी",
-      "start_time": 27.581,
-      "end_time": 28.03
-    },
-    {
-      "text": "स्पीड",
-      "start_time": 28.041,
-      "end_time": 28.381
-    },
-    {
-      "text": "पकड़ी",
-      "start_time": 28.381,
-      "end_time": 28.82
+      "text": "speed",
+      "start_time": 23.068,
+      "end_time": 23.443
     },
     {
       "text": "pause",
-      "start_time": 28.97,
-      "end_time": 28.97
+      "start_time": 23.593,
+      "end_time": 23.593
     },
     {
-      "text": "और",
-      "start_time": 29.364,
-      "end_time": 29.539
+      "text": "And",
+      "start_time": 23.993,
+      "end_time": 24.175
     },
     {
-      "text": "चौबीस",
-      "start_time": 29.572,
-      "end_time": 30.055
+      "text": "on",
+      "start_time": 24.186,
+      "end_time": 24.266
     },
     {
-      "text": "सितंबर",
-      "start_time": 30.088,
-      "end_time": 30.526
+      "text": "September",
+      "start_time": 24.277,
+      "end_time": 24.72
     },
     {
-      "text": "दो",
-      "start_time": 30.526,
-      "end_time": 30.734
+      "text": "twenty",
+      "start_time": 24.732,
+      "end_time": 24.97
     },
     {
-      "text": "हज़ार",
-      "start_time": 30.745,
-      "end_time": 31.074
+      "text": "fourth",
+      "start_time": 24.982,
+      "end_time": 25.232
     },
     {
-      "text": "चौदह",
-      "start_time": 31.074,
-      "end_time": 31.469
+      "text": "twenty",
+      "start_time": 25.243,
+      "end_time": 25.493
     },
     {
-      "text": "को",
-      "start_time": 31.469,
-      "end_time": 31.645
+      "text": "fourteen",
+      "start_time": 25.504,
+      "end_time": 26.016
     },
     {
-      "text": "भारत",
-      "start_time": 31.645,
-      "end_time": 32.017
+      "text": "it",
+      "start_time": 26.288,
+      "end_time": 26.357
     },
     {
-      "text": "पहली",
-      "start_time": 32.017,
-      "end_time": 32.346
+      "text": "became",
+      "start_time": 26.368,
+      "end_time": 26.686
     },
     {
-      "text": "ही",
-      "start_time": 32.39,
-      "end_time": 32.522
+      "text": "the",
+      "start_time": 26.698,
+      "end_time": 26.766
     },
     {
-      "text": "कोशिश",
-      "start_time": 32.522,
-      "end_time": 32.938
+      "text": "first",
+      "start_time": 26.777,
+      "end_time": 27.186
     },
     {
-      "text": "में",
-      "start_time": 32.938,
-      "end_time": 33.103
+      "text": "Asian",
+      "start_time": 27.277,
+      "end_time": 27.55
     },
     {
-      "text": "मंगल",
-      "start_time": 33.103,
-      "end_time": 33.465
+      "text": "mission",
+      "start_time": 27.561,
+      "end_time": 27.823
     },
     {
-      "text": "तक",
-      "start_time": 33.465,
-      "end_time": 33.64
+      "text": "to",
+      "start_time": 27.834,
+      "end_time": 27.925
     },
     {
-      "text": "पहुँचने",
-      "start_time": 33.64,
-      "end_time": 34.101
+      "text": "reach",
+      "start_time": 27.936,
+      "end_time": 28.152
     },
     {
-      "text": "वाला",
-      "start_time": 34.101,
-      "end_time": 34.386
+      "text": "Mars",
+      "start_time": 28.163,
+      "end_time": 28.504
     },
     {
-      "text": "पहला",
-      "start_time": 34.386,
-      "end_time": 34.737
+      "text": "orbit",
+      "start_time": 28.527,
+      "end_time": 28.8
     },
     {
-      "text": "देश",
-      "start_time": 34.737,
-      "end_time": 35.033
+      "text": "on",
+      "start_time": 28.811,
+      "end_time": 28.891
     },
     {
-      "text": "बन",
-      "start_time": 35.033,
-      "end_time": 35.197
+      "text": "try",
+      "start_time": 28.902,
+      "end_time": 29.152
     },
     {
-      "text": "गया",
-      "start_time": 35.241,
-      "end_time": 35.515
+      "text": "one",
+      "start_time": 29.163,
+      "end_time": 29.391
     }
   ]
 }

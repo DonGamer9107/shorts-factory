@@ -20,10 +20,10 @@ Everything stays **zero-secret** for distribution: creative audio/visual assembl
 
 ## 2. HeyGen Monthly Hero Strategy (Zero Upload Secrets, Creative Voice Only)
 
-* **Never use HeyGen for uploading or scheduling.** Use HeyGen purely as a voice/creative upgrade inside `episodes/<slug>/audio/vo_raw.wav` when monthly credits refresh:
-  * **Quota Reset #1 — `2026-12-31`:** Flagship New Year Premiere `ep12-papa-ki-purani-cycle` (`2027-01-01 19:30 IST`, flagged `heygen_hero: true` in `episodes/schedule.json`). Note: a clean `hi-IN-MadhurNeural` version is already prepared as guaranteed zero-downtime fallback; swapping `vo_raw.wav` + `vo_raw.json` before `2027-01-01 12:00 UTC` automatically upgrades the final CI release!
-  * **Quota Reset #2 — `2027-01-31`:** Upgrade `ep42-jan-finale-blank-cheque` (`2027-01-31`) or **Season 2 Day 1 Premiere (`2027-02-01`)** with HeyGen `Rajan` voice.
-* All other daily science/mystery/mind-game episodes run reliably on `scripts/tts_free.py` (`hi-IN-MadhurNeural`) with zero credit risk.
+* **Never use HeyGen for uploading or scheduling.** Use HeyGen purely as a voice/creative upgrade inside `episodes/<slug>/audio/vo_raw.wav` (using a natural English voice) when monthly credits refresh:
+  * **Quota Reset #1 — `2026-12-31`:** Flagship New Year Premiere `ep12-papa-ki-purani-cycle` (`2027-01-01 19:30 IST`, flagged `heygen_hero: true` in `episodes/schedule.json`). Note: a clean English `en-US-AndrewNeural` version is already prepared as guaranteed zero-downtime fallback; swapping `vo_raw.wav` + `vo_raw.json` before `2027-01-01 12:00 UTC` automatically upgrades the final CI release!
+  * **Quota Reset #2 — `2027-01-31`:** Upgrade `ep42-jan-finale-blank-cheque` (`2027-01-31`) or **Season 2 Day 1 Premiere (`2027-02-01`)** with HeyGen English Hero voice.
+* All other daily science/mystery/mind-game episodes run reliably in natural English via `scripts/tts_free.py` (`en-US-AndrewNeural`) with zero credit risk.
 
 ---
 
@@ -44,12 +44,12 @@ Season 1 wraps on `2027-01-31` (`ep42-jan-finale-blank-cheque`, closing with `"C
 
 | Weekly Day | Pillar | Hook Style & Audience Quest | Example Feb 2027 Concepts |
 |---|---|---|---|
-| **Mon** | Emotional Story Twist | Middle-class/Indian empathy hook + assumption flip + `"100%"` / heart comment + Tues preview | Tiffin Box Exchange, Auto Driver's Night Shift, Library Book Bookmark |
-| **Tue** | Everyday Science (`search_web` verified) | "Everyone thinks X, physics says Y" + visual myth-bust + Like-if-new-fact quest | Why Airplane Tyres Don't Burst on Landing, Why Tea Cools Faster in a Saucer, Why Fridge Magnets Only Stick One Way |
-| **Wed** | Mind-Game / Illusion Test | 3-second fast visual challenge (`PAUSE NAHIN KARNA`) + `"TRICKED"` vs `"CAUGHT IT"` poll | Stroop Color Trap, Motion-Induced Blindness Dot, Impossible Triangle Illusion |
-| **Thu** | India History & Space Pride | Underdog true date + exact number visual (`ISRO` / Ancient Tech) + `"JAI HIND"` comment + Fri CSV preview | Jaipur Jantar Mantar Samrat Yantra (2-sec sundial accuracy), Aryabhata / Sushruta, Chandrayaan-4 Next Step |
-| **Fri** | Real CSV / Habit Math Proof | Real generated `data/*.csv` row counter on screen (`0` fake numbers) + `"SAVE"` / calculator quest | ₹50/Day Chai vs Index SIP (15 yrs), 10 Pages/Day = 18 Books/Year, 1% Daily Sleep Debt Math |
-| **Sat** | Viral Myth vs Chemistry | Common household myth debunked with clean molecular canvas diagram + Share/Save quest | Does Cold Water Freeze Faster (Mpemba)?, Why Cut Apple Turns Brown (Polyphenol Oxidase), Why Chilli Burns (Capsaicin TRPV1) |
+| **Mon** | Emotional Story Twist | Everyday empathy hook + assumption flip + `"100%"` / heart comment + Tues preview | Lunchbox Exchange, Night Shift Cab Driver, Library Book Bookmark |
+| **Tue** | Everyday Science (`search_web` verified) | "Everyone thinks X, physics says Y" + visual myth-bust + Like-if-new-fact quest | Why Airplane Tires Don't Burst on Landing, Why Tea Cools Faster in a Saucer, Why Fridge Magnets Only Stick One Way |
+| **Wed** | Mind-Game / Illusion Test | 3-second fast visual challenge (`DO NOT PAUSE`) + `"TRICKED"` vs `"CAUGHT IT"` poll | Stroop Color Trap, Motion-Induced Blindness Dot, Impossible Triangle Illusion |
+| **Thu** | Ancient Engineering & Space | Surprising true date + exact number visual (`Space` / Ancient Tech) + comment + Fri CSV preview | 13th-Century Sundials, Lunar Architecture, Next-Gen Orbit Slingshots |
+| **Fri** | Real CSV / Habit Math Proof | Real generated `data/*.csv` row counter on screen (`0` fake numbers) + `"SAVE"` / math quest | $5/Day Coffee vs Index Compounding (15 yrs), 10 Pages/Day = 18 Books/Year, 1% Daily Sleep Debt Math |
+| **Sat** | Viral Myth vs Chemistry | Common household myth debunked with clean molecular canvas diagram + Share/Save quest | Does Hot Water Freeze Faster (Mpemba)?, Why Cut Apples Brown (Polyphenol Oxidase), Why Chili Burns (Capsaicin TRPV1) |
 | **Sun** | Mini-Mystery Cliffhanger | 2-part micro-riddle connecting cleanly into Monday's answer (drives Subscribe for Part 2!) | Locked Suitcase Code Riddle, Train Crossing Paradox, Zero-Gravity Candle Flame |
 
 ---

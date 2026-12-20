@@ -1,5 +1,5 @@
-# Ep 05 — Airplane Window Ka Tiny Hole Mystery
+# EP05 — The Tiny Bleed Hole Mystery in Every Airplane Window
 
-- **Format:** `1080×1920` Vertical Short, `30 fps`, `36.6s` (`1098` frames)
-- **Voiceover:** Free neural Hinglish (`hi-IN-MadhurNeural`, `34.48s`) + `-14.0 LUFS` felt-piano master (`switch = 20.82s`).
-- **Verified Facts:** Commercial aircraft windows consist of **3 stretched acrylic layers** (Outer, Middle with **bleed/breather hole**, Inner scratch pane). Bleed hole equalizes cabin pressure differential (~**8 PSI** load on thick outer pane), preserves middle pane as backup failsafe, and vents moisture to prevent frost/fogging.
+- **Language:** `en` (`en-US-AndrewNeural`)
+- **Duration:** `30.68s` (`16 caption strips`, cues `[6.23, 11.57, 17.93, 24.07]`)
+- **Side-Quest:** Middle/Outer layer quiz + Double-tap if new fact & Subscribe for Mars mission

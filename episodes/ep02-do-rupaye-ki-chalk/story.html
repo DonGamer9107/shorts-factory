@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Do Rupaye Ki Chalk — Ep 02 Hinglish Animated Short</title>
+<title>The Two-Inch Chalk Box — Ep 02 Animated Short</title>
 <style>
   html, body { margin: 0; background: #0f172a; display: grid; place-items: center; height: 100vh; overflow: hidden; }
   canvas { height: min(100vh, 177.78vw); width: auto; max-width: 100vw; box-shadow: 0 24px 80px rgba(0,0,0,0.6); }
@@ -26,9 +26,9 @@ const stMaskCtx = stMask.getContext('2d');
 
 const INK = '#161925', WHITE = '#FFFFFF', CRIMSON = '#E11D48', GOLD = '#F59E0B', GOLD_BRIGHT = '#FDE047', TEAL = '#0D9488';
 const FONT_UI = '900 {s}px "Arial Black", "Segoe UI", Arial, sans-serif';
-const CUES = [6.22, 11.62, 18.12, 23.20];
+const CUES = [5.35, 10.88, 16.88, 23.0];
 
-const CAPTION_PAGES = [{"start":0.293,"end":1.088,"words":[{"text":"Hamari","start":0.293,"end":0.586,"hi":null},{"text":"class","start":0.627,"end":0.878,"hi":null},{"text":"ke","start":0.92,"end":1.025,"hi":null}]},{"start":1.088,"end":1.631,"words":[{"text":"Verma","start":1.088,"end":1.359,"hi":"GOLD"},{"text":"Sir","start":1.422,"end":1.548,"hi":"GOLD"}]},{"start":1.631,"end":2.712,"words":[{"text":"itne","start":1.631,"end":1.966,"hi":null},{"text":"kanjoos","start":2.008,"end":2.384,"hi":"CRIMSON"},{"text":"the,","start":2.468,"end":2.552,"hi":null}]},{"start":2.97,"end":3.848,"words":[{"text":"ki","start":2.97,"end":3.095,"hi":null},{"text":"2","start":3.179,"end":3.346,"hi":"GOLD"},{"text":"inch","start":3.472,"end":3.639,"hi":"GOLD"},{"text":"ki","start":3.681,"end":3.786,"hi":null}]},{"start":3.848,"end":4.685,"words":[{"text":"tooti","start":3.848,"end":4.12,"hi":"CRIMSON"},{"text":"chalk","start":4.183,"end":4.434,"hi":"GOLD"},{"text":"bhi","start":4.518,"end":4.622,"hi":null}]},{"start":4.685,"end":5.563,"words":[{"text":"purane","start":4.685,"end":4.999,"hi":null},{"text":"dibbe","start":5.061,"end":5.354,"hi":"GOLD"},{"text":"mein","start":5.396,"end":5.522,"hi":null}]},{"start":5.563,"end":6.2,"words":[{"text":"chhupa","start":5.563,"end":5.731,"hi":null},{"text":"lete","start":5.772,"end":5.94,"hi":null},{"text":"the.","start":5.982,"end":6.121,"hi":null}]},{"start":6.316,"end":7.279,"words":[{"text":"Bachche","start":6.316,"end":6.672,"hi":null},{"text":"peeth","start":6.735,"end":6.902,"hi":null},{"text":"peeche","start":6.986,"end":7.216,"hi":null}]},{"start":7.279,"end":7.833,"words":[{"text":"hanste","start":7.279,"end":7.529,"hi":"CRIMSON"},{"text":"the,","start":7.613,"end":7.673,"hi":null}]},{"start":8.073,"end":8.826,"words":[{"text":"Sir","start":8.073,"end":8.282,"hi":null},{"text":"ek","start":8.324,"end":8.408,"hi":null},{"text":"packet","start":8.45,"end":8.742,"hi":"GOLD"}]},{"start":8.826,"end":9.705,"words":[{"text":"nayi","start":8.826,"end":9.035,"hi":null},{"text":"chalk","start":9.119,"end":9.37,"hi":"GOLD"},{"text":"mein","start":9.412,"end":9.537,"hi":null},{"text":"se","start":9.579,"end":9.663,"hi":null}]},{"start":9.705,"end":10.541,"words":[{"text":"aadhi","start":9.705,"end":10.039,"hi":"CRIMSON"},{"text":"jeb","start":10.123,"end":10.29,"hi":"GOLD"},{"text":"mein","start":10.374,"end":10.499,"hi":null}]},{"start":10.541,"end":10.834,"words":[{"text":"bacha","start":10.541,"end":10.667,"hi":null},{"text":"kar","start":10.709,"end":10.792,"hi":null}]},{"start":10.834,"end":11.6,"words":[{"text":"le","start":10.834,"end":10.918,"hi":null},{"text":"jaate","start":10.96,"end":11.19,"hi":null},{"text":"hain.","start":11.252,"end":11.509,"hi":null}]},{"start":11.724,"end":12.435,"words":[{"text":"Par","start":11.724,"end":11.934,"hi":null},{"text":"ek","start":11.975,"end":12.101,"hi":null},{"text":"shaam","start":12.143,"end":12.352,"hi":null}]},{"start":12.435,"end":13.021,"words":[{"text":"station","start":12.435,"end":12.812,"hi":"GOLD"},{"text":"ke","start":12.896,"end":12.979,"hi":null}]},{"start":13.021,"end":13.934,"words":[{"text":"flyover","start":13.021,"end":13.439,"hi":"GOLD"},{"text":"ke","start":13.481,"end":13.586,"hi":null},{"text":"neeche,","start":13.649,"end":13.774,"hi":null}]},{"start":14.318,"end":15.238,"words":[{"text":"humne","start":14.318,"end":14.59,"hi":null},{"text":"streetlight","start":14.652,"end":15.154,"hi":"GOLD"}]},{"start":15.238,"end":16.033,"words":[{"text":"mein","start":15.238,"end":15.364,"hi":null},{"text":"unhi","start":15.405,"end":15.698,"hi":null},{"text":"tooti","start":15.74,"end":15.97,"hi":"CRIMSON"}]},{"start":16.033,"end":16.451,"words":[{"text":"chalk","start":16.033,"end":16.242,"hi":"GOLD"},{"text":"se","start":16.284,"end":16.409,"hi":null}]},{"start":16.451,"end":17.371,"words":[{"text":"50","start":16.451,"end":16.828,"hi":"GOLD"},{"text":"bachchon","start":16.911,"end":17.204,"hi":"GOLD"},{"text":"ko","start":17.246,"end":17.33,"hi":null}]},{"start":17.371,"end":18.097,"words":[{"text":"padhte","start":17.371,"end":17.601,"hi":null},{"text":"dekha.","start":17.664,"end":17.957,"hi":null}]},{"start":18.292,"end":19.296,"words":[{"text":"Unki","start":18.292,"end":18.564,"hi":null},{"text":"aadhi","start":18.626,"end":18.877,"hi":"CRIMSON"},{"text":"salary","start":18.961,"end":19.233,"hi":"GOLD"}]},{"start":19.296,"end":20.132,"words":[{"text":"pita","start":19.296,"end":19.505,"hi":"GOLD"},{"text":"ke","start":19.547,"end":19.651,"hi":null},{"text":"ilaaj","start":19.714,"end":19.881,"hi":"CRIMSON"},{"text":"mein","start":19.965,"end":20.09,"hi":null}]},{"start":20.132,"end":20.561,"words":[{"text":"jaati","start":20.132,"end":20.299,"hi":null},{"text":"thi,","start":20.341,"end":20.401,"hi":null}]},{"start":20.76,"end":21.68,"words":[{"text":"par","start":20.76,"end":20.885,"hi":null},{"text":"vo","start":20.927,"end":21.031,"hi":null},{"text":"har","start":21.094,"end":21.262,"hi":null},{"text":"raat","start":21.345,"end":21.596,"hi":null}]},{"start":21.68,"end":22.307,"words":[{"text":"in","start":21.68,"end":21.805,"hi":null},{"text":"bachchon","start":21.847,"end":22.126,"hi":"GOLD"},{"text":"ka","start":22.182,"end":22.265,"hi":null}]},{"start":22.307,"end":23.172,"words":[{"text":"KAL","start":22.307,"end":22.433,"hi":"GOLD"},{"text":"likhte","start":22.517,"end":22.747,"hi":null},{"text":"the.","start":22.809,"end":23.032,"hi":null}]},{"start":23.395,"end":23.939,"words":[{"text":"Agle","start":23.395,"end":23.709,"hi":null},{"text":"din","start":23.771,"end":23.897,"hi":null}]},{"start":23.939,"end":25.152,"words":[{"text":"poori","start":23.939,"end":24.169,"hi":null},{"text":"class","start":24.232,"end":24.483,"hi":null},{"text":"chup","start":24.524,"end":24.692,"hi":null},{"text":"thi,","start":24.775,"end":24.835,"hi":null}]},{"start":25.152,"end":25.947,"words":[{"text":"aur","start":25.152,"end":25.361,"hi":null},{"text":"mez","start":25.403,"end":25.675,"hi":"GOLD"},{"text":"par","start":25.737,"end":25.863,"hi":null}]},{"start":25.947,"end":27.034,"words":[{"text":"20","start":25.947,"end":26.239,"hi":"GOLD"},{"text":"naye","start":26.407,"end":26.574,"hi":null},{"text":"chalk","start":26.616,"end":26.825,"hi":"GOLD"},{"text":"ke","start":26.909,"end":26.992,"hi":null}]},{"start":27.034,"end":28.016,"words":[{"text":"dibbe","start":27.034,"end":27.285,"hi":"GOLD"},{"text":"rakhe","start":27.327,"end":27.494,"hi":null},{"text":"the.","start":27.578,"end":27.776,"hi":null}]}];
+const CAPTION_PAGES = [{"start":0.1,"end":2.221,"words":[{"text":"Our","start":0.1,"end":0.401,"hi":null},{"text":"teacher","start":0.435,"end":1.138,"hi":null},{"text":"saved","start":1.216,"end":1.718,"hi":null},{"text":"tiny","start":1.774,"end":2.176,"hi":null}]},{"start":2.221,"end":4.118,"words":[{"text":"2-INCH","start":2.221,"end":2.723,"hi":"CRIMSON"},{"text":"CHALK","start":2.779,"end":3.281,"hi":"GOLD"},{"text":"stubs","start":3.337,"end":3.839,"hi":null},{"text":"in","start":3.895,"end":4.096,"hi":null}]},{"start":4.118,"end":5.309,"words":[{"text":"an","start":4.118,"end":4.319,"hi":null},{"text":"old","start":4.341,"end":4.642,"hi":null},{"text":"TIN.","start":4.676,"end":5.149,"hi":"GOLD"}]},{"start":5.752,"end":7.224,"words":[{"text":"Students","start":5.752,"end":6.459,"hi":null},{"text":"laughed","start":6.537,"end":7.155,"hi":null}]},{"start":7.224,"end":8.696,"words":[{"text":"behind","start":7.224,"end":7.754,"hi":null},{"text":"his","start":7.813,"end":8.078,"hi":null},{"text":"BACK:","start":8.107,"end":8.461,"hi":"GOLD"},{"text":"he","start":8.5,"end":8.677,"hi":null}]},{"start":8.696,"end":10.266,"words":[{"text":"POCKETS","start":8.696,"end":9.314,"hi":"GOLD"},{"text":"half","start":9.383,"end":9.736,"hi":null},{"text":"every","start":9.776,"end":10.217,"hi":null}]},{"start":10.266,"end":10.84,"words":[{"text":"box!","start":10.266,"end":10.683,"hi":null}]},{"start":11.279,"end":13.083,"words":[{"text":"Then","start":11.279,"end":11.64,"hi":null},{"text":"under","start":11.68,"end":12.131,"hi":null},{"text":"a","start":12.181,"end":12.361,"hi":null},{"text":"STATION","start":12.381,"end":13.013,"hi":"GOLD"}]},{"start":13.083,"end":14.858,"words":[{"text":"BRIDGE,","start":13.083,"end":13.779,"hi":"GOLD"},{"text":"he","start":13.856,"end":14.037,"hi":null},{"text":"taught","start":14.057,"end":14.598,"hi":null},{"text":"50","start":14.658,"end":14.838,"hi":"CRIMSON"}]},{"start":14.858,"end":16.767,"words":[{"text":"KIDS","start":14.858,"end":15.219,"hi":"GOLD"},{"text":"by","start":15.259,"end":15.44,"hi":null},{"text":"streetlight!","start":15.46,"end":16.607,"hi":null}]},{"start":17.284,"end":19.188,"words":[{"text":"HALF","start":17.284,"end":17.687,"hi":"GOLD"},{"text":"his","start":17.732,"end":18.034,"hi":null},{"text":"salary","start":18.068,"end":18.673,"hi":null},{"text":"went","start":18.74,"end":19.143,"hi":null}]},{"start":19.188,"end":20.644,"words":[{"text":"to","start":19.188,"end":19.39,"hi":null},{"text":"DAD'S","start":19.412,"end":19.815,"hi":"GOLD"},{"text":"CARE","start":19.86,"end":20.263,"hi":"GOLD"},{"text":"yet","start":20.308,"end":20.61,"hi":null}]},{"start":20.644,"end":22.926,"words":[{"text":"he","start":20.644,"end":20.846,"hi":null},{"text":"built","start":20.868,"end":21.372,"hi":null},{"text":"THEIR","start":21.428,"end":21.932,"hi":"GOLD"},{"text":"future.","start":21.988,"end":22.766,"hi":null}]},{"start":23.402,"end":25.326,"words":[{"text":"Next","start":23.402,"end":23.793,"hi":null},{"text":"morning,","start":23.837,"end":24.689,"hi":null},{"text":"20","start":24.783,"end":24.979,"hi":"CRIMSON"},{"text":"NEW","start":25.0,"end":25.294,"hi":"GOLD"}]},{"start":25.326,"end":26.739,"words":[{"text":"CHALK","start":25.326,"end":25.815,"hi":"GOLD"},{"text":"BOXES","start":25.87,"end":26.358,"hi":"GOLD"},{"text":"sat","start":26.413,"end":26.706,"hi":null}]},{"start":26.739,"end":28.761,"words":[{"text":"waiting","start":26.739,"end":27.423,"hi":null},{"text":"on","start":27.499,"end":27.695,"hi":null},{"text":"his","start":27.716,"end":28.01,"hi":null},{"text":"desk.","start":28.042,"end":28.601,"hi":null}]}];
 
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, t) => a + (b - a) * t;
@@ -282,7 +282,7 @@ function drawClassroom(morning = false) {
   pillPath(ctx, 90, 210, 900, 440, 18); ctx.fillStyle = '#78350F'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
   pillPath(ctx, 114, 234, 852, 392, 10); ctx.fillStyle = '#14532D'; ctx.fill(); ctx.lineWidth = 4; ctx.stroke();
   ctx.font = FONT_UI.replace('{s}', 36); ctx.fillStyle = 'rgba(248,250,252,0.85)'; ctx.textAlign = 'center';
-  ctx.fillText(morning ? 'THANK YOU, VERMA SIR' : 'PHYSICS CLASS · CHAPTER 4', W / 2, 310);
+  ctx.fillText(morning ? 'THANK YOU, MR. VERMA' : 'PHYSICS CLASS · CHAPTER 4', W / 2, 310);
   claim('board_title', 'text', 110, 230, 860, 140);
 
   // Wooden floor & Teacher Desk
@@ -307,7 +307,7 @@ function draw(frame) {
     drawSticker(c => drawStudent(c, { mood: 'laugh', shirt: '#DC2626' }), 780, 1275 - Math.abs(Math.sin(t * 6)) * 8, 1.12);
     claim('student_1', 'keep', 630, 790, 300, 500);
 
-    drawFactBadge('tag_kanjoos', '2 INCH CHALK CHHUPAYI?!', 690, 520, '#FACC15', INK, 0.03);
+    drawFactBadge('tag_kanjoos', 'SAVING 2-INCH CHALK STUBS?!', 690, 520, '#FACC15', INK, 0.03);
 
   } else if (t < CUES[1]) {
     // SHOT 2 (6.22s - 11.62s): Close-up Half Chalk Missing into Pocket
@@ -315,7 +315,7 @@ function draw(frame) {
     bg.addColorStop(0, '#0F172A'); bg.addColorStop(1, '#1E293B');
     ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
 
-    drawFactBadge('tag_mock', 'PEETH PEECHE SAB HANSTE THE', W / 2, 235, '#E11D48', WHITE, -0.02);
+    drawFactBadge('tag_mock', 'STUDENTS MOCKED BEHIND HIS BACK', W / 2, 235, '#E11D48', WHITE, -0.02);
 
     // Giant Illustrated Chalk Box + Hand-sliding chalk pieces into Coat Pocket
     const slide = easeOut(prog(t, CUES[0] + 0.4, 9.8));
@@ -330,9 +330,9 @@ function draw(frame) {
     ctx.font = FONT_UI.replace('{s}', 26); ctx.fillStyle = '#FEF08A'; ctx.fillText('POCKET', 730, 650);
     claim('chalk_prop', 'keep', 190, 370, 700, 400);
 
-    drawStatMeter('chalk_meter', 'DAILY CHALK REMAINING', '50% GAYAB', 0.50, CRIMSON, 170, 880, 740, 128, easeOut(prog(t, CUES[0] + 0.2, 8.2)));
+    drawStatMeter('chalk_meter', 'DAILY CHALK REMAINING', '50% MISSING', 0.50, CRIMSON, 170, 880, 740, 128, easeOut(prog(t, CUES[0] + 0.2, 8.2)));
     if (t >= 7.4) {
-      drawQuestPill('quest_ep02_mind', 'MIND TEST', 'GUESS WHY CHALK MISSING? (WAIT FOR REVEAL!)', '#1E293B', '#FACC15', 100, 1085, 880, 66, back(prog(t, 7.4, 7.8)));
+      drawQuestPill('quest_ep02_mind', 'MIND TEST', 'GUESS WHY CHALK MISSING? (WAIT FOR REVEAL!)', '#1E293B', '#FACC15', 100, 1085, 880, 66, back(prog(t, CUES[0] + 0.9, CUES[0] + 1.3)));
     }
 
   } else if (t < CUES[2]) {
@@ -351,7 +351,7 @@ function draw(frame) {
     cone.addColorStop(0, 'rgba(253, 224, 71, 0.36)'); cone.addColorStop(1, 'rgba(253, 224, 71, 0)');
     ctx.fillStyle = cone; ctx.fillRect(0, 280, W, 1020);
 
-    drawFactBadge('badge_flyover', 'FLYOVER NIGHT SCHOOL · 50 KIDS', W / 2, 256, '#FACC15', INK, -0.015);
+    drawFactBadge('badge_flyover', 'BRIDGE NIGHT SCHOOL · 50 KIDS', W / 2, 256, '#FACC15', INK, -0.015);
 
     ctx.fillStyle = '#1E293B'; ctx.fillRect(0, 1260, W, H - 1260);
 
@@ -383,16 +383,16 @@ function draw(frame) {
     bg.addColorStop(0, '#451A03'); bg.addColorStop(0.55, '#78350F'); bg.addColorStop(1, '#1C1917');
     ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
 
-    drawFactBadge('badge_sach', 'ASLI SACH · HAR RAAT', W / 2, 240, '#FACC15', INK, -0.02);
-    drawStatMeter('salary_meter', "SALARY -> PITAAJI'S ILAJ", '50%+ SPENT', 0.54, CRIMSON, 170, 370, 740, 126, easeOut(prog(t, CUES[2], 20.1)));
+    drawFactBadge('badge_sach', 'THE TRUTH · EVERY NIGHT', W / 2, 240, '#FACC15', INK, -0.02);
+    drawStatMeter('salary_meter', "SALARY -> FATHER'S CARE", '50%+ SPENT', 0.54, CRIMSON, 170, 370, 740, 126, easeOut(prog(t, CUES[2], CUES[2] + 2.2)));
 
     // Warm golden handwritten slate "KAL LIKHA"
     pillPath(ctx, 210, 560, 660, 220, 20); ctx.fillStyle = '#14532D'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = '#FACC15'; ctx.stroke();
     ctx.font = FONT_UI.replace('{s}', 44); ctx.fillStyle = GOLD_BRIGHT; ctx.textAlign = 'center';
-    ctx.fillText('SAPNA: HAR BACHCHA PADHEGA', W / 2, 672);
+    ctx.fillText('DREAM: EVERY KID LEARNS', W / 2, 672);
     claim('dream_slate', 'keep', 200, 550, 680, 240);
 
-    drawSticker(c => drawTeacher(c, { mood: 'smile', pointChalk: true, tear: prog(t, 19.2, 21.5) }), W / 2, 1340, 0.96);
+    drawSticker(c => drawTeacher(c, { mood: 'smile', pointChalk: true, tear: prog(t, CUES[2] + 1.0, CUES[2] + 3.2) }), W / 2, 1340, 0.96);
     claim('teacher_mem', 'keep', W / 2 - 150, 860, 300, 490);
 
   } else {
@@ -421,20 +421,20 @@ function draw(frame) {
     claim('student_end', 'keep', 720, 800, 290, 490);
 
     if (t < 28.05) {
-      drawFactBadge('badge_20boxes', '20 NEW CHALK BOXES!', 680, 705, TEAL, WHITE, 0.015);
+      drawFactBadge('badge_20boxes', '20 BRAND NEW CHALK BOXES!', 680, 705, TEAL, WHITE, 0.015);
     }
 
-    if (t >= 28.18) {
-      drawQuestPill('quest_ep02_end', 'DARE', 'SUB MAT KARNA JAB TAK PART 3 CHAHIYE!', '#0F172A', '#38BDF8', 100, 1325, 880, 66, back(prog(t, 28.18, 28.58)));
+    if (t >= 28.9) {
+      drawQuestPill('quest_ep02_end', 'DARE', 'COMMENT IF CAUGHT · SUB FOR PART 3 STORY!', '#0F172A', '#38BDF8', 100, 1325, 880, 66, back(prog(t, 28.9, 29.3)));
 
-      const p = back(prog(t, 28.18, 28.68));
+      const p = back(prog(t, 28.9, 29.4));
       const bw = 880, bh = 96, bx = W / 2 - bw / 2, by = 1440;
       ctx.save(); ctx.translate(W / 2, by + bh / 2); ctx.scale(0.90 + 0.10 * p, 0.90 + 0.10 * p); ctx.translate(-W / 2, -(by + bh / 2));
       pillPath(ctx, bx + 6, by + 10, bw, bh, 24); ctx.fillStyle = 'rgba(15,23,42,0.34)'; ctx.fill();
       pillPath(ctx, bx, by, bw, bh, 24); ctx.fillStyle = '#1E1B4B'; ctx.fill();
       ctx.lineWidth = 5; ctx.strokeStyle = GOLD; ctx.stroke();
       ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 33); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillText('KANJOOSI NAHI, KISI KA KAL LIKHA THA', W / 2, by + bh / 2 + 2);
+      ctx.fillText('NOT STINGINESS—HE WROTE SOMEONE\'S TOMORROW', W / 2, by + bh / 2 + 2);
       ctx.restore();
       claim('closing_badge', 'text', bx, by, bw, bh);
     }

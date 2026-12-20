@@ -1,834 +1,426 @@
 [
   {
-    "start": 0.094,
-    "end": 1.574,
+    "start": 0.1,
+    "end": 1.963,
     "words": [
       {
-        "text": "35",
-        "start": 0.094,
-        "end": 0.554,
+        "text": "At",
+        "start": 0.1,
+        "end": 0.313,
+        "hi": null
+      },
+      {
+        "text": "35,000",
+        "start": 0.337,
+        "end": 0.87,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "FEET,",
+        "start": 0.93,
+        "end": 1.539,
         "hi": "GOLD"
       },
       {
-        "text": "hazaar",
-        "start": 0.554,
-        "end": 0.894,
+        "text": "WHY",
+        "start": 1.607,
+        "end": 1.927,
         "hi": "GOLD"
-      },
-      {
-        "text": "ft",
-        "start": 0.894,
-        "end": 1.201,
-        "hi": null
-      },
-      {
-        "text": "oopar",
-        "start": 1.245,
-        "end": 1.574,
-        "hi": null
       }
     ]
   },
   {
-    "start": 1.574,
-    "end": 2.44,
+    "start": 1.963,
+    "end": 4.214,
     "words": [
       {
-        "text": "hawa",
-        "start": 1.574,
-        "end": 1.87,
+        "text": "does",
+        "start": 1.963,
+        "end": 2.389,
         "hi": null
       },
       {
-        "text": "ka",
-        "start": 1.881,
-        "end": 2.035,
-        "hi": null
-      },
-      {
-        "text": "dabaav",
-        "start": 2.035,
-        "end": 2.44,
-        "hi": "CRIMSON"
-      }
-    ]
-  },
-  {
-    "start": 2.44,
-    "end": 2.967,
-    "words": [
-      {
-        "text": "jaanleva",
-        "start": 2.44,
-        "end": 2.967,
-        "hi": "CRIMSON"
-      }
-    ]
-  },
-  {
-    "start": 2.967,
-    "end": 3.756,
-    "words": [
-      {
-        "text": "hota",
-        "start": 2.967,
-        "end": 3.274,
-        "hi": null
-      },
-      {
-        "text": "hai,",
-        "start": 3.274,
-        "end": 3.493,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 3.756,
-    "end": 4.348,
-    "words": [
-      {
-        "text": "phir",
-        "start": 3.756,
-        "end": 3.91,
+        "text": "your",
+        "start": 2.437,
+        "end": 2.863,
         "hi": null
       },
       {
         "text": "plane",
-        "start": 3.921,
-        "end": 4.206,
+        "start": 2.911,
+        "end": 3.444,
         "hi": null
       },
       {
-        "text": "ki",
-        "start": 4.239,
-        "end": 4.348,
+        "text": "window",
+        "start": 3.503,
+        "end": 4.143,
         "hi": null
       }
     ]
   },
   {
-    "start": 4.348,
-    "end": 5.094,
+    "start": 4.214,
+    "end": 6.169,
     "words": [
       {
-        "text": "khidki",
-        "start": 4.348,
-        "end": 4.699,
+        "text": "have",
+        "start": 4.214,
+        "end": 4.641,
+        "hi": null
+      },
+      {
+        "text": "a",
+        "start": 4.689,
+        "end": 4.902,
+        "hi": null
+      },
+      {
+        "text": "TINY",
+        "start": 4.926,
+        "end": 5.352,
         "hi": "GOLD"
       },
       {
-        "text": "mein",
-        "start": 4.743,
-        "end": 4.897,
-        "hi": null
-      },
-      {
-        "text": "ye",
-        "start": 4.896,
-        "end": 5.061,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 5.094,
-    "end": 5.96,
-    "words": [
-      {
-        "text": "chhota",
-        "start": 5.094,
-        "end": 5.434,
-        "hi": null
-      },
-      {
-        "text": "sa",
-        "start": 5.434,
-        "end": 5.609,
-        "hi": null
-      },
-      {
-        "text": "hole",
-        "start": 5.642,
-        "end": 5.938,
+        "text": "HOLE?",
+        "start": 5.4,
+        "end": 6.009,
         "hi": "GOLD"
       }
     ]
   },
   {
-    "start": 5.96,
-    "end": 6.857,
+    "start": 6.627,
+    "end": 8.14,
     "words": [
       {
-        "text": "kyun",
-        "start": 5.96,
-        "end": 6.125,
+        "text": "Planes",
+        "start": 6.627,
+        "end": 7.138,
         "hi": null
       },
       {
-        "text": "hota",
-        "start": 6.125,
-        "end": 6.453,
+        "text": "avoid",
+        "start": 7.194,
+        "end": 7.62,
         "hi": null
       },
       {
-        "text": "hai?",
-        "start": 6.454,
-        "end": 6.717,
+        "text": "glass",
+        "start": 7.667,
+        "end": 8.093,
         "hi": null
       }
     ]
   },
   {
-    "start": 7.261,
-    "end": 8.533,
+    "start": 8.14,
+    "end": 9.558,
     "words": [
       {
-        "text": "Asal",
-        "start": 7.261,
-        "end": 7.546,
+        "text": "they",
+        "start": 8.14,
+        "end": 8.48,
         "hi": null
       },
       {
-        "text": "mein",
-        "start": 7.546,
-        "end": 7.699,
+        "text": "use",
+        "start": 8.518,
+        "end": 8.773,
         "hi": null
       },
-      {
-        "text": "hawai",
-        "start": 7.699,
-        "end": 8.094,
-        "hi": null
-      },
-      {
-        "text": "jahaz",
-        "start": 8.094,
-        "end": 8.533,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 8.533,
-    "end": 9.531,
-    "words": [
-      {
-        "text": "ki",
-        "start": 8.533,
-        "end": 8.664,
-        "hi": null
-      },
-      {
-        "text": "khidki",
-        "start": 8.664,
-        "end": 9.015,
-        "hi": null
-      },
-      {
-        "text": "kaanch",
-        "start": 9.048,
-        "end": 9.388,
-        "hi": "CRIMSON"
-      },
-      {
-        "text": "ki",
-        "start": 9.388,
-        "end": 9.52,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 9.531,
-    "end": 10.145,
-    "words": [
-      {
-        "text": "nahi,",
-        "start": 9.531,
-        "end": 9.925,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 10.145,
-    "end": 10.989,
-    "words": [
-      {
-        "text": "balki",
-        "start": 10.145,
-        "end": 10.517,
-        "hi": null
-      },
-      {
-        "text": "stretched",
-        "start": 10.517,
-        "end": 10.923,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 10.989,
-    "end": 11.603,
-    "words": [
-      {
-        "text": "acrylic",
-        "start": 10.989,
-        "end": 11.395,
-        "hi": "GOLD"
-      },
-      {
-        "text": "ki",
-        "start": 11.395,
-        "end": 11.537,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 11.603,
-    "end": 12.623,
-    "words": [
       {
         "text": "3",
-        "start": 11.603,
-        "end": 11.844,
-        "hi": "GOLD"
+        "start": 8.802,
+        "end": 8.972,
+        "hi": "CRIMSON"
       },
       {
         "text": "layers",
-        "start": 11.855,
-        "end": 12.206,
+        "start": 8.991,
+        "end": 9.501,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 9.558,
+    "end": 11.5,
+    "words": [
+      {
+        "text": "of",
+        "start": 9.558,
+        "end": 9.728,
+        "hi": null
+      },
+      {
+        "text": "STRETCHED",
+        "start": 9.747,
+        "end": 10.513,
         "hi": "GOLD"
       },
       {
-        "text": "se",
-        "start": 12.206,
-        "end": 12.36,
-        "hi": null
-      },
-      {
-        "text": "bani",
-        "start": 12.36,
-        "end": 12.612,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 12.623,
-    "end": 13.355,
-    "words": [
-      {
-        "text": "hoti",
-        "start": 12.623,
-        "end": 12.941,
-        "hi": null
-      },
-      {
-        "text": "hai.",
-        "start": 12.941,
-        "end": 13.215,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 13.759,
-    "end": 14.702,
-    "words": [
-      {
-        "text": "Outer",
-        "start": 13.759,
-        "end": 14.121,
-        "hi": null
-      },
-      {
-        "text": "layer",
-        "start": 14.132,
-        "end": 14.417,
-        "hi": "GOLD"
-      },
-      {
-        "text": "kadak",
-        "start": 14.439,
-        "end": 14.691,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 14.702,
-    "end": 15.053,
-    "words": [
-      {
-        "text": "thand",
-        "start": 14.702,
-        "end": 15.009,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 15.053,
-    "end": 16.259,
-    "words": [
-      {
-        "text": "aur",
-        "start": 15.053,
-        "end": 15.184,
-        "hi": null
-      },
-      {
-        "text": "8",
-        "start": 15.316,
-        "end": 15.557,
-        "hi": "CRIMSON"
-      },
-      {
-        "text": "PSI",
-        "start": 15.601,
-        "end": 16.259,
-        "hi": "CRIMSON"
-      }
-    ]
-  },
-  {
-    "start": 16.259,
-    "end": 17.498,
-    "words": [
-      {
-        "text": "pressure",
-        "start": 16.259,
-        "end": 16.643,
-        "hi": "CRIMSON"
-      },
-      {
-        "text": "jhelti",
-        "start": 16.643,
-        "end": 17.07,
-        "hi": null
-      },
-      {
-        "text": "hai,",
-        "start": 17.07,
-        "end": 17.29,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 17.498,
-    "end": 18.671,
-    "words": [
-      {
-        "text": "jabki",
-        "start": 17.498,
-        "end": 17.893,
-        "hi": null
-      },
-      {
-        "text": "ye",
-        "start": 17.893,
-        "end": 18.09,
-        "hi": null
-      },
-      {
-        "text": "bleed",
-        "start": 18.09,
-        "end": 18.408,
-        "hi": "GOLD"
-      },
-      {
-        "text": "hole",
-        "start": 18.419,
-        "end": 18.66,
+        "text": "ACRYLIC.",
+        "start": 10.598,
+        "end": 11.34,
         "hi": "GOLD"
       }
     ]
   },
   {
-    "start": 18.671,
-    "end": 19.669,
+    "start": 11.972,
+    "end": 13.841,
     "words": [
       {
-        "text": "beech",
-        "start": 18.671,
-        "end": 18.945,
-        "hi": null
-      },
-      {
-        "text": "wali",
-        "start": 18.945,
-        "end": 19.219,
-        "hi": null
-      },
-      {
-        "text": "layer",
-        "start": 19.263,
-        "end": 19.515,
-        "hi": "GOLD"
-      },
-      {
-        "text": "mein",
-        "start": 19.515,
-        "end": 19.669,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 19.669,
-    "end": 20.686,
-    "words": [
-      {
-        "text": "bana",
-        "start": 19.669,
-        "end": 19.943,
-        "hi": null
-      },
-      {
-        "text": "hota",
-        "start": 19.943,
-        "end": 20.272,
-        "hi": null
-      },
-      {
-        "text": "hai.",
-        "start": 20.272,
-        "end": 20.546,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 21.09,
-    "end": 22.099,
-    "words": [
-      {
-        "text": "Is",
-        "start": 21.09,
-        "end": 21.254,
-        "hi": null
-      },
-      {
-        "text": "hole",
-        "start": 21.287,
-        "end": 21.627,
-        "hi": null
-      },
-      {
-        "text": "ki",
-        "start": 21.638,
-        "end": 21.77,
-        "hi": null
-      },
-      {
-        "text": "wajah",
-        "start": 21.77,
-        "end": 22.099,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 22.099,
-    "end": 23.217,
-    "words": [
-      {
-        "text": "se",
-        "start": 22.099,
-        "end": 22.329,
-        "hi": null
-      },
-      {
-        "text": "hawa",
-        "start": 22.45,
-        "end": 22.746,
-        "hi": null
-      },
-      {
-        "text": "ka",
-        "start": 22.746,
-        "end": 22.899,
-        "hi": null
-      },
-      {
-        "text": "poora",
-        "start": 22.899,
-        "end": 23.217,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 23.217,
-    "end": 23.623,
-    "words": [
-      {
-        "text": "dabaav",
-        "start": 23.217,
-        "end": 23.623,
-        "hi": "CRIMSON"
-      }
-    ]
-  },
-  {
-    "start": 23.623,
-    "end": 24.522,
-    "words": [
-      {
-        "text": "outer",
-        "start": 23.623,
-        "end": 24.018,
+        "text": "OUTER",
+        "start": 11.972,
+        "end": 12.498,
         "hi": "GOLD"
       },
       {
         "text": "pane",
-        "start": 24.018,
-        "end": 24.346,
-        "hi": "GOLD"
-      },
-      {
-        "text": "par",
-        "start": 24.357,
-        "end": 24.522,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 24.522,
-    "end": 25.432,
-    "words": [
-      {
-        "text": "rehta",
-        "start": 24.522,
-        "end": 24.895,
+        "start": 12.556,
+        "end": 12.977,
         "hi": null
       },
       {
-        "text": "hai,",
-        "start": 24.895,
-        "end": 25.125,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 25.432,
-    "end": 26.528,
-    "words": [
-      {
-        "text": "aur",
-        "start": 25.432,
-        "end": 25.596,
+        "text": "holds",
+        "start": 13.023,
+        "end": 13.549,
         "hi": null
       },
       {
-        "text": "middle",
-        "start": 25.607,
-        "end": 25.903,
-        "hi": null
-      },
-      {
-        "text": "wali",
-        "start": 25.903,
-        "end": 26.156,
-        "hi": null
-      },
-      {
-        "text": "layer",
-        "start": 26.189,
-        "end": 26.463,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 26.528,
-    "end": 27.515,
-    "words": [
-      {
-        "text": "emergency",
-        "start": 26.528,
-        "end": 27.132,
-        "hi": "GOLD"
-      },
-      {
-        "text": "backup",
-        "start": 27.132,
-        "end": 27.515,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 27.515,
-    "end": 28.532,
-    "words": [
-      {
-        "text": "bani",
-        "start": 27.515,
-        "end": 27.756,
-        "hi": null
-      },
-      {
-        "text": "rehti",
-        "start": 27.757,
-        "end": 28.107,
-        "hi": null
-      },
-      {
-        "text": "hai.",
-        "start": 28.107,
-        "end": 28.392,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 28.936,
-    "end": 29.999,
-    "words": [
-      {
-        "text": "Saath",
-        "start": 28.936,
-        "end": 29.265,
-        "hi": null
-      },
-      {
-        "text": "hi",
-        "start": 29.265,
-        "end": 29.473,
-        "hi": null
-      },
-      {
-        "text": "ye",
-        "start": 29.473,
-        "end": 29.627,
-        "hi": null
-      },
-      {
-        "text": "andar",
-        "start": 29.671,
-        "end": 29.999,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 29.999,
-    "end": 30.416,
-    "words": [
-      {
-        "text": "ki",
-        "start": 29.999,
-        "end": 30.153,
-        "hi": null
-      },
-      {
-        "text": "nami",
-        "start": 30.153,
-        "end": 30.416,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 30.416,
-    "end": 31.787,
-    "words": [
-      {
-        "text": "bahar",
-        "start": 30.416,
-        "end": 30.756,
-        "hi": null
-      },
-      {
-        "text": "nikalta",
-        "start": 30.756,
-        "end": 31.304,
-        "hi": null
-      },
-      {
-        "text": "hai,",
-        "start": 31.304,
-        "end": 31.535,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 31.787,
-    "end": 32.697,
-    "words": [
-      {
-        "text": "taaki",
-        "start": 31.787,
-        "end": 32.127,
-        "hi": null
-      },
-      {
-        "text": "khidki",
-        "start": 32.127,
-        "end": 32.499,
-        "hi": null
-      },
-      {
-        "text": "par",
-        "start": 32.51,
-        "end": 32.697,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 32.697,
-    "end": 33.848,
-    "words": [
-      {
-        "text": "kabhi",
-        "start": 32.697,
-        "end": 33.004,
-        "hi": null
-      },
-      {
-        "text": "bhaap",
-        "start": 33.037,
-        "end": 33.355,
-        "hi": "CRIMSON"
-      },
-      {
-        "text": "ya",
-        "start": 33.366,
-        "end": 33.541,
-        "hi": null
-      },
-      {
-        "text": "barf",
-        "start": 33.541,
-        "end": 33.848,
+        "text": "8",
+        "start": 13.607,
+        "end": 13.818,
         "hi": "CRIMSON"
       }
     ]
   },
   {
-    "start": 33.848,
-    "end": 34.571,
+    "start": 13.841,
+    "end": 15.71,
     "words": [
       {
-        "text": "na",
-        "start": 33.848,
-        "end": 33.991,
+        "text": "PSI",
+        "start": 13.841,
+        "end": 14.156,
+        "hi": "GOLD"
+      },
+      {
+        "text": "force;",
+        "start": 14.191,
+        "end": 14.717,
         "hi": null
       },
       {
-        "text": "jame.",
-        "start": 33.991,
-        "end": 34.331,
+        "text": "the",
+        "start": 14.775,
+        "end": 15.091,
+        "hi": null
+      },
+      {
+        "text": "BLEED",
+        "start": 15.126,
+        "end": 15.651,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 15.71,
+    "end": 17.849,
+    "words": [
+      {
+        "text": "HOLE",
+        "start": 15.71,
+        "end": 16.13,
+        "hi": "GOLD"
+      },
+      {
+        "text": "sits",
+        "start": 16.177,
+        "end": 16.598,
+        "hi": null
+      },
+      {
+        "text": "in",
+        "start": 16.644,
+        "end": 16.855,
+        "hi": null
+      },
+      {
+        "text": "MIDDLE!",
+        "start": 16.878,
+        "end": 17.689,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 18.329,
+    "end": 20.317,
+    "words": [
+      {
+        "text": "It",
+        "start": 18.329,
+        "end": 18.517,
+        "hi": null
+      },
+      {
+        "text": "vents",
+        "start": 18.538,
+        "end": 19.009,
+        "hi": null
+      },
+      {
+        "text": "pressure",
+        "start": 19.062,
+        "end": 19.815,
+        "hi": null
+      },
+      {
+        "text": "onto",
+        "start": 19.899,
+        "end": 20.275,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 20.317,
+    "end": 21.962,
+    "words": [
+      {
+        "text": "the",
+        "start": 20.317,
+        "end": 20.6,
+        "hi": null
+      },
+      {
+        "text": "outer",
+        "start": 20.631,
+        "end": 21.102,
+        "hi": null
+      },
+      {
+        "text": "shield,",
+        "start": 21.154,
+        "end": 21.881,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 21.962,
+    "end": 24.02,
+    "words": [
+      {
+        "text": "keeping",
+        "start": 21.962,
+        "end": 22.621,
+        "hi": null
+      },
+      {
+        "text": "MIDDLE",
+        "start": 22.694,
+        "end": 23.259,
+        "hi": "GOLD"
+      },
+      {
+        "text": "safe.",
+        "start": 23.322,
+        "end": 23.86,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 24.47,
+    "end": 25.597,
+    "words": [
+      {
+        "text": "Plus",
+        "start": 24.47,
+        "end": 24.808,
+        "hi": null
+      },
+      {
+        "text": "it",
+        "start": 24.846,
+        "end": 25.015,
+        "hi": null
+      },
+      {
+        "text": "drains",
+        "start": 25.034,
+        "end": 25.541,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 25.597,
+    "end": 27.194,
+    "words": [
+      {
+        "text": "MOISTURE",
+        "start": 25.597,
+        "end": 26.274,
+        "hi": "GOLD"
+      },
+      {
+        "text": "so",
+        "start": 26.349,
+        "end": 26.518,
+        "hi": null
+      },
+      {
+        "text": "ZERO",
+        "start": 26.537,
+        "end": 26.875,
+        "hi": "GOLD"
+      },
+      {
+        "text": "FOG",
+        "start": 26.912,
+        "end": 27.166,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 27.194,
+    "end": 28.415,
+    "words": [
+      {
+        "text": "or",
+        "start": 27.194,
+        "end": 27.363,
+        "hi": null
+      },
+      {
+        "text": "FROST",
+        "start": 27.382,
+        "end": 27.805,
+        "hi": "GOLD"
+      },
+      {
+        "text": "blocks",
+        "start": 27.852,
+        "end": 28.359,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 28.415,
+    "end": 29.228,
+    "words": [
+      {
+        "text": "clouds!",
+        "start": 28.415,
+        "end": 29.068,
         "hi": null
       }
     ]

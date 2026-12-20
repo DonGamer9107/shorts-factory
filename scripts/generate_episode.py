@@ -90,7 +90,7 @@ def generate_csv_dataset(ep_dir, ep):
     compound_total = 0.0
     with open(csv_p, 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f)
-        w.writerow(['day', 'date', 'daily_saved_inr', 'cumulative_principal_inr', 'compound_12pct_inr'])
+        w.writerow(['day', 'date', 'daily_saved_usd', 'cumulative_principal_usd', 'compound_12pct_usd'])
         for i in range(1, days + 1):
             d = start + dt.timedelta(days=i - 1)
             simple_total += daily_rs
@@ -512,16 +512,16 @@ function drawHeroVisual(shot, lt, t) {{
   }} else if (vis === 'csv_wealth') {{
     pillPath(ctx, 120, 445, 840, 495, 24); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = TEAL; ctx.stroke();
     ctx.font = '700 25px monospace'; ctx.textAlign = 'left';
-    const dRs = EP.csv ? EP.csv.daily_rs : 100;
+    const dRs = EP.csv ? EP.csv.daily_rs : 5;
     const days = EP.csv ? EP.csv.days : 3650;
-    const simp = EP.csv ? EP.csv.simple_total : 365000;
-    const comp = EP.csv ? EP.csv.compound_total : 685000;
+    const simp = EP.csv ? EP.csv.simple_total : 18250;
+    const comp = EP.csv ? EP.csv.compound_total : 35287;
     const lines = [
       {{ s: `FILE: ${{EP.csv ? EP.csv.file : 'ten_year_habit_log.csv'}}`, c: GOLD_BRIGHT }},
       {{ s: `ROWS VERIFIED : ${{days.toLocaleString('en-US')}} DAYS`, c: SKY }},
-      {{ s: `DAILY HABIT   : ₹${{dRs}} / DAY`, c: PAPER }},
-      {{ s: `SIMPLE BOX    : ₹${{simp.toLocaleString('en-US')}}`, c: CRIMSON }},
-      {{ s: `12% COMPOUND  : ₹${{comp.toLocaleString('en-US')}}!`, c: TEAL }},
+      {{ s: `DAILY HABIT   : $${{dRs}} / DAY`, c: PAPER }},
+      {{ s: `CASH JAR      : $${{simp.toLocaleString('en-US')}}`, c: CRIMSON }},
+      {{ s: `12% COMPOUND  : $${{comp.toLocaleString('en-US')}}!`, c: TEAL }},
     ];
     lines.forEach((ln, i) => {{ ctx.fillStyle = ln.c; ctx.fillText(ln.s, 175, 535 + i * 74); }});
   }} else if (vis === 'popcorn_burst') {{
@@ -547,9 +547,9 @@ function drawHeroVisual(shot, lt, t) {{
   }} else {{
     // Emotional Moral Story Duo (Cycles cleanly through character costumes + beat props)
     const storyProps = {{
-      moral_cycle: ['CYCLE', 'FEES'], moral_tiffin: ['TIFFIN', 'ROTI'], moral_auto: ['QR', 'LOVE'],
+      moral_cycle: ['BIKE', 'TUITION'], moral_tiffin: ['LUNCH', 'SHARE'], moral_auto: ['SCAN', 'CARE'],
       moral_coat: ['COAT', 'WARM'], moral_letter: ['EP01', 'DOC'], moral_book: ['NOTES', '10YR'],
-      moral_note: ['₹100', 'HOME'], moral_umbrella: ['RAIN', 'HERO'], moral_finale: ['₹0+1', '2027']
+      moral_note: ['$20', 'HOME'], moral_umbrella: ['RAIN', 'HERO'], moral_finale: ['ZERO+1', '2027']
     }}[vis] || ['STORY', 'TRUTH'];
     drawCartoonPerson(cx - 200, cy + 60, 1.15, shot < 2 ? '#64748B' : TEAL, shot >= 2 ? 'smile' : 'sad', t, storyProps[0]);
     drawCartoonPerson(cx + 200, cy + 60, 1.10, shot >= 3 ? GOLD : '#475569', shot >= 3 ? 'smile' : 'calm', t, storyProps[1]);
@@ -671,15 +671,15 @@ def generate_one(ep_spec, force=False, verify_layout=True):
     ep_dir.mkdir(parents=True, exist_ok=True)
     audio_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. Script (Devanagari cleanly split at [pause])
-    script_text = '\n[pause]\n'.join(b['hi'] for b in ep_spec['beats']) + '\n'
+    # 1. Script cleanly split at [pause]
+    script_text = '\n[pause]\n'.join(b.get('en') or b['hi'] for b in ep_spec['beats']) + '\n'
     script_p = ep_dir / 'script.txt'
     script_p.write_text(script_text, encoding='utf-8')
 
     # 2. Optional Real CSV Dataset
     csv_stats = generate_csv_dataset(ep_dir, ep_spec)
 
-    # 3. Synthesize Hinglish Voiceover (edge-tts) + self-contained SFX
+    # 3. Synthesize English Neural Voiceover (edge-tts) + self-contained SFX
     vo_wav = audio_dir / 'vo_raw.wav'
     vo_json = audio_dir / 'vo_raw.json'
     if force or not vo_wav.exists() or not vo_json.exists():
@@ -688,9 +688,9 @@ def generate_one(ep_spec, force=False, verify_layout=True):
             '--script', script_p,
             '--out-wav', vo_wav,
             '--out-json', vo_json,
-            '--voice', 'hi-IN-MadhurNeural',
-            '--rate', '+14%',
-            '--pitch', '-2Hz',
+            '--voice', 'en-US-AndrewNeural',
+            '--rate', '+10%',
+            '--pitch', '+0Hz',
             '--pause-ms', '300',
         ])
     ensure_sfx_assets(audio_dir)
@@ -714,7 +714,7 @@ def generate_one(ep_spec, force=False, verify_layout=True):
         f"- **Ask + Mind-Game Quest:** Mid `{ep_spec['quest']['mid']}` | End `{ep_spec['quest']['end']}`",
     ]
     if csv_stats:
-        sb_lines.append(f"- **Real Dataset:** `{csv_stats['file']}` (`{csv_stats['days']}` rows, Principal `Rs {csv_stats['simple_total']:,}`, 12% Compound `Rs {csv_stats['compound_total']:,}`)")
+        sb_lines.append(f"- **Real Dataset:** `{csv_stats['file']}` (`{csv_stats['days']}` rows, Saved `${csv_stats['simple_total']:,}`, 12% Compound `${csv_stats['compound_total']:,}`)")
     (ep_dir / 'storyboard.md').write_text('\n'.join(sb_lines) + '\n', encoding='utf-8')
 
     ep_json = {
@@ -726,8 +726,8 @@ def generate_one(ep_spec, force=False, verify_layout=True):
         'height': 1920,
         'fps': 30,
         'html': 'story.html',
-        'voice_provider': 'edge-tts-madhur',
-        'tts': {'voice': 'hi-IN-MadhurNeural', 'rate': '+14%', 'pitch': '-2Hz', 'pause_ms': 300},
+        'voice_provider': 'edge-tts-andrew',
+        'tts': {'voice': 'en-US-AndrewNeural', 'rate': '+10%', 'pitch': '+0Hz', 'pause_ms': 300},
         'audio': {
             'voice': 'audio/vo_raw.wav',
             'switch_s': cues[2],
@@ -752,11 +752,11 @@ def generate_one(ep_spec, force=False, verify_layout=True):
             'category_id': '24' if ep_spec['pillar'] == 'story' else '27',
             'privacy_status': 'public',
             'made_for_kids': False,
-            'default_language': 'hi',
-            'default_audio_language': 'hi',
+            'default_language': 'en',
+            'default_audio_language': 'en',
         },
         'instagram': {
-            'caption': f"{ep_spec['title']}\n\n{ep_spec['quest']['mid']}\n{ep_spec['quest']['end']}\n\n#Hinglish #Shorts #ReelsIndia",
+            'caption': f"{ep_spec['title']}\n\n{ep_spec['quest']['mid']}\n{ep_spec['quest']['end']}\n\n#Shorts #Storytime #ScienceFacts",
         },
     }
     (ep_dir / 'episode.json').write_text(json.dumps(ep_json, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

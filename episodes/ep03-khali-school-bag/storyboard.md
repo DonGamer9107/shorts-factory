@@ -1,5 +1,5 @@
-# Ep 03 — Khali School Bag (*The Empty Backpack*)
+# EP03 — The Empty School Backpack
 
-- **Format:** `1080×1920` Vertical Short, `30 fps`, `36.8s` (`1104` frames)
-- **Voiceover:** Free neural Hinglish (`hi-IN-MadhurNeural`, `34.60s`) + `-14.0 LUFS` two-pass felt-piano master (`switch = 19.18s`).
-- **Beats:** Muted Frame-1 Attitude Girl Hook (`0–7.55s`) -> Empty Bag Zoom (`7.55–13.28s`) -> Evening Bus Zari Stitching (`13.28–19.18s`) -> Removed Shades + Brother Tuition Truth (`19.18–27.72s`) -> 4 Hot Steel Tiffins Reunion + Closing Card (`27.72–36.80s`).
+- **Language:** `en` (`en-US-AndrewNeural`)
+- **Duration:** `27.66s` (`16 caption strips`, cues `[5.03, 10.28, 15.03, 20.76]`)
+- **Side-Quest:** Pre-reveal double-tap strength quest + kind-word comment & Subscribe bridge

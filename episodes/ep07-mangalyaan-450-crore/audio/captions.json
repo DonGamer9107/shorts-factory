@@ -1,823 +1,439 @@
 [
   {
-    "start": 0.094,
-    "end": 1.157,
+    "start": 0.1,
+    "end": 1.297,
     "words": [
       {
-        "text": "Asli",
-        "start": 0.094,
-        "end": 0.401,
+        "text": "How",
+        "start": 0.1,
+        "end": 0.331,
         "hi": null
       },
       {
-        "text": "Mars",
-        "start": 0.401,
-        "end": 0.741,
+        "text": "did",
+        "start": 0.357,
+        "end": 0.587,
+        "hi": null
+      },
+      {
+        "text": "flying",
+        "start": 0.613,
+        "end": 1.075,
+        "hi": null
+      },
+      {
+        "text": "to",
+        "start": 1.126,
+        "end": 1.28,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.297,
+    "end": 2.665,
+    "words": [
+      {
+        "text": "REAL",
+        "start": 1.297,
+        "end": 1.605,
         "hi": "GOLD"
       },
       {
-        "text": "planet",
-        "start": 0.741,
-        "end": 0.949,
+        "text": "MARS",
+        "start": 1.639,
+        "end": 1.947,
+        "hi": "GOLD"
+      },
+      {
+        "text": "cost",
+        "start": 1.981,
+        "end": 2.289,
         "hi": null
       },
       {
-        "text": "par",
-        "start": 0.949,
-        "end": 1.157,
+        "text": "less",
+        "start": 2.323,
+        "end": 2.631,
         "hi": null
       }
     ]
   },
   {
-    "start": 1.157,
-    "end": 2.221,
+    "start": 2.665,
+    "end": 4.283,
     "words": [
       {
-        "text": "mission",
-        "start": 1.157,
-        "end": 1.432,
+        "text": "than",
+        "start": 2.665,
+        "end": 2.973,
         "hi": null
       },
       {
-        "text": "bhejna,",
-        "start": 1.443,
-        "end": 1.958,
+        "text": "a",
+        "start": 3.007,
+        "end": 3.161,
         "hi": null
+      },
+      {
+        "text": "SPACE",
+        "start": 3.178,
+        "end": 3.563,
+        "hi": "GOLD"
+      },
+      {
+        "text": "MOVIE?!",
+        "start": 3.606,
+        "end": 4.123,
+        "hi": "GOLD"
       }
     ]
   },
   {
-    "start": 2.221,
-    "end": 3.065,
+    "start": 4.73,
+    "end": 6.93,
     "words": [
       {
-        "text": "Hollywood",
-        "start": 2.221,
-        "end": 2.605,
+        "text": "In",
+        "start": 4.73,
+        "end": 4.931,
+        "hi": null
+      },
+      {
+        "text": "NOV",
+        "start": 4.953,
+        "end": 5.255,
+        "hi": "GOLD"
+      },
+      {
+        "text": "2013,",
+        "start": 5.288,
+        "end": 5.862,
         "hi": "CRIMSON"
       },
       {
-        "text": "ki",
-        "start": 2.616,
-        "end": 2.769,
-        "hi": null
-      },
-      {
-        "text": "ek",
-        "start": 2.835,
-        "end": 3.043,
+        "text": "engineers",
+        "start": 5.926,
+        "end": 6.83,
         "hi": null
       }
     ]
   },
   {
-    "start": 3.065,
-    "end": 4.118,
+    "start": 6.93,
+    "end": 8.94,
     "words": [
       {
-        "text": "fake",
-        "start": 3.065,
-        "end": 3.405,
+        "text": "launched",
+        "start": 6.93,
+        "end": 7.734,
         "hi": null
       },
       {
-        "text": "space",
-        "start": 3.427,
-        "end": 3.8,
-        "hi": null
-      },
-      {
-        "text": "movie",
-        "start": 3.8,
-        "end": 4.107,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 4.118,
-    "end": 5.006,
-    "words": [
-      {
-        "text": "banane",
-        "start": 4.118,
-        "end": 4.491,
-        "hi": null
-      },
-      {
-        "text": "se",
-        "start": 4.491,
-        "end": 4.633,
-        "hi": null
-      },
-      {
-        "text": "sasta",
-        "start": 4.633,
-        "end": 5.006,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 5.006,
-    "end": 5.782,
-    "words": [
-      {
-        "text": "kaise",
-        "start": 5.006,
-        "end": 5.335,
-        "hi": null
-      },
-      {
-        "text": "pada?",
-        "start": 5.335,
-        "end": 5.642,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 6.186,
-    "end": 7.524,
-    "words": [
-      {
-        "text": "Nov",
-        "start": 6.186,
-        "end": 6.635,
-        "hi": null
-      },
-      {
-        "text": "do",
-        "start": 6.635,
-        "end": 6.855,
-        "hi": null
-      },
-      {
-        "text": "hazaar",
-        "start": 6.855,
-        "end": 7.195,
-        "hi": null
-      },
-      {
-        "text": "2013",
-        "start": 7.195,
-        "end": 7.524,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 7.524,
-    "end": 9.103,
-    "words": [
-      {
-        "text": "mein",
-        "start": 7.524,
-        "end": 7.831,
-        "hi": null
-      },
-      {
-        "text": "ISRO",
-        "start": 7.885,
-        "end": 8.192,
+        "text": "MOM",
+        "start": 7.823,
+        "end": 8.125,
         "hi": "GOLD"
       },
       {
-        "text": "ne",
-        "start": 8.192,
-        "end": 8.368,
+        "text": "for",
+        "start": 8.158,
+        "end": 8.46,
         "hi": null
       },
       {
-        "text": "PSLV",
-        "start": 8.368,
-        "end": 9.103,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 9.103,
-    "end": 10.122,
-    "words": [
-      {
-        "text": "se",
-        "start": 9.103,
-        "end": 9.278,
-        "hi": null
-      },
-      {
-        "text": "Mangalyaan",
-        "start": 9.278,
-        "end": 9.826,
-        "hi": "GOLD"
-      },
-      {
-        "text": "launch",
-        "start": 9.826,
-        "end": 10.122,
+        "text": "just",
+        "start": 8.493,
+        "end": 8.895,
         "hi": null
       }
     ]
   },
   {
-    "start": 10.122,
-    "end": 11.317,
+    "start": 8.94,
+    "end": 10.689,
     "words": [
       {
-        "text": "kiya,",
-        "start": 10.122,
-        "end": 10.44,
-        "hi": null
-      },
-      {
-        "text": "jiska",
-        "start": 10.649,
-        "end": 10.988,
-        "hi": null
-      },
-      {
-        "text": "poora",
-        "start": 11.01,
-        "end": 11.317,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 11.317,
-    "end": 11.635,
-    "words": [
-      {
-        "text": "budget",
-        "start": 11.317,
-        "end": 11.635,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 11.635,
-    "end": 12.776,
-    "words": [
-      {
-        "text": "sirf",
-        "start": 11.635,
-        "end": 11.942,
-        "hi": null
-      },
-      {
-        "text": "saadhe",
-        "start": 11.942,
-        "end": 12.304,
-        "hi": null
-      },
-      {
-        "text": "4",
-        "start": 12.348,
-        "end": 12.578,
-        "hi": "GOLD"
-      },
-      {
-        "text": "sau",
-        "start": 12.578,
-        "end": 12.776,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 12.776,
-    "end": 13.826,
-    "words": [
-      {
-        "text": "crore",
-        "start": 12.776,
-        "end": 13.116,
-        "hi": "GOLD"
-      },
-      {
-        "text": "rupaye",
-        "start": 13.116,
-        "end": 13.412,
-        "hi": null
-      },
-      {
-        "text": "tha.",
-        "start": 13.412,
-        "end": 13.686,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 14.23,
-    "end": 15.337,
-    "words": [
-      {
-        "text": "Jahan",
-        "start": 14.23,
-        "end": 14.559,
-        "hi": null
-      },
-      {
-        "text": "Hollywood",
-        "start": 14.559,
-        "end": 15.019,
+        "text": "~$74",
+        "start": 8.94,
+        "end": 9.241,
         "hi": "CRIMSON"
+      },
+      {
+        "text": "MILLION",
+        "start": 9.274,
+        "end": 9.978,
+        "hi": "GOLD"
+      },
+      {
+        "text": "USD!",
+        "start": 10.056,
+        "end": 10.529,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 11.132,
+    "end": 13.485,
+    "words": [
+      {
+        "text": "The",
+        "start": 11.132,
+        "end": 11.485,
+        "hi": null
       },
       {
         "text": "film",
-        "start": 15.019,
-        "end": 15.337,
+        "start": 11.524,
+        "end": 11.995,
+        "hi": null
+      },
+      {
+        "text": "GRAVITY",
+        "start": 12.047,
+        "end": 12.871,
+        "hi": "GOLD"
+      },
+      {
+        "text": "cost",
+        "start": 12.962,
+        "end": 13.433,
         "hi": null
       }
     ]
   },
   {
-    "start": 15.337,
-    "end": 16.061,
+    "start": 13.485,
+    "end": 15.577,
     "words": [
       {
-        "text": "Gravity",
-        "start": 15.337,
-        "end": 15.842,
+        "text": "~$100M",
+        "start": 13.485,
+        "end": 14.074,
         "hi": "CRIMSON"
       },
       {
-        "text": "100",
-        "start": 15.842,
-        "end": 16.061,
-        "hi": "CRIMSON"
-      }
-    ]
-  },
-  {
-    "start": 16.061,
-    "end": 16.894,
-    "words": [
-      {
-        "text": "million",
-        "start": 16.061,
-        "end": 16.423,
+        "text": "26%",
+        "start": 14.139,
+        "end": 14.492,
         "hi": "CRIMSON"
       },
       {
-        "text": "dollar",
-        "start": 16.445,
-        "end": 16.774,
-        "hi": "CRIMSON"
-      },
-      {
-        "text": "mein",
-        "start": 16.774,
-        "end": 16.894,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 16.894,
-    "end": 17.432,
-    "words": [
-      {
-        "text": "bani,",
-        "start": 16.894,
-        "end": 17.19,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 17.432,
-    "end": 18.55,
-    "words": [
-      {
-        "text": "wahin",
-        "start": 17.432,
-        "end": 17.728,
-        "hi": null
-      },
-      {
-        "text": "India",
-        "start": 17.728,
-        "end": 18.089,
+        "text": "MORE",
+        "start": 14.531,
+        "end": 15.002,
         "hi": "GOLD"
       },
       {
-        "text": "ka",
-        "start": 18.133,
-        "end": 18.243,
-        "hi": null
-      },
-      {
-        "text": "poora",
-        "start": 18.254,
-        "end": 18.55,
+        "text": "than",
+        "start": 15.054,
+        "end": 15.525,
         "hi": null
       }
     ]
   },
   {
-    "start": 18.55,
-    "end": 19.679,
+    "start": 15.577,
+    "end": 17.717,
     "words": [
       {
-        "text": "Mars",
-        "start": 18.55,
-        "end": 18.879,
+        "text": "a",
+        "start": 15.577,
+        "end": 15.813,
         "hi": null
       },
       {
-        "text": "mission",
-        "start": 18.879,
-        "end": 19.186,
+        "text": "real",
+        "start": 15.839,
+        "end": 16.31,
+        "hi": null
+      },
+      {
+        "text": "MARS",
+        "start": 16.362,
+        "end": 16.833,
         "hi": "GOLD"
       },
       {
-        "text": "74",
-        "start": 19.197,
-        "end": 19.679,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 19.679,
-    "end": 20.359,
-    "words": [
-      {
-        "text": "million",
-        "start": 19.679,
-        "end": 20.041,
-        "hi": "GOLD"
-      },
-      {
-        "text": "dollar",
-        "start": 20.063,
-        "end": 20.359,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 20.359,
-    "end": 21.464,
-    "words": [
-      {
-        "text": "mein",
-        "start": 20.359,
-        "end": 20.502,
-        "hi": null
-      },
-      {
-        "text": "taiyaar",
-        "start": 20.502,
-        "end": 20.886,
-        "hi": null
-      },
-      {
-        "text": "ho",
-        "start": 20.886,
-        "end": 21.028,
-        "hi": null
-      },
-      {
-        "text": "gaya.",
-        "start": 21.028,
-        "end": 21.324,
+        "text": "trip!",
+        "start": 16.885,
+        "end": 17.557,
         "hi": null
       }
     ]
   },
   {
-    "start": 21.868,
-    "end": 22.778,
+    "start": 18.182,
+    "end": 19.708,
     "words": [
       {
-        "text": "Kharcha",
-        "start": 21.868,
-        "end": 22.197,
+        "text": "No",
+        "start": 18.182,
+        "end": 18.365,
         "hi": null
       },
       {
-        "text": "bachane",
-        "start": 22.208,
-        "end": 22.602,
+        "text": "giant",
+        "start": 18.385,
+        "end": 18.843,
         "hi": null
       },
-      {
-        "text": "ke",
-        "start": 22.603,
-        "end": 22.756,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 22.778,
-    "end": 23.129,
-    "words": [
-      {
-        "text": "liye",
-        "start": 22.778,
-        "end": 23.063,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 23.129,
-    "end": 23.94,
-    "words": [
-      {
-        "text": "ISRO",
-        "start": 23.129,
-        "end": 23.436,
-        "hi": "GOLD"
-      },
-      {
-        "text": "ne",
-        "start": 23.436,
-        "end": 23.6,
-        "hi": null
-      },
-      {
-        "text": "bhaari",
-        "start": 23.6,
-        "end": 23.929,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 23.94,
-    "end": 25.234,
-    "words": [
       {
         "text": "rocket",
-        "start": 23.94,
-        "end": 24.335,
+        "start": 18.894,
+        "end": 19.443,
+        "hi": null
+      },
+      {
+        "text": "it",
+        "start": 19.505,
+        "end": 19.688,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 19.708,
+    "end": 21.132,
+    "words": [
+      {
+        "text": "looped",
+        "start": 19.708,
+        "end": 20.257,
+        "hi": null
+      },
+      {
+        "text": "EARTH",
+        "start": 20.318,
+        "end": 20.776,
+        "hi": "GOLD"
+      },
+      {
+        "text": "for",
+        "start": 20.827,
+        "end": 21.102,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 21.132,
+    "end": 22.76,
+    "words": [
+      {
+        "text": "SLINGSHOT",
+        "start": 21.132,
+        "end": 21.956,
+        "hi": "GOLD"
+      },
+      {
+        "text": "GRAVITY",
+        "start": 22.048,
+        "end": 22.689,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 22.76,
+    "end": 23.535,
+    "words": [
+      {
+        "text": "speed!",
+        "start": 22.76,
+        "end": 23.375,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 23.993,
+    "end": 25.723,
+    "words": [
+      {
+        "text": "On",
+        "start": 23.993,
+        "end": 24.195,
+        "hi": null
+      },
+      {
+        "text": "SEPT",
+        "start": 24.217,
+        "end": 24.621,
+        "hi": "GOLD"
+      },
+      {
+        "text": "24,",
+        "start": 24.666,
+        "end": 25.041,
         "hi": "CRIMSON"
       },
       {
-        "text": "nahi",
-        "start": 24.335,
-        "end": 24.598,
-        "hi": null
-      },
-      {
-        "text": "banaya,",
-        "start": 24.598,
-        "end": 25.059,
-        "hi": null
+        "text": "2014,",
+        "start": 25.082,
+        "end": 25.659,
+        "hi": "CRIMSON"
       }
     ]
   },
   {
-    "start": 25.234,
-    "end": 26.122,
+    "start": 25.723,
+    "end": 27.293,
     "words": [
       {
-        "text": "balki",
-        "start": 25.234,
-        "end": 25.585,
+        "text": "it",
+        "start": 25.723,
+        "end": 25.925,
         "hi": null
       },
       {
-        "text": "Dharti",
-        "start": 25.585,
-        "end": 25.936,
+        "text": "hit",
+        "start": 25.947,
+        "end": 26.25,
         "hi": null
       },
       {
-        "text": "ke",
-        "start": 25.958,
-        "end": 26.089,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 26.122,
-    "end": 26.912,
-    "words": [
-      {
-        "text": "chakkar",
-        "start": 26.122,
-        "end": 26.451,
+        "text": "MARS",
+        "start": 26.284,
+        "end": 26.687,
         "hi": "GOLD"
       },
       {
-        "text": "lagaakar",
-        "start": 26.451,
-        "end": 26.901,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 26.912,
-    "end": 27.581,
-    "words": [
-      {
-        "text": "gulel",
-        "start": 26.912,
-        "end": 27.263,
-        "hi": null
-      },
-      {
-        "text": "jaisi",
-        "start": 27.295,
-        "end": 27.581,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 27.581,
-    "end": 28.96,
-    "words": [
-      {
-        "text": "gravity",
-        "start": 27.581,
-        "end": 28.03,
-        "hi": "GOLD"
-      },
-      {
-        "text": "speed",
-        "start": 28.041,
-        "end": 28.381,
-        "hi": "GOLD"
-      },
-      {
-        "text": "pakdi.",
-        "start": 28.381,
-        "end": 28.82,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 29.364,
-    "end": 30.526,
-    "words": [
-      {
-        "text": "Aur",
-        "start": 29.364,
-        "end": 29.539,
-        "hi": null
-      },
-      {
-        "text": "24",
-        "start": 29.572,
-        "end": 30.055,
-        "hi": "GOLD"
-      },
-      {
-        "text": "Sept",
-        "start": 30.088,
-        "end": 30.526,
+        "text": "ORBIT",
+        "start": 26.732,
+        "end": 27.237,
         "hi": "GOLD"
       }
     ]
   },
   {
-    "start": 30.526,
-    "end": 31.645,
+    "start": 27.293,
+    "end": 29.453,
     "words": [
       {
-        "text": "do",
-        "start": 30.526,
-        "end": 30.734,
+        "text": "on",
+        "start": 27.293,
+        "end": 27.494,
         "hi": null
       },
       {
-        "text": "hazaar",
-        "start": 30.745,
-        "end": 31.074,
+        "text": "the",
+        "start": 27.517,
+        "end": 27.82,
         "hi": null
       },
       {
-        "text": "2014",
-        "start": 31.074,
-        "end": 31.469,
-        "hi": null
-      },
-      {
-        "text": "ko",
-        "start": 31.469,
-        "end": 31.645,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 31.645,
-    "end": 32.522,
-    "words": [
-      {
-        "text": "Bharat",
-        "start": 31.645,
-        "end": 32.017,
+        "text": "FIRST",
+        "start": 27.853,
+        "end": 28.358,
         "hi": "GOLD"
       },
       {
-        "text": "pehli",
-        "start": 32.017,
-        "end": 32.346,
+        "text": "ATTEMPT!",
+        "start": 28.414,
+        "end": 29.293,
         "hi": "GOLD"
-      },
-      {
-        "text": "hi",
-        "start": 32.39,
-        "end": 32.522,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 32.522,
-    "end": 33.103,
-    "words": [
-      {
-        "text": "koshish",
-        "start": 32.522,
-        "end": 32.938,
-        "hi": "GOLD"
-      },
-      {
-        "text": "mein",
-        "start": 32.938,
-        "end": 33.103,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 33.103,
-    "end": 34.101,
-    "words": [
-      {
-        "text": "Mars",
-        "start": 33.103,
-        "end": 33.465,
-        "hi": null
-      },
-      {
-        "text": "tak",
-        "start": 33.465,
-        "end": 33.64,
-        "hi": null
-      },
-      {
-        "text": "pahunchne",
-        "start": 33.64,
-        "end": 34.101,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 34.101,
-    "end": 35.241,
-    "words": [
-      {
-        "text": "wala",
-        "start": 34.101,
-        "end": 34.386,
-        "hi": null
-      },
-      {
-        "text": "pehla",
-        "start": 34.386,
-        "end": 34.737,
-        "hi": "GOLD"
-      },
-      {
-        "text": "desh",
-        "start": 34.737,
-        "end": 35.033,
-        "hi": "GOLD"
-      },
-      {
-        "text": "ban",
-        "start": 35.033,
-        "end": 35.197,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 35.241,
-    "end": 35.755,
-    "words": [
-      {
-        "text": "gaya.",
-        "start": 35.241,
-        "end": 35.515,
-        "hi": null
       }
     ]
   }

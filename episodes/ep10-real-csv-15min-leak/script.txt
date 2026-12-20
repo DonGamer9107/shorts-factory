@@ -1,9 +1,9 @@
-तीन सेकंड दिमाग लगाओ, रोज़ सिर्फ पंद्रह मिनट रील्स देखने से एक साल में कितने घंटे गायब होते हैं, दस घंटे या नब्बे घंटे?
+Quick three second brain quiz: if you lose fifteen minutes scrolling daily, how many hours vanish per year—ten or ninety?
 [pause]
-हमने तीन सौ पैंसठ दिन का एक असली सीएसवी डेटा लॉग चेक किया, जिसमें हर दिन पंद्रह मिनट का स्क्रॉल दर्ज था।
+We generated and audited a three hundred sixty five day CSV file tracking just fifteen minutes of daily scrolling.
 [pause]
-कैलकुलेशन देख कर आंखें खुल जाएंगी, पंद्रह गुना तीन सौ पैंसठ बराबर पाँच हज़ार चार सौ पिचहत्तर मिनट!
+Look closely at the exact math inside that sheet: fifteen times three hundred sixty five equals five thousand four hundred seventy five minutes!
 [pause]
-यानी पूरे इक्यानवे घंटे से भी ज़्यादा, मतलब लगभग चार पूरे दिन और रात बिना रुके सिर्फ स्क्रीन देखते हुए!
+That totals over ninety one full hours every year—nearly four nonstop days and nights glued purely to a phone screen!
 [pause]
-अब सच बताओ, अपना डेली स्क्रीन टाइम कितना है? कमेंट में नंबर लिखो, और ऐसे स्मार्ट फैक्ट्स के लिए अभी सब्सक्राइब करो!
+Now check honestly: what is your daily screen time? Comment your hours below and subscribe for more real data breakdowns.

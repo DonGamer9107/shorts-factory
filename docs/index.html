@@ -444,6 +444,7 @@
       }
 
       function statusBadge(ep) {
+        if (ep.status === 'published') return '<span class="badge queued">&#9679; Published Live</span>';
         if (ep.release && ep.release.published && ep.status === 'queued_to_zapier') {
           return '<span class="badge queued">&#9679; Queued / Released</span>';
         }
@@ -489,13 +490,16 @@
 
         try {
           // 1. Try local HTTP status.json first when served via GitHub Pages or web server, else raw GitHub hourly snapshot
-          let nextData = null;
+          let nextData = state.data || null;
           if (location.protocol.startsWith('http')) {
             try {
               const rLocal = await fetch('data/status.json?ts=' + Date.now());
               if (rLocal.ok) {
-                nextData = await rLocal.json();
-                state.source = 'Hosted Dashboard JSON';
+                const locSnap = await rLocal.json();
+                if (!nextData || (locSnap.generated_at_utc || '') >= (nextData.generated_at_utc || '')) {
+                  nextData = locSnap;
+                  state.source = 'Hosted Dashboard JSON';
+                }
               }
             } catch {}
           }
@@ -504,7 +508,7 @@
             const rRaw = await fetch(RAW_STATUS_URL + '?ts=' + Date.now());
             if (rRaw.ok) {
               const rawSnap = await rRaw.json();
-              if (!nextData || (rawSnap.generated_at_utc || '') >= (nextData.generated_at_utc || '')) {
+              if (!nextData || (rawSnap.generated_at_utc || '') > (nextData.generated_at_utc || '')) {
                 nextData = rawSnap;
                 state.source = 'GitHub Hourly Snapshot';
               }
@@ -653,13 +657,13 @@
           : 'Auto-producer maintains 5-day buffer';
 
         el('kpiTotal').textContent = `${s.total_episodes ?? 0} Episodes`;
-        el('kpiHorizonSub').textContent = `${s.queued_to_zapier ?? 0} queued · ${s.ready ?? 0} ready · ${s.planned ?? 0} planned`;
+        el('kpiHorizonSub').textContent = `${(s.published ?? 0) + (s.queued_to_zapier ?? 0)} live/queued · ${s.ready ?? 0} ready · ${s.planned ?? 0} planned`;
 
         const zRuns = (d.zapier && d.zapier.runs) || [];
         const activeZ = zRuns[0];
-        el('kpiZapState').textContent = activeZ ? activeZ.execution_status.toUpperCase() : 'IDLE';
+        el('kpiZapState').textContent = activeZ ? String(activeZ.execution_status || 'IDLE').toUpperCase() : 'IDLE';
         el('kpiZapSub').textContent = activeZ
-          ? `${activeZ.episode_id.toUpperCase()} waits until ${formatShortIst(activeZ.resume_at_ist)} (${d.zapier.mode})`
+          ? (activeZ.youtube_url ? `${activeZ.episode_id.toUpperCase()} uploaded (${d.zapier.mode})` : `${activeZ.episode_id.toUpperCase()} waits until ${formatShortIst(activeZ.resume_at_ist)} (${d.zapier.mode})`)
           : `${d.zapier?.mode || 'youtube_only'} · No errors`;
 
         const hg = s.next_heygen_reset || {};
@@ -671,7 +675,8 @@
         const q = state.search.trim().toLowerCase();
         return (d.episodes || []).filter(ep => {
           if (state.statusFilter === 'hero' && !ep.heygen_hero) return false;
-          if (state.statusFilter !== 'all' && state.statusFilter !== 'hero' && ep.status !== state.statusFilter) return false;
+          if (state.statusFilter === 'queued_to_zapier' && ep.status !== 'queued_to_zapier' && ep.status !== 'published') return false;
+          if (state.statusFilter !== 'all' && state.statusFilter !== 'hero' && state.statusFilter !== 'queued_to_zapier' && ep.status !== state.statusFilter) return false;
           if (state.pillarFilter !== 'all' && ep.pillar !== state.pillarFilter) return false;
           if (q) {
             const hay = `${ep.id} ${ep.slug} ${ep.title} ${ep.yt_title} ${ep.facts} ${ep.side_quest?.mid || ''} ${ep.side_quest?.end || ''}`.toLowerCase();
@@ -803,8 +808,8 @@
               <span class="list-title">${esc(r.episode_id.toUpperCase())}: ${esc(r.slug)}</span>
               <span class="badge ${r.error ? 'alert' : 'queued'}">${esc(r.execution_status || r.status)}</span>
             </div>
-            <div class="list-meta mono">Wait target: ${esc(r.resume_at_ist || '--')}</div>
-            <div class="list-meta">Mode: ${esc(z.mode || 'youtube_only')} · Channel: ${esc(z.channel || '')}</div>
+            <div class="list-meta mono">${r.published_at_ist ? 'Published: ' + esc(r.published_at_ist) : 'Wait target: ' + esc(r.resume_at_ist || '--')}</div>
+            <div class="list-meta">Mode: ${esc(z.mode || 'youtube_only')} · Channel: ${esc(z.channel || '')}${r.youtube_url ? ` · <a href="${esc(r.youtube_url)}" target="_blank" rel="noopener">Watch on YouTube</a>` : ''}</div>
           </div>
         `).join('') + `<div class="list-meta" style="margin-top:8px;">Snapshot synced: <span class="mono">${esc(z.last_synced_utc || '--')}</span></div>`;
 
@@ -887,7 +892,7 @@
             <small>Side-Quest &amp; Mind-Game Hook (${esc((sq.goal || []).join(', ') || 'engagement')})</small>
             ${questHtml}
           </div>
-          ${ep.script_preview ? `<div><div class="muted" style="font-size:0.78rem;margin-bottom:6px;">Hinglish Voiceover Script</div><div class="script-box">${esc(ep.script_preview)}</div></div>` : ''}
+          ${ep.script_preview ? `<div><div class="muted" style="font-size:0.78rem;margin-bottom:6px;">Voiceover Script</div><div class="script-box">${esc(ep.script_preview)}</div></div>` : ''}
           ${linksHtml}
         `;
         el('drawerBackdrop').classList.add('open');
