@@ -1,0 +1,2194 @@
+{
+  "month_plan": "2026-12-31 to 2027-01-31 (Season 1 Next-Month 32-Episode Slate)",
+  "count": 32,
+  "episodes": [
+    {
+      "id": "ep11",
+      "slug": "ep11-phone-battery-swell",
+      "date_ist": "2026-12-31",
+      "title": "Phone Ki Battery Fool Kar Gussa Kyun Ho Jaati Hai?",
+      "yt_title": "Phone Ki Battery Fool Kar Moti Kyun Ho Jaati Hai? | Lithium Science #shorts",
+      "pillar": "science",
+      "visual": "battery_swell",
+      "heygen_hero": false,
+      "palette": [
+        "#0F172A",
+        "#1E1B4B",
+        "#FACC15",
+        "#E11D48"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "MIND CHECK",
+        "mid": "SUI SE PUNCH KARNA SAFE HAI YA BLAST?",
+        "end_tag": "SAFETY + LIKE",
+        "end": "LIKE IF USEFUL · COMMENT KYA TUMHARE PHONE MEIN HUA?"
+      },
+      "beats": [
+        {
+          "hi": "साल के आखिरी दिन ये सच जान लो, फोन की बैटरी फूले तो उसे दबाना सबसे बड़ी गलती है।",
+          "rom": "Saal ke aakhri din ye SACH jaan lo, phone ki BATTERY phoole toh dabana sabse badi GALTI hai!",
+          "badge": "YEAR-END TECH SAFETY!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "ओवरचार्ज और तेज़ गर्मी से बैटरी के अंदर की प्रोटेक्टिव एसईआई लेयर टूटने लगती है।",
+          "rom": "Overcharge aur HEAT se andar ki protective SEI LAYER tootne lagti hai.",
+          "badge": "HEAT + OVERCHARGE -> SEI BREAK",
+          "color": "GOLD"
+        },
+        {
+          "hi": "तब अंदर का लिक्विड इलेक्ट्रोलाइट टूटकर मीथेन और कार्बन डाइऑक्साइड जैसी गैस बना देता है।",
+          "rom": "Tab liquid ELECTROLYTE toot kar METHANE aur CO2 gas OUTGASSING karta hai!",
+          "badge": "ELECTROLYTE -> TRAPPED GAS",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "बैटरी का पाउच पूरी तरह सील होता है, इसलिए सारी गैस अंदर फंसकर उसे गुब्बारे जैसा फुला देती है।",
+          "rom": "Battery pouch SEALED hota hai, isliye gas fans kar use BALLOON jaisa phula deti hai!",
+          "badge": "SWOLLEN POUCH = GAS PRESSURE",
+          "color": "GOLD"
+        },
+        {
+          "hi": "दिमाग से काम लो, ऐसी बैटरी कभी चार्ज मत करो, कमेंट में बताओ पुराना फोन देखा है क्या?",
+          "rom": "Dimaag se kaam lo, kabhi CHARGE mat karo! Comment mein YES/NO likho aur LIKE karo!",
+          "badge": "KABHI PIN SE PUNCH MAT KARNA!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Overcharge/heat degrades the SEI protective layer, causing electrolyte decomposition and outgassing (CO2, CO, methane) trapped inside the sealed pouch cell.",
+      "tags": [
+        "shorts",
+        "battery swelling",
+        "tech safety",
+        "lithium ion",
+        "hinglish science"
+      ],
+      "publish_at_ist": "2026-12-31T19:30:00+05:30",
+      "publish_at_utc": "2026-12-31T14:00:00Z"
+    },
+    {
+      "id": "ep12",
+      "slug": "ep12-papa-ki-purani-cycle",
+      "date_ist": "2027-01-01",
+      "title": "New Year Special: Papa Ki Purani Cycle",
+      "yt_title": "1 January Ko Papa Ne Purani Cycle Kyun Saaf Ki? | Emotional New Year #shorts",
+      "pillar": "story",
+      "visual": "moral_cycle",
+      "heygen_hero": true,
+      "palette": [
+        "#1E293B",
+        "#451A03",
+        "#FACC15",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "MIND TEST",
+        "mid": "NEW BIKE LENE KE BAAD BHI CYCLE KYUN RAKHI?",
+        "end_tag": "NEW YEAR",
+        "end": "COMMENT LOVE YOU PAPA · SUB FOR JAN 2 STORY!"
+      },
+      "beats": [
+        {
+          "hi": "एक जनवरी की सुबह सब नई कार साफ कर रहे थे, पर पापा आंगन में अपनी पुरानी साइकिल चमका रहे थे।",
+          "rom": "1 JAN ki subah sab nayi CAR chamka rahe the, par Papa purani CYCLE saaf kar rahe the.",
+          "badge": "JAN 1 SPECIAL · PURANI CYCLE?",
+          "color": "GOLD"
+        },
+        {
+          "hi": "बेटे ने हंसकर कहा, अब तो मेरी नौकरी लग गई है, इस कबाड़ साइकिल को बेच क्यों नहीं देते?",
+          "rom": "Bete ne kaha ab toh MERI JOB lag gayi hai, is purani cycle ko BECH kyun nahi dete?",
+          "badge": "YE KABAAD BECH KYUN NAHI DETE?",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "पापा मुस्कुराए और बोले, इसी की टूटी गद्दी पर बैठकर मैंने तेरी कॉलेज की पहली फीस जमा की थी।",
+          "rom": "Papa bole, isi TOOTI gaddi par baithkar maine teri COLLEGE FEES bhari thi!",
+          "badge": "12 KM ROZ · COLLEGE FEES",
+          "color": "GOLD"
+        },
+        {
+          "hi": "जिस दिन बारिश में इस साइकिल की चेन उतरी, उसी दिन मैंने कसम खाई थी कि तुझे कभी पैदल नहीं चलने दूंगा।",
+          "rom": "Baarish mein jab CHAIN utri, usi din kasam khaayi ki tujhe kabhi PAIDAL nahi chalne dunga.",
+          "badge": "HAR CHOT PEECHE EK WAADA HAI",
+          "color": "TEAL"
+        },
+        {
+          "hi": "तुम्हारे पापा ने तुम्हारे लिए क्या सैक्रिफाइस किया? आज एक जनवरी को उनके लिए एक हार्ट कमेंट करो!",
+          "rom": "Tumne bhi shuru mein galat socha na? Aaj Papa ke liye ❤️ COMMENT karo aur SUBSCRIBE karo!",
+          "badge": "PURANI CHEEZ NAYI MANZIL DETI HAI",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Original Hinglish moral story with New Year Day assumption-flip CTA.",
+      "tags": [
+        "shorts",
+        "new year story",
+        "papa sacrifice",
+        "hinglish story",
+        "emotional short"
+      ],
+      "publish_at_ist": "2027-01-01T19:30:00+05:30",
+      "publish_at_utc": "2027-01-01T14:00:00Z"
+    },
+    {
+      "id": "ep13",
+      "slug": "ep13-phone-corner-crack-physics",
+      "date_ist": "2027-01-02",
+      "title": "Flat Girne Par Bachta Hai, Corner Pe Phone Screen Kyun Tootati Hai?",
+      "yt_title": "Phone Corner Se Girte Hi Kyun Tootta Hai? | Gorilla Glass Physics #shorts",
+      "pillar": "science",
+      "visual": "phone_corner_stress",
+      "heygen_hero": false,
+      "palette": [
+        "#0F172A",
+        "#0C4A6E",
+        "#22D3EE",
+        "#E11D48"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "THINK FAST",
+        "mid": "SAME FLOOR PAR CORNER HIT 10X KHATARNAK KYUN?",
+        "end_tag": "ASK + LIKE",
+        "end": "COMMENT KITNI SCREEN TODI HAIN · DOUBLE-TAP!"
+      },
+      "beats": [
+        {
+          "hi": "सोच कर बताओ, फोन फ्लैट गिरे तो बच जाता है, पर कोने से गिरते ही मकड़ी जैसा जाला क्यों बनता है?",
+          "rom": "Soch kar batao: phone FLAT gire toh bachta hai, par CORNER pe girte hi CRACK kyun?",
+          "badge": "CORNER DROP = INSTANT CRACK?!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "फ्लैट गिरने पर सारा झटका पूरे कांच के बड़े एरिया में बंट जाता है, इसलिए दबाव कम रहता है।",
+          "rom": "FLAT drop par poora impact shock POORE GLASS area par divide ho jaata hai.",
+          "badge": "FLAT IMPACT: DISTRIBUTED FORCE",
+          "color": "TEAL"
+        },
+        {
+          "hi": "पर कोने पर सारी एनर्जी एक सुई जितने माइक्रो पॉइंट पर इकट्ठी होकर स्ट्रेस बढ़ा देती है।",
+          "rom": "Par CORNER par saari energy 1 TINY POINT par focus hokar STRESS CONCENTRATION bana deti hai!",
+          "badge": "CORNER STRESS = 10X PRESSURE!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "गोरिल्ला ग्लास के बाहर तो सख्त कवच होता है, पर कोना टूटते ही अंदर की खिंची एनर्जी बाहर फट जाती है।",
+          "rom": "Gorilla Glass ki outer armor break hote hi andar ki TENSILE ENERGY spiderweb phaila deti hai!",
+          "badge": "TENSILE SNAP -> SPIDERWEB CRACK",
+          "color": "GOLD"
+        },
+        {
+          "hi": "समझ आ गया ना? अब बिना केस वाले दोस्त को टैग करो या कमेंट में लिखो, कितनी बार ग्लास टूटा है!",
+          "rom": "Ab bina case wale dost ko yaad karo! Comment mein SCORE likho aur LIKE thoko!",
+          "badge": "PHONE KA CORNER SABSE KAMZOR HAI!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Ion-exchanged Gorilla Glass has compressive outer armor and high internal tensile stress; corner impacts concentrate kinetic energy into micro-flaws, breaching compression and unleashing spiderweb cracks.",
+      "tags": [
+        "shorts",
+        "gorilla glass",
+        "phone screen crack",
+        "physics facts",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-02T19:30:00+05:30",
+      "publish_at_utc": "2027-01-02T14:00:00Z"
+    },
+    {
+      "id": "ep14",
+      "slug": "ep14-contagious-yawn-brain",
+      "date_ist": "2027-01-03",
+      "title": "Doosre Ko Dekh Kar Hamein Bhi Yawn (Ubaasi) Kyun Aati Hai?",
+      "yt_title": "Doosre Ko Dekh Kar Hamein Ubaasi Kyun Aati Hai? | Mind Science #shorts",
+      "pillar": "body",
+      "visual": "yawn_brain",
+      "heygen_hero": false,
+      "palette": [
+        "#1E1B4B",
+        "#312E81",
+        "#FACC15",
+        "#22D3EE"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "like"
+        ],
+        "mid_tag": "MIND GAME",
+        "mid": "CHALLENGE: YE VIDEO DEKHTE WAQT YAWN MAT KARNA!",
+        "end_tag": "CAUGHT YOU!",
+        "end": "SACH BATAO YAWN AAYA NA? COMMENT YES/NO!"
+      },
+      "beats": [
+        {
+          "hi": "ये वीडियो खत्म होने तक तुम पचास परसेंट चांस है कि खुद उबासी लोगे, टेस्ट करें क्या?",
+          "rom": "Is video ke end tak 50% CHANCE hai ki tum khud YAWN karoge! Test karein?",
+          "badge": "DONT YAWN CHALLENGE START!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "पहले लोग सोचते थे उबासी ऑक्सीजन कम होने से आती है, पर असली साइंस कुछ और है।",
+          "rom": "Pehle sab sochte the OXYGEN kam hone se yawn aata hai—par ye MYTH tha!",
+          "badge": "MYTH: LOW OXYGEN · FALSE!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "जब दिमाग हल्का गर्म या सुस्त होता है, तो गहरी सांस ठंडी हवा से ब्रेन को कूल करती है।",
+          "rom": "Brain warm hone par yawn ki gahri saans ek RADIATOR ki tarah BRAIN COOLING karti hai!",
+          "badge": "FACT: THERMOREGULATION COOLING",
+          "color": "TEAL"
+        },
+        {
+          "hi": "और तुम्हारे मिरर न्यूरॉन्स दोस्त के चेहरे की नकल करके पूरे ग्रुप को एक साथ अलर्ट कर देते हैं।",
+          "rom": "Aur tumhare MIRROR NEURONS + EMPATHY dost ko copy karke group ko ALERT karte hain!",
+          "badge": "MIRROR NEURONS + EMPATHY SYNC",
+          "color": "GOLD"
+        },
+        {
+          "hi": "ईमानदारी से सच बताना, उबासी आई या रोक ली? कमेंट में यस या नो लिखो और लाइक करो!",
+          "rom": "Imaandari se batao: Ubaasi aayi ya rok li? COMMENT YES/NO & DOUBLE-TAP!",
+          "badge": "MIRROR NEURONS NE PAKAD LIYA NA?",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Verified: Oxygen myth disproven; yawning helps cool an overheated brain (thermoregulation) while contagious yawning triggers via mirror neurons and social empathy.",
+      "tags": [
+        "shorts",
+        "contagious yawn",
+        "mirror neurons",
+        "psychology trick",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-03T19:30:00+05:30",
+      "publish_at_utc": "2027-01-03T14:00:00Z"
+    },
+    {
+      "id": "ep15",
+      "slug": "ep15-airplane-food-bland-science",
+      "date_ist": "2027-01-04",
+      "title": "Flight Ka Khana Fika Kyun Lagta Hai? (Chef Ki Galti Nahi!)",
+      "yt_title": "Airplane Mein Khana Fika Kyun Lagta Hai? | 30% Taste Drop Science #shorts",
+      "pillar": "science",
+      "visual": "plane_taste",
+      "heygen_hero": false,
+      "palette": [
+        "#0C4A6E",
+        "#0F172A",
+        "#38BDF8",
+        "#F59E0B"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "subscribe"
+        ],
+        "mid_tag": "QUIZ",
+        "mid": "SWEET/SALTY TASTE KITNA DROP HOTA HAI? 5% YA 30%?",
+        "end_tag": "LIKE + SUB",
+        "end": "DOUBLE-TAP FOR FLIGHT HACK · SUB FOR CHANDRAYAAN-3!"
+      },
+      "beats": [
+        {
+          "hi": "प्लेन में वही फेवरेट खाना ज़मीन जैसा टेस्टी क्यों नहीं लगता, क्या शेफ कम मसाला डालता है?",
+          "rom": "Plane mein vahi khana zameen jaisa TASTY kyun nahi lagta? Chef ki galti nahi hai!",
+          "badge": "FLIGHT FOOD BLAND MYSTERY",
+          "color": "GOLD"
+        },
+        {
+          "hi": "जर्मनी के फ्रॉनहोफर इंस्टीट्यूट और लुफ्थांसा की स्टडी ने असली राज़ दुनिया को दिखाया।",
+          "rom": "LUFTHANSA aur Fraunhofer Institute ki REAL STUDY ne asli science proof diya!",
+          "badge": "LUFTHANSA · FRAUNHOFER STUDY",
+          "color": "GOLD"
+        },
+        {
+          "hi": "आठ हज़ार फीट बराबर कम प्रेशर और बीस परसेंट से कम सूखी हवा से नाक की खुशबू दब जाती है।",
+          "rom": "Low cabin pressure aur ~20% DESERT HUMIDITY se naak aur tongue DRY ho jaati hain.",
+          "badge": "HUMIDITY ~20% · DRY SENSORS",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "नतीजा ये होता है कि मीठे और नमकीन स्वाद का असर तीस से चालीस परसेंट तक गिर जाता है!",
+          "rom": "Nateeja: SWEET aur SALTY taste perception 30% SE 40% TAK DROP ho jaata hai!",
+          "badge": "SWEET & SALTY -30% TO -40%!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "पर उमामी यानी टमाटर का स्वाद नहीं घटता, कल के चंद्रयान वीडियो के लिए सब्सक्राइब करके जाना!",
+          "rom": "Par UMAMI & TOMATO taste same rehta hai! Kal ke Chandrayaan-3 video ke liye SUBSCRIBE!",
+          "badge": "FLIGHT MEIN TOMATO JUICE BEST HAI!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Lufthansa / Fraunhofer IBP study showed cabin pressure (~6,000-8,000 ft equivalent) and <20% humidity reduce sweet/salty sensitivity by ~30-40%, while umami stays stable.",
+      "tags": [
+        "shorts",
+        "airplane food",
+        "fraunhofer study",
+        "aviation science",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-04T19:30:00+05:30",
+      "publish_at_utc": "2027-01-04T14:00:00Z"
+    },
+    {
+      "id": "ep16",
+      "slug": "ep16-chandrayaan-3-budget",
+      "date_ist": "2027-01-05",
+      "title": "615 Crore Mein Chand: Interstellar Movie Se Adha Budget!",
+      "yt_title": "Chandrayaan-3 Interstellar Movie Se Adhe Budget Mein Chand Par Kaise Gaya? #shorts",
+      "pillar": "history",
+      "visual": "chandrayaan_vs_movie",
+      "heygen_hero": false,
+      "palette": [
+        "#070B19",
+        "#1E1B4B",
+        "#EA580C",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "SALUTE",
+        "mid": "DOUBLE-TAP TO CHEER AUG 23 SOUTH POLE LANDING!",
+        "end_tag": "PROUD INDIA",
+        "end": "TYPE 'ISRO' IN COMMENTS · SUB FOR WI-FI SECRETS!"
+      },
+      "beats": [
+        {
+          "hi": "एक तरफ हॉलीवुड फिल्म इंटरस्टेलर का सौ करोड़ रुपये से ऊपर का बजट, करीब एक सौ पैंसठ मिलियन डॉलर!",
+          "rom": "Ek taraf Hollywood movie INTERSTELLAR ka budget tha ~$165 MILLION USD!",
+          "badge": "INTERSTELLAR: $165M HOLLYWOOD",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "दूसरी तरफ इंडिया का असली चंद्रयान तीन मिशन, जो सिर्फ छह सौ पंद्रह करोड़ रुपये में चांद पर पहुंचा।",
+          "rom": "Doosri taraf India ka CHANDRAYAAN-3 sirf ₹615 CRORE (~$75M) mein taiyaar hua!",
+          "badge": "CHANDRAYAAN-3: ₹615 CR (~$75M)",
+          "color": "TEAL"
+        },
+        {
+          "hi": "यानी असली मून मिशन एक साइंस फिक्शन फिल्म के आधे से भी कम खर्चे में पूरा कर दिखाया।",
+          "rom": "Yani asli Moon landing ek SCI-FI MOVIE ke HALF BUDGET se bhi saste mein hui!",
+          "badge": "< 50% OF A HOLLYWOOD FILM!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "तेईस अगस्त दो हज़ार तेईस को भारत चांद के साउथ पोल पर उतरने वाला दुनिया का पहला देश बना।",
+          "rom": "AUG 23, 2023 ko Bharat Moon ke SOUTH POLE par land karne wala 1ST DESH bana!",
+          "badge": "1ST NATION ON LUNAR SOUTH POLE",
+          "color": "TEAL"
+        },
+        {
+          "hi": "इंजीनियरिंग का पावर देखा ना? इसरो के लिए एक लाइक और कमेंट में भारत माता की जय लिखो!",
+          "rom": "ISRO ka power dekha na? DOUBLE-TAP karo aur comment mein ISRO zaroor likho!",
+          "badge": "BUDGET CHHOTA, SAPNA UNCHA!",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Verified: Chandrayaan-3 (~Rs 615 crore / ~$75M) vs Interstellar ($165M); historic Moon South Pole soft landing on August 23, 2023 (1st country on South Pole, 4th on Moon).",
+      "tags": [
+        "shorts",
+        "chandrayaan 3",
+        "isro budget",
+        "interstellar",
+        "lunar south pole"
+      ],
+      "publish_at_ist": "2027-01-05T19:30:00+05:30",
+      "publish_at_utc": "2027-01-05T14:00:00Z"
+    },
+    {
+      "id": "ep17",
+      "slug": "ep17-wifi-24-vs-5ghz-walls",
+      "date_ist": "2027-01-06",
+      "title": "Wi-Fi 5GHz Fast Hai, Par Deewar Ke Paar Kyun Mar Jaata Hai?",
+      "yt_title": "2.4 GHz vs 5 GHz Wi-Fi: Deewar Ke Paar Signal Kyun Gira? | Tech Science #shorts",
+      "pillar": "science",
+      "visual": "wifi_waves",
+      "heygen_hero": false,
+      "palette": [
+        "#0F172A",
+        "#131D42",
+        "#22D3EE",
+        "#F59E0B"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "QUIZ",
+        "mid": "DOOR ROOM MEIN 2.4 GHZ YA 5 GHZ USE KARNA CHAHIYE?",
+        "end_tag": "TECH TIP",
+        "end": "LIKE TO SAVE · COMMENT KAUNSA BAND USE KARTE HO!"
+      },
+      "beats": [
+        {
+          "hi": "राउटर के पास फाइव गीगाहर्ट्ज़ रॉकेट चलता है, पर बाथरूम में जाते ही एक डंडा क्यों आता है?",
+          "rom": "Router ke paas 5 GHz ROCKET chalta hai, par doosre room mein 1 BAR kyun?!",
+          "badge": "WHY DOES 5GHZ DIE BEHIND WALLS?",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "फिजिक्स बहुत सिंपल है, टू पॉइंट फोर गीगाहर्ट्ज़ की वेव साढ़े बारह सेंटीमीटर लंबी होती है।",
+          "rom": "Physics simple hai: 2.4 GHz ki WAVELENGTH lambi (~12.5 CM) hoti hai!",
+          "badge": "2.4 GHz: ~12.5 CM LONG WAVE",
+          "color": "GOLD"
+        },
+        {
+          "hi": "लंबी वेव कंक्रीट की दीवारों को आराम से पार करके पूरे घर तक आसानी से पहुंच जाती है।",
+          "rom": "Lambi wave walls aur concrete ko easily PENETRATE karke DOOR tak jaati hai.",
+          "badge": "WIDE RANGE · STRONG PENETRATION",
+          "color": "TEAL"
+        },
+        {
+          "hi": "जबकि फाइव गीगाहर्ट्ज़ की छोटी छह सेंटीमीटर वेव फास्ट डेटा तो लाती है, पर दीवार से टकराकर रुकती है।",
+          "rom": "Jabki 5 GHz ki chhoti (~6 CM) wave HIGH SPEED deti hai, par walls par BLOCK hoti hai!",
+          "badge": "5 GHz: FAST HIGHWAY, SHORT RANGE",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "गेमिंग पास बैठकर फाइव पर और दूर कमरे में टू पॉइंट फोर रखो, कमेंट में अपना राउटर स्पीड बताओ!",
+          "rom": "Pass mein 5 GHz, door room mein 2.4 GHz! LIKE karo aur comment mein batana!",
+          "badge": "RIGHT WAVE = ZERO LAG!",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Verified: 2.4 GHz (~12.5 cm wavelength) penetrates walls better for longer range; 5 GHz (~6 cm wavelength) supports wider channels & higher speed with poorer wall penetration.",
+      "tags": [
+        "shorts",
+        "wifi 2.4 vs 5ghz",
+        "router tips",
+        "physics",
+        "hinglish tech"
+      ],
+      "publish_at_ist": "2027-01-06T19:30:00+05:30",
+      "publish_at_utc": "2027-01-06T14:00:00Z"
+    },
+    {
+      "id": "ep18",
+      "slug": "ep18-tiffin-aadha-roti",
+      "date_ist": "2027-01-07",
+      "title": "Dadi Ka Purana Tiffin Aur Do Aadhi Rotiyan",
+      "yt_title": "Tiffin Mein Do Aadhi Rotiyan Kyun Hoti Thin? | Emotional Hinglish Story #shorts",
+      "pillar": "story",
+      "visual": "moral_tiffin",
+      "heygen_hero": false,
+      "palette": [
+        "#1E293B",
+        "#78350F",
+        "#F59E0B",
+        "#E11D48"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "THINK",
+        "mid": "POORI ROTI KYUN NAHI BANATI THIN?",
+        "end_tag": "COMMENT",
+        "end": "DROP A HEART FOR MOM/DADI · SUB FOR NEXT!"
+      },
+      "beats": [
+        {
+          "hi": "राहुल रोज़ ऑफिस टिफिन खोलकर गुस्सा होता, क्योंकि उसमें हमेशा दो मोटी आधी रोटियां मिलती थीं।",
+          "rom": "Rahul roz office tiffin khol kar gussa hota: hamesha 2 AADHI ROTIYAN kyun hotin?",
+          "badge": "OFFICE TIFFIN · 2 HALF ROTIS?!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "उसे लगता था दादी जल्दबाज़ी में बची हुई रोटी तोड़ कर डिब्बे में भर देती हैं।",
+          "rom": "Use lagta Dadi jaldbazi mein bachi hui roti tod kar TIFFIN mein rakh deti hain.",
+          "badge": "GALAT SHAK: BACHI HUI ROTI?",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "एक दिन ऑफिस की छुट्टी पर उसने रसोई में देखा, तो आंखें फटी की फटी रह गईं।",
+          "rom": "Ek din CHHUTTI par usne kitchen mein dekha—toh aankhein khuli reh gayin!",
+          "badge": "KITCHEN KA ASLI SACH!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "दादी गरम तवे से आधी सेकी रोटी चुपके से खुद खातीं, और बीच का नरम हिस्सा तोड़कर टिफिन में रखतीं।",
+          "rom": "Dadi sookha kinara khud khaatin, aur beech ka GARAM NARAM hissa tiffin mein rakhtin!",
+          "badge": "SAARA PYAR US AADHI ROTI MEIN!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "किसने बिना जज किए अपना प्यार दिया? आज कमेंट में मम्मी या दादी का नाम लिखकर सब्सक्राइब करो!",
+          "rom": "Kisko bina judge kiye shukriya kehna hai? Comment mein naam likho & SUBSCRIBE!",
+          "badge": "GARAM ROTI NAHI, GARAM PYAR THA!",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Original Hinglish emotional story illustrating silent sacrifice.",
+      "tags": [
+        "shorts",
+        "hinglish story",
+        "family emotion",
+        "moral story",
+        "2d animation"
+      ],
+      "publish_at_ist": "2027-01-07T19:30:00+05:30",
+      "publish_at_utc": "2027-01-07T14:00:00Z"
+    },
+    {
+      "id": "ep19",
+      "slug": "ep19-twins-different-fingerprints",
+      "date_ist": "2027-01-08",
+      "title": "DNA 100% Same, Phir Judwa Bhaiyon Ke Fingerprints Alag Kyun?",
+      "yt_title": "Identical Twins Ka DNA Same Hota Hai, Par Fingerprints Alag Kyun?! #shorts",
+      "pillar": "body",
+      "visual": "twin_fingerprint",
+      "heygen_hero": false,
+      "palette": [
+        "#0F172A",
+        "#1E1B4B",
+        "#22D3EE",
+        "#FACC15"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "like"
+        ],
+        "mid_tag": "DNA TRAP",
+        "mid": "PHONE UNLOCK HO SAKTA HAI KYA? YES YA NO?",
+        "end_tag": "ASK + LIKE",
+        "end": "TAG YOUR TWIN FRIEND OR LIKE FOR SCIENCE!"
+      },
+      "beats": [
+        {
+          "hi": "जुड़वा भाइयों का डीएनए सौ परसेंट सेम होता है, तो क्या एक का फिंगरप्रिंट दूसरे का फोन खोलेगा?",
+          "rom": "Identical TWINS ka DNA 100% SAME hai—toh kya ek ka FINGERPRINT phone kholega?",
+          "badge": "TWINS FACE SAME · FINGERPRINTS?",
+          "color": "GOLD"
+        },
+        {
+          "hi": "जवाब है बिल्कुल नहीं! करोड़ों में एक भी ऐसा केस नहीं जहां दोनों के निशान मैच हुए हों।",
+          "rom": "Jawaab hai BILKUL NAHI! Even IDENTICAL TWINS ke fingerprints kabhi match nahi hote!",
+          "badge": "0% MATCH IN IDENTICAL TWINS!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "डीएनए तो बस उंगलियों का बेसिक पैटर्न तय करता है, जैसे लूप या चक्र बनेगा।",
+          "rom": "DNA sirf basic blueprint deta hai (loop, whorl, arch pattern)—fine lines NAHI!",
+          "badge": "GENES = ROUGH OUTLINE ONLY",
+          "color": "GOLD"
+        },
+        {
+          "hi": "असली बारीक रेखाएं गर्भ में दस से चौबीस हफ्ते में पानी के दबाव और हलचल से मुड़ती हैं।",
+          "rom": "Asli ridges womb mein 10–24 WEEKS mein FLUID PRESSURE aur movement se banti hain!",
+          "badge": "WOMB PHYSICS SHAPES UNIQUE LINES",
+          "color": "TEAL"
+        },
+        {
+          "hi": "प्रकृति ने तुम्हें सच में एक अनोखा पीस बनाया है, लाइक ठोको और जुड़वा दोस्तों को शेयर करो!",
+          "rom": "Nature ne aapko truly ONE OF A KIND banaya hai! LIKE thoko & comment your thought!",
+          "badge": "8 BILLION LOG · ZERO DUPLICATE!",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Verified: Identical twins share DNA (broad ridge archetypes), but fine ridge endings/bifurcations form in gestation weeks 10-24 via microenvironment forces (amniotic fluid, cord contact, uterine pressure).",
+      "tags": [
+        "shorts",
+        "fingerprints",
+        "identical twins",
+        "dna science",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-08T19:30:00+05:30",
+      "publish_at_utc": "2027-01-08T14:00:00Z"
+    },
+    {
+      "id": "ep20",
+      "slug": "ep20-aryabhata-zero-499ce",
+      "date_ist": "2027-01-09",
+      "title": "499 AD: Aryabhata & Brahmagupta — Zero Ne Duniya Kaise Badli?",
+      "yt_title": "499 AD Mein India Ne Zero Se Duniya Ki Maths Kaise Badli? | Aryabhata #shorts",
+      "pillar": "history",
+      "visual": "zero_scroll",
+      "heygen_hero": false,
+      "palette": [
+        "#451A03",
+        "#1E1B4B",
+        "#F59E0B",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "THINK!",
+        "mid": "AGAR ZERO NA HOTA TOH PHONE KA BINARY CHALTA?",
+        "end_tag": "JAI HIND",
+        "end": "LIKE + COMMENT ZERO INVENTORS · SUB FOR SKY QUIZ!"
+      },
+      "beats": [
+        {
+          "hi": "ज़रा सोचो, अगर शून्य यानी ज़ीरो न होता तो आज कंप्यूटर का ज़ीरो और वन भी काम नहीं करता!",
+          "rom": "Zara socho: agar ZERO na hota, toh aaj COMPUTER ka 0 aur 1 BINARY chalta kya?!",
+          "badge": "NO ZERO = NO MODERN TECH!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "सन् चार सौ निन्यानवे में तेईस साल के आर्यभट ने कुसुमपुरा में आर्यभटीय ग्रंथ लिखा।",
+          "rom": "Year 499 CE mein 23 saal ke ARYABHATA ne Kusumapura mein ARYABHATIYA likhi!",
+          "badge": "ARYABHATA · 499 CE (AGE 23!)",
+          "color": "GOLD"
+        },
+        {
+          "hi": "उन्होंने डेसिमल प्लेस वैल्यू सिस्टम इस्तेमाल किया, जहां हर स्थान का मान दस गुना बढ़ता है।",
+          "rom": "Unhone DECIMAL PLACE-VALUE system deploy kiya jisme khaali sthan ('kha') base tha!",
+          "badge": "DECIMAL PLACE-VALUE SYSTEM",
+          "color": "TEAL"
+        },
+        {
+          "hi": "बाद में छह सौ अट्ठाईस ईस्वी में ब्रह्मगुप्त ने ज़ीरो को नंबर बनाकर जोड़ घटाव के नियम दिए।",
+          "rom": "Baad mein 628 CE mein BRAHMAGUPTA ne 0 ko proper NUMBER bana kar MATH RULES diye!",
+          "badge": "BRAHMAGUPTA · 628 CE ZERO RULES",
+          "color": "GOLD"
+        },
+        {
+          "hi": "दुनिया भर के विज्ञान की नींव भारत में रखी गई थी, गर्व के लिए एक लाइक और कमेंट में ज़रूर लिखो!",
+          "rom": "Computing se rocket tak sab ki neev INDIA mein rakhi gayi! LIKE & COMMENT proud!",
+          "badge": "ARYABHATA -> BRAHMAGUPTA LEGACY",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Aryabhata completed Aryabhatiya in 499 CE at age 23 in Kusumapura (near Patna) using the decimal place-value system; Brahmagupta wrote Brahmasphutasiddhanta in 628 CE defining zero arithmetic rules.",
+      "tags": [
+        "shorts",
+        "aryabhata",
+        "brahmagupta",
+        "invention of zero",
+        "indian history"
+      ],
+      "publish_at_ist": "2027-01-09T19:30:00+05:30",
+      "publish_at_utc": "2027-01-09T14:00:00Z"
+    },
+    {
+      "id": "ep21",
+      "slug": "ep21-sky-blue-not-violet",
+      "date_ist": "2027-01-10",
+      "title": "Aasman Neela Kyun Hai — Violet Kyun Nahi Jabki Violet Zyada Scatter Hota Hai?!",
+      "yt_title": "Physics Paradox: Aasman Neela Kyun Dikhta Hai, Violet Kyun Nahi? #shorts",
+      "pillar": "science",
+      "visual": "sky_scatter",
+      "heygen_hero": false,
+      "palette": [
+        "#0284C7",
+        "#0F172A",
+        "#8B5CF6",
+        "#FACC15"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "PARADOX!",
+        "mid": "MATHS KEHTI HAI SKY VIOLET HONA CHAHIYE! KYUN NAHI?",
+        "end_tag": "BRAIN BLOWN",
+        "end": "DOUBLE-TAP IF NEW · COMMENT YOUR GUESS!"
+      },
+      "beats": [
+        {
+          "hi": "एक तगड़ा माइंड गेम सुनो, फिजिक्स की मैथ कहती है कि आसमान नीला नहीं बल्कि बैंगनी दिखना चाहिए!",
+          "rom": "Ek tagda MIND GAME suno: Physics ki math kehti hai SKY VIOLET hona chahiye—BLUE nahi!",
+          "badge": "SKY SHOULD BE VIOLET?! WAIT!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "सूरज की रोशनी हवा से टकराती है तो रेली स्कैटरिंग छोटी वेवलेंथ को हर तरफ फैलाती है।",
+          "rom": "Sunlight jab air se takrati hai toh RAYLEIGH SCATTERING short waves ko failati hai!",
+          "badge": "RAYLEIGH SCATTERING · SHORT WAVES",
+          "color": "GOLD"
+        },
+        {
+          "hi": "पर बैंगनी रंग की वेवलेंथ तो नीले से भी छोटी है, फिर पूरा आसमान वायलेट क्यों नहीं है?",
+          "rom": "Par VIOLET ki wavelength BLUE se bhi chhoti hai—phir sky VIOLET kyun nahi dikhta?!",
+          "badge": "VIOLET SCATTERS EVEN MORE!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "दो बड़े कारण हैं, सूरज बैंगनी रोशनी कम छोड़ता है और हमारी आंखें नीले के प्रति ज़्यादा सेंसिटिव हैं!",
+          "rom": "2 reasons: Sun kam Violet emit karta hai, aur HAMARI AANKHEIN BLUE ke liye sensitive hain!",
+          "badge": "HUMAN EYE CONES FAVOR BLUE!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "ये जवाब सुनकर दिमाग हिला ना? ऐसे डीप सवालों के लिए लाइक और सब्सक्राइब करके जाना!",
+          "rom": "Ye sun kar dimaag hila na? LIKE thoko aur deep science ke liye SUBSCRIBE karo!",
+          "badge": "PHYSICS + EYE BIOLOGY = BLUE SKY",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Verified: Rayleigh scattering scatters shorter wavelengths (blue & violet) more strongly (~1/lambda^4); violet scatters even more than blue, yet the sky looks blue because the Sun emits less violet light and human cone cells are far more sensitive to blue than violet.",
+      "tags": [
+        "shorts",
+        "why sky is blue",
+        "rayleigh scattering",
+        "violet sky paradox",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-10T19:30:00+05:30",
+      "publish_at_utc": "2027-01-10T14:00:00Z"
+    },
+    {
+      "id": "ep22",
+      "slug": "ep22-auto-bhaiya-qr-sticker",
+      "date_ist": "2027-01-11",
+      "title": "Auto Wale Bhaiya Ka Phatta QR Sticker",
+      "yt_title": "Auto Mein Purane QR Sticker Ke Neeche Kya Chhupa Tha? | Hinglish Story #shorts",
+      "pillar": "story",
+      "visual": "moral_auto",
+      "heygen_hero": false,
+      "palette": [
+        "#0F172A",
+        "#1E293B",
+        "#FACC15",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "SCAN TRAP",
+        "mid": "QR SCAN NAHI HONE PAR BHAIYA MUSKURAYE KYUN?",
+        "end_tag": "KINDNESS",
+        "end": "LIKE IF YOU HELPED SOMEONE · COMMENT STORY RATING!"
+      },
+      "beats": [
+        {
+          "hi": "अर्जुन ने ऑटो से उतरकर क्यूआर स्कैन किया, तो स्टीकर पर हर बार एरर आ रहा था क्योंकि स्टीकर फटा था।",
+          "rom": "Arjun ne auto mein QR SCAN kiya—toh har baar error dikha, sticker PURANA aur phatta tha!",
+          "badge": "BROKEN QR STICKER IN AUTO?!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "गुस्से में वह बोला, भैया नया क्यूआर कोड क्यों नहीं चिपकाते, छुट्टे पैसे किसके पास होते हैं!",
+          "rom": "Gussey mein bola: Bhaiya naya QR kyun nahi lagate, subah-subah CHHUTTE kahaan se laayein?",
+          "badge": "SUBAH KA GUSSA · CASHLESS ARGUE",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "तभी उसने देखा उस फटे स्टीकर के किनारे एक छोटे बच्चे की पेंसिल से बनी फोटो चिपकी थी।",
+          "rom": "Tabhi dekha phatte QR ke peeche ek BACHE ki PENCIL DRAWING chipki thi: 'PAPA SUPERHERO'!",
+          "badge": "PEETH PEECHE CHHUPA SECRET CARD!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "ऑटो वाले भैया ने कहा, मेरी बेटी ने पहले दिन बनाया था, कोई इसे उखाड़े न इसलिए स्टीकर वहीं छोड़ दिया।",
+          "rom": "Bhaiya bole, meri BETI ne banaya tha—koi faade na isliye naya sticker upar nahi lagaya.",
+          "badge": "WO STICKER NAHI, BETI KA PYAR THA!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "हम हर चीज में सिर्फ अपनी सुविधा देखते हैं, कमेंट में एक प्यार भरा शब्द लिखो और लाइक करो!",
+          "rom": "Kabhi-kabhi dikkat ke peeche KAHANI hoti hai. Comment ❤️ aur LIKE karke jaana!",
+          "badge": "DEKHNE SE PEHLE MEHSOOS KARO!",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Original Hinglish story about empathy before impatience.",
+      "tags": [
+        "shorts",
+        "hinglish story",
+        "auto driver story",
+        "emotional short",
+        "moral story"
+      ],
+      "publish_at_ist": "2027-01-11T19:30:00+05:30",
+      "publish_at_utc": "2027-01-11T14:00:00Z"
+    },
+    {
+      "id": "ep23",
+      "slug": "ep23-mosquito-bite-histamine",
+      "date_ist": "2027-01-12",
+      "title": "Machhar Kaatne Par Khujli Kyun Hoti Hai? (Dant Nahi, Saliva Trap!)",
+      "yt_title": "Machhar Kaatne Par Khujli Kyun Machati Hai? | Histamine Chain #shorts",
+      "pillar": "body",
+      "visual": "mosquito_skin",
+      "heygen_hero": false,
+      "palette": [
+        "#1E1B4B",
+        "#0F172A",
+        "#E11D48",
+        "#F59E0B"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "MIND FACT",
+        "mid": "SOCHTE HO NEEDLE SE DARD HOTA HAI? FALSE!",
+        "end_tag": "TIP + ASK",
+        "end": "LIKE TO STOP SCRATCHING · COMMENT ALL-TIME ENEMY!"
+      },
+      "beats": [
+        {
+          "hi": "सालों से हमें लगता है मच्छर की सुई चुभने से खुजली होती है, पर असली वजह जानकर चौंक जाओगे!",
+          "rom": "Log sochte hain mosquito NEEDLE se khujli hoti hai—par asli science bilkul alag hai!",
+          "badge": "NEEDLE SE KHUJLI NAHI HOTI!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "खून जमा न हो इसलिए मच्छर काटते ही स्किन में अपनी थूक यानी एंटीकोएगुलेंट छोड़ता है।",
+          "rom": "Khoon jamne se rokne ke liye machhar skin mein SALIVA (ANTICOAGULANTS) chhodta hai.",
+          "badge": "ANTI-CLOTTING SALIVA INJECTED",
+          "color": "GOLD"
+        },
+        {
+          "hi": "तुम्हारा इम्यून सिस्टम तुरंत इस बाहरी प्रोटीन को दुश्मन मानकर हिस्टामाइन नाम का केमिकल छोड़ता है।",
+          "rom": "Tumhara IMMUNE SYSTEM alarm baja kar turant HISTAMINE chemical release karta hai!",
+          "badge": "IMMUNE SYSTEM -> HISTAMINE FLOOD",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "यही हिस्टामाइन सूजन लाता है और नसों को सिग्नल भेजता है, और खुजाने पर और ज़्यादा बढ़ जाता है!",
+          "rom": "Yahi HISTAMINE swelling aur ITCH signal bhejta hai—aur SCRATCH karne se aur badhta hai!",
+          "badge": "SCRATCH LOOP = MORE HISTAMINE!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "याद रखना खुजाने से खुजली दोगुनी होती है, लाइक करो और मच्छर भगाने का अपना देसी हैक कमेंट करो!",
+          "rom": "Ab mat khujana! LIKE thoko aur comment mein apna DESI MOSQUITO HACK batao!",
+          "badge": "KHUJLI MACHHAR NE NAHI, BODY NE DI!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Mosquito saliva injects anticoagulants; mast cells respond to foreign proteins by releasing histamine, causing wheal swelling and nerve itch signals; scratching triggers further inflammation/histamine.",
+      "tags": [
+        "shorts",
+        "mosquito bite",
+        "histamine",
+        "body science",
+        "hinglish facts"
+      ],
+      "publish_at_ist": "2027-01-12T19:30:00+05:30",
+      "publish_at_utc": "2027-01-12T14:00:00Z"
+    },
+    {
+      "id": "ep24",
+      "slug": "ep24-why-steel-ship-floats",
+      "date_ist": "2027-01-13",
+      "title": "Ek Kilo Loha Doob Jaata Hai, Lakhon Ton Ka Jahaz Kyun Tairta Hai?",
+      "yt_title": "Loha Pani Mein Doob Jaata Hai, Par Lakkho Ton Ka Ship Kyun Tairta Hai? #shorts",
+      "pillar": "science",
+      "visual": "ship_buoyancy",
+      "heygen_hero": false,
+      "palette": [
+        "#0C4A6E",
+        "#0284C7",
+        "#FACC15",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "PUZZLE",
+        "mid": "SAME STEEL COIN SINKS · SAME STEEL SHIP FLOATS?",
+        "end_tag": "ARCHIMEDES",
+        "end": "COMMENT SINK/FLOAT · SUB FOR STATION STORY!"
+      },
+      "beats": [
+        {
+          "hi": "दो सेकंड सोचो, एक छोटा सा लोहे का सिक्का पानी में डूब जाता है, फिर हज़ारों टन का जहाज कैसे तैरता है?",
+          "rom": "2 sec socho: chhota LOHA coin doob jaata hai, phir HAZAARON TON ka SHIP kaise tairta hai?!",
+          "badge": "SOLID STEEL VS GIANT SHIP!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "सॉलिड स्टील पानी से लगभग आठ गुना भारी होता है, इसलिए सीधा ब्लॉक पानी में नीचे चला जाता है।",
+          "rom": "Solid steel water se ~7.8X zyada DENSE hai, isliye straight block SINK ho jaata hai.",
+          "badge": "STEEL: 7,800 KG/M3 · WATER: 1,000",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "पर जहाज़ का चौड़ा खोखला ढांचा अंदर बहुत सारी हवा बंद रखता है, जिससे औसत घनत्व कम हो जाता है।",
+          "rom": "Par ship ka HOLLOW HULL andar dher saari AIR trap karta hai -> AVERAGE DENSITY < WATER!",
+          "badge": "HOLLOW HULL + TRAPPED AIR!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "आर्किमिडीज के नियम के अनुसार जब इतना पानी हटता है जितना जहाज़ का वजन है, तो ऊपर का बल उसे रोक लेता है!",
+          "rom": "ARCHIMEDES PRINCIPLE: jab DISPLACED WATER weight = ship weight, upward BUOYANCY rok leti hai!",
+          "badge": "ARCHIMEDES BUOYANCY EQUILIBRIUM",
+          "color": "GOLD"
+        },
+        {
+          "hi": "फिजिक्स कमाल की चीज़ है ना? लाइक ठोको और कल की इमोशनल कहानी के लिए सब्सक्राइब करो!",
+          "rom": "Physics kamaal hai na? LIKE karo aur kal ki story ke liye SUBSCRIBE zaroor karo!",
+          "badge": "SHAPE AUR AIR SE TAQAT AATI HAI!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Steel density (~7,800 kg/m3) vs water (~1,000 kg/m3); hollow ship hull traps air so average density < water; Archimedes principle says upward buoyant force equals weight of displaced water.",
+      "tags": [
+        "shorts",
+        "why ship floats",
+        "archimedes principle",
+        "buoyancy",
+        "hinglish science"
+      ],
+      "publish_at_ist": "2027-01-13T19:30:00+05:30",
+      "publish_at_utc": "2027-01-13T14:00:00Z"
+    },
+    {
+      "id": "ep25",
+      "slug": "ep25-station-bench-coat",
+      "date_ist": "2027-01-14",
+      "title": "Thand Ki Raat: Station Bench Par Chhoota Purana Coat",
+      "yt_title": "Thand Mein Station Ki Bench Par Purana Coat Chhoda Kyun? | Hinglish Story #shorts",
+      "pillar": "story",
+      "visual": "moral_coat",
+      "heygen_hero": false,
+      "palette": [
+        "#020617",
+        "#1E293B",
+        "#FACC15",
+        "#0EA5E9"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "OBSERVE",
+        "mid": "APNA GARAM COAT BENCH PAR KYUN CHHODA?",
+        "end_tag": "HUMANITY",
+        "end": "DOUBLE-TAP IF HEART TOUCHED · COMMENT YOUR THOUGHT!"
+      },
+      "beats": [
+        {
+          "hi": "कड़कती ठंड की रात थी, प्लेटफॉर्म पर एक सूट पहने मुसाफिर ने अपना गरम कोट बेंच पर ही छोड़ दिया।",
+          "rom": "Kadak THAND ki raat thi—ek musafir ne apna GARAM COAT bench par hi chhod diya!",
+          "badge": "DEC COLD NIGHT · COAT ON BENCH?",
+          "color": "GOLD"
+        },
+        {
+          "hi": "पास खड़े चाय वाले ने आवाज़ दी, साहब आपका कीमती कोट छूट गया, ट्रेन निकल जाएगी!",
+          "rom": "Chaiwale ne awaaz di: Sahab aapka COAT chhoot gaya—train chhoot jayegi jaldi lo!",
+          "badge": "SAHAB AAPKA COAT REH GAYA!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "मुसाफिर ने ट्रेन की खिड़की से मुस्कुराकर बेंच के कोने पर कांपते हुए बूढ़े कुली की तरफ इशारा किया।",
+          "rom": "Musafir ne khidki se muskura kar bench ke paas KAAMPTE boodhe COOLIE ki taraf ishara kiya.",
+          "badge": "PASS KHADE THAKAYE COOLIE BABU!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "जेब में एक नोट रखा था, लिखा था: जब कोई सीधे लेने से हिचकिचाए, तो मदद चुपचाप छोड़कर जाओ।",
+          "rom": "Jeb mein chitthi thi: 'Jab koi IZZAAT se mana kare, toh madad CHUPCHAAP chhod kar jaao.'",
+          "badge": "IZZAT BACHA KAR KI GAYI MADAD!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "अगर यह सोच अच्छी लगी, तो एक लाइक और कमेंट में इंसानियत लिखकर जाना!",
+          "rom": "Agar ye soch dil chhoo gayi, toh DOUBLE-TAP karo aur comment mein INSANIYAT likho!",
+          "badge": "SACHCHI MADAD DIKHAAWE SE DOOR HOTI HAI",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Original Hinglish story about quiet dignity in helping.",
+      "tags": [
+        "shorts",
+        "hinglish story",
+        "winter kindness",
+        "emotional short",
+        "2d animation"
+      ],
+      "publish_at_ist": "2027-01-14T19:30:00+05:30",
+      "publish_at_utc": "2027-01-14T14:00:00Z"
+    },
+    {
+      "id": "ep26",
+      "slug": "ep26-why-bananas-are-curved",
+      "date_ist": "2027-01-15",
+      "title": "Kela Seedha Kyun Nahi Ugta? Banana Curve Ke Peeche Gravity Twist!",
+      "yt_title": "Kela Tedha Kyun Hota Hai? | Negative Geotropism & Sunlight Science #shorts",
+      "pillar": "science",
+      "visual": "banana_sun",
+      "heygen_hero": false,
+      "palette": [
+        "#042F2E",
+        "#1E293B",
+        "#FACC15",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "QUIZ",
+        "mid": "CHHOTE BANANAS SHURU MEIN SEEDHE HOTE HAIN YA ULTE?",
+        "end_tag": "SUBSCRIBE",
+        "end": "LIKE IF MIND BLOWN · SUB FOR KONARK MYSTERY!"
+      },
+      "beats": [
+        {
+          "hi": "तुमने सैकड़ों केले खाए होंगे, पर कभी सोचा है कि आखिर केला ऊपर की तरफ मुड़ा हुआ क्यों उगता है?",
+          "rom": "Tumne saikdon KELE khaaye honge—par kabhi socha BANANA CURVED kyun ugta hai?!",
+          "badge": "WHY ARE BANANAS CURVED?!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "शुरुआत में छोटे केले धरती की गुरुत्वाकर्षण की वजह से बिल्कुल सीधे नीचे की ओर झुकते हैं।",
+          "rom": "Shuru mein chhote bananas GRAVITY ki wajah se seedhe NEECHE ki taraf ugtay hain.",
+          "badge": "STEP 1: GRAVITY PULLS DOWNWARD",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "पर घने जंगलों में ऊपर की धूप पाने के लिए केला नेगेटिव जियोट्रॉपिज्म यानी गुरुत्व के खिलाफ मुड़ता है।",
+          "rom": "Par rainforest mein SUNLIGHT paane ke liye wo NEGATIVE GEOTROPISM se UPAR mudta hai!",
+          "badge": "STEP 2: NEGATIVE GEOTROPISM!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "ऑक्सिन हार्मोन नीचे वाले हिस्से को लंबा करता है, जिससे केला पौधे को गिराए बिना सूर्य की ओर मुड़ जाता है।",
+          "rom": "AUXIN hormone niche ki cells lamba karta hai—toh kela plant giraye bina SURYA ki taraf curve!",
+          "badge": "AUXIN HORMONE BENDS UPWARD!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "प्रकृति की इंजीनियरिंग कमाल है ना? लाइक करो और कल के कोणार्क सन टेम्पल रहस्य के लिए सब्सक्राइब!",
+          "rom": "Nature ki engineering kamaal hai na? LIKE karo & kal KONARK TEMPLE ke liye SUBSCRIBE!",
+          "badge": "TEDHA PAR SUNLIGHT KA MASTER!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Bananas start growing downward due to gravity, then undergo negative geotropism driven by auxin hormones stretching bottom cells to curve upward toward sunlight without toppling heavy rainforest plants.",
+      "tags": [
+        "shorts",
+        "why bananas are curved",
+        "negative geotropism",
+        "auxin",
+        "hinglish science"
+      ],
+      "publish_at_ist": "2027-01-15T19:30:00+05:30",
+      "publish_at_utc": "2027-01-15T14:00:00Z"
+    },
+    {
+      "id": "ep27",
+      "slug": "ep27-konark-stone-sundial",
+      "date_ist": "2027-01-16",
+      "title": "13th Century Konark Stone Wheel: Bina Bijli Ke 3-Minute Accurate Ghadi!",
+      "yt_title": "Konark Sun Temple Ke Patthar Ke Pahiye Time Kaise Batate Hain? | Indian Tech #shorts",
+      "pillar": "history",
+      "visual": "konark_wheel",
+      "heygen_hero": false,
+      "palette": [
+        "#451A03",
+        "#1C1917",
+        "#F59E0B",
+        "#EA580C"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "TIME QUIZ",
+        "mid": "2 MAJOR SPOKES KE BEECH KITNE GHANTE? 1 YA 3 HRS?",
+        "end_tag": "PROUD INDIA",
+        "end": "COMMENT 'KONARK' IF AMAZED · LIKE FOR HERITAGE!"
+      },
+      "beats": [
+        {
+          "hi": "आज से आठ सौ साल पहले बिना बैटरी वाली इस पत्थर की घड़ी में तीन मिनट तक सटीक समय दिखता था!",
+          "rom": "800 SAAL pehle bina battery is STONE WHEEL par 3 MINUTE tak exact TIME chalta tha!",
+          "badge": "13TH CENTURY KONARK SUNDIAL!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "ओडिशा के कोणार्क सूर्य मंदिर के रथ में चौबीस विशाल नक्काशीदार पहिये बनाए गए हैं।",
+          "rom": "Odisha ke KONARK SUN TEMPLE mein 24 giant stone chariot WHEELS bane hain!",
+          "badge": "KONARK TEMPLE · ODISHA (1250 CE)",
+          "color": "SAFFRON"
+        },
+        {
+          "hi": "इसके आठ मोटे स्पोक दिन को तीन-तीन घंटे के प्रहर में और आठ पतले स्पोक नब्बे मिनट में बांटते हैं।",
+          "rom": "Iske 8 MAJOR SPOKES = 3 HOURS each, aur 8 MINOR spokes = 90 MIN divisions!",
+          "badge": "8 MAJOR (3 HR) · 8 MINOR (90 MIN)",
+          "color": "TEAL"
+        },
+        {
+          "hi": "किनारे पर बने तीस मोतियों में से हर एक मोती सूर्य की परछाई से तीन मिनट का सही वक्त गिनता है!",
+          "rom": "Rim par bane 30 BEADS mein HAR EK BEAD dhoop ki shadow se 3 MINUTES ginta hai!",
+          "badge": "1 BEAD = EXACT 3 MINUTES!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "हमारे पूर्वजों के विज्ञान को सलाम! एक लाइक और कमेंट में कोणार्क ज़रूर लिख कर जाओ!",
+          "rom": "Hamare purvajon ke science ko SALUTE! LIKE karo aur comment mein KONARK zaroor likho!",
+          "badge": "ANCIENT INDIAN PRECISION MATH!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Konark Sun Temple (Odisha, 13th century, King Narasimhadeva I) has 24 stone chariot wheels functioning as sundials: 8 major spokes (3 hours / 1 prahar apart), 8 minor spokes halfway (90 minutes), and 30 outer rim beads per gap representing ~3 minutes each.",
+      "tags": [
+        "shorts",
+        "konark sun temple",
+        "stone sundial",
+        "indian engineering",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-16T19:30:00+05:30",
+      "publish_at_utc": "2027-01-16T14:00:00Z"
+    },
+    {
+      "id": "ep28",
+      "slug": "ep28-onion-tears-enzyme",
+      "date_ist": "2027-01-17",
+      "title": "Pyaaz Kaatne Par Aankh Kyun Roti Hai? Chemical Acid Reaction + Hack!",
+      "yt_title": "Pyaaz Kaatne Par Aansu Kyun Aate Hain? + 3 Real Science Hacks #shorts",
+      "pillar": "science",
+      "visual": "onion_molecule",
+      "heygen_hero": false,
+      "palette": [
+        "#1E1B4B",
+        "#0F172A",
+        "#22D3EE",
+        "#F43F5E"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "KITCHEN QUIZ",
+        "mid": "CHHURI TEZ HONE SE TEARS KAM HOTE HAIN YA ZYADA?",
+        "end_tag": "SHARE + COMMENT",
+        "end": "LIKE FOR HACK · COMMENT APNA DESI PYAJ HACK!"
+      },
+      "beats": [
+        {
+          "hi": "प्याज का कोई गुस्सा नहीं, फिर भी चाकू लगते ही वो तुम्हारी आंखों से पानी क्यों निकाल देता है?",
+          "rom": "Pyaaz ka koi gussa nahi, phir chaku lagte hi wo AANSU kyun nikaal deta hai?!",
+          "badge": "ONION CHEMICAL DEFENSE?!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "प्याज की कोशिकाओं में अलग-अलग एंजाइम बंद होते हैं, जो चाकू कटते ही आपस में मिल जाते हैं।",
+          "rom": "ONION cells todte hi alliinase aur LFS ENZYME aapas mein react karne lagte hain.",
+          "badge": "CELL WALL RUPTURE -> LFS ENZYME",
+          "color": "GOLD"
+        },
+        {
+          "hi": "ये रिएक्शन हवा में उड़ने वाली सिंन प्रोपैनथियल एस ऑक्साइड नाम की तेज़ गैस बना देता है।",
+          "rom": "Ye reaction hawa mein udne wali TEAR GAS (SYN-PROPANETHIAL-S-OXIDE) banata hai!",
+          "badge": "AIRBORNE TEAR GAS RELEASED!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "ये गैस आंखों की नमी से मिलकर हल्का सल्फ्यूरिक एसिड बनाती है, जिससे आंखें धोने के लिए आंसू आते हैं!",
+          "rom": "Aankh ki moisture se milkar MILD ACID banta hai -> BRAIN tezi se TEARS flush karta hai!",
+          "badge": "CORNEA MOISTURE -> MILD ACID",
+          "color": "TEAL"
+        },
+        {
+          "hi": "रुकना है तो फ्रिज में ठंडा प्याज और तेज़ धार वाला चाकू चुनो, अपना देसी हैक कमेंट में बताओ!",
+          "rom": "UPAAY: Pyaaz FRIDGE mein chill karo aur SHARP KNIFE use karo! COMMENT your desi hack!",
+          "badge": "SHARP KNIFE = KAM TOOTI CELLS!",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Verified: Slicing onion cells releases alliinase & lachrymatory factor synthase (LFS) producing airborne syn-propanethial-S-oxide, which hydrolyzes in eye tears to mild sulfuric acid; sharp knife and chilling slow enzyme spray.",
+      "tags": [
+        "shorts",
+        "onion tears science",
+        "kitchen hacks",
+        "chemistry",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-17T19:30:00+05:30",
+      "publish_at_utc": "2027-01-17T14:00:00Z"
+    },
+    {
+      "id": "ep29",
+      "slug": "ep29-watchman-result-letter",
+      "date_ist": "2027-01-18",
+      "title": "Purani Postcard Mein Chhupa 10 Saal Purana Wada",
+      "yt_title": "Watchman Uncle Ne 10 Saal Purana Envelope Jeb Mein Kyun Sambhala Tha? #shorts",
+      "pillar": "story",
+      "visual": "moral_letter",
+      "heygen_hero": false,
+      "palette": [
+        "#451A03",
+        "#1C1917",
+        "#FACC15",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "CALLBACK",
+        "mid": "KYA YE EPISODE 01 UNCLE KI BETI KA LETTER HAI?!",
+        "end_tag": "SERIES QUEST",
+        "end": "COMMENT 'EP01' IF REMEMBERED · SUB FOR THUNDER SCIENCE!"
+      },
+      "beats": [
+        {
+          "hi": "हमारे पुराने कोचिंग गेट पर एक दिन नीले रंग की चमकती कार रुकी, जिसमें से एक डॉक्टर बाहर निकली।",
+          "rom": "Coaching gate par ek din BLUE CAR ruki—aur usme se ek LADY DOCTOR bahar nikli!",
+          "badge": "EP 01 CALLBACK · DR ANANYA?",
+          "color": "GOLD"
+        },
+        {
+          "hi": "वॉचमैन अंकल की आंखों में तुरंत आंसू आ गए, और उन्होंने अपनी जेब से एक पीला लिफाफा निकाला।",
+          "rom": "WATCHMAN UNCLE ki aankhein bhar aayin, aur unhone jeb se ek PEELA LIFAFA nikaala.",
+          "badge": "10 SAAL PURANA CHITTHI!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "दस साल पहले उन्होंने कहा था, जब तुम पहली तनख्वाह से आला लगाओ, तो गेट पर मिलने ज़रूर आना।",
+          "rom": "10 SAAL pehle likha tha: 'Pehli DOCTOR salary par gate par milne zaroor aana!'",
+          "badge": "PAPA AUR BETI KA PURANA WAADA",
+          "color": "TEAL"
+        },
+        {
+          "hi": "बेटी ने सबके सामने अंकल के गले में अपना पहला स्टेथोस्कोप डालकर उन्हें सैल्यूट किया।",
+          "rom": "Beti ne poore batch ke saamne uncle ke gale mein apna STETHOSCOPE daal kar SALUTE kiya!",
+          "badge": "DR ANANYA FULFILLS THE PROMISE!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "क्या तुम्हें हमारी पहली घड़ी वाली कहानी याद आई? कमेंट में एपिसोड वन लिखो और लाइक करो!",
+          "rom": "Kya aapko EPISODE 01 WATCHMAN UNCLE yaad aaye? COMMENT 'EP01' aur SUBSCRIBE karo!",
+          "badge": "MEHNAT KA PHAL KABHI BEKAAR NAHI JAATA",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Connected universe callback to Ep01 Dr. Ananya & Watchman Uncle.",
+      "tags": [
+        "shorts",
+        "ep01 callback",
+        "doctor daughter",
+        "emotional story",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-18T19:30:00+05:30",
+      "publish_at_utc": "2027-01-18T14:00:00Z"
+    },
+    {
+      "id": "ep30",
+      "slug": "ep30-lightning-before-thunder",
+      "date_ist": "2027-01-19",
+      "title": "Bijli Pehle Dikhti Hai, Aawaz Baad Mein Kyun? 3-Second Distance Trick!",
+      "yt_title": "Bijli Chamakne Ke Kitni Der Baad Girne Ki Doori Pata Lagti Hai? | 3s Rule #shorts",
+      "pillar": "science",
+      "visual": "lightning_thunder",
+      "heygen_hero": false,
+      "palette": [
+        "#020617",
+        "#1E1B4B",
+        "#FACC15",
+        "#38BDF8"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "like"
+        ],
+        "mid_tag": "MATH QUIZ",
+        "mid": "6 SECOND BAAD THUNDER AAYI = BIJLI KITNE KM DOOR?",
+        "end_tag": "COMMENT QUIZ",
+        "end": "COMMENT 6s ANSWER BELOW · LIKE FOR PHYSICS!"
+      },
+      "beats": [
+        {
+          "hi": "आकाश में बिजली और बादल की गड़गड़ाहट एक ही सेकंड पैदा होते हैं, फिर भी पहले दिखता है और आवाज बाद में क्यों?",
+          "rom": "Bijli aur Thunder EK HI TIME paida hote hain—phir FLASH pehle aur SOUND baad mein kyun?!",
+          "badge": "FLASH VS THUNDER RACE!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "क्योंकि प्रकाश की गति तीन सौ मिलियन मीटर प्रति सेकंड होती है, जो तुम्हारी आंख तक पलक झपकते पहुंचती है।",
+          "rom": "LIGHT ki speed ~300,000,000 M/S hai—isliye flash INSTANTLY aankh tak pahunchta hai!",
+          "badge": "LIGHT SPEED: ~300,000 KM/S",
+          "color": "GOLD"
+        },
+        {
+          "hi": "जबकि हवा में आवाज़ सिर्फ तीन सौ तिरालीस मीटर प्रति सेकंड चलती है, यानी बहुत धीरे!",
+          "rom": "Jabki SOUND hawa mein sirf 343 M/S chalta hai—light ke saamne bahut SLOW!",
+          "badge": "SOUND SPEED: 343 M/S ONLY",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "इसीलिए एक किलोमीटर दूरी तय करने में आवाज़ को ठीक तीन सेकंड लगते हैं, गिन कर देखो!",
+          "rom": "Isliye 1 KILOMETER distance tay karne mein sound ko kareeb 3 SECONDS lagte hain!",
+          "badge": "3 SECONDS DELAY = 1 KM AWAY!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "अब माइंड टेस्ट: अगर गड़गड़ाहट छह सेकंड बाद सुनाई दी, तो बिजली कितने किलोमीटर दूर गिरी? कमेंट करो!",
+          "rom": "MIND TEST: Agar 6 SECOND baad thunder aayi toh distance KITNE KM hua? COMMENT ANSWER!",
+          "badge": "FLASH + COUNT = STORM RADAR!",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Verified: Lightning and thunder form simultaneously; light (~300,000,000 m/s) reaches eye almost instantly while sound (~343 m/s) takes ~2.91s (~3s) per 1 kilometer.",
+      "tags": [
+        "shorts",
+        "lightning and thunder",
+        "speed of sound",
+        "3 second rule",
+        "hinglish science"
+      ],
+      "publish_at_ist": "2027-01-19T19:30:00+05:30",
+      "publish_at_utc": "2027-01-19T14:00:00Z"
+    },
+    {
+      "id": "ep31",
+      "slug": "ep31-why-honey-never-spoils",
+      "date_ist": "2027-01-20",
+      "title": "3,000 Saal Purana Shahad Bhi Kharab Kyun Nahi Hota? (Bee Science!)",
+      "yt_title": "3000 Saal Purane Misr Ke Shahad Bhi Khaane Layak Kyun The? | Chemistry #shorts",
+      "pillar": "science",
+      "visual": "honey_jar",
+      "heygen_hero": false,
+      "palette": [
+        "#451A03",
+        "#78350F",
+        "#F59E0B",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "SURPRISE!",
+        "mid": "SHAHAD MEIN BACTERIA ZINDA KYUN NAHI REH PAATE?",
+        "end_tag": "COMMENT + LIKE",
+        "end": "LIKE IF SHOCKED · COMMENT PURE HONEY CHECK HACK!"
+      },
+      "beats": [
+        {
+          "hi": "मिस्र के तीन हज़ार साल पुराने मकबरों से वैज्ञानिकों को ऐसा शहद मिला, जिसे आज भी खाया जा सकता है!",
+          "rom": "Egypt ke 3,000 SAAL purane TOMBS se aisa SHAHAD mila jo aaj bhi BILKUL FRESH tha!",
+          "badge": "3,000-YR OLD EDIBLE HONEY?!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "आखिर हर खाना सड़ जाता है, तो तीन हज़ार साल बाद भी शुद्ध शहद खराब क्यों नहीं होता?",
+          "rom": "Har food expire ho jaata hai—phir SHUDDH HONEY kabhi kharab kyun nahi hota?!",
+          "badge": "ZERO EXPIRY SECRET FORMULA?",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "मधुमक्खियां पंखों से सारा पानी उड़ाकर नमी को केवल सत्रह परसेंट पर ले आती हैं, जिससे बैक्टीरिया सूख जाते हैं।",
+          "rom": "Bees pani evaporate karke MOISTURE ko sirf ~17% rakhti hain—bacteria PYAAS se mar jaate!",
+          "badge": "SECRET 1: ULTRA LOW ~17% WATER",
+          "color": "TEAL"
+        },
+        {
+          "hi": "साथ ही इसका एसिडिक पीएच और एंजाइम से बना हाइड्रोजन पेरोक्साइड कीटाणुओं के लिए जहर का काम करता है!",
+          "rom": "Saath hi ACIDIC pH (3.2–4.5) aur NATURAL HYDROGEN PEROXIDE germs ko khatam karta hai!",
+          "badge": "SECRET 2: ACIDIC pH + PEROXIDE",
+          "color": "GOLD"
+        },
+        {
+          "hi": "शर्त बस एयरटाइट ढक्कन बंद रखने की है! पसंद आया तो लाइक और अपना फेवरेट फैक्ट कमेंट करो!",
+          "rom": "Shart bas AIRTIGHT JAR band rakhne ki hai! LIKE thoko aur comment mein YES likho!",
+          "badge": "ASLI HONEY = NATURE'S IMMORTAL FOOD",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Edible 3,000-year-old honey found in airtight Egyptian tomb jars; preserves indefinitely due to low moisture (~17-18%), acidic pH (3.2-4.5), osmotic sugar pull, and glucose oxidase enzyme generating hydrogen peroxide.",
+      "tags": [
+        "shorts",
+        "why honey never spoils",
+        "egyptian honey",
+        "food chemistry",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-20T19:30:00+05:30",
+      "publish_at_utc": "2027-01-20T14:00:00Z"
+    },
+    {
+      "id": "ep32",
+      "slug": "ep32-library-phatti-kitab",
+      "date_ist": "2027-01-21",
+      "title": "Library Ki Sabse Phatti Hui Kitab Ka Secret",
+      "yt_title": "Library Mein Wahi Phatti Kitab Sab Kyun Maangte The? | Hinglish Story #shorts",
+      "pillar": "story",
+      "visual": "moral_book",
+      "heygen_hero": false,
+      "palette": [
+        "#1E293B",
+        "#0F172A",
+        "#FACC15",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "MYSTERY",
+        "mid": "NEW BOOKS CHHOD KAR OLD TORN BOOK KYUN?",
+        "end_tag": "TEACHERS + TOPPERS",
+        "end": "COMMENT TUMHARE BEST DOST KA NAAM · LIKE!"
+      },
+      "beats": [
+        {
+          "hi": "कॉलेज लाइब्रेरी में नई चमकती किताबें भरी थीं, फिर भी हर स्टूडेंट को वही पुरानी फटी किताब चाहिए थी!",
+          "rom": "College library mein NEW books bhari thin, phir bhi sabko wahi PHATTI KITAB chahiye thi!",
+          "badge": "WHY FIGHT FOR THIS TORN BOOK?!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "समीर ने सोचा शायद इस सस्ती फटी बुक में किसी टॉपर ने पुराने पेपर लीक लिखे होंगे!",
+          "rom": "Sameer ne socha shayad kisi topper ne isme EXAM CHEAT NOTES likhe honge!",
+          "badge": "MIND TRAP: CHEAT NOTES INSIDE?",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "पर जब आखिरी पन्ना पलटा, तो वहां किसी ने लाल स्याही से आसान शॉर्टकट फॉर्मूले और हौसले की लाइन लिखी थी।",
+          "rom": "Jab page palta toh wahan ASAN SHORTCUT FORMULAS aur ek line likhi thi: 'HAAR MAT MAANNA!'",
+          "badge": "FREE HANDWRITTEN SHORTCUTS!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "दस साल से हर पास होने वाला सीनियर अगले आने वाले जूनियर के लिए अपना बेस्ट नोट उसमें छोड़ जाता था!",
+          "rom": "10 SAAL se har passing senior agle junior ke liye apna BEST NOTE usme chhod jaata tha!",
+          "badge": "PASS IT ON · 10 YEARS CHAIN!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "ज्ञान बांटने से बढ़ता है! तुम्हारी मदद करने वाले दोस्त का नाम कमेंट करो और लाइक करो!",
+          "rom": "Gyaan baantne se badhta hai! Apne HELPFUL FRIEND ka naam COMMENT & LIKE karo!",
+          "badge": "SHARING KNOWLEDGE = REAL GOLD",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Original Hinglish campus story celebrating knowledge-sharing.",
+      "tags": [
+        "shorts",
+        "hinglish story",
+        "college library",
+        "friendship story",
+        "2d animation"
+      ],
+      "publish_at_ist": "2027-01-21T19:30:00+05:30",
+      "publish_at_utc": "2027-01-21T14:00:00Z"
+    },
+    {
+      "id": "ep33",
+      "slug": "ep33-why-manholes-are-round",
+      "date_ist": "2027-01-22",
+      "title": "Gutter Ka Dhakkan Gol Kyun Hota Hai? Google Interview Question!",
+      "yt_title": "Manhole Cover Hamesha Gol Kyun Hota Hai? | Engineering Interview #shorts",
+      "pillar": "science",
+      "visual": "manhole_circle",
+      "heygen_hero": false,
+      "palette": [
+        "#0F172A",
+        "#334155",
+        "#FACC15",
+        "#22D3EE"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "like"
+        ],
+        "mid_tag": "INTERVIEW!",
+        "mid": "3 SEC SOCHO: SQUARE DHAKKAN ANDAR KAISE GIR SAKTA HAI?",
+        "end_tag": "GENIUS QUIZ",
+        "end": "COMMENT IF PASS · LIKE FOR CONSTANT WIDTH MATH!"
+      },
+      "beats": [
+        {
+          "hi": "दुनिया के टॉप इंजीनियरिंग इंटरव्यू का फेमस सवाल, सड़क के मैनहोल का ढक्कन हमेशा गोल ही क्यों होता है?",
+          "rom": "Top INTERVIEW QUESTION: Sadak ke MANHOLE COVER hamesha GOL (ROUND) hi kyun hote hain?!",
+          "badge": "FAMOUS INTERVIEW PUZZLE!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "अगर ढक्कन चौकोर होगा तो उसका कोना बीच के हिस्से से इकतालीस परसेंट बड़ा होता है और वह नीचे गिर सकता है!",
+          "rom": "SQUARE cover ka diagonal 41% lamba hota hai—thoda tilt hote hi wo ANDAR GIR sakta hai!",
+          "badge": "SQUARE DIAGONAL = FALLS INSIDE!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "जबकि गोल सर्कल की चौड़ाई हर तरफ से बराबर होती है, इसलिए वह अपने ही छेद में कभी नहीं गिर सकता।",
+          "rom": "Jabki CIRCLE ki CONSTANT WIDTH har angle se same hai—kabhi andar FALL NAHI sakta!",
+          "badge": "ROUND = CONSTANT DIAMETER SAFETY",
+          "color": "TEAL"
+        },
+        {
+          "hi": "साथ ही भारी लोहे के गोल ढक्कन को उठाने के बजाय आसानी से लुढ़का कर ले जाना भी बेहद सरल होता है!",
+          "rom": "Saath hi 100 kg ka bhaari cover ROLL kar ke le jaana asaan hai, aur corners na hone se CRACK nahi!",
+          "badge": "EASY ROLL + EVEN TRUCK STRENGTH",
+          "color": "GOLD"
+        },
+        {
+          "hi": "रुको एक मज़ेदार बात, रूलॉक्स ट्रायंगल भी अंदर नहीं गिरता! क्या यह नया था? कमेंट करो और लाइक ठोको!",
+          "rom": "BONUS MIND-TWIST: Reuleaux Triangle bhi same hai! Naya laga? LIKE & COMMENT 'ROUND'!",
+          "badge": "CONSTANT WIDTH GEOMETRY RULES!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Square diagonal is sqrt(2) (~1.41x) side length so it can fall through; circle has constant width (diameter), rolls easily for heavy 100kg+ cast iron, avoids corner stress cracks; Reuleaux triangle also has constant width.",
+      "tags": [
+        "shorts",
+        "manhole cover round",
+        "interview puzzle",
+        "geometry",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-22T19:30:00+05:30",
+      "publish_at_utc": "2027-01-22T14:00:00Z"
+    },
+    {
+      "id": "ep34",
+      "slug": "ep34-cat-land-on-feet",
+      "date_ist": "2027-01-23",
+      "title": "Billi Ulta Girne Par Bhi Hamesha Pairo Par Kaise Utarti Hai?",
+      "yt_title": "Billi Hawa Mein Apni Body Kaise Ghumati Hai? | Cat Righting Physics #shorts",
+      "pillar": "body",
+      "visual": "cat_spin",
+      "heygen_hero": false,
+      "palette": [
+        "#1E1B4B",
+        "#0F172A",
+        "#F59E0B",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "subscribe"
+        ],
+        "mid_tag": "PHYSICS?!",
+        "mid": "HAWA MEIN BINA PUSH KIYE BODY ROTATE KAISE HUI?!",
+        "end_tag": "CAT + SUB",
+        "end": "DOUBLE-TAP FOR NINJA CAT · SUB FOR MIRROR TRICK!"
+      },
+      "beats": [
+        {
+          "hi": "बिल्ली को अगर उल्टा भी गिरा दो, तो वो हवा में बिना किसी सहारे के पैरों पर कैसे उतर जाती है?",
+          "rom": "Billi ko ulta girao tab bhi wo bina sahare hawa mein PAIRON PAR kaise land karti hai?!",
+          "badge": "CAT ALWAYS LANDS ON FEET?!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "इसे कैट राइटिंग रिफ्लेक्स कहते हैं, जिसकी शुरुआत उसके कान के अंदर के बैलेंस सिस्टम से होती है।",
+          "rom": "Ise RIGHTING REFLEX kehte hain—shuruat uske INNER EAR balance sensor se hoti hai!",
+          "badge": "STEP 1: INNER EAR GRAVITY GYRO",
+          "color": "TEAL"
+        },
+        {
+          "hi": "बिल्ली की रीढ़ में तीस हड्डियां और अनोखा लचीलापन होता है, जिससे आगे और पीछे का हिस्सा अलग घूमता है।",
+          "rom": "Cat ki flexible spine mein ~30 VERTEBRAE hain—front aur back half ALAG ghoomte hain!",
+          "badge": "STEP 2: SPLIT FRONT & BACK SPIN",
+          "color": "GOLD"
+        },
+        {
+          "hi": "वो आगे के पैर सिकोड़कर घुमाती है और पीछे के पैर फैलाकर रखती है, जैसे आइस स्केटर स्पिन करते हैं!",
+          "rom": "Front legs TUCK karke ghumati hai aur rear stretch—bilkul ICE SKATER physics trick!",
+          "badge": "CONSERVATION OF ANGULAR MOMENTUM",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "नेचर ने बिल्ली को असली निंजा बनाया है! पसंद आया तो लाइक और कल का मिरर मैजिक सब्सक्राइब करो!",
+          "rom": "Nature ne billi ko asli NINJA banaya! LIKE karo & kal MIRROR ILLUSION ke liye SUBSCRIBE!",
+          "badge": "NINJA CAT = LIVING PHYSICS ENGINE",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Cat righting reflex starts with the inner ear vestibular system sensing down; extra-flexible ~30-vertebrae spine lacking rigid clavicle lets front and rear halves counter-rotate by tucking/extending legs to conserve zero net angular momentum.",
+      "tags": [
+        "shorts",
+        "cat righting reflex",
+        "angular momentum",
+        "animal physics",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-23T19:30:00+05:30",
+      "publish_at_utc": "2027-01-23T14:00:00Z"
+    },
+    {
+      "id": "ep35",
+      "slug": "ep35-mirror-front-back-illusion",
+      "date_ist": "2027-01-24",
+      "title": "Mirror Left-Right Flip Karta Hai Ya Dimaag Ki Chaal Hai? (Try Now!)",
+      "yt_title": "Mirror Left aur Right Flip NAHI Karta! Mind-Bending Optical Physics #shorts",
+      "pillar": "science",
+      "visual": "mirror_zaxis",
+      "heygen_hero": false,
+      "palette": [
+        "#0F172A",
+        "#0C4A6E",
+        "#22D3EE",
+        "#FACC15"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "like"
+        ],
+        "mid_tag": "MIND TRICK",
+        "mid": "ABHI APNA RIGHT HAND UTHAO — MIRROR NE KYA KIYA?!",
+        "end_tag": "BLOWN UP!",
+        "end": "LIKE IF NEVER KNEW THIS · COMMENT 'Z-AXIS'!"
+      },
+      "beats": [
+        {
+          "hi": "चलो दिमाग का एक भ्रम तोड़ते हैं, क्या शीशा सच में तुम्हारा लेफ्ट और राइट उल्टा कर देता है?",
+          "rom": "Chalo dimaag ka EK BHRAM todte hain: kya MIRROR sach mein LEFT aur RIGHT flip karta hai?!",
+          "badge": "DOES MIRROR FLIP LEFT-RIGHT?!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "जवाब सुन कर चौंक जाओगे, शीशा कभी भी लेफ्ट राइट या ऊपर नीचे कुछ नहीं पलटता!",
+          "rom": "Jawaab sun kar shock hoge: MIRROR na LEFT-RIGHT flip karta hai, na UP-DOWN!",
+          "badge": "FALSE! MIRROR FLIPS Z-AXIS ONLY!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "शीशा सिर्फ फ्रंट और बैक यानी ज़ेड एक्सिस को पलटता है, इसीलिए चेहरा तुम्हारी तरफ मुड़ा दिखता है!",
+          "rom": "Mirror sirf FRONT-TO-BACK (Z-AXIS) palatta hai—yaani reflection tumhari taraf face karta!",
+          "badge": "FRONT ↔ BACK INVERSION (Z-AXIS)",
+          "color": "TEAL"
+        },
+        {
+          "hi": "लेफ्ट राइट तो हमारा दिमाग खुद घुमाता है, जब हम खुद को शीशे के अंदर घूम कर खड़ा मान लेते हैं!",
+          "rom": "Left-Right toh HAMARA DIMAAG khud ghumata hai jab hum mental 180° turn sochte hain!",
+          "badge": "BRAIN'S MENTAL 180° YAW TRICK!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "लिखा हुआ कागज़ लेकर आज ही खुद टेस्ट करना! नया सीखा तो लाइक और कमेंट में ज़रूर लिखो!",
+          "rom": "Likhawat par aaj hi TEST karna! Naya seekha toh LIKE aur comment mein Z-AXIS likho!",
+          "badge": "MIRROR SACHA HAI, DIMAAG GAME KHELTA!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Mirrors invert only the perpendicular z-axis (front-to-back); up/down stay anchored by gravity, while perceived left-right reversal is a mental 180-degree yaw rotation performed by the human brain.",
+      "tags": [
+        "shorts",
+        "mirror illusion",
+        "z axis inversion",
+        "optics puzzle",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-24T19:30:00+05:30",
+      "publish_at_utc": "2027-01-24T14:00:00Z"
+    },
+    {
+      "id": "ep36",
+      "slug": "ep36-hundred-rupee-note-number",
+      "date_ist": "2027-01-25",
+      "title": "100 Ke Note Par Likha Phone Number",
+      "yt_title": "100 Ke Note Par Likhe Number Ne Kisi Ki Jaan Kaise Bachayi? | Hinglish Story #shorts",
+      "pillar": "story",
+      "visual": "moral_note",
+      "heygen_hero": false,
+      "palette": [
+        "#1E1B4B",
+        "#0F172A",
+        "#10B981",
+        "#FACC15"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "subscribe"
+        ],
+        "mid_tag": "WHY NUMBER?",
+        "mid": "NOTE PAR APNA NUMBER KYUN LIKH DIYA THA?",
+        "end_tag": "REPUBLIC EVE",
+        "end": "LIKE TO SHARE WARMTH · SUB FOR JAN 26 SPECIAL!"
+      },
+      "beats": [
+        {
+          "hi": "चाय वाले ने सौ के नोट पर पेंसिल से लिखा एक नंबर देखा, और वो नोट वापस फेंकने ही वाला था।",
+          "rom": "Chaiwale ne 100 ke NOTE par likha NUMBER dekha—aur note wapas lautaane laga!",
+          "badge": "100 NOTE WITH PHONE NUMBER?!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "तभी एक स्टूडेंट ने कहा, रुको अंकल, मैंने ये नोट तीन महीने पहले अपने किराए के लिए दिया था।",
+          "rom": "Tabhi ek student bola: 'Ruko, ye note maine 3 MAHINE pehle apni fees ke liye diya tha!'",
+          "badge": "NOTE WAPS KAISE AAYA?!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "जब उसने वो नंबर लगाया, तो दूसरी तरफ एक बूढ़ी दादी रोने लगीं, क्योंकि ये उनका आखिरी बचा पैसा था।",
+          "rom": "Jab usne NUMBER milaya, doosri taraf ek BOODHI DADI royi—kyunki unka phone ghum gaya tha.",
+          "badge": "LOST ELDERLY MOM KA ADDRESS MILA!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "बेटी बाहर शहर में थी और उस नोट पर लिखे नंबर ने दस मील दूर से पूरे परिवार को वापस मिला दिया!",
+          "rom": "Us chhote NOTE par likhe number ne 10 KM door bhatakti DADI ko ghar wapas pahuncha diya!",
+          "badge": "₹100 NOTE REUNITED A FAMILY!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "कहां किस मोड़ पर अच्छाई लौट कर आए कोई नहीं जानता, कल के रिपब्लिक डे वीडियो के लिए सब्सक्राइब करो!",
+          "rom": "Kal 26 JAN REPUBLIC DAY SPECIAL miss mat karna! LIKE thoko & SUBSCRIBE zaroor karo!",
+          "badge": "CHHOTI SOCH BADI MADAD BAN JAATI HAI",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Original Hinglish story with Jan 26 Republic Day bridge.",
+      "tags": [
+        "shorts",
+        "hinglish story",
+        "100 rupee note",
+        "emotional short",
+        "2d animation"
+      ],
+      "publish_at_ist": "2027-01-25T19:30:00+05:30",
+      "publish_at_utc": "2027-01-25T14:00:00Z"
+    },
+    {
+      "id": "ep37",
+      "slug": "ep37-republic-day-stars-vs-planets",
+      "date_ist": "2027-01-26",
+      "title": "Republic Day Space Special: Taare Timtimate Hain, Planets Kyun Nahi?",
+      "yt_title": "Jan 26 Night Sky: Taare Timtimate Hain, Par Planets Steady Kyun Dikhte Hain? #shorts",
+      "pillar": "science",
+      "visual": "star_twinkle",
+      "heygen_hero": false,
+      "palette": [
+        "#020617",
+        "#0F172A",
+        "#EA580C",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "NIGHT QUIZ",
+        "mid": "AASMAN MEIN KAUNSA CHHOTA POINT SHUKRA PLANET HAI?",
+        "end_tag": "REPUBLIC DAY",
+        "end": "COMMENT 'JAI HIND' · DOUBLE-TAP FOR NIGHT SKY HACK!"
+      },
+      "beats": [
+        {
+          "hi": "आज छब्बीस जनवरी की रात छत पर जाकर ऊपर देखना, एक चमकती चीज़ टिमटिमाएगी और दूसरी बिल्कुल स्थिर दिखेगी!",
+          "rom": "Aaj 26 JAN ki raat chhat par dekhna: EK chiz TWINKLE karegi aur DOOSRI bilkul STEADY!",
+          "badge": "JAN 26 SPECIAL · SKY TRICK!",
+          "color": "SAFFRON"
+        },
+        {
+          "hi": "तारे हमसे अरबों किलोमीटर दूर होते हैं, इसलिए वो आंख को सिर्फ एक सुई जैसे डॉट दिखते हैं।",
+          "rom": "STARS trillions of KM door hain—isliye wo aankh ko ek POINT SOURCE dikhte hain!",
+          "badge": "STARS = SINGLE TINY POINT LIGHT",
+          "color": "GOLD"
+        },
+        {
+          "hi": "हिलती हुई हवा उनकी एक पतली किरण को बार बार मोड़ती है, जिससे तारे टिमटिमाते हुए नज़र आते हैं!",
+          "rom": "Earth ki TURBULENT ATMOSPHERE us beam ko bend karti hai -> STELLAR TWINKLE!",
+          "badge": "ATMOSPHERE TURBULENCE -> TWINKLE",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "जबकि ग्रह बहुत पास हैं, उनका बड़ा आकार सारी रोशनी को औसत करके बिना हिले सीधा चमकाता है।",
+          "rom": "Jabki PLANETS pass hain (BIGGER DISC): sab light AVERAGE hokar STEADY glow karti hai!",
+          "badge": "PLANETS = STEADY DISC (NO TWINKLE!)",
+          "color": "TEAL"
+        },
+        {
+          "hi": "आज रात आसमान में प्लेनेट पहचान लोगे ना? गर्व भरे दिन पर लाइक और कमेंट में जय हिंद लिखो!",
+          "rom": "Aaj raat PLANET pehchan loge na? LIKE karo aur 26 Jan par comment 'JAI HIND' likho!",
+          "badge": "STEADY LIGHT = PLANET · TWINKLE = STAR",
+          "color": "SAFFRON"
+        }
+      ],
+      "facts": "Verified: Stars are trillions of km away appearing as point sources whose light refracts rapidly through turbulent atmosphere (scintillation/twinkling); planets are closer with measurable angular size (disc), averaging out refraction fluctuations for steady glow.",
+      "tags": [
+        "shorts",
+        "why stars twinkle",
+        "planets vs stars",
+        "republic day",
+        "astronomy hinglish"
+      ],
+      "publish_at_ist": "2027-01-26T19:30:00+05:30",
+      "publish_at_utc": "2027-01-26T14:00:00Z"
+    },
+    {
+      "id": "ep38",
+      "slug": "ep38-chai-100-csv-10yr-proof",
+      "date_ist": "2027-01-27",
+      "title": "₹100 Roz Chhoti Kharch vs 10 Saal SIP: 3,650 Din Ka Real CSV Proof!",
+      "yt_title": "₹100 Roz Kharch vs Invest: 3,650 Din Ka Real CSV Compounding Math! #shorts",
+      "pillar": "csv_math",
+      "visual": "csv_wealth",
+      "heygen_hero": false,
+      "palette": [
+        "#070B19",
+        "#042F2E",
+        "#10B981",
+        "#FACC15"
+      ],
+      "csv_spec": {
+        "filename": "ten_year_habit_log.csv",
+        "daily_rs": 100,
+        "days": 3650,
+        "annual_rate": 0.12
+      },
+      "quest": {
+        "goal": [
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "QUIZ",
+        "mid": "₹100 ROZ × 10 SAAL BINA INTEREST = KITNA? ₹3.65 LAKH YA ₹7 LAKH?",
+        "end_tag": "MATH TRAP",
+        "end": "COMMENT YOUR DAILY SAVING HABIT · SUB FOR POPCORN LAB!"
+      },
+      "beats": [
+        {
+          "hi": "पांच सेकंड दिमाग लगाओ, रोज़ सिर्फ सौ रुपये बचाने से दस साल में तीन लाख बनते हैं या सात लाख?",
+          "rom": "5 sec DIMAAG LAGAO: roz sirf ₹100 bachane se 10 SAAL mein ₹3.65L banenge ya ~₹6.9L?!",
+          "badge": "₹100/DAY × 10 YEARS TRAP!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "हमने पूरे तीन हज़ार छह सौ पचास दिन का एक असली सीएसवी फाइल डेटा तैयार करके चेक किया!",
+          "rom": "Humne poore 3,650 DAYS ka ek REAL CSV LOG audit karke numbers compare kiye!",
+          "badge": "REAL FILE: ten_year_habit_log.csv",
+          "color": "TEAL"
+        },
+        {
+          "hi": "सिर्फ गल्ले में रखने पर सौ गुना तीन हज़ार छह सौ पचास बराबर तीन लाख पैंसठ हज़ार रुपये बने।",
+          "rom": "Agar sirf dabbe mein rakha: ₹100 × 3,650 days = EXACT ₹3,65,000 (SIMPLE SAVE)!",
+          "badge": "BOX SAVE: ₹3,65,000 ONLY",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "पर बारह परसेंट सालाना कंपाउंड होने पर यही पैसा बढ़कर करीब छह लाख अस्सी हज़ार के पार पहुंच गया!",
+          "rom": "Par 12% ANNUAL COMPOUNDING par yahi paisa ~₹6,85,000+ (LAGBHAG DOUBLE) ban gaya!",
+          "badge": "12% COMPOUND: ₹6.85+ LAKH!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "यही आठवां अजूबा है! तुम रोज़ कितना खर्च बचा सकते हो? कमेंट में बताओ और सब्सक्राइब करो!",
+          "rom": "Yahi COMPOUNDING ka 8th wonder hai! Comment karo kitna bachaoge & SUBSCRIBE!",
+          "badge": "CHHOTI BACHAT × TIME = MAGIC!",
+          "color": "GOLD"
+        }
+      ],
+      "facts": "Verified via generated 3,650-day CSV file (`ten_year_habit_log.csv`): 3,650 * Rs 100 = Rs 365,000 principal; 12% p.a. compounding grows it past Rs 6,85,000.",
+      "tags": [
+        "shorts",
+        "100 rupees daily",
+        "compounding math",
+        "real csv data",
+        "financial literacy hinglish"
+      ],
+      "publish_at_ist": "2027-01-27T19:30:00+05:30",
+      "publish_at_utc": "2027-01-27T14:00:00Z"
+    },
+    {
+      "id": "ep39",
+      "slug": "ep39-why-popcorn-pops-180c",
+      "date_ist": "2027-01-28",
+      "title": "Popcorn Phoot-ta Kyun Hai? Makki Ke Daane Mein 135 PSI Pressure Cooker!",
+      "yt_title": "Popcorn Garam Hote Hi Phoot Kyun Jaata Hai? | 135 PSI Micro-Explosion #shorts",
+      "pillar": "science",
+      "visual": "popcorn_burst",
+      "heygen_hero": false,
+      "palette": [
+        "#1E1B4B",
+        "#451A03",
+        "#FACC15",
+        "#E11D48"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "FOOD LAB",
+        "mid": "SWEET CORN POP KYUN NAHI HOTA?",
+        "end_tag": "LIKE + COMMENT",
+        "end": "LIKE IF HUNGRY NOW · COMMENT CHEESE YA SALTED!"
+      },
+      "beats": [
+        {
+          "hi": "मीठा भुट्टा गर्म करने पर जल जाता है, फिर पॉपकॉर्न वाला दाना इतना बड़ा फूल बनकर कैसे फटता है?",
+          "rom": "Meetha bhutta jal jaata hai—phir POPCORN ka dana BOMB jaisa phoot kar kaise phoolta hai?!",
+          "badge": "WHY DOES POPCORN EXPLODE?!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "पॉपकॉर्न के चारों तरफ एक बेहद सख्त और वॉटरप्रूफ छिलका होता है जिसे पेरिकार्प कहते हैं।",
+          "rom": "Popcorn ke upar ek ultra-hard WATERPROOF SHELL hota hai jise PERICARP kehte hain!",
+          "badge": "SECRET: SEALED PERICARP SHELL",
+          "color": "TEAL"
+        },
+        {
+          "hi": "अंदर छुपी चौदह परसेंट नमी एक सौ अस्सी डिग्री तापमान पर भाप बनकर एक सौ पैंतीस पीएसआई दबाव बनाती है!",
+          "rom": "Andar ki ~14% WATER DROPLET 180°C par 135 PSI STEAM PRESSURE (~10 atm) bana deti hai!",
+          "badge": "180°C = ~135 PSI MINI COOKER!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "इसी वक्त अंदर का स्टार्च पिघलकर जेल बनता है और फटते ही ठंडी हवा में सफेद झाग बनकर जम जाता है!",
+          "rom": "Molten STARCH GEL phatte hi instantly AIRY FOAM mein thanda hokar freeze ho jaata hai!",
+          "badge": "GELATINIZED STARCH -> CRISP FOAM",
+          "color": "GOLD"
+        },
+        {
+          "hi": "यानी हर पॉपकॉर्न एक माइक्रो प्रेशर कुकर बम है! लाइक करो और कमेंट में चीज़ या सॉल्टेड लिखो!",
+          "rom": "Har popcorn ek MICRO PRESSURE BOMB hai! LIKE karo aur comment mein SALTED ya CHEESE likho!",
+          "badge": "1 KERNEL = 10 ATMOSPHERES BOOM!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Popcorn has dense waterproof pericarp hull trapping ~13.5-14% moisture; heated past 135C toward 180C steam reaches ~135 PSI while starch gelatinizes, rupturing hull and solidifying into crisp foam.",
+      "tags": [
+        "shorts",
+        "why popcorn pops",
+        "135 psi",
+        "food physics",
+        "hinglish"
+      ],
+      "publish_at_ist": "2027-01-28T19:30:00+05:30",
+      "publish_at_utc": "2027-01-28T14:00:00Z"
+    },
+    {
+      "id": "ep40",
+      "slug": "ep40-exam-hall-chhata",
+      "date_ist": "2027-01-29",
+      "title": "Exam Hall Ke Bahar Bheega Hua Chhata",
+      "yt_title": "Bina Chhate Ke Riksha Wale Ne Bacche Ko Exam Tak Kaise Pahunchaya? #shorts",
+      "pillar": "story",
+      "visual": "moral_umbrella",
+      "heygen_hero": false,
+      "palette": [
+        "#020617",
+        "#0F172A",
+        "#38BDF8",
+        "#FACC15"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "EXAM PANIC",
+        "mid": "CHHATA BACCHE KO DEKAR KHUD KYUN BHEEGE?",
+        "end_tag": "REAL HERO",
+        "end": "COMMENT 'HERO' FOR PARENTS · SUB FOR EIFFEL FACT!"
+      },
+      "beats": [
+        {
+          "hi": "बोर्ड एग्जाम वाले दिन तेज़ बारिश में आदित्य की फाइल और एडमिट कार्ड पूरी तरह भीगने वाले थे।",
+          "rom": "Board EXAM ke din tezz BAARISH mein Aditya ki admit-card file bheegne wali thi!",
+          "badge": "BOARD EXAM MORNING · RAIN STORM!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "ऑटो के पास खड़े बुजुर्ग चचा ने तुरंत अपना एकमात्र छाता निकाला और उसकी फाइल के ऊपर रख दिया।",
+          "rom": "Auto ke paas khade CHACHA ne apna ekmaatra CHHATA nikaal kar bacche ke upar rakh diya!",
+          "badge": "APNA CHHATA DEKAR KHUD BHEEG GAYE!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "आदित्य ने कहा आप भी अंदर आ जाइए, पर वो पूरा दिन गेट के बाहर भीगते हुए पेपर खत्म होने का इंतज़ार करते रहे।",
+          "rom": "Wo bole tu PAPER DE AAO—aur khud 3 GHANTE bahar bheegte hue uska wait karte rahe!",
+          "badge": "3 HOURS WAIT IN POURING RAIN",
+          "color": "TEAL"
+        },
+        {
+          "hi": "एग्जाम सेंटर से बाहर आने पर पता चला कि उनकी खुद की चाय की दुकान बारिश में बंद पड़ी थी।",
+          "rom": "Baad mein pata chala unki CHAI SHOP baarish mein band thi—unka beta bhi shahar mein padhta tha.",
+          "badge": "UNKA BETA BHI KAHIN EXAM DE RAHA THA",
+          "color": "GOLD"
+        },
+        {
+          "hi": "बच्चों का हौसला हर मां-बाप और बुजुर्ग बढ़ाते हैं, एक लाइक और कल के एफिल टावर सीक्रेट के लिए सब्सक्राइब!",
+          "rom": "Sabhi HEROES ke liye ek LIKE thoko aur kal EIFFEL TOWER trick ke liye SUBSCRIBE karo!",
+          "badge": "DUA AUR MADAD HAR CENTER PAR MILTI HAI",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Original Hinglish story connecting everyday kindness during exams.",
+      "tags": [
+        "shorts",
+        "hinglish story",
+        "exam kindness",
+        "emotional short",
+        "2d animation"
+      ],
+      "publish_at_ist": "2027-01-29T19:30:00+05:30",
+      "publish_at_utc": "2027-01-29T14:00:00Z"
+    },
+    {
+      "id": "ep41",
+      "slug": "ep41-eiffel-tower-summer-growth",
+      "date_ist": "2027-01-30",
+      "title": "Garmi Mein Eiffel Tower 15 CM Lamba Kaise Ho Jaata Hai? (Magic Nahi Physics!)",
+      "yt_title": "Garmiyon Mein Eiffel Tower 15 CM Badh Kyun Jaata Hai? | Thermal Expansion #shorts",
+      "pillar": "science",
+      "visual": "eiffel_summer",
+      "heygen_hero": false,
+      "palette": [
+        "#0C4A6E",
+        "#1E293B",
+        "#F59E0B",
+        "#E11D48"
+      ],
+      "quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "TRUE/FALSE?",
+        "mid": "KYA HAR WINTER AUR SUMMER MEIN HEIGHT BADALTI HAI?",
+        "end_tag": "REMEMBER?",
+        "end": "LIKE IF NEVER GUESSED · COMMENT PATRI GAP SECRET!"
+      },
+      "beats": [
+        {
+          "hi": "सोचो अगर कोई बिल्डिंग सर्दियों के मुकाबले गर्मियों में पंद्रह सेंटीमीटर लंबी हो जाए, यकीन करोगे?",
+          "rom": "Socho koi BUILDING winter ke mukable SUMMER mein 15 CM LAMBI ho jaaye—yakeen karoge?!",
+          "badge": "EIFFEL TOWER GROWS +15 CM?!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "पेरिस का एफिल टावर हर साल गर्मियों में करीब छह इंच यानी पंद्रह सेंटीमीटर ऊपर बढ़ जाता है!",
+          "rom": "Paris ka EIFFEL TOWER har summer mein kareeb ~15 CM (6 INCH) ooncha ho jaata hai!",
+          "badge": "FACT: +15 CM HEIGHT IN SUMMER!",
+          "color": "TEAL"
+        },
+        {
+          "hi": "ये कोई जादू नहीं, बल्कि रॉड आयरन से बने टावर का थर्मल एक्सपेंशन है!",
+          "rom": "Ye jaadu nahi—WROUGHT IRON ke atoms heat paakar THERMAL EXPANSION karte hain!",
+          "badge": "PHYSICS: THERMAL EXPANSION",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "धूप में लोहे के एटम तेज़ कांप कर एक दूसरे से दूर फैलते हैं और सैकड़ों मीटर ऊंचाई पर बड़ा फर्क दिखाते हैं।",
+          "rom": "Dhoop mein IRON ATOMS tezzi se vibrate kar ke door hat'te hain -> poora tower lamba hota!",
+          "badge": "300M+ IRON + SUN = +15 CM & TILT!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "इसीलिए ट्रेन की पटरियों के बीच भी गैप छोड़ा जाता है! समझे तो लाइक और कमेंट में यस लिखो!",
+          "rom": "Isliye TRAIN TRACKS mein bhi GAP hota hai! Samjhe toh LIKE aur comment YES karo!",
+          "badge": "SCIENCE HAR BRIDGE AUR PATRI MEIN HAI!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Verified: Eiffel Tower (puddled wrought iron, >300m tall) expands up to ~15 cm (~6 inches) in summer due to thermal expansion of iron atoms vibrating further apart (plus slight tilt away from direct sun).",
+      "tags": [
+        "shorts",
+        "eiffel tower",
+        "thermal expansion",
+        "train track gap",
+        "hinglish science"
+      ],
+      "publish_at_ist": "2027-01-30T19:30:00+05:30",
+      "publish_at_utc": "2027-01-30T14:00:00Z"
+    },
+    {
+      "id": "ep42",
+      "slug": "ep42-jan-finale-blank-cheque",
+      "date_ist": "2027-01-31",
+      "title": "January Finale: Dadi Ka Blank Cheque Aur 31 Din Ka Safar",
+      "yt_title": "Dadi Ne Aakhri Din Blank Cheque Par 'ZERO' Kyun Likha? | Season 1 Finale #shorts",
+      "pillar": "story",
+      "visual": "moral_finale",
+      "heygen_hero": false,
+      "palette": [
+        "#1E1B4B",
+        "#0F172A",
+        "#FACC15",
+        "#10B981"
+      ],
+      "quest": {
+        "goal": [
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "FINALE TWIST",
+        "mid": "BLANK CHEQUE PAR ZERO LIKHNE KA ASLI MATLAB?",
+        "end_tag": "SEASON 2 VOTE!",
+        "end": "COMMENT NEXT TOPIC FOR FEB 2027 · SUBSCRIBE NOW!"
+      },
+      "beats": [
+        {
+          "hi": "महीने के आखिरी दिन दादी ने अपने सारे पोतों को बुलाकर बैंक की चेकबुक टेबल पर रख दी।",
+          "rom": "January ke aakhri din Dadi ne poore parivaar ke saamne ek BLANK CHEQUEBOOK rakh di.",
+          "badge": "JAN FINALE · BLANK CHECKBOOKS?",
+          "color": "GOLD"
+        },
+        {
+          "hi": "बड़े पोते को लगा आज करोड़ों की प्रॉपर्टी बंटेगी, पर दादी ने पहले पेज पर बस ज़ीरो लिख कर दे दिया!",
+          "rom": "Sabko laga PROPERTY bantegi—par Dadi ne first cheque par sirf 'ZERO' likh kar diya!",
+          "badge": "ZERO?! MAZAAK HAI KYA?!",
+          "color": "CRIMSON"
+        },
+        {
+          "hi": "सब हैरान थे, तब दादी बोलीं: मैंने पैसा नहीं, हर दिन कुछ नया सीखने और ईमानदारी की नींव दी है।",
+          "rom": "Dadi muskura kar bolin: 'Paisa kharch ho jaata hai—lekin ZERO ke aage 1 tumhari MEHNAT lagayegi!'",
+          "badge": "TUMHARI MEHNAT = CHEQUE KA FIRST DIGIT",
+          "color": "TEAL"
+        },
+        {
+          "hi": "अगर खुद पर भरोसा और अच्छाई का नंबर आगे रहे, तो यही ज़ीरो करोड़ों की कीमत जोड़ देता है!",
+          "rom": "Zero ke baad jitne ache KARAM aur SKILLS jodoge, life ki value utni BADHEGI!",
+          "badge": "ARYABHATA SE LIFE LESSON TAK!",
+          "color": "GOLD"
+        },
+        {
+          "hi": "जनवरी की पूरी सीरीज कैसी लगी? फरवरी सीजन टू के लिए अपना टॉपिक कमेंट में बताकर सब्सक्राइब करो!",
+          "rom": "JANUARY SEASON 1 complete! FEB SEASON 2 mein kya dekheinge? COMMENT TOPIC & SUBSCRIBE!",
+          "badge": "SEASON 2 LOADING · FEB 2027!",
+          "color": "TEAL"
+        }
+      ],
+      "facts": "Season 1 finale tying back to Aryabhata's zero & launching Season 2 community topic vote.",
+      "tags": [
+        "shorts",
+        "season finale",
+        "hinglish story",
+        "moral story",
+        "february season 2"
+      ],
+      "publish_at_ist": "2027-01-31T19:30:00+05:30",
+      "publish_at_utc": "2027-01-31T14:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ep15",
+  "slug": "ep15-airplane-food-bland-science",
+  "title": "Flight Ka Khana Fika Kyun Lagta Hai? (Chef Ki Galti Nahi!)",
+  "duration_s": 31.99,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-madhur",
+  "tts": {
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+14%",
+    "pitch": "-2Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 17.99,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 5.5,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 11.2,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 17.87,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 24.29,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Airplane Mein Khana Fika Kyun Lagta Hai? | 30% Taste Drop Science #shorts",
+    "description": "Plane mein vahi khana zameen jaisa TASTY kyun nahi lagta? Chef ki galti nahi hai!\n\nVerified: Lufthansa / Fraunhofer IBP study showed cabin pressure (~6,000-8,000 ft equivalent) and <20% humidity reduce sweet/salty sensitivity by ~30-40%, while umami stays stable.\n\nDOUBLE-TAP FOR FLIGHT HACK · SUB FOR CHANDRAYAAN-3!\n\n#shorts #airplanefood #fraunhoferstudy #aviationscience #hinglish",
+    "tags": [
+      "shorts",
+      "airplane food",
+      "fraunhofer study",
+      "aviation science",
+      "hinglish"
+    ],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "Flight Ka Khana Fika Kyun Lagta Hai? (Chef Ki Galti Nahi!)\n\nSWEET/SALTY TASTE KITNA DROP HOTA HAI? 5% YA 30%?\nDOUBLE-TAP FOR FLIGHT HACK · SUB FOR CHANDRAYAAN-3!\n\n#Hinglish #Shorts #ReelsIndia"
+  }
+}

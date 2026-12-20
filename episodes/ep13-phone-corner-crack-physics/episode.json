@@ -1,0 +1,72 @@
+{
+  "id": "ep13",
+  "slug": "ep13-phone-corner-crack-physics",
+  "title": "Flat Girne Par Bachta Hai, Corner Pe Phone Screen Kyun Tootati Hai?",
+  "duration_s": 34.43,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-madhur",
+  "tts": {
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+14%",
+    "pitch": "-2Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 18.77,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 6.2,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 12.61,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 18.65,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 25.82,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Phone Corner Se Girte Hi Kyun Tootta Hai? | Gorilla Glass Physics #shorts",
+    "description": "Soch kar batao: phone FLAT gire toh bachta hai, par CORNER pe girte hi CRACK kyun?\n\nVerified: Ion-exchanged Gorilla Glass has compressive outer armor and high internal tensile stress; corner impacts concentrate kinetic energy into micro-flaws, breaching compression and unleashing spiderweb cracks.\n\nCOMMENT KITNI SCREEN TODI HAIN · DOUBLE-TAP!\n\n#shorts #gorillaglass #phonescreencrack #physicsfacts #hinglish",
+    "tags": [
+      "shorts",
+      "gorilla glass",
+      "phone screen crack",
+      "physics facts",
+      "hinglish"
+    ],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "Flat Girne Par Bachta Hai, Corner Pe Phone Screen Kyun Tootati Hai?\n\nSAME FLOOR PAR CORNER HIT 10X KHATARNAK KYUN?\nCOMMENT KITNI SCREEN TODI HAIN · DOUBLE-TAP!\n\n#Hinglish #Shorts #ReelsIndia"
+  }
+}

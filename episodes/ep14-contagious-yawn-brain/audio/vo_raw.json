@@ -1,0 +1,476 @@
+{
+  "duration": 31.075,
+  "model": "edge-tts:hi-IN-MadhurNeural",
+  "original_words": [
+    {
+      "text": "ये",
+      "start_time": 0.094,
+      "end_time": 0.313
+    },
+    {
+      "text": "वीडियो",
+      "start_time": 0.313,
+      "end_time": 0.642
+    },
+    {
+      "text": "खत्म",
+      "start_time": 0.642,
+      "end_time": 0.982
+    },
+    {
+      "text": "होने",
+      "start_time": 0.982,
+      "end_time": 1.234
+    },
+    {
+      "text": "तक",
+      "start_time": 1.234,
+      "end_time": 1.443
+    },
+    {
+      "text": "तुम",
+      "start_time": 1.443,
+      "end_time": 1.618
+    },
+    {
+      "text": "पचास",
+      "start_time": 1.629,
+      "end_time": 2.046
+    },
+    {
+      "text": "परसेंट",
+      "start_time": 2.046,
+      "end_time": 2.473
+    },
+    {
+      "text": "चांस",
+      "start_time": 2.495,
+      "end_time": 2.824
+    },
+    {
+      "text": "है",
+      "start_time": 2.824,
+      "end_time": 3.043
+    },
+    {
+      "text": "कि",
+      "start_time": 3.197,
+      "end_time": 3.318
+    },
+    {
+      "text": "खुद",
+      "start_time": 3.35,
+      "end_time": 3.614
+    },
+    {
+      "text": "उबासी",
+      "start_time": 3.668,
+      "end_time": 4.096
+    },
+    {
+      "text": "लोगे",
+      "start_time": 4.129,
+      "end_time": 4.469
+    },
+    {
+      "text": "टेस्ट",
+      "start_time": 4.568,
+      "end_time": 4.864
+    },
+    {
+      "text": "करें",
+      "start_time": 4.875,
+      "end_time": 5.138
+    },
+    {
+      "text": "क्या",
+      "start_time": 5.138,
+      "end_time": 5.412
+    },
+    {
+      "text": "pause",
+      "start_time": 5.562,
+      "end_time": 5.562
+    },
+    {
+      "text": "पहले",
+      "start_time": 5.956,
+      "end_time": 6.23
+    },
+    {
+      "text": "लोग",
+      "start_time": 6.285,
+      "end_time": 6.537
+    },
+    {
+      "text": "सोचते",
+      "start_time": 6.537,
+      "end_time": 6.987
+    },
+    {
+      "text": "थे",
+      "start_time": 7.009,
+      "end_time": 7.239
+    },
+    {
+      "text": "उबासी",
+      "start_time": 7.272,
+      "end_time": 7.765
+    },
+    {
+      "text": "ऑक्सीजन",
+      "start_time": 7.798,
+      "end_time": 8.368
+    },
+    {
+      "text": "कम",
+      "start_time": 8.401,
+      "end_time": 8.62
+    },
+    {
+      "text": "होने",
+      "start_time": 8.62,
+      "end_time": 8.894
+    },
+    {
+      "text": "से",
+      "start_time": 8.894,
+      "end_time": 9.059
+    },
+    {
+      "text": "आती",
+      "start_time": 9.136,
+      "end_time": 9.432
+    },
+    {
+      "text": "है",
+      "start_time": 9.432,
+      "end_time": 9.651
+    },
+    {
+      "text": "पर",
+      "start_time": 9.826,
+      "end_time": 9.991
+    },
+    {
+      "text": "असली",
+      "start_time": 10.068,
+      "end_time": 10.364
+    },
+    {
+      "text": "साइंस",
+      "start_time": 10.375,
+      "end_time": 10.758
+    },
+    {
+      "text": "कुछ",
+      "start_time": 10.769,
+      "end_time": 10.989
+    },
+    {
+      "text": "और",
+      "start_time": 11.044,
+      "end_time": 11.208
+    },
+    {
+      "text": "है",
+      "start_time": 11.23,
+      "end_time": 11.57
+    },
+    {
+      "text": "pause",
+      "start_time": 11.72,
+      "end_time": 11.72
+    },
+    {
+      "text": "जब",
+      "start_time": 12.114,
+      "end_time": 12.366
+    },
+    {
+      "text": "दिमाग",
+      "start_time": 12.366,
+      "end_time": 12.761
+    },
+    {
+      "text": "हल्का",
+      "start_time": 12.761,
+      "end_time": 13.123
+    },
+    {
+      "text": "गर्म",
+      "start_time": 13.123,
+      "end_time": 13.441
+    },
+    {
+      "text": "या",
+      "start_time": 13.441,
+      "end_time": 13.594
+    },
+    {
+      "text": "सुस्त",
+      "start_time": 13.594,
+      "end_time": 13.879
+    },
+    {
+      "text": "होता",
+      "start_time": 13.89,
+      "end_time": 14.219
+    },
+    {
+      "text": "है",
+      "start_time": 14.219,
+      "end_time": 14.427
+    },
+    {
+      "text": "तो",
+      "start_time": 14.625,
+      "end_time": 14.8
+    },
+    {
+      "text": "गहरी",
+      "start_time": 14.8,
+      "end_time": 15.151
+    },
+    {
+      "text": "सांस",
+      "start_time": 15.151,
+      "end_time": 15.524
+    },
+    {
+      "text": "ठंडी",
+      "start_time": 15.535,
+      "end_time": 15.864
+    },
+    {
+      "text": "हवा",
+      "start_time": 15.864,
+      "end_time": 16.16
+    },
+    {
+      "text": "से",
+      "start_time": 16.16,
+      "end_time": 16.335
+    },
+    {
+      "text": "ब्रेन",
+      "start_time": 16.335,
+      "end_time": 16.631
+    },
+    {
+      "text": "को",
+      "start_time": 16.664,
+      "end_time": 16.807
+    },
+    {
+      "text": "कूल",
+      "start_time": 16.807,
+      "end_time": 17.037
+    },
+    {
+      "text": "करती",
+      "start_time": 17.081,
+      "end_time": 17.443
+    },
+    {
+      "text": "है",
+      "start_time": 17.443,
+      "end_time": 17.717
+    },
+    {
+      "text": "pause",
+      "start_time": 17.867,
+      "end_time": 17.867
+    },
+    {
+      "text": "और",
+      "start_time": 18.261,
+      "end_time": 18.425
+    },
+    {
+      "text": "तुम्हारे",
+      "start_time": 18.48,
+      "end_time": 18.952
+    },
+    {
+      "text": "मिरर",
+      "start_time": 18.952,
+      "end_time": 19.237
+    },
+    {
+      "text": "न्यूरॉन्स",
+      "start_time": 19.237,
+      "end_time": 19.752
+    },
+    {
+      "text": "दोस्त",
+      "start_time": 19.763,
+      "end_time": 20.103
+    },
+    {
+      "text": "के",
+      "start_time": 20.114,
+      "end_time": 20.245
+    },
+    {
+      "text": "चेहरे",
+      "start_time": 20.278,
+      "end_time": 20.585
+    },
+    {
+      "text": "की",
+      "start_time": 20.585,
+      "end_time": 20.706
+    },
+    {
+      "text": "नकल",
+      "start_time": 20.717,
+      "end_time": 21.035
+    },
+    {
+      "text": "करके",
+      "start_time": 21.09,
+      "end_time": 21.397
+    },
+    {
+      "text": "पूरे",
+      "start_time": 21.419,
+      "end_time": 21.737
+    },
+    {
+      "text": "ग्रुप",
+      "start_time": 21.737,
+      "end_time": 22.011
+    },
+    {
+      "text": "को",
+      "start_time": 22.033,
+      "end_time": 22.197
+    },
+    {
+      "text": "एक",
+      "start_time": 22.252,
+      "end_time": 22.449
+    },
+    {
+      "text": "साथ",
+      "start_time": 22.46,
+      "end_time": 22.767
+    },
+    {
+      "text": "अलर्ट",
+      "start_time": 22.822,
+      "end_time": 23.14
+    },
+    {
+      "text": "कर",
+      "start_time": 23.151,
+      "end_time": 23.316
+    },
+    {
+      "text": "देते",
+      "start_time": 23.316,
+      "end_time": 23.634
+    },
+    {
+      "text": "हैं",
+      "start_time": 23.645,
+      "end_time": 24.324
+    },
+    {
+      "text": "pause",
+      "start_time": 24.474,
+      "end_time": 24.474
+    },
+    {
+      "text": "ईमानदारी",
+      "start_time": 24.868,
+      "end_time": 25.416
+    },
+    {
+      "text": "से",
+      "start_time": 25.416,
+      "end_time": 25.581
+    },
+    {
+      "text": "सच",
+      "start_time": 25.581,
+      "end_time": 25.8
+    },
+    {
+      "text": "बताना",
+      "start_time": 25.811,
+      "end_time": 26.293
+    },
+    {
+      "text": "उबासी",
+      "start_time": 26.436,
+      "end_time": 26.863
+    },
+    {
+      "text": "आई",
+      "start_time": 26.885,
+      "end_time": 27.138
+    },
+    {
+      "text": "या",
+      "start_time": 27.149,
+      "end_time": 27.302
+    },
+    {
+      "text": "रोक",
+      "start_time": 27.302,
+      "end_time": 27.521
+    },
+    {
+      "text": "ली",
+      "start_time": 27.521,
+      "end_time": 27.73
+    },
+    {
+      "text": "कमेंट",
+      "start_time": 28.656,
+      "end_time": 28.952
+    },
+    {
+      "text": "में",
+      "start_time": 28.952,
+      "end_time": 29.138
+    },
+    {
+      "text": "यस",
+      "start_time": 29.138,
+      "end_time": 29.401
+    },
+    {
+      "text": "या",
+      "start_time": 29.401,
+      "end_time": 29.566
+    },
+    {
+      "text": "नो",
+      "start_time": 29.566,
+      "end_time": 29.752
+    },
+    {
+      "text": "लिखो",
+      "start_time": 29.752,
+      "end_time": 30.103
+    },
+    {
+      "text": "और",
+      "start_time": 30.103,
+      "end_time": 30.289
+    },
+    {
+      "text": "लाइक",
+      "start_time": 30.289,
+      "end_time": 30.607
+    },
+    {
+      "text": "करो",
+      "start_time": 30.607,
+      "end_time": 30.925
+    }
+  ]
+}

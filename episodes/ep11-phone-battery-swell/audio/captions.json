@@ -1,0 +1,560 @@
+[
+  {
+    "start": 0.094,
+    "end": 1.254,
+    "words": [
+      {
+        "text": "Saal",
+        "start": 0.094,
+        "end": 0.372,
+        "hi": null
+      },
+      {
+        "text": "ke",
+        "start": 0.403,
+        "end": 0.542,
+        "hi": null
+      },
+      {
+        "text": "aakhri",
+        "start": 0.558,
+        "end": 0.976,
+        "hi": null
+      },
+      {
+        "text": "din",
+        "start": 1.022,
+        "end": 1.231,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.254,
+    "end": 2.314,
+    "words": [
+      {
+        "text": "ye",
+        "start": 1.254,
+        "end": 1.393,
+        "hi": null
+      },
+      {
+        "text": "SACH",
+        "start": 1.409,
+        "end": 1.687,
+        "hi": "GOLD"
+      },
+      {
+        "text": "jaan",
+        "start": 1.718,
+        "end": 1.996,
+        "hi": null
+      },
+      {
+        "text": "lo,",
+        "start": 2.027,
+        "end": 2.286,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 2.314,
+    "end": 3.397,
+    "words": [
+      {
+        "text": "phone",
+        "start": 2.314,
+        "end": 2.662,
+        "hi": null
+      },
+      {
+        "text": "ki",
+        "start": 2.701,
+        "end": 2.84,
+        "hi": null
+      },
+      {
+        "text": "BATTERY",
+        "start": 2.856,
+        "end": 3.343,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 3.397,
+    "end": 4.557,
+    "words": [
+      {
+        "text": "phoole",
+        "start": 3.397,
+        "end": 3.815,
+        "hi": null
+      },
+      {
+        "text": "toh",
+        "start": 3.861,
+        "end": 4.07,
+        "hi": null
+      },
+      {
+        "text": "dabana",
+        "start": 4.093,
+        "end": 4.51,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 4.557,
+    "end": 6.11,
+    "words": [
+      {
+        "text": "sabse",
+        "start": 4.557,
+        "end": 4.905,
+        "hi": null
+      },
+      {
+        "text": "badi",
+        "start": 4.944,
+        "end": 5.222,
+        "hi": null
+      },
+      {
+        "text": "GALTI",
+        "start": 5.253,
+        "end": 5.601,
+        "hi": "GOLD"
+      },
+      {
+        "text": "hai!",
+        "start": 5.639,
+        "end": 5.968,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 6.548,
+    "end": 8.181,
+    "words": [
+      {
+        "text": "Overcharge",
+        "start": 6.548,
+        "end": 7.321,
+        "hi": null
+      },
+      {
+        "text": "aur",
+        "start": 7.407,
+        "end": 7.639,
+        "hi": null
+      },
+      {
+        "text": "HEAT",
+        "start": 7.665,
+        "end": 7.974,
+        "hi": "GOLD"
+      },
+      {
+        "text": "se",
+        "start": 8.009,
+        "end": 8.163,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 8.181,
+    "end": 9.641,
+    "words": [
+      {
+        "text": "andar",
+        "start": 8.181,
+        "end": 8.567,
+        "hi": null
+      },
+      {
+        "text": "ki",
+        "start": 8.61,
+        "end": 8.765,
+        "hi": null
+      },
+      {
+        "text": "protective",
+        "start": 8.782,
+        "end": 9.555,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 9.641,
+    "end": 11.274,
+    "words": [
+      {
+        "text": "SEI",
+        "start": 9.641,
+        "end": 9.873,
+        "hi": "GOLD"
+      },
+      {
+        "text": "LAYER",
+        "start": 9.899,
+        "end": 10.286,
+        "hi": "GOLD"
+      },
+      {
+        "text": "tootne",
+        "start": 10.329,
+        "end": 10.793,
+        "hi": null
+      },
+      {
+        "text": "lagti",
+        "start": 10.844,
+        "end": 11.231,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 11.274,
+    "end": 11.79,
+    "words": [
+      {
+        "text": "hai.",
+        "start": 11.274,
+        "end": 11.638,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 12.223,
+    "end": 13.971,
+    "words": [
+      {
+        "text": "Tab",
+        "start": 12.223,
+        "end": 12.459,
+        "hi": null
+      },
+      {
+        "text": "liquid",
+        "start": 12.485,
+        "end": 12.957,
+        "hi": null
+      },
+      {
+        "text": "ELECTROLYTE",
+        "start": 13.01,
+        "end": 13.875,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 13.971,
+    "end": 15.457,
+    "words": [
+      {
+        "text": "toot",
+        "start": 13.971,
+        "end": 14.286,
+        "hi": null
+      },
+      {
+        "text": "kar",
+        "start": 14.321,
+        "end": 14.557,
+        "hi": null
+      },
+      {
+        "text": "METHANE",
+        "start": 14.583,
+        "end": 15.134,
+        "hi": "GOLD"
+      },
+      {
+        "text": "aur",
+        "start": 15.195,
+        "end": 15.431,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 15.457,
+    "end": 16.856,
+    "words": [
+      {
+        "text": "CO2",
+        "start": 15.457,
+        "end": 15.693,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "gas",
+        "start": 15.719,
+        "end": 15.956,
+        "hi": null
+      },
+      {
+        "text": "OUTGASSING",
+        "start": 15.982,
+        "end": 16.768,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 16.856,
+    "end": 17.82,
+    "words": [
+      {
+        "text": "karta",
+        "start": 16.856,
+        "end": 17.249,
+        "hi": null
+      },
+      {
+        "text": "hai!",
+        "start": 17.293,
+        "end": 17.664,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 18.249,
+    "end": 19.885,
+    "words": [
+      {
+        "text": "Battery",
+        "start": 18.249,
+        "end": 18.822,
+        "hi": null
+      },
+      {
+        "text": "pouch",
+        "start": 18.885,
+        "end": 19.294,
+        "hi": null
+      },
+      {
+        "text": "SEALED",
+        "start": 19.339,
+        "end": 19.83,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 19.885,
+    "end": 21.494,
+    "words": [
+      {
+        "text": "hota",
+        "start": 19.885,
+        "end": 20.212,
+        "hi": null
+      },
+      {
+        "text": "hai,",
+        "start": 20.248,
+        "end": 20.634,
+        "hi": null
+      },
+      {
+        "text": "isliye",
+        "start": 20.677,
+        "end": 21.167,
+        "hi": null
+      },
+      {
+        "text": "gas",
+        "start": 21.222,
+        "end": 21.467,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 21.494,
+    "end": 23.039,
+    "words": [
+      {
+        "text": "fans",
+        "start": 21.494,
+        "end": 21.822,
+        "hi": null
+      },
+      {
+        "text": "kar",
+        "start": 21.858,
+        "end": 22.103,
+        "hi": null
+      },
+      {
+        "text": "use",
+        "start": 22.131,
+        "end": 22.376,
+        "hi": null
+      },
+      {
+        "text": "BALLOON",
+        "start": 22.403,
+        "end": 22.976,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 23.039,
+    "end": 24.85,
+    "words": [
+      {
+        "text": "jaisa",
+        "start": 23.039,
+        "end": 23.448,
+        "hi": null
+      },
+      {
+        "text": "phula",
+        "start": 23.494,
+        "end": 23.903,
+        "hi": null
+      },
+      {
+        "text": "deti",
+        "start": 23.948,
+        "end": 24.275,
+        "hi": null
+      },
+      {
+        "text": "hai!",
+        "start": 24.312,
+        "end": 24.697,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 25.284,
+    "end": 26.565,
+    "words": [
+      {
+        "text": "Dimaag",
+        "start": 25.284,
+        "end": 25.724,
+        "hi": null
+      },
+      {
+        "text": "se",
+        "start": 25.773,
+        "end": 25.92,
+        "hi": null
+      },
+      {
+        "text": "kaam",
+        "start": 25.936,
+        "end": 26.23,
+        "hi": null
+      },
+      {
+        "text": "lo,",
+        "start": 26.262,
+        "end": 26.535,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 26.565,
+    "end": 28.172,
+    "words": [
+      {
+        "text": "kabhi",
+        "start": 26.565,
+        "end": 26.932,
+        "hi": null
+      },
+      {
+        "text": "CHARGE",
+        "start": 26.972,
+        "end": 27.413,
+        "hi": "GOLD"
+      },
+      {
+        "text": "mat",
+        "start": 27.462,
+        "end": 27.682,
+        "hi": null
+      },
+      {
+        "text": "karo!",
+        "start": 27.706,
+        "end": 28.125,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 28.172,
+    "end": 29.476,
+    "words": [
+      {
+        "text": "Comment",
+        "start": 28.172,
+        "end": 28.685,
+        "hi": null
+      },
+      {
+        "text": "mein",
+        "start": 28.742,
+        "end": 29.036,
+        "hi": null
+      },
+      {
+        "text": "YES/NO",
+        "start": 29.069,
+        "end": 29.435,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 29.476,
+    "end": 31.033,
+    "words": [
+      {
+        "text": "likho",
+        "start": 29.476,
+        "end": 29.843,
+        "hi": null
+      },
+      {
+        "text": "aur",
+        "start": 29.884,
+        "end": 30.104,
+        "hi": null
+      },
+      {
+        "text": "LIKE",
+        "start": 30.128,
+        "end": 30.422,
+        "hi": "GOLD"
+      },
+      {
+        "text": "karo!",
+        "start": 30.454,
+        "end": 30.873,
+        "hi": null
+      }
+    ]
+  }
+]

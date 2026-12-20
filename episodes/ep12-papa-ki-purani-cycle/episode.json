@@ -1,0 +1,72 @@
+{
+  "id": "ep12",
+  "slug": "ep12-papa-ki-purani-cycle",
+  "title": "New Year Special: Papa Ki Purani Cycle",
+  "duration_s": 34.97,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-madhur",
+  "tts": {
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+14%",
+    "pitch": "-2Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 19.17,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 6.47,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 12.4,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 19.05,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 26.33,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "1 January Ko Papa Ne Purani Cycle Kyun Saaf Ki? | Emotional New Year #shorts",
+    "description": "1 JAN ki subah sab nayi CAR chamka rahe the, par Papa purani CYCLE saaf kar rahe the.\n\nOriginal Hinglish moral story with New Year Day assumption-flip CTA.\n\nCOMMENT LOVE YOU PAPA · SUB FOR JAN 2 STORY!\n\n#shorts #newyearstory #papasacrifice #hinglishstory #emotionalshort",
+    "tags": [
+      "shorts",
+      "new year story",
+      "papa sacrifice",
+      "hinglish story",
+      "emotional short"
+    ],
+    "category_id": "24",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "hi",
+    "default_audio_language": "hi"
+  },
+  "instagram": {
+    "caption": "New Year Special: Papa Ki Purani Cycle\n\nNEW BIKE LENE KE BAAD BHI CYCLE KYUN RAKHI?\nCOMMENT LOVE YOU PAPA · SUB FOR JAN 2 STORY!\n\n#Hinglish #Shorts #ReelsIndia"
+  }
+}
