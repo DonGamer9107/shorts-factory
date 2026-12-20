@@ -1,0 +1,64 @@
+{
+  "track": "beta_side_quests",
+  "version": "0.1.0-beta",
+  "note": "Experimental interactive CTA & mini-game Shorts. Status 'beta' prevents auto-dispatch from main daily queue unless explicitly selected via build_episode.py --episode <slug> or GitHub workflow_dispatch.",
+  "design_rules": {
+    "youtube_shorts_like_double_tap_center": { "x": 540, "y": 880 },
+    "youtube_shorts_like_button_rail": { "x": 965, "y": 1030, "safe_center_hit": { "x": 910, "y": 1030 } },
+    "youtube_shorts_comment_button_rail": { "x": 965, "y": 1290 },
+    "youtube_shorts_subscribe_pill_zone": { "x": 300, "y": 1665 },
+    "captions_safe_y": 1415,
+    "glare_rule": "Never use #FFFFFF fills so QA YHIGH>=245 frames stay 0/16; cap crisp brights at #E2E8F0 or #F1F5F9."
+  },
+  "quests": [
+    {
+      "id": "sq01",
+      "slug": "sq01-tap-the-circle-game",
+      "status": "beta",
+      "cta_goal": ["subscribe", "like", "comment"],
+      "mechanic": "osu-style 3-level reflex game where Level 1 teaches Double-Tap (Like), Level 2 darts near the Like rail, and Final Boss drops into the Subscribe pill zone before a cheeky 'GG Bhai' reveal.",
+      "title": "Side Quest #01 [BETA]: Tap The Circle Boss Fight",
+      "engine": "story-shorts-studio"
+    },
+    {
+      "id": "sq02",
+      "slug": "sq02-double-tap-defuse",
+      "status": "concept",
+      "cta_goal": ["like", "comment"],
+      "mechanic": "10-second pixel bomb countdown at center screen; only a Double-Tap breaks the glass shield at 00:01, then asks viewers to comment which wire color (1/2/3) stayed glowing.",
+      "title": "Side Quest #02 [BETA]: 10-Sec Bomb Defuse (Double-Tap Power)"
+    },
+    {
+      "id": "sq03",
+      "slug": "sq03-hold-circle-knight-maze",
+      "status": "concept",
+      "cta_goal": ["subscribe", "like"],
+      "mechanic": "Hold-thumb-on-glowing-orb escorts a tiny pixel Knight across laser traps; the final Sanctuary Portal moves to the bottom-left Subscribe zone at t=22s.",
+      "title": "Side Quest #03 [BETA]: Don't Lift Your Finger Knight Quest"
+    },
+    {
+      "id": "sq04",
+      "slug": "sq04-three-frame-glitch-hunter",
+      "status": "concept",
+      "cta_goal": ["comment", "rewatch"],
+      "mechanic": "Fast 3-frame hidden glitch word flashes behind a story prop; challenges viewers not to pause and drop the exact glitch code word in comments to unlock Episode Lore.",
+      "title": "Side Quest #04 [BETA]: 0.1s Glitch Word Hunter"
+    },
+    {
+      "id": "sq05",
+      "slug": "sq05-robot-1-percent-battery",
+      "status": "concept",
+      "cta_goal": ["like", "subscribe"],
+      "mechanic": "Cute 2D bot hits 1% battery; Double-Tap charges 5% -> 99%, and the last +1% golden outlet spawns over bottom-left Subscribe to trigger Supercharge.",
+      "title": "Side Quest #05 [BETA]: 1% Battery Emergency Charge"
+    },
+    {
+      "id": "sq06",
+      "slug": "sq06-vault-cipher-lore",
+      "status": "concept",
+      "cta_goal": ["comment", "subscribe"],
+      "mechanic": "Secret Vault asks a 3-digit Hinglish riddle combining facts from Ep01 (10:10), Ep02 (2 Rs), Ep05 (3 layers) -> PIN in comments; unlocks pinned trophy shoutout.",
+      "title": "Side Quest #06 [BETA]: Secret Vault PIN (True Subscribers Only)"
+    }
+  ]
+}

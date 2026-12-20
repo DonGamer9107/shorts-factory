@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Side Quest #01 [BETA] — Tap The Circle Boss Fight</title>
+<style>
+  html, body { margin: 0; background: #070B19; display: grid; place-items: center; height: 100vh; overflow: hidden; }
+  canvas { height: min(100vh, 177.78vw); width: auto; max-width: 100vw; box-shadow: 0 24px 80px rgba(0,0,0,0.65); }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Side Quest #01 [BETA]: Tap The Circle Boss Fight — 1080x1920 @ 30fps, 31.8s
+const W = 1080, H = 1920, FPS = 30, DUR = 31.8, FRAMES = Math.round(FPS * DUR);
+const cv = document.getElementById('c'); cv.width = W; cv.height = H;
+const ctx = cv.getContext('2d');
+
+const INK = '#0F172A';
+const PAPER = '#F1F5F9'; // Capped below 245 luminance to keep 0 glare frames in qa_verify
+const CARD = '#E2E8F0';
+const SLATE = '#1E293B';
+const CYAN = '#22D3EE';
+const GOLD = '#FACC15';
+const GOLD_WARM = '#F59E0B';
+const CRIMSON = '#F43F5E';
+const EMERALD = '#10B981';
+const INDIGO = '#4F46E5';
+const FONT_UI = '900 {s}px "Arial Black", "Segoe UI", Arial, sans-serif';
+const CUES = [7.10, 12.24, 17.30, 22.60];
+
+const CAPTION_PAGES = [{"start":0.092,"end":1.226,"words":[{"text":"SIDE","start":0.092,"end":0.421,"hi":"GOLD"},{"text":"QUEST","start":0.431,"end":0.728,"hi":"GOLD"},{"text":"BETA!","start":0.728,"end":1.109,"hi":"CRIMSON"}]},{"start":1.226,"end":2.529,"words":[{"text":"99%","start":1.226,"end":1.808,"hi":"CRIMSON"},{"text":"percent","start":1.808,"end":2.253,"hi":null},{"text":"log","start":2.253,"end":2.529,"hi":null}]},{"start":2.529,"end":3.705,"words":[{"text":"Level","start":2.529,"end":2.878,"hi":"GOLD"},{"text":"3","start":2.889,"end":3.122,"hi":"GOLD"},{"text":"fail","start":3.143,"end":3.366,"hi":"CRIMSON"},{"text":"karte","start":3.419,"end":3.705,"hi":null}]},{"start":3.705,"end":4.033,"words":[{"text":"hain,","start":3.705,"end":3.927,"hi":null}]},{"start":4.033,"end":4.532,"words":[{"text":"Ready?","start":4.033,"end":4.372,"hi":"GOLD"}]},{"start":5.212,"end":6.356,"words":[{"text":"Screen","start":5.212,"end":5.604,"hi":null},{"text":"wala","start":5.604,"end":5.922,"hi":null},{"text":"circle","start":5.922,"end":6.356,"hi":"GOLD"}]},{"start":6.356,"end":7.08,"words":[{"text":"TAP","start":6.356,"end":6.621,"hi":"CRIMSON"},{"text":"karo!","start":6.642,"end":6.949,"hi":"CRIMSON"}]},{"start":7.471,"end":8.171,"words":[{"text":"LEVEL","start":7.471,"end":7.853,"hi":"GOLD"},{"text":"1!","start":7.853,"end":8.054,"hi":"GOLD"}]},{"start":8.171,"end":9.272,"words":[{"text":"Pehle","start":8.171,"end":8.488,"hi":null},{"text":"center","start":8.488,"end":8.87,"hi":"GOLD"},{"text":"circle","start":8.87,"end":9.262,"hi":"GOLD"}]},{"start":9.272,"end":9.452,"words":[{"text":"par","start":9.272,"end":9.452,"hi":null}]},{"start":9.452,"end":10.893,"words":[{"text":"fast","start":9.452,"end":9.802,"hi":null},{"text":"DOUBLE","start":9.855,"end":10.173,"hi":"CRIMSON"},{"text":"TAP","start":10.173,"end":10.448,"hi":"CRIMSON"},{"text":"maaro!","start":10.448,"end":10.829,"hi":null}]},{"start":10.893,"end":11.793,"words":[{"text":"Power","start":10.893,"end":11.243,"hi":"GOLD"},{"text":"shield","start":11.243,"end":11.539,"hi":"GOLD"},{"text":"full","start":11.539,"end":11.762,"hi":null}]},{"start":11.793,"end":12.22,"words":[{"text":"CHARGE!","start":11.793,"end":12.09,"hi":"GOLD"}]},{"start":12.612,"end":13.237,"words":[{"text":"LEVEL","start":12.612,"end":12.973,"hi":"GOLD"},{"text":"2!","start":12.973,"end":13.195,"hi":"GOLD"}]},{"start":13.237,"end":14.604,"words":[{"text":"Circle","start":13.237,"end":13.651,"hi":null},{"text":"bhaag","start":13.651,"end":13.915,"hi":"CRIMSON"},{"text":"raha","start":13.915,"end":14.18,"hi":null},{"text":"hai,","start":14.18,"end":14.392,"hi":null}]},{"start":14.604,"end":15.356,"words":[{"text":"RIGHT","start":14.604,"end":14.901,"hi":"GOLD"},{"text":"side","start":14.911,"end":15.176,"hi":"GOLD"},{"text":"mein","start":15.197,"end":15.356,"hi":null}]},{"start":15.356,"end":16.394,"words":[{"text":"quick","start":15.356,"end":15.6,"hi":null},{"text":"TAP","start":15.61,"end":15.875,"hi":"CRIMSON"},{"text":"pakdo!","start":15.875,"end":16.256,"hi":null}]},{"start":16.394,"end":17.28,"words":[{"text":"AWESOME","start":16.394,"end":16.701,"hi":"GOLD"},{"text":"COMBO!","start":16.712,"end":17.146,"hi":"GOLD"}]},{"start":17.668,"end":18.473,"words":[{"text":"FINAL","start":17.668,"end":18.071,"hi":"CRIMSON"},{"text":"BOSS!","start":18.071,"end":18.399,"hi":"CRIMSON"}]},{"start":18.473,"end":19.384,"words":[{"text":"Agar","start":18.473,"end":18.738,"hi":null},{"text":"ye","start":18.738,"end":18.887,"hi":null},{"text":"MISS","start":18.887,"end":19.12,"hi":"CRIMSON"},{"text":"hua","start":19.12,"end":19.384,"hi":null}]},{"start":19.384,"end":19.554,"words":[{"text":"toh","start":19.384,"end":19.554,"hi":null}]},{"start":19.554,"end":20.296,"words":[{"text":"GAME","start":19.554,"end":19.829,"hi":"CRIMSON"},{"text":"OVER!","start":19.861,"end":20.147,"hi":"CRIMSON"}]},{"start":20.296,"end":21.524,"words":[{"text":"Target","start":20.296,"end":20.762,"hi":"GOLD"},{"text":"NEECHE","start":20.772,"end":21.111,"hi":"GOLD"},{"text":"jaa","start":21.122,"end":21.27,"hi":null},{"text":"raha","start":21.27,"end":21.524,"hi":null}]},{"start":21.524,"end":21.853,"words":[{"text":"hai...","start":21.524,"end":21.726,"hi":null}]},{"start":21.853,"end":22.58,"words":[{"text":"TAP","start":21.853,"end":22.128,"hi":"CRIMSON"},{"text":"NOW!","start":22.128,"end":22.446,"hi":"CRIMSON"}]},{"start":22.968,"end":23.881,"words":[{"text":"GG","start":22.968,"end":23.382,"hi":"GOLD"},{"text":"BHAI!","start":23.381,"end":23.721,"hi":"GOLD"}]},{"start":24.529,"end":25.461,"words":[{"text":"Circle","start":24.529,"end":24.952,"hi":null},{"text":"ne","start":24.952,"end":25.069,"hi":null},{"text":"tumse","start":25.09,"end":25.461,"hi":null}]},{"start":25.461,"end":26.615,"words":[{"text":"LIKE","start":25.461,"end":25.768,"hi":"CRIMSON"},{"text":"aur","start":25.768,"end":25.948,"hi":null},{"text":"SUBSCRIBE","start":25.948,"end":26.615,"hi":"CRIMSON"}]},{"start":26.615,"end":27.887,"words":[{"text":"button","start":26.615,"end":26.954,"hi":null},{"text":"dabwa","start":26.954,"end":27.293,"hi":"GOLD"},{"text":"diya!","start":27.293,"end":27.59,"hi":null}]},{"start":27.887,"end":28.565,"words":[{"text":"Ab","start":27.887,"end":28.014,"hi":null},{"text":"comments","start":28.035,"end":28.406,"hi":"GOLD"},{"text":"mein","start":28.406,"end":28.554,"hi":null}]},{"start":28.565,"end":29.37,"words":[{"text":"GG","start":28.565,"end":28.904,"hi":"GOLD"},{"text":"likho!","start":28.967,"end":29.253,"hi":null}]},{"start":29.37,"end":30.817,"words":[{"text":"Next","start":29.37,"end":29.698,"hi":null},{"text":"Quest","start":29.719,"end":29.995,"hi":"GOLD"},{"text":"ready","start":29.995,"end":30.302,"hi":null},{"text":"hai!","start":30.302,"end":30.577,"hi":null}]}];
+
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const easeOut = t => 1 - Math.pow(1 - clamp(t), 3);
+const easeInOut = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const back = t => { t = clamp(t); const c = 1.7; return 1 + (c + 1) * Math.pow(t - 1, 3) + c * Math.pow(t - 1, 2); };
+const prog = (t, a, b) => clamp((t - a) / (b - a));
+function hash2(a, b) {
+  let n = Math.imul(a | 0, 374761393) + Math.imul(b | 0, 668265263);
+  n = Math.imul(n ^ (n >>> 13), 1274126177);
+  return ((n ^ (n >>> 16)) >>> 0) / 4294967295;
+}
+
+let LAYOUT = [];
+function claim(id, kind, x, y, w, h) {
+  const m = ctx.getTransform();
+  const P = [[x, y], [x + w, y], [x, y + h], [x + w, y + h]].map(([px, py]) => [m.a * px + m.c * py + m.e, m.b * px + m.d * py + m.f]);
+  const xs = P.map(p => p[0]), ys = P.map(p => p[1]);
+  LAYOUT.push({ id, kind, x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) });
+}
+
+function pillPath(c, x, y, w, h, r) {
+  r = Math.min(r, w / 2, h / 2);
+  c.beginPath(); c.moveTo(x + r, y); c.lineTo(x + w - r, y);
+  c.quadraticCurveTo(x + w, y, x + w, y + r); c.lineTo(x + w, y + h - r);
+  c.quadraticCurveTo(x + w, y + h, x + w - r, y + h); c.lineTo(x + r, y + h);
+  c.quadraticCurveTo(x, y + h, x, y + h - r); c.lineTo(x, y + r);
+  c.quadraticCurveTo(x, y, x + r, y); c.closePath();
+}
+
+function drawSynthBg(t, mode) {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  if (mode === 'boss') {
+    const pulse = 0.5 + 0.5 * Math.sin(t * 9);
+    g.addColorStop(0, '#1A0B1E');
+    g.addColorStop(0.55, lerpColor('#1E1B4B', '#3B0722', pulse * 0.45));
+    g.addColorStop(1, '#0F0718');
+  } else if (mode === 'victory') {
+    g.addColorStop(0, '#091B2E');
+    g.addColorStop(0.55, '#0D2F3F');
+    g.addColorStop(1, '#071422');
+  } else {
+    g.addColorStop(0, '#090F24');
+    g.addColorStop(0.55, '#131D42');
+    g.addColorStop(1, '#070B19');
+  }
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, W, H);
+
+  // Subtle ambient radial halo behind main playfield
+  const rg = ctx.createRadialGradient(540, 760, 40, 540, 760, 560);
+  if (mode === 'boss') {
+    rg.addColorStop(0, 'rgba(244,63,94,0.22)');
+  } else if (mode === 'victory') {
+    rg.addColorStop(0, 'rgba(16,185,129,0.24)');
+  } else {
+    rg.addColorStop(0, 'rgba(34,211,238,0.18)');
+  }
+  rg.addColorStop(1, 'rgba(15,23,42,0)');
+  ctx.fillStyle = rg;
+  ctx.fillRect(0, 200, W, 1120);
+
+  // Drifting star specks
+  for (let i = 0; i < 24; i++) {
+    const sx = hash2(i, 11) * W;
+    const sy = ((hash2(i, 23) * 1200) + t * (16 + hash2(i, 37) * 24)) % 1250;
+    const sr = 2.5 + hash2(i, 53) * 3.5;
+    ctx.fillStyle = i % 3 === 0 ? 'rgba(250,204,21,0.35)' : 'rgba(34,211,238,0.30)';
+    ctx.fillRect(sx, sy, sr, sr);
+  }
+
+  // Perspective cyber grid floor below horizon y=1160
+  const hy = 1160;
+  ctx.save();
+  ctx.beginPath(); ctx.rect(0, hy, W, H - hy); ctx.clip();
+  ctx.fillStyle = mode === 'boss' ? 'rgba(244,63,94,0.06)' : 'rgba(34,211,238,0.05)';
+  ctx.fillRect(0, hy, W, H - hy);
+  ctx.strokeStyle = mode === 'boss' ? 'rgba(244,63,94,0.22)' : (mode === 'victory' ? 'rgba(16,185,129,0.22)' : 'rgba(34,211,238,0.18)');
+  ctx.lineWidth = 2.5;
+  for (let k = -8; k <= 8; k++) {
+    ctx.beginPath();
+    ctx.moveTo(540 + k * 42, hy);
+    ctx.lineTo(540 + k * 215, H);
+    ctx.stroke();
+  }
+  const scroll = (t * 1.4) % 1;
+  for (let r = 0; r < 10; r++) {
+    const d = (r + scroll) / 10;
+    const yy = hy + Math.pow(d, 1.8) * (H - hy);
+    ctx.beginPath(); ctx.moveTo(0, yy); ctx.lineTo(W, yy); ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function lerpColor(hexA, hexB, f) {
+  const a = parseInt(hexA.slice(1), 16), b = parseInt(hexB.slice(1), 16);
+  const r = Math.round(lerp((a >> 16) & 255, (b >> 16) & 255, f));
+  const g = Math.round(lerp((a >> 8) & 255, (b >> 8) & 255, f));
+  const bl = Math.round(lerp(a & 255, b & 255, f));
+  return `rgb(${r},${g},${bl})`;
+}
+
+function drawTopHud(t) {
+  const x = 96, y = 206, w = 888, h = 76;
+  ctx.save();
+  pillPath(ctx, x + 5, y + 7, w, h, 22); ctx.fillStyle = 'rgba(0,0,0,0.45)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 22); ctx.fillStyle = '#1E293B'; ctx.fill();
+  ctx.lineWidth = 4.5; ctx.strokeStyle = CYAN; ctx.stroke();
+
+  // Left Badge: SQ-01 BETA
+  pillPath(ctx, x + 12, y + 12, 232, 52, 14); ctx.fillStyle = GOLD; ctx.fill();
+  ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{s}', 24);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText('SQ-01 · BETA', x + 128, y + 39);
+
+  // Level indicators (1, 2, BOSS)
+  const stage = t < CUES[0] ? 0 : (t < CUES[1] ? 1 : (t < CUES[2] ? 2 : (t < CUES[3] ? 3 : 4)));
+  const lvls = ['L1', 'L2', 'BOSS'];
+  lvls.forEach((lb, idx) => {
+    const lx = x + 280 + idx * 112;
+    const active = stage === idx + 1;
+    const cleared = stage > idx + 1;
+    pillPath(ctx, lx, y + 14, 96, 48, 12);
+    ctx.fillStyle = cleared ? EMERALD : (active ? (idx === 2 ? CRIMSON : CYAN) : '#334155');
+    ctx.fill();
+    ctx.fillStyle = (cleared || active) ? INK : '#CBD5E1';
+    ctx.font = FONT_UI.replace('{s}', 22);
+    ctx.fillText(lb, lx + 48, y + 39);
+  });
+
+  // Live XP score ticker
+  let xp = 0;
+  if (t >= 10.65 && t < 15.72) xp = Math.round(lerp(0, 250, easeOut(prog(t, 10.65, 11.4))));
+  else if (t >= 15.72 && t < 22.42) xp = Math.round(lerp(250, 650, easeOut(prog(t, 15.72, 16.4))));
+  else if (t >= 22.42) xp = Math.round(lerp(650, 1999, easeOut(prog(t, 22.42, 23.4))));
+  ctx.textAlign = 'right';
+  ctx.fillStyle = GOLD;
+  ctx.font = FONT_UI.replace('{s}', 27);
+  ctx.fillText(`${String(xp).padStart(4, '0')} XP`, x + w - 24, y + 40);
+  ctx.restore();
+  claim('hud_bar', 'text', x - 8, y - 8, w + 16, h + 16);
+}
+
+function drawBanner(id, text, bg, fg, appearAt, t, rot = -0.014) {
+  const ep = back(prog(t, appearAt, appearAt + 0.25));
+  const bx = W / 2, by = 352;
+  ctx.save();
+  ctx.font = FONT_UI.replace('{s}', 31);
+  const w = clamp(ctx.measureText(text).width + 76, 360, 880), h = 68;
+  ctx.translate(bx, by); ctx.rotate(rot); ctx.scale(0.82 + 0.18 * ep, 0.82 + 0.18 * ep);
+  pillPath(ctx, -w / 2 + 5, -h / 2 + 7, w, h, 18); ctx.fillStyle = 'rgba(0,0,0,0.45)'; ctx.fill();
+  pillPath(ctx, -w / 2, -h / 2, w, h, 18); ctx.fillStyle = bg; ctx.fill();
+  ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText(text, 0, 2);
+  ctx.restore();
+  claim(id, 'text', bx - w / 2 - 12, by - h / 2 - 12, w + 24, h + 24);
+}
+
+function drawMidPill(id, label, valueText, ratio, accent, x, y, w, h, showBar = true) {
+  ctx.save();
+  pillPath(ctx, x + 5, y + 8, w, h, 22); ctx.fillStyle = 'rgba(0,0,0,0.45)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 22); ctx.fillStyle = '#1E293B'; ctx.fill();
+  ctx.lineWidth = 4.5; ctx.strokeStyle = accent; ctx.stroke();
+  ctx.textBaseline = 'middle';
+  if (showBar) {
+    let fs = 25; ctx.font = FONT_UI.replace('{s}', fs);
+    while (fs > 18 && ctx.measureText(label + '   ' + valueText).width > w - 60) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+    ctx.textAlign = 'left'; ctx.fillStyle = PAPER; ctx.fillText(label, x + 28, y + 34);
+    ctx.textAlign = 'right'; ctx.fillStyle = accent; ctx.fillText(valueText, x + w - 28, y + 34);
+    pillPath(ctx, x + 26, y + 60, w - 52, 28, 12); ctx.fillStyle = '#0F172A'; ctx.fill();
+    pillPath(ctx, x + 26, y + 60, Math.max(26, (w - 52) * clamp(ratio)), 28, 12); ctx.fillStyle = accent; ctx.fill();
+  } else {
+    let fs = 29; ctx.font = FONT_UI.replace('{s}', fs);
+    while (fs > 20 && ctx.measureText(label).width > w - 54) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+    ctx.textAlign = 'center'; ctx.fillStyle = accent; ctx.fillText(label, x + w / 2, y + h / 2 + 2);
+  }
+  ctx.restore();
+  claim(id, 'text', x - 8, y - 8, w + 16, h + 16);
+}
+
+function drawMascotByte(x, y, scale, t, mood = 'idle', pointAngle = -0.3) {
+  const bob = Math.sin(t * 5.2) * 7;
+  ctx.save();
+  ctx.translate(x, y + bob);
+  ctx.scale(scale, scale);
+
+  // Soft floor ellipse
+  ctx.beginPath(); ctx.ellipse(0, 148 - bob, 86, 18, 0, 0, Math.PI * 2);
+  ctx.fillStyle = 'rgba(0,0,0,0.36)'; ctx.fill();
+
+  // Hoodie body
+  pillPath(ctx, -64, 24, 128, 114, 34);
+  ctx.fillStyle = mood === 'victory' ? EMERALD : INDIGO; ctx.fill();
+  ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
+
+  // Hoodie neon zipper/stripe
+  ctx.fillStyle = GOLD; ctx.fillRect(-7, 36, 14, 96);
+  ctx.strokeStyle = INK; ctx.lineWidth = 3.5; ctx.strokeRect(-7, 36, 14, 96);
+
+  // Left & Right Arms
+  const drawArm = (sx, sy, ang, handCol = '#FDBA74') => {
+    ctx.save(); ctx.translate(sx, sy); ctx.rotate(ang);
+    pillPath(ctx, -14, 0, 28, 68, 14);
+    ctx.fillStyle = mood === 'victory' ? EMERALD : INDIGO; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.beginPath(); ctx.arc(0, 74, 17, 0, Math.PI * 2);
+    ctx.fillStyle = handCol; ctx.fill(); ctx.stroke();
+    ctx.restore();
+  };
+  if (mood === 'victory') {
+    drawArm(-66, 36, 2.3 + Math.sin(t * 8) * 0.12);
+    drawArm(66, 36, -2.3 - Math.sin(t * 8) * 0.12);
+  } else {
+    drawArm(-66, 40, 0.35 + Math.sin(t * 4) * 0.08);
+    drawArm(66, 40, pointAngle + Math.sin(t * 6) * 0.06);
+  }
+
+  // Head
+  ctx.beginPath(); ctx.arc(0, -34, 66, 0, Math.PI * 2);
+  ctx.fillStyle = '#FDBA74'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
+
+  // Spiky dark gamer hair
+  ctx.beginPath();
+  ctx.moveTo(-66, -38); ctx.lineTo(-70, -82); ctx.lineTo(-34, -76);
+  ctx.lineTo(-10, -106); ctx.lineTo(18, -82); ctx.lineTo(52, -98);
+  ctx.lineTo(68, -42); ctx.quadraticCurveTo(0, -76, -66, -38);
+  ctx.closePath(); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 5.5; ctx.strokeStyle = INK; ctx.stroke();
+
+  // Over-ear neon headphones
+  pillPath(ctx, -82, -58, 22, 54, 10); ctx.fillStyle = CYAN; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+  pillPath(ctx, 60, -58, 22, 54, 10); ctx.fillStyle = CYAN; ctx.fill(); ctx.stroke();
+
+  // Visor / Expressive eyes
+  pillPath(ctx, -48, -52, 96, 34, 14);
+  ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = CYAN; ctx.stroke();
+  if (mood === 'victory') {
+    // Happy ^ ^ eyes
+    ctx.strokeStyle = GOLD; ctx.lineWidth = 5.5;
+    [-22, 22].forEach(ex => {
+      ctx.beginPath(); ctx.moveTo(ex - 11, -30); ctx.quadraticCurveTo(ex, -46, ex + 11, -30); ctx.stroke();
+    });
+  } else if (mood === 'nervous') {
+    // Wide alert eyes
+    [-22, 22].forEach(ex => {
+      ctx.beginPath(); ctx.arc(ex, -35, 11, 0, Math.PI * 2); ctx.fillStyle = CRIMSON; ctx.fill();
+      ctx.beginPath(); ctx.arc(ex + 3, -37, 4, 0, Math.PI * 2); ctx.fillStyle = PAPER; ctx.fill();
+    });
+    // Sweat drop
+    const swy = -62 + (t * 25) % 24;
+    ctx.beginPath(); ctx.moveTo(54, swy); ctx.quadraticCurveTo(64, swy + 18, 54, swy + 22); ctx.quadraticCurveTo(44, swy + 18, 54, swy);
+    ctx.fillStyle = CYAN; ctx.fill();
+  } else {
+    [-22, 22].forEach(ex => {
+      ctx.beginPath(); ctx.arc(ex, -35, 9, 0, Math.PI * 2); ctx.fillStyle = CYAN; ctx.fill();
+      ctx.beginPath(); ctx.arc(ex + 3, -37, 3.5, 0, Math.PI * 2); ctx.fillStyle = PAPER; ctx.fill();
+    });
+  }
+
+  // Mouth expression
+  ctx.strokeStyle = INK; ctx.lineWidth = 5;
+  if (mood === 'victory') {
+    ctx.beginPath(); ctx.arc(0, -6, 18, 0.1, Math.PI - 0.1); ctx.fillStyle = CRIMSON; ctx.fill(); ctx.stroke();
+  } else if (mood === 'nervous') {
+    ctx.beginPath(); ctx.ellipse(0, -4, 12, 9, 0, 0, Math.PI * 2); ctx.fillStyle = '#7F1D1D'; ctx.fill(); ctx.stroke();
+  } else {
+    ctx.beginPath(); ctx.moveTo(-14, -6); ctx.quadraticCurveTo(0, 6, 16, -8); ctx.stroke();
+  }
+
+  // Trophy above Byte in Victory
+  if (mood === 'victory') {
+    const ty = -148;
+    ctx.save(); ctx.translate(0, ty);
+    ctx.fillStyle = GOLD; ctx.strokeStyle = INK; ctx.lineWidth = 5;
+    ctx.beginPath(); ctx.moveTo(-34, -28); ctx.lineTo(34, -28); ctx.lineTo(20, 14); ctx.lineTo(-20, 14); ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.fillRect(-8, 14, 16, 16); ctx.strokeRect(-8, 14, 16, 16);
+    pillPath(ctx, -24, 28, 48, 14, 6); ctx.fill(); ctx.stroke();
+    ctx.restore();
+  }
+  ctx.restore();
+}
+
+function drawTargetCircle(cx, cy, r, ringRatio, col, label, flashP = 0, isBoss = false, t = 0) {
+  ctx.save();
+  ctx.translate(cx, cy);
+
+  // Expanding tap hit shockwave
+  if (flashP > 0 && flashP < 1) {
+    const rr = lerp(r, r * 2.5, easeOut(flashP));
+    ctx.beginPath(); ctx.arc(0, 0, rr, 0, Math.PI * 2);
+    ctx.lineWidth = 10 * (1 - flashP);
+    ctx.strokeStyle = `rgba(250, 204, 21, ${(1 - flashP).toFixed(2)})`;
+    ctx.stroke();
+  }
+
+  // Osu-style shrinking approach circle
+  if (ringRatio > 1.01) {
+    ctx.beginPath(); ctx.arc(0, 0, r * ringRatio, 0, Math.PI * 2);
+    ctx.lineWidth = 7; ctx.strokeStyle = isBoss ? GOLD : col; ctx.stroke();
+  }
+
+  // Outer glow
+  ctx.beginPath(); ctx.arc(0, 0, r + 14, 0, Math.PI * 2);
+  ctx.fillStyle = isBoss ? 'rgba(244,63,94,0.28)' : 'rgba(34,211,238,0.24)'; ctx.fill();
+
+  // Boss Golden Crown above target
+  if (isBoss) {
+    ctx.save(); ctx.translate(0, -r - 22);
+    ctx.beginPath();
+    ctx.moveTo(-36, 14); ctx.lineTo(-42, -16); ctx.lineTo(-16, 2);
+    ctx.lineTo(0, -24); ctx.lineTo(16, 2); ctx.lineTo(42, -16); ctx.lineTo(36, 14);
+    ctx.closePath(); ctx.fillStyle = GOLD; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.restore();
+  }
+
+  // Core Circle
+  ctx.beginPath(); ctx.arc(0, 0, r, 0, Math.PI * 2);
+  ctx.fillStyle = col; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke();
+
+  // Inner ring & crosshair ticks
+  ctx.beginPath(); ctx.arc(0, 0, r * 0.78, 0, Math.PI * 2);
+  ctx.lineWidth = 4; ctx.strokeStyle = PAPER; ctx.stroke();
+  ctx.rotate(t * (isBoss ? 2.8 : 1.1));
+  for (let k = 0; k < 4; k++) {
+    ctx.rotate(Math.PI / 2);
+    ctx.beginPath(); ctx.moveTo(r * 0.80, 0); ctx.lineTo(r * 0.96, 0);
+    ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+  }
+  ctx.rotate(-t * (isBoss ? 2.8 : 1.1));
+
+  // Center prompt text (auto-fit inside inner ring)
+  ctx.fillStyle = INK;
+  let fs = 34;
+  ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 16 && ctx.measureText(label).width > r * 1.24) {
+    fs--;
+    ctx.font = FONT_UI.replace('{s}', fs);
+  }
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText(label, 0, 2);
+  ctx.restore();
+}
+
+function drawVectorIcon(kind, cx, cy, s, col) {
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.scale(s, s);
+  ctx.lineWidth = 3.5; ctx.strokeStyle = INK;
+  if (kind === 'heart') {
+    ctx.beginPath();
+    ctx.moveTo(0, 12);
+    ctx.bezierCurveTo(-18, -2, -18, -16, -6, -16);
+    ctx.bezierCurveTo(-1, -16, 0, -10, 0, -10);
+    ctx.bezierCurveTo(0, -10, 1, -16, 6, -16);
+    ctx.bezierCurveTo(18, -16, 18, -2, 0, 12);
+    ctx.closePath(); ctx.fillStyle = col; ctx.fill(); ctx.stroke();
+  } else if (kind === 'thumbs') {
+    ctx.fillStyle = col;
+    ctx.beginPath(); ctx.rect(-15, -2, 8, 16); ctx.fill(); ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(-7, -2); ctx.lineTo(-2, -15); ctx.lineTo(3, -15); ctx.lineTo(3, -4);
+    ctx.lineTo(14, -4); ctx.lineTo(12, 14); ctx.lineTo(-7, 14);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+  } else if (kind === 'bell') {
+    ctx.fillStyle = col;
+    ctx.beginPath();
+    ctx.moveTo(-13, 8); ctx.quadraticCurveTo(-12, -12, 0, -14);
+    ctx.quadraticCurveTo(12, -12, 13, 8); ctx.lineTo(16, 12); ctx.lineTo(-16, 12);
+    ctx.closePath(); ctx.fill(); ctx.stroke();
+    ctx.beginPath(); ctx.arc(0, 15, 4, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function drawThumbPointer(x, y, pressed = false, angle = -0.35) {
+  ctx.save();
+  ctx.translate(x, y + (pressed ? 10 : 0));
+  ctx.rotate(angle);
+  ctx.scale(pressed ? 0.88 : 1.0, pressed ? 0.88 : 1.0);
+  // Crisp comic hand cursor tapping
+  ctx.fillStyle = '#FDBA74'; ctx.strokeStyle = INK; ctx.lineWidth = 5.5;
+  pillPath(ctx, -18, 0, 36, 76, 18); ctx.fill(); ctx.stroke();
+  pillPath(ctx, -36, 42, 72, 54, 20); ctx.fill(); ctx.stroke();
+  // Tap spark when pressed
+  if (pressed) {
+    ctx.strokeStyle = GOLD; ctx.lineWidth = 5;
+    for (let k = 0; k < 5; k++) {
+      const a = -Math.PI + (k * Math.PI) / 4;
+      ctx.beginPath(); ctx.moveTo(Math.cos(a) * 26, Math.sin(a) * 26);
+      ctx.lineTo(Math.cos(a) * 44, Math.sin(a) * 44); ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+
+function drawTornPaperCaptions(t) {
+  const page = CAPTION_PAGES.find(p => t >= p.start && t < p.end);
+  if (!page) return;
+  const capY = 1418; let fs = 45, spaceW = 22;
+  ctx.save(); ctx.font = FONT_UI.replace('{s}', fs);
+  let ww = page.words.map(w => ctx.measureText(w.text.toUpperCase()).width);
+  let tot = ww.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, page.words.length - 1);
+  if (tot > 800) {
+    const s = 800 / tot; fs = Math.floor(fs * s); spaceW = Math.max(15, Math.round(spaceW * s));
+    ctx.font = FONT_UI.replace('{s}', fs); ww = page.words.map(w => ctx.measureText(w.text.toUpperCase()).width);
+    tot = ww.reduce((a, b) => a + b, 0) + spaceW * Math.max(0, page.words.length - 1);
+  }
+  const boxW = tot + 88, boxH = fs + 46, bx = W / 2 - boxW / 2, by = capY - boxH / 2;
+  const ep = back(prog(t, page.start, page.start + 0.13));
+  ctx.translate(W / 2, capY); ctx.rotate(-0.015); ctx.scale(0.92 + 0.08 * ep, 0.92 + 0.08 * ep); ctx.translate(-W / 2, -capY);
+  const torn = (ox, oy) => {
+    ctx.beginPath(); ctx.moveTo(bx + ox, by + oy); ctx.lineTo(bx + boxW + ox, by + oy);
+    for (let k = 1; k <= 5; k++) ctx.lineTo(bx + boxW + ox + (k % 2 ? 7 : -9), by + (boxH * k) / 6 + oy);
+    ctx.lineTo(bx + boxW + ox, by + boxH + oy); ctx.lineTo(bx + ox, by + boxH + oy);
+    for (let k = 5; k >= 1; k--) ctx.lineTo(bx + ox + (k % 2 ? -7 : 9), by + (boxH * k) / 6 + oy);
+    ctx.closePath();
+  };
+  torn(6, 10); ctx.fillStyle = 'rgba(0,0,0,0.42)'; ctx.fill();
+  torn(0, 0); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.stroke();
+  let cx = W / 2 - tot / 2; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+  for (let i = 0; i < page.words.length; i++) {
+    const w = page.words[i], active = t >= w.start && t <= w.end + 0.06, spoken = t >= w.start;
+    ctx.fillStyle = active ? (w.hi === 'GOLD' ? GOLD_WARM : CRIMSON) : (spoken ? INK : '#64748B');
+    ctx.fillText(w.text.toUpperCase(), cx, capY + 2); cx += ww[i] + spaceW;
+  }
+  ctx.restore();
+  claim('caption', 'text', bx - 14, by - 12, boxW + 28, boxH + 24);
+}
+
+function drawUnlockCard(id, iconKind, iconCol, title, sub, bg, x, y, w, h, p) {
+  ctx.save();
+  ctx.translate(x + w / 2, y + h / 2); ctx.scale(0.8 + 0.2 * p, 0.8 + 0.2 * p); ctx.translate(-(x + w / 2), -(y + h / 2));
+  pillPath(ctx, x + 5, y + 7, w, h, 20); ctx.fillStyle = 'rgba(0,0,0,0.4)'; ctx.fill();
+  pillPath(ctx, x, y, w, h, 20); ctx.fillStyle = bg; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+  drawVectorIcon(iconKind, x + w / 2, y + 36, 1.35, iconCol);
+  ctx.fillStyle = INK; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.font = FONT_UI.replace('{s}', 23); ctx.fillText(title, x + w / 2, y + 84);
+  ctx.font = FONT_UI.replace('{s}', 18); ctx.fillStyle = '#1E293B'; ctx.fillText(sub, x + w / 2, y + 114);
+  ctx.restore();
+  claim(id, 'text', x - 6, y - 6, w + 12, h + 12);
+}
+
+function draw(frame) {
+  const t = frame / FPS;
+  LAYOUT = [];
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+
+  const mode = (t >= CUES[2] && t < CUES[3]) ? 'boss' : (t >= CUES[3] ? 'victory' : 'normal');
+  drawSynthBg(t, mode);
+  drawTopHud(t);
+
+  if (t < CUES[0]) {
+    // BEAT 1: Hook & Boot
+    drawBanner('banner_1', '99% LOG LEVEL 3 FAIL KARTE HAIN!', CRIMSON, PAPER, 0.12, t);
+    const pulseR = 1 + 0.08 * Math.sin(t * 7);
+    const approach = 1.9 - 0.9 * ((t * 0.9) % 1);
+    drawTargetCircle(665, 725, 96 * pulseR, approach, CYAN, 'TAP!', 0, false, t);
+    drawMascotByte(270, 795, 1.38, t, 'idle', -1.25);
+    drawThumbPointer(690, 760 + Math.sin(t * 6) * 20, Math.sin(t * 6) < -0.75);
+    claim('arena_1', 'keep', 140, 560, 760, 440);
+    drawMidPill('mid_1', 'MISSION: BEAT 3 LEVELS TO UNLOCK LOOT', '', 0, GOLD, 130, 1148, 820, 96, false);
+
+  } else if (t < CUES[1]) {
+    // BEAT 2: LEVEL 1 — Center Double-Tap Shield (+Like Zone Hint)
+    drawBanner('banner_2', 'LEVEL 1 · FAST DOUBLE TAP!', GOLD, INK, CUES[0], t);
+    const hit1 = t >= 9.65, hit2 = t >= 10.42;
+    const approach = hit2 ? 1.0 : lerp(2.1, 1.0, easeOut(prog(t, CUES[0] + 0.4, 10.42)));
+    const flash = hit2 ? prog(t, 10.42, 11.45) : (hit1 ? prog(t, 9.65, 10.35) : 0);
+    const cCol = hit2 ? EMERALD : CYAN;
+    drawTargetCircle(540, 740, 104, approach, cCol, hit2 ? 'SHIELD ON!' : '2X TAP!', flash, false, t);
+
+    // Floating double-tap heart burst when charged
+    if (t >= 10.42) {
+      const hp = easeOut(prog(t, 10.42, 11.8));
+      [-1, 1].forEach((dir, k) => {
+        ctx.save();
+        const hx = 540 + dir * lerp(75, 220, hp), hy = 680 - hp * (120 + k * 24);
+        ctx.globalAlpha = 1 - hp * 0.35;
+        drawVectorIcon('heart', hx, hy, 1.55, CRIMSON);
+        ctx.restore();
+      });
+    } else {
+      const tapping = (t >= 9.50 && t <= 9.80) || (t >= 10.25 && t <= 10.55);
+      drawThumbPointer(565, 785, tapping);
+    }
+    drawMascotByte(205, 815, 1.15, t, 'idle', -1.2);
+    claim('arena_2', 'keep', 100, 560, 740, 440);
+
+    const chRatio = hit2 ? 1.0 : (hit1 ? 0.52 : lerp(0.08, 0.25, prog(t, CUES[0], 9.6)));
+    drawMidPill('mid_2', 'POWER SHIELD (DOUBLE TAP)', hit2 ? '100% CHARGED!' : 'TAP CENTER 2X', chRatio, hit2 ? EMERALD : CYAN, 130, 1148, 820, 104, true);
+
+  } else if (t < CUES[2]) {
+    // BEAT 3: LEVEL 2 — Dash to Right-Side Like Column!
+    drawBanner('banner_3', 'LEVEL 2 · RIGHT SIDE PAKDO!', CYAN, INK, CUES[1], t);
+    const pMove = prog(t, CUES[1] + 0.35, 14.55);
+    let tx = 540, ty = 740;
+    if (pMove < 0.35) {
+      const u = easeInOut(pMove / 0.35);
+      tx = lerp(540, 270, u); ty = lerp(740, 560, u);
+    } else if (pMove < 0.7) {
+      const u = easeInOut((pMove - 0.35) / 0.35);
+      tx = lerp(270, 690, u); ty = lerp(560, 530, u);
+    } else {
+      const u = easeInOut((pMove - 0.7) / 0.3);
+      tx = lerp(690, 865, u); ty = lerp(530, 955, u);
+    }
+
+    // Comet Dash Trail
+    ctx.save();
+    ctx.beginPath(); ctx.moveTo(540, 740); ctx.lineTo(270, 560); ctx.lineTo(690, 530); ctx.lineTo(tx, ty);
+    ctx.strokeStyle = 'rgba(34,211,238,0.45)'; ctx.lineWidth = 10; ctx.setLineDash([18, 12]); ctx.stroke();
+    ctx.restore();
+
+    const caught = t >= 15.72;
+    const flash = caught ? prog(t, 15.72, 16.75) : 0;
+    drawTargetCircle(tx, ty, 88, caught ? 1.0 : lerp(1.9, 1.0, prog(t, 14.55, 15.72)), caught ? GOLD : CYAN, caught ? '2X HIT!' : 'TAP!', flash, false, t);
+
+    // Arrow guiding toward Shorts Right Like Rail once locked
+    if (pMove >= 0.92 && !caught) {
+      const pulse = Math.sin(t * 14) * 10;
+      ctx.save(); ctx.fillStyle = GOLD; ctx.font = FONT_UI.replace('{s}', 36);
+      ctx.textAlign = 'right'; ctx.fillText('QUICK! →', tx - 108 + pulse, ty + 10); ctx.restore();
+    }
+    if (t >= 14.6 && t < 16.1) {
+      drawThumbPointer(tx + 18, ty + 34, t >= 15.65 && t <= 15.95);
+    }
+    drawMascotByte(250, 805, 1.25, t, 'idle', -0.9);
+    claim('arena_3', 'keep', 120, 440, 840, 630);
+    drawMidPill('mid_3', 'REFLEX DASH SPEED', caught ? 'AWESOME COMBO 2X!' : 'LOCK RIGHT TARGET!', caught ? 1.0 : 0.65, GOLD, 130, 1148, 820, 104, true);
+
+  } else if (t < CUES[3]) {
+    // BEAT 4: FINAL BOSS — Escapes down to Bottom-Left SUBSCRIBE Pill (x=305, y=1665)!
+    drawBanner('banner_4', 'FINAL BOSS · MISS = GAME OVER!', CRIMSON, PAPER, CUES[2], t);
+    const pt = prog(t, CUES[2] + 0.3, 21.35);
+    let bx = 540, by = 720;
+    if (t < 19.35) {
+      bx = 540 + Math.sin(t * 36) * 14;
+      by = 720 + Math.cos(t * 30) * 10;
+    } else if (t < 20.15) {
+      const u = easeInOut(prog(t, 19.35, 20.15));
+      bx = lerp(540, 260, u); by = lerp(720, 940, u);
+    } else if (t < 21.30) {
+      const u = easeInOut(prog(t, 20.15, 21.30));
+      bx = lerp(260, 305, u); by = lerp(940, 1665, u);
+    } else {
+      bx = 305; by = 1665;
+    }
+
+    // Glowing Laser Drop Trajectory into Bottom-Left Subscribe Zone
+    if (t >= 20.10) {
+      ctx.save();
+      ctx.beginPath(); ctx.moveTo(260, 940); ctx.lineTo(bx, by);
+      ctx.strokeStyle = 'rgba(250,204,21,0.55)'; ctx.lineWidth = 10; ctx.setLineDash([20, 14]); ctx.stroke();
+      ctx.restore();
+    }
+
+    // Pulsing arcade lock-on bracket in Bottom-Left Subscribe hot-zone
+    if (t >= 20.85) {
+      const pulse = 0.55 + 0.45 * Math.sin(t * 14);
+      ctx.save();
+      ctx.strokeStyle = `rgba(250, 204, 21, ${pulse.toFixed(2)})`;
+      ctx.lineWidth = 6; ctx.setLineDash([16, 10]);
+      pillPath(ctx, 185, 1555, 240, 220, 36); ctx.stroke();
+      ctx.restore();
+    }
+
+    const hitBoss = t >= 22.38;
+    const bossFlash = hitBoss ? prog(t, 22.38, 22.60) * 4 : 0;
+    const ring = t >= 21.25 && !hitBoss ? lerp(2.0, 1.0, easeOut(prog(t, 21.25, 22.38))) : 1.35;
+    drawTargetCircle(bx, by, 86, ring, hitBoss ? EMERALD : CRIMSON, hitBoss ? '+1000!' : 'TAP NOW!', clamp(bossFlash), true, t);
+    if (by >= 1530) claim('boss_sub_zone', 'keep', 180, 1525, 250, 265);
+
+    if (t >= 21.25) {
+      const closing = prog(t, 21.25, 22.38);
+      const px = lerp(520, 330, easeOut(closing)), py = lerp(1760, 1705, easeOut(closing));
+      drawThumbPointer(px, py, hitBoss);
+    }
+
+    drawMascotByte(760, 770, 1.35, t, 'nervous', 0.4);
+    claim('arena_4', 'keep', 440, 560, 500, 440);
+    drawMidPill('mid_4', hitBoss ? 'CRITICAL BOSS HIT!' : 'BOSS TARGET DROPPING NEECHE!', hitBoss ? 'GG!!' : 'HP: 1 / 1', hitBoss ? 0.0 : 1.0, hitBoss ? EMERALD : CRIMSON, 130, 1148, 820, 104, true);
+
+  } else {
+    // BEAT 5: VICTORY REVEAL + COMMENT QUEST
+    drawBanner('banner_5', 'GG BHAI! SIDE QUEST COMPLETE!', GOLD, INK, CUES[3], t, -0.01);
+
+    // Celebratory Confetti Rain
+    const cols = [CYAN, GOLD, CRIMSON, EMERALD, PAPER];
+    for (let i = 0; i < 36; i++) {
+      const cx = (hash2(i, 7) * 980 + 50 + Math.sin(t * 3 + i) * 40);
+      const cy = 380 + ((t - CUES[3]) * (180 + hash2(i, 19) * 160) + hash2(i, 31) * 650) % 720;
+      ctx.save(); ctx.translate(cx, cy); ctx.rotate(t * 5 + i);
+      ctx.fillStyle = cols[i % cols.length]; ctx.fillRect(-10, -6, 20, 12);
+      ctx.restore();
+    }
+
+    drawMascotByte(540, 690, 1.45, t, 'victory', 0);
+    claim('arena_5', 'keep', 360, 440, 360, 450);
+
+    const pL = back(prog(t, CUES[3] + 0.35, CUES[3] + 0.75));
+    const pR = back(prog(t, CUES[3] + 0.75, CUES[3] + 1.15));
+    drawUnlockCard('card_like', 'thumbs', GOLD, 'LIKE SHIELD', 'DOUBLE-TAP UNLOCKED', CYAN, 115, 920, 405, 145, pL);
+    drawUnlockCard('card_sub', 'bell', CRIMSON, 'SUBSCRIBE BOSS', 'TAP TRAP CLEARED!', GOLD, 560, 920, 405, 145, pR);
+
+    drawMidPill('mid_5', 'COMMENT "GG" FOR SIDE QUEST #02!', '', 0, EMERALD, 115, 1148, 850, 96, false);
+  }
+
+  drawTornPaperCaptions(t);
+  window.LAYOUT = LAYOUT;
+}
+
+window.draw = draw; window.FRAMES = FRAMES; window.FPS = FPS; window.CUES = CUES;
+function buildScore(ac) {
+  const T0 = ac.currentTime + (ac instanceof OfflineAudioContext ? 0 : 0.05);
+  const g = ac.createGain(); g.gain.setValueAtTime(0.05, T0); g.gain.linearRampToValueAtTime(0, T0 + DUR); g.connect(ac.destination);
+  [261.63, 329.63, 392.00].forEach(f => { const o = ac.createOscillator(); o.type = 'triangle'; o.frequency.value = f; o.connect(g); o.start(T0); o.stop(T0 + DUR); });
+}
+window.SCORE = buildScore;
+if (!new URLSearchParams(location.search).has('render')) {
+  let start = performance.now();
+  const loop = () => { draw(Math.floor(((performance.now() - start) / 1000) * FPS) % FRAMES); requestAnimationFrame(loop); }; loop();
+  addEventListener('click', () => { const ac = new AudioContext(); window.SCORE(ac); start = performance.now() + 50; }, { once: true });
+}
+</script>
+</body>
+</html>

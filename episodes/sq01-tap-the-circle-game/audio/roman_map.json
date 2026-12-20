@@ -1,0 +1,488 @@
+[
+  {
+    "deva": "साइड",
+    "roman": "SIDE",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "क्वेस्ट",
+    "roman": "QUEST",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "बीटा",
+    "roman": "BETA!",
+    "hi": "CRIMSON",
+    "break": true
+  },
+  {
+    "deva": "निन्यानवे",
+    "roman": "99%",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "परसेंट",
+    "roman": "percent",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "लोग",
+    "roman": "log",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "लेवल",
+    "roman": "Level",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "तीन",
+    "roman": "3",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "फेल",
+    "roman": "fail",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "करते",
+    "roman": "karte",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "हैं",
+    "roman": "hain,",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "रेडी",
+    "roman": "Ready?",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "स्क्रीन",
+    "roman": "Screen",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "वाला",
+    "roman": "wala",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "सर्कल",
+    "roman": "circle",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "टैप",
+    "roman": "TAP",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "करो",
+    "roman": "karo!",
+    "hi": "CRIMSON",
+    "break": true
+  },
+  {
+    "deva": "लेवल",
+    "roman": "LEVEL",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "वन",
+    "roman": "1!",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "पहले",
+    "roman": "Pehle",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "सेंटर",
+    "roman": "center",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "सर्कल",
+    "roman": "circle",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "पर",
+    "roman": "par",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "फास्ट",
+    "roman": "fast",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "डबल",
+    "roman": "DOUBLE",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "टैप",
+    "roman": "TAP",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "मारो",
+    "roman": "maaro!",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "पावर",
+    "roman": "Power",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "शील्ड",
+    "roman": "shield",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "फुल",
+    "roman": "full",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "चार्ज",
+    "roman": "CHARGE!",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "लेवल",
+    "roman": "LEVEL",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "टू",
+    "roman": "2!",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "सर्कल",
+    "roman": "Circle",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "भाग",
+    "roman": "bhaag",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "रहा",
+    "roman": "raha",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "है",
+    "roman": "hai,",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "राइट",
+    "roman": "RIGHT",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "साइड",
+    "roman": "side",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "में",
+    "roman": "mein",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "क्विक",
+    "roman": "quick",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "टैप",
+    "roman": "TAP",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "पकड़ो",
+    "roman": "pakdo!",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "ऑसम",
+    "roman": "AWESOME",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "कॉम्बो",
+    "roman": "COMBO!",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "फाइनल",
+    "roman": "FINAL",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "बॉस",
+    "roman": "BOSS!",
+    "hi": "CRIMSON",
+    "break": true
+  },
+  {
+    "deva": "अगर",
+    "roman": "Agar",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "ये",
+    "roman": "ye",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "मिस",
+    "roman": "MISS",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "हुआ",
+    "roman": "hua",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "तो",
+    "roman": "toh",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "गेम",
+    "roman": "GAME",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "ओवर",
+    "roman": "OVER!",
+    "hi": "CRIMSON",
+    "break": true
+  },
+  {
+    "deva": "टारगेट",
+    "roman": "Target",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "नीचे",
+    "roman": "NEECHE",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "जा",
+    "roman": "jaa",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "रहा",
+    "roman": "raha",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "है",
+    "roman": "hai...",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "टैप",
+    "roman": "TAP",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "नाउ",
+    "roman": "NOW!",
+    "hi": "CRIMSON",
+    "break": true
+  },
+  {
+    "deva": "जीजी",
+    "roman": "GG",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "भाई",
+    "roman": "BHAI!",
+    "hi": "GOLD",
+    "break": true
+  },
+  {
+    "deva": "सर्कल",
+    "roman": "Circle",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "ने",
+    "roman": "ne",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "तुमसे",
+    "roman": "tumse",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "लाइक",
+    "roman": "LIKE",
+    "hi": "CRIMSON",
+    "break": false
+  },
+  {
+    "deva": "और",
+    "roman": "aur",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "सब्सक्राइब",
+    "roman": "SUBSCRIBE",
+    "hi": "CRIMSON",
+    "break": true
+  },
+  {
+    "deva": "बटन",
+    "roman": "button",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "दबवा",
+    "roman": "dabwa",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "दिया",
+    "roman": "diya!",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "अब",
+    "roman": "Ab",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "कमेंट्स",
+    "roman": "comments",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "में",
+    "roman": "mein",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "जीजी",
+    "roman": "GG",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "लिखो",
+    "roman": "likho!",
+    "hi": null,
+    "break": true
+  },
+  {
+    "deva": "नेक्स्ट",
+    "roman": "Next",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "क्वेस्ट",
+    "roman": "Quest",
+    "hi": "GOLD",
+    "break": false
+  },
+  {
+    "deva": "रेडी",
+    "roman": "ready",
+    "hi": null,
+    "break": false
+  },
+  {
+    "deva": "है",
+    "roman": "hai!",
+    "hi": null,
+    "break": true
+  }
+]

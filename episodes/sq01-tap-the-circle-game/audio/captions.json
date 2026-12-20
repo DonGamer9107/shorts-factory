@@ -1,0 +1,680 @@
+[
+  {
+    "start": 0.092,
+    "end": 1.226,
+    "words": [
+      {
+        "text": "SIDE",
+        "start": 0.092,
+        "end": 0.421,
+        "hi": "GOLD"
+      },
+      {
+        "text": "QUEST",
+        "start": 0.431,
+        "end": 0.728,
+        "hi": "GOLD"
+      },
+      {
+        "text": "BETA!",
+        "start": 0.728,
+        "end": 1.109,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 1.226,
+    "end": 2.529,
+    "words": [
+      {
+        "text": "99%",
+        "start": 1.226,
+        "end": 1.808,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "percent",
+        "start": 1.808,
+        "end": 2.253,
+        "hi": null
+      },
+      {
+        "text": "log",
+        "start": 2.253,
+        "end": 2.529,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 2.529,
+    "end": 3.705,
+    "words": [
+      {
+        "text": "Level",
+        "start": 2.529,
+        "end": 2.878,
+        "hi": "GOLD"
+      },
+      {
+        "text": "3",
+        "start": 2.889,
+        "end": 3.122,
+        "hi": "GOLD"
+      },
+      {
+        "text": "fail",
+        "start": 3.143,
+        "end": 3.366,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "karte",
+        "start": 3.419,
+        "end": 3.705,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 3.705,
+    "end": 4.033,
+    "words": [
+      {
+        "text": "hain,",
+        "start": 3.705,
+        "end": 3.927,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 4.033,
+    "end": 4.532,
+    "words": [
+      {
+        "text": "Ready?",
+        "start": 4.033,
+        "end": 4.372,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 5.212,
+    "end": 6.356,
+    "words": [
+      {
+        "text": "Screen",
+        "start": 5.212,
+        "end": 5.604,
+        "hi": null
+      },
+      {
+        "text": "wala",
+        "start": 5.604,
+        "end": 5.922,
+        "hi": null
+      },
+      {
+        "text": "circle",
+        "start": 5.922,
+        "end": 6.356,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 6.356,
+    "end": 7.08,
+    "words": [
+      {
+        "text": "TAP",
+        "start": 6.356,
+        "end": 6.621,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "karo!",
+        "start": 6.642,
+        "end": 6.949,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 7.471,
+    "end": 8.171,
+    "words": [
+      {
+        "text": "LEVEL",
+        "start": 7.471,
+        "end": 7.853,
+        "hi": "GOLD"
+      },
+      {
+        "text": "1!",
+        "start": 7.853,
+        "end": 8.054,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 8.171,
+    "end": 9.272,
+    "words": [
+      {
+        "text": "Pehle",
+        "start": 8.171,
+        "end": 8.488,
+        "hi": null
+      },
+      {
+        "text": "center",
+        "start": 8.488,
+        "end": 8.87,
+        "hi": "GOLD"
+      },
+      {
+        "text": "circle",
+        "start": 8.87,
+        "end": 9.262,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 9.272,
+    "end": 9.452,
+    "words": [
+      {
+        "text": "par",
+        "start": 9.272,
+        "end": 9.452,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 9.452,
+    "end": 10.893,
+    "words": [
+      {
+        "text": "fast",
+        "start": 9.452,
+        "end": 9.802,
+        "hi": null
+      },
+      {
+        "text": "DOUBLE",
+        "start": 9.855,
+        "end": 10.173,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "TAP",
+        "start": 10.173,
+        "end": 10.448,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "maaro!",
+        "start": 10.448,
+        "end": 10.829,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 10.893,
+    "end": 11.793,
+    "words": [
+      {
+        "text": "Power",
+        "start": 10.893,
+        "end": 11.243,
+        "hi": "GOLD"
+      },
+      {
+        "text": "shield",
+        "start": 11.243,
+        "end": 11.539,
+        "hi": "GOLD"
+      },
+      {
+        "text": "full",
+        "start": 11.539,
+        "end": 11.762,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 11.793,
+    "end": 12.22,
+    "words": [
+      {
+        "text": "CHARGE!",
+        "start": 11.793,
+        "end": 12.09,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 12.612,
+    "end": 13.237,
+    "words": [
+      {
+        "text": "LEVEL",
+        "start": 12.612,
+        "end": 12.973,
+        "hi": "GOLD"
+      },
+      {
+        "text": "2!",
+        "start": 12.973,
+        "end": 13.195,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 13.237,
+    "end": 14.604,
+    "words": [
+      {
+        "text": "Circle",
+        "start": 13.237,
+        "end": 13.651,
+        "hi": null
+      },
+      {
+        "text": "bhaag",
+        "start": 13.651,
+        "end": 13.915,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "raha",
+        "start": 13.915,
+        "end": 14.18,
+        "hi": null
+      },
+      {
+        "text": "hai,",
+        "start": 14.18,
+        "end": 14.392,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 14.604,
+    "end": 15.356,
+    "words": [
+      {
+        "text": "RIGHT",
+        "start": 14.604,
+        "end": 14.901,
+        "hi": "GOLD"
+      },
+      {
+        "text": "side",
+        "start": 14.911,
+        "end": 15.176,
+        "hi": "GOLD"
+      },
+      {
+        "text": "mein",
+        "start": 15.197,
+        "end": 15.356,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 15.356,
+    "end": 16.394,
+    "words": [
+      {
+        "text": "quick",
+        "start": 15.356,
+        "end": 15.6,
+        "hi": null
+      },
+      {
+        "text": "TAP",
+        "start": 15.61,
+        "end": 15.875,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "pakdo!",
+        "start": 15.875,
+        "end": 16.256,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 16.394,
+    "end": 17.28,
+    "words": [
+      {
+        "text": "AWESOME",
+        "start": 16.394,
+        "end": 16.701,
+        "hi": "GOLD"
+      },
+      {
+        "text": "COMBO!",
+        "start": 16.712,
+        "end": 17.146,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 17.668,
+    "end": 18.473,
+    "words": [
+      {
+        "text": "FINAL",
+        "start": 17.668,
+        "end": 18.071,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "BOSS!",
+        "start": 18.071,
+        "end": 18.399,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 18.473,
+    "end": 19.384,
+    "words": [
+      {
+        "text": "Agar",
+        "start": 18.473,
+        "end": 18.738,
+        "hi": null
+      },
+      {
+        "text": "ye",
+        "start": 18.738,
+        "end": 18.887,
+        "hi": null
+      },
+      {
+        "text": "MISS",
+        "start": 18.887,
+        "end": 19.12,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "hua",
+        "start": 19.12,
+        "end": 19.384,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 19.384,
+    "end": 19.554,
+    "words": [
+      {
+        "text": "toh",
+        "start": 19.384,
+        "end": 19.554,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 19.554,
+    "end": 20.296,
+    "words": [
+      {
+        "text": "GAME",
+        "start": 19.554,
+        "end": 19.829,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "OVER!",
+        "start": 19.861,
+        "end": 20.147,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 20.296,
+    "end": 21.524,
+    "words": [
+      {
+        "text": "Target",
+        "start": 20.296,
+        "end": 20.762,
+        "hi": "GOLD"
+      },
+      {
+        "text": "NEECHE",
+        "start": 20.772,
+        "end": 21.111,
+        "hi": "GOLD"
+      },
+      {
+        "text": "jaa",
+        "start": 21.122,
+        "end": 21.27,
+        "hi": null
+      },
+      {
+        "text": "raha",
+        "start": 21.27,
+        "end": 21.524,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 21.524,
+    "end": 21.853,
+    "words": [
+      {
+        "text": "hai...",
+        "start": 21.524,
+        "end": 21.726,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 21.853,
+    "end": 22.58,
+    "words": [
+      {
+        "text": "TAP",
+        "start": 21.853,
+        "end": 22.128,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "NOW!",
+        "start": 22.128,
+        "end": 22.446,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 22.968,
+    "end": 23.881,
+    "words": [
+      {
+        "text": "GG",
+        "start": 22.968,
+        "end": 23.382,
+        "hi": "GOLD"
+      },
+      {
+        "text": "BHAI!",
+        "start": 23.381,
+        "end": 23.721,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 24.529,
+    "end": 25.461,
+    "words": [
+      {
+        "text": "Circle",
+        "start": 24.529,
+        "end": 24.952,
+        "hi": null
+      },
+      {
+        "text": "ne",
+        "start": 24.952,
+        "end": 25.069,
+        "hi": null
+      },
+      {
+        "text": "tumse",
+        "start": 25.09,
+        "end": 25.461,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 25.461,
+    "end": 26.615,
+    "words": [
+      {
+        "text": "LIKE",
+        "start": 25.461,
+        "end": 25.768,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "aur",
+        "start": 25.768,
+        "end": 25.948,
+        "hi": null
+      },
+      {
+        "text": "SUBSCRIBE",
+        "start": 25.948,
+        "end": 26.615,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 26.615,
+    "end": 27.887,
+    "words": [
+      {
+        "text": "button",
+        "start": 26.615,
+        "end": 26.954,
+        "hi": null
+      },
+      {
+        "text": "dabwa",
+        "start": 26.954,
+        "end": 27.293,
+        "hi": "GOLD"
+      },
+      {
+        "text": "diya!",
+        "start": 27.293,
+        "end": 27.59,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 27.887,
+    "end": 28.565,
+    "words": [
+      {
+        "text": "Ab",
+        "start": 27.887,
+        "end": 28.014,
+        "hi": null
+      },
+      {
+        "text": "comments",
+        "start": 28.035,
+        "end": 28.406,
+        "hi": "GOLD"
+      },
+      {
+        "text": "mein",
+        "start": 28.406,
+        "end": 28.554,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 28.565,
+    "end": 29.37,
+    "words": [
+      {
+        "text": "GG",
+        "start": 28.565,
+        "end": 28.904,
+        "hi": "GOLD"
+      },
+      {
+        "text": "likho!",
+        "start": 28.967,
+        "end": 29.253,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 29.37,
+    "end": 30.817,
+    "words": [
+      {
+        "text": "Next",
+        "start": 29.37,
+        "end": 29.698,
+        "hi": null
+      },
+      {
+        "text": "Quest",
+        "start": 29.719,
+        "end": 29.995,
+        "hi": "GOLD"
+      },
+      {
+        "text": "ready",
+        "start": 29.995,
+        "end": 30.302,
+        "hi": null
+      },
+      {
+        "text": "hai!",
+        "start": 30.302,
+        "end": 30.577,
+        "hi": null
+      }
+    ]
+  }
+]
