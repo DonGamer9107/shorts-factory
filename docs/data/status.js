@@ -2,18 +2,18 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-20T15:28:16Z",
-  "generated_at_ist": "2026-12-20 20:58:16 IST",
+  "generated_at_utc": "2026-12-20T19:40:20Z",
+  "generated_at_ist": "2026-12-21 01:10:20 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "19:30",
   "horizon_end_ist": "2027-01-31T19:30:00+05:30",
   "summary": {
     "total_episodes": 43,
     "published": 1,
-    "queued_to_zapier": 0,
-    "ready": 15,
+    "queued_to_zapier": 1,
+    "ready": 14,
     "planned": 27,
-    "released_on_github": 1,
+    "released_on_github": 2,
     "heygen_hero_count": 2,
     "ready_runway_end_ist": "2027-01-04T19:30:00+05:30",
     "next_upcoming": {
@@ -21,7 +21,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep01-tuta-hua-watch",
       "title": "Broken Watch, Full Heart",
       "publish_at_ist": "2026-12-21T19:30:00+05:30",
-      "status": "ready"
+      "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
       "reset_date": "2026-12-31",
@@ -38,16 +38,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 50643893287,
+        "id": 50670927869,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-20T15:28:03Z",
-        "created_at_ist": "2026-12-20 20:58:03 IST",
-        "updated_at_ist": "2026-12-20 20:58:11 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50643893287"
+        "created_at": "2026-12-20T19:40:07Z",
+        "created_at_ist": "2026-12-21 01:10:07 IST",
+        "updated_at_ist": "2026-12-21 01:10:15 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50670927869"
       }
     },
     {
@@ -65,16 +65,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/shorts-factory.yml",
       "last_run": {
-        "id": 50581232945,
+        "id": 50651346845,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
         "status": "completed",
         "conclusion": "success",
-        "event": "push",
-        "created_at": "2026-12-20T04:32:07Z",
-        "created_at_ist": "2026-12-20 10:02:07 IST",
-        "updated_at_ist": "2026-12-20 10:08:30 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50581232945"
+        "event": "schedule",
+        "created_at": "2026-12-20T16:37:17Z",
+        "created_at_ist": "2026-12-20 22:07:17 IST",
+        "updated_at_ist": "2026-12-20 22:10:04 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50651346845"
       }
     },
     {
@@ -124,15 +124,39 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
-      "id": 50643893287,
+      "id": 50670927869,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-20T19:40:07Z",
+      "created_at_ist": "2026-12-21 01:10:07 IST",
+      "updated_at_ist": "2026-12-21 01:10:15 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50670927869"
+    },
+    {
+      "id": 50651346845,
+      "name": "Build & Release Short for Zapier",
+      "file": "shorts-factory.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-20T16:37:17Z",
+      "created_at_ist": "2026-12-20 22:07:17 IST",
+      "updated_at_ist": "2026-12-20 22:10:04 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50651346845"
+    },
+    {
+      "id": 50643893287,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-20T15:28:03Z",
       "created_at_ist": "2026-12-20 20:58:03 IST",
-      "updated_at_ist": "2026-12-20 20:58:11 IST",
+      "updated_at_ist": "2026-12-20 20:58:21 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50643893287"
     },
     {
@@ -149,6 +173,43 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     }
   ],
   "releases": [
+    {
+      "tag": "short-ep01-ep01-tuta-hua-watch",
+      "name": "Broken Watch, Full Heart",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep01-ep01-tuta-hua-watch",
+      "published_at": "2026-12-20T16:39:59Z",
+      "published_at_ist": "2026-12-20 22:09:59 IST",
+      "episode_id": "ep01",
+      "slug": "ep01-tuta-hua-watch",
+      "publish_at_ist": "2026-12-21T19:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep01-tuta-hua-watch.mp4",
+        "bytes": 3894393,
+        "duration_s": 29.82,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.03",
+          "tp_dbtp": "-1.33",
+          "lra": "2.10"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 116.95,
+          "luma_min": 45.36,
+          "luma_max": 187.49,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep01-tuta-hua-watch_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep01-ep01-tuta-hua-watch/ep01-tuta-hua-watch.mp4",
+      "mp4_bytes": 3894393,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep01-ep01-tuta-hua-watch/ep01-tuta-hua-watch_contact_sheet.jpg"
+    },
     {
       "tag": "short-ep00-ep00-kabir-hidden-truth",
       "name": "Kabir's Hidden Truth (Asli Sach)",
@@ -188,6 +249,24 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     }
   ],
   "commits": [
+    {
+      "sha": "1e1321dd7b5884c8ad25a85108b74c64539a0cda",
+      "short_sha": "1e1321d",
+      "date_iso": "2026-12-20T16:40:00Z",
+      "date_ist": "2026-12-20 22:10:00 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(schedule): mark ep01-tuta-hua-watch queued_to_zapier [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1e1321dd7b5884c8ad25a85108b74c64539a0cda"
+    },
+    {
+      "sha": "cb1b560a5daa048d4ffefae9b42de0057bbc23cc",
+      "short_sha": "cb1b560",
+      "date_iso": "2026-12-20T15:28:16Z",
+      "date_ist": "2026-12-20 20:58:16 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/cb1b560a5daa048d4ffefae9b42de0057bbc23cc"
+    },
     {
       "sha": "37a6264f7a4b8530ce4a242997a74a697abfacdb",
       "short_sha": "37a6264",
@@ -305,6 +384,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "feat(english): convert ep01-ep42 & pipeline defaults to natural English + update dashboard [skip ci]",
       "detail": "37a6264 · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/37a6264f7a4b8530ce4a242997a74a697abfacdb"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-20T16:40:00Z",
+      "timestamp_ist": "2026-12-20 22:10:00 IST",
+      "title": "chore(schedule): mark ep01-tuta-hua-watch queued_to_zapier [skip ci]",
+      "detail": "1e1321d · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1e1321dd7b5884c8ad25a85108b74c64539a0cda"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-20T16:39:59Z",
+      "timestamp_ist": "2026-12-20 22:09:59 IST",
+      "title": "Release short-ep01-ep01-tuta-hua-watch published",
+      "detail": "29.82s · LUFS -14.03 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep01-ep01-tuta-hua-watch"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-20T15:28:16Z",
+      "timestamp_ist": "2026-12-20 20:58:16 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "cb1b560 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/cb1b560a5daa048d4ffefae9b42de0057bbc23cc"
     },
     {
       "kind": "commit",
@@ -507,7 +610,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep01-tuta-hua-watch",
       "title": "Broken Watch, Full Heart",
       "yt_title": "Why the Guard's Watch Stayed Stuck at 10:10 Every Day | Story #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-21T19:30:00+05:30",
       "publish_at_utc": "2026-12-21T14:00:00Z",
       "pillar": "story",
@@ -532,13 +635,36 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "release": {
         "tag": "short-ep01-ep01-tuta-hua-watch",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep01-ep01-tuta-hua-watch",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep01-ep01-tuta-hua-watch/ep01-tuta-hua-watch.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep01-ep01-tuta-hua-watch/ep01-tuta-hua-watch_contact_sheet.jpg",
+        "published_at_ist": "2026-12-20 22:09:59 IST"
       },
-      "qa": null,
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep01-tuta-hua-watch.mp4",
+        "bytes": 3894393,
+        "duration_s": 29.82,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.03",
+          "tp_dbtp": "-1.33",
+          "lra": "2.10"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 116.95,
+          "luma_min": 45.36,
+          "luma_max": 187.49,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep01-tuta-hua-watch_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
