@@ -2,18 +2,18 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-21T17:33:44Z",
-  "generated_at_ist": "2026-12-21 23:03:44 IST",
+  "generated_at_utc": "2026-12-21T23:51:37Z",
+  "generated_at_ist": "2026-12-22 05:21:37 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "19:30",
   "horizon_end_ist": "2027-02-28T19:30:00+05:30",
   "summary": {
     "total_episodes": 71,
     "published": 1,
-    "queued_to_zapier": 1,
-    "ready": 18,
+    "queued_to_zapier": 2,
+    "ready": 17,
     "planned": 51,
-    "released_on_github": 2,
+    "released_on_github": 3,
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-08T19:30:00+05:30",
     "next_upcoming": {
@@ -21,7 +21,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep02-do-rupaye-ki-chalk",
       "title": "The Two-Inch Chalk Box",
       "publish_at_ist": "2026-12-22T19:30:00+05:30",
-      "status": "ready"
+      "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
       "reset_date": "2026-12-31",
@@ -38,16 +38,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 50859106650,
+        "id": 50929249303,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-21T17:33:33Z",
-        "created_at_ist": "2026-12-21 23:03:33 IST",
-        "updated_at_ist": "2026-12-21 23:03:40 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50859106650"
+        "created_at": "2026-12-21T23:51:26Z",
+        "created_at_ist": "2026-12-22 05:21:26 IST",
+        "updated_at_ist": "2026-12-22 05:21:34 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50929249303"
       }
     },
     {
@@ -56,7 +56,18 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "cadence": "09:00 UTC (14:30 IST) daily",
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/auto-produce-episodes.yml",
-      "last_run": null
+      "last_run": {
+        "id": 50869345724,
+        "name": "Auto-Produce Next Shorts Buffer",
+        "file": "auto-produce-episodes.yml",
+        "status": "completed",
+        "conclusion": "success",
+        "event": "schedule",
+        "created_at": "2026-12-21T18:27:37Z",
+        "created_at_ist": "2026-12-21 23:57:37 IST",
+        "updated_at_ist": "2026-12-21 23:58:15 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50869345724"
+      }
     },
     {
       "id": "daily-release",
@@ -65,16 +76,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/shorts-factory.yml",
       "last_run": {
-        "id": 50651346845,
+        "id": 50894042559,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
         "status": "completed",
         "conclusion": "success",
         "event": "schedule",
-        "created_at": "2026-12-20T16:37:17Z",
-        "created_at_ist": "2026-12-20 22:07:17 IST",
-        "updated_at_ist": "2026-12-20 22:10:04 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50651346845"
+        "created_at": "2026-12-21T20:39:46Z",
+        "created_at_ist": "2026-12-22 02:09:46 IST",
+        "updated_at_ist": "2026-12-22 02:13:15 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50894042559"
       }
     },
     {
@@ -124,15 +135,51 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
-      "id": 50859106650,
+      "id": 50929249303,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-21T23:51:26Z",
+      "created_at_ist": "2026-12-22 05:21:26 IST",
+      "updated_at_ist": "2026-12-22 05:21:34 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50929249303"
+    },
+    {
+      "id": 50894042559,
+      "name": "Build & Release Short for Zapier",
+      "file": "shorts-factory.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-21T20:39:46Z",
+      "created_at_ist": "2026-12-22 02:09:46 IST",
+      "updated_at_ist": "2026-12-22 02:13:15 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50894042559"
+    },
+    {
+      "id": 50869345724,
+      "name": "Auto-Produce Next Shorts Buffer",
+      "file": "auto-produce-episodes.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-21T18:27:37Z",
+      "created_at_ist": "2026-12-21 23:57:37 IST",
+      "updated_at_ist": "2026-12-21 23:58:15 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50869345724"
+    },
+    {
+      "id": 50859106650,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-21T17:33:33Z",
       "created_at_ist": "2026-12-21 23:03:33 IST",
-      "updated_at_ist": "2026-12-21 23:03:40 IST",
+      "updated_at_ist": "2026-12-21 23:03:49 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50859106650"
     },
     {
@@ -222,6 +269,43 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "releases": [
     {
+      "tag": "short-ep02-ep02-do-rupaye-ki-chalk",
+      "name": "The Two-Inch Chalk Box",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep02-ep02-do-rupaye-ki-chalk",
+      "published_at": "2026-12-21T20:43:10Z",
+      "published_at_ist": "2026-12-22 02:13:10 IST",
+      "episode_id": "ep02",
+      "slug": "ep02-do-rupaye-ki-chalk",
+      "publish_at_ist": "2026-12-22T19:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep02-do-rupaye-ki-chalk.mp4",
+        "bytes": 2624987,
+        "duration_s": 30.2,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.12",
+          "tp_dbtp": "-1.26",
+          "lra": "3.70"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 105.7,
+          "luma_min": 48.08,
+          "luma_max": 179.41,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep02-do-rupaye-ki-chalk_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep02-ep02-do-rupaye-ki-chalk/ep02-do-rupaye-ki-chalk.mp4",
+      "mp4_bytes": 2624987,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep02-ep02-do-rupaye-ki-chalk/ep02-do-rupaye-ki-chalk_contact_sheet.jpg"
+    },
+    {
       "tag": "short-ep01-ep01-tuta-hua-watch",
       "name": "Broken Watch, Full Heart",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep01-ep01-tuta-hua-watch",
@@ -297,6 +381,24 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     }
   ],
   "commits": [
+    {
+      "sha": "063ecc24db43f2b4e710d47d43825ff5e71197e6",
+      "short_sha": "063ecc2",
+      "date_iso": "2026-12-21T20:43:11Z",
+      "date_ist": "2026-12-22 02:13:11 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(schedule): mark ep02-do-rupaye-ki-chalk queued_to_zapier [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/063ecc24db43f2b4e710d47d43825ff5e71197e6"
+    },
+    {
+      "sha": "08098de6946909447f181b341a77d523bf7fb897",
+      "short_sha": "08098de",
+      "date_iso": "2026-12-21T17:33:45Z",
+      "date_ist": "2026-12-21 23:03:45 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/08098de6946909447f181b341a77d523bf7fb897"
+    },
     {
       "sha": "5fe1d8e4aea1f2f4f1b5bebbb3e65b9d6d2de446",
       "short_sha": "5fe1d8e",
@@ -472,6 +574,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "updates_feed": [
     {
       "kind": "commit",
+      "timestamp": "2026-12-21T20:43:11Z",
+      "timestamp_ist": "2026-12-22 02:13:11 IST",
+      "title": "chore(schedule): mark ep02-do-rupaye-ki-chalk queued_to_zapier [skip ci]",
+      "detail": "063ecc2 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/063ecc24db43f2b4e710d47d43825ff5e71197e6"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-21T20:43:10Z",
+      "timestamp_ist": "2026-12-22 02:13:10 IST",
+      "title": "Release short-ep02-ep02-do-rupaye-ki-chalk published",
+      "detail": "30.2s · LUFS -14.12 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep02-ep02-do-rupaye-ki-chalk"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-21T17:33:45Z",
+      "timestamp_ist": "2026-12-21 23:03:45 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "08098de · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/08098de6946909447f181b341a77d523bf7fb897"
+    },
+    {
+      "kind": "commit",
       "timestamp": "2026-12-21T15:32:06+05:30",
       "timestamp_ist": "2026-12-21 15:32:06 IST",
       "title": "feat(slate+hooks): upgrade Frame-0 hooks and replan ep11-ep70 outlier slate through Feb 2027 [skip ci]",
@@ -581,22 +707,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "feat(beta): add Side Quests registry and SQ01 Tap-the-Circle Boss game Short [skip ci]",
       "detail": "c24a783 · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/c24a7834aa1c9ef35cdbe19f71d35e76094b59a2"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-20T10:02:00+05:30",
-      "timestamp_ist": "2026-12-20 10:02:00 IST",
-      "title": "feat(ci): trigger YouTube scheduler automatically via GitHub New Release (zero secrets)",
-      "detail": "b812bd3 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/b812bd331f573fa208f40661cb9f28366c1b33f9"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-20T04:38:22Z",
-      "timestamp_ist": "2026-12-20 10:08:22 IST",
-      "title": "chore(schedule): mark ep00-kabir-hidden-truth queued_to_zapier [skip ci]",
-      "detail": "6b38b87 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/6b38b87592c50926fc27883fb70b3402e9db34c1"
     },
     {
       "kind": "release",
@@ -773,7 +883,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep02-do-rupaye-ki-chalk",
       "title": "The Two-Inch Chalk Box",
       "yt_title": "Why Our Teacher Hid Broken Two-Inch Chalk Pieces in His Pocket #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-22T19:30:00+05:30",
       "publish_at_utc": "2026-12-22T14:00:00Z",
       "pillar": "story",
@@ -798,13 +908,36 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "release": {
         "tag": "short-ep02-ep02-do-rupaye-ki-chalk",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep02-ep02-do-rupaye-ki-chalk",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep02-ep02-do-rupaye-ki-chalk/ep02-do-rupaye-ki-chalk.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep02-ep02-do-rupaye-ki-chalk/ep02-do-rupaye-ki-chalk_contact_sheet.jpg",
+        "published_at_ist": "2026-12-22 02:13:10 IST"
       },
-      "qa": null,
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep02-do-rupaye-ki-chalk.mp4",
+        "bytes": 2624987,
+        "duration_s": 30.2,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.12",
+          "tp_dbtp": "-1.26",
+          "lra": "3.70"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 105.7,
+          "luma_min": 48.08,
+          "luma_max": 179.41,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep02-do-rupaye-ki-chalk_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
