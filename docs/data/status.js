@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-20T22:55:35Z",
-  "generated_at_ist": "2026-12-21 04:25:35 IST",
+  "generated_at_utc": "2026-12-21T01:40:17Z",
+  "generated_at_ist": "2026-12-21 07:10:17 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "19:30",
   "horizon_end_ist": "2027-01-31T19:30:00+05:30",
@@ -38,16 +38,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 50691413747,
+        "id": 50708987211,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-20T22:55:25Z",
-        "created_at_ist": "2026-12-21 04:25:25 IST",
-        "updated_at_ist": "2026-12-21 04:25:32 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50691413747"
+        "created_at": "2026-12-21T01:40:08Z",
+        "created_at_ist": "2026-12-21 07:10:08 IST",
+        "updated_at_ist": "2026-12-21 07:10:14 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50708987211"
       }
     },
     {
@@ -124,15 +124,27 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
-      "id": 50691413747,
+      "id": 50708987211,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-21T01:40:08Z",
+      "created_at_ist": "2026-12-21 07:10:08 IST",
+      "updated_at_ist": "2026-12-21 07:10:14 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50708987211"
+    },
+    {
+      "id": 50691413747,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-20T22:55:25Z",
       "created_at_ist": "2026-12-21 04:25:25 IST",
-      "updated_at_ist": "2026-12-21 04:25:32 IST",
+      "updated_at_ist": "2026-12-21 04:25:40 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50691413747"
     },
     {
@@ -261,6 +273,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     }
   ],
   "commits": [
+    {
+      "sha": "ca551653369e83de6f7305dc58d4bc7261080ae8",
+      "short_sha": "ca55165",
+      "date_iso": "2026-12-20T22:55:36Z",
+      "date_ist": "2026-12-21 04:25:36 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/ca551653369e83de6f7305dc58d4bc7261080ae8"
+    },
     {
       "sha": "cf4e62f4457d69df1e6f2a55b8cd01ec2d68007c",
       "short_sha": "cf4e62f",
@@ -400,6 +421,14 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "updates_feed": [
     {
       "kind": "commit",
+      "timestamp": "2026-12-20T22:55:36Z",
+      "timestamp_ist": "2026-12-21 04:25:36 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "ca55165 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/ca551653369e83de6f7305dc58d4bc7261080ae8"
+    },
+    {
+      "kind": "commit",
       "timestamp": "2026-12-20T20:20:17+05:30",
       "timestamp_ist": "2026-12-20 20:20:17 IST",
       "title": "feat(english): convert ep01-ep42 & pipeline defaults to natural English + update dashboard [skip ci]",
@@ -525,14 +554,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "feat(ep02): add Do Rupaye Ki Chalk + CI release guard + tested Zapier workflow",
       "detail": "a21634e · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/a21634e4de3af41c7ce08f0d8a09144049fa8fdf"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-19T22:04:55+05:30",
-      "timestamp_ist": "2026-12-19 22:04:55 IST",
-      "title": "chore: scaffold shorts-factory with ep00 Kabir and ep01 Tuta Hua Watch",
-      "detail": "1e74e17 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1e74e178582f5040cc81e74a77cfbc74bf970cca"
     }
   ],
   "roadmap": {
