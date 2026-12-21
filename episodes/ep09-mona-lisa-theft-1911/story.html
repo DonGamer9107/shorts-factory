@@ -159,7 +159,7 @@ function draw(frame) {
     // SHOT 1: Louvre 1911 before fame + sudden theft hook!
     const bg = ctx.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#451A03'); bg.addColorStop(1, '#1E1B4B');
     ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
-    drawFactBadge('badge_1911', 'AUG 21, 1911 · LOUVRE MUSEUM', W / 2, 238, GOLD_BRIGHT, INK, -0.02);
+    drawFactBadge('badge_1911', 'STOLEN = FAMOUS!', W / 2, 238, GOLD_BRIGHT, INK, -0.02);
     const fadeOut = t >= 4.2 ? prog(t, CUES[0] - 1.5, CUES[0] - 0.5) : 0;
     drawPaintingFrame(W / 2, 740, 1.32, fadeOut > 0.7);
     claim('paint_s1', 'keep', 310, 440, 460, 600);

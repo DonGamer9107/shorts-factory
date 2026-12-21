@@ -1,0 +1,434 @@
+[
+  {
+    "start": 0.1,
+    "end": 1.571,
+    "words": [
+      {
+        "text": "Ever",
+        "start": 0.1,
+        "end": 0.453,
+        "hi": null
+      },
+      {
+        "text": "wondered",
+        "start": 0.492,
+        "end": 1.198,
+        "hi": null
+      },
+      {
+        "text": "why",
+        "start": 1.277,
+        "end": 1.542,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.571,
+    "end": 2.944,
+    "words": [
+      {
+        "text": "PIPES",
+        "start": 1.571,
+        "end": 2.012,
+        "hi": "GOLD"
+      },
+      {
+        "text": "make",
+        "start": 2.062,
+        "end": 2.415,
+        "hi": null
+      },
+      {
+        "text": "giant",
+        "start": 2.454,
+        "end": 2.895,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 2.944,
+    "end": 4.513,
+    "words": [
+      {
+        "text": "U-TURNS",
+        "start": 2.944,
+        "end": 3.474,
+        "hi": "GOLD"
+      },
+      {
+        "text": "across",
+        "start": 3.533,
+        "end": 4.062,
+        "hi": null
+      },
+      {
+        "text": "flat",
+        "start": 4.121,
+        "end": 4.474,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 4.513,
+    "end": 5.354,
+    "words": [
+      {
+        "text": "ground?!",
+        "start": 4.513,
+        "end": 5.194,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 5.82,
+    "end": 6.975,
+    "words": [
+      {
+        "text": "It’s",
+        "start": 5.82,
+        "end": 6.08,
+        "hi": null
+      },
+      {
+        "text": "NOT",
+        "start": 6.109,
+        "end": 6.369,
+        "hi": "GOLD"
+      },
+      {
+        "text": "to",
+        "start": 6.397,
+        "end": 6.571,
+        "hi": null
+      },
+      {
+        "text": "slow",
+        "start": 6.59,
+        "end": 6.936,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 6.975,
+    "end": 8.803,
+    "words": [
+      {
+        "text": "flow",
+        "start": 6.975,
+        "end": 7.321,
+        "hi": null
+      },
+      {
+        "text": "straight",
+        "start": 7.36,
+        "end": 8.053,
+        "hi": null
+      },
+      {
+        "text": "steel",
+        "start": 8.13,
+        "end": 8.563,
+        "hi": null
+      },
+      {
+        "text": "is",
+        "start": 8.611,
+        "end": 8.784,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 8.803,
+    "end": 10.68,
+    "words": [
+      {
+        "text": "CHEAPER",
+        "start": 8.803,
+        "end": 9.409,
+        "hi": "GOLD"
+      },
+      {
+        "text": "and",
+        "start": 9.477,
+        "end": 9.737,
+        "hi": null
+      },
+      {
+        "text": "cleaner!",
+        "start": 9.765,
+        "end": 10.52,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 11.154,
+    "end": 12.767,
+    "words": [
+      {
+        "text": "Pump",
+        "start": 11.154,
+        "end": 11.541,
+        "hi": null
+      },
+      {
+        "text": "hot",
+        "start": 11.584,
+        "end": 11.875,
+        "hi": null
+      },
+      {
+        "text": "STEAM",
+        "start": 11.907,
+        "end": 12.391,
+        "hi": "GOLD"
+      },
+      {
+        "text": "and",
+        "start": 12.445,
+        "end": 12.735,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 12.767,
+    "end": 13.95,
+    "words": [
+      {
+        "text": "100m",
+        "start": 12.767,
+        "end": 13.154,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "of",
+        "start": 13.197,
+        "end": 13.391,
+        "hi": null
+      },
+      {
+        "text": "steel",
+        "start": 13.412,
+        "end": 13.896,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 13.95,
+    "end": 15.563,
+    "words": [
+      {
+        "text": "STRETCHES",
+        "start": 13.95,
+        "end": 14.821,
+        "hi": "GOLD"
+      },
+      {
+        "text": "INCHES",
+        "start": 14.918,
+        "end": 15.499,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 15.563,
+    "end": 16.47,
+    "words": [
+      {
+        "text": "longer!",
+        "start": 15.563,
+        "end": 16.31,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 16.943,
+    "end": 18.659,
+    "words": [
+      {
+        "text": "Locked",
+        "start": 16.943,
+        "end": 17.488,
+        "hi": null
+      },
+      {
+        "text": "pipes",
+        "start": 17.549,
+        "end": 18.003,
+        "hi": null
+      },
+      {
+        "text": "BUCKLE",
+        "start": 18.054,
+        "end": 18.599,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 18.659,
+    "end": 20.073,
+    "words": [
+      {
+        "text": "and",
+        "start": 18.659,
+        "end": 18.932,
+        "hi": null
+      },
+      {
+        "text": "SNAP",
+        "start": 18.962,
+        "end": 19.326,
+        "hi": "GOLD"
+      },
+      {
+        "text": "while",
+        "start": 19.366,
+        "end": 19.82,
+        "hi": null
+      },
+      {
+        "text": "a",
+        "start": 19.871,
+        "end": 20.053,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 20.073,
+    "end": 21.789,
+    "words": [
+      {
+        "text": "U-LOOP",
+        "start": 20.073,
+        "end": 20.527,
+        "hi": "GOLD"
+      },
+      {
+        "text": "flexes",
+        "start": 20.578,
+        "end": 21.123,
+        "hi": null
+      },
+      {
+        "text": "like",
+        "start": 21.183,
+        "end": 21.547,
+        "hi": null
+      },
+      {
+        "text": "a",
+        "start": 21.587,
+        "end": 21.769,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 21.789,
+    "end": 22.65,
+    "words": [
+      {
+        "text": "SPRING!",
+        "start": 21.789,
+        "end": 22.49,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 23.118,
+    "end": 25.036,
+    "words": [
+      {
+        "text": "ZERO",
+        "start": 23.118,
+        "end": 23.557,
+        "hi": "GOLD"
+      },
+      {
+        "text": "leaky",
+        "start": 23.606,
+        "end": 24.155,
+        "hi": null
+      },
+      {
+        "text": "seals!",
+        "start": 24.216,
+        "end": 24.954,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 25.036,
+    "end": 26.501,
+    "words": [
+      {
+        "text": "LIKE",
+        "start": 25.036,
+        "end": 25.475,
+        "hi": "GOLD"
+      },
+      {
+        "text": "&",
+        "start": 25.524,
+        "end": 25.744,
+        "hi": null
+      },
+      {
+        "text": "SUB",
+        "start": 25.768,
+        "end": 26.098,
+        "hi": "GOLD"
+      },
+      {
+        "text": "for",
+        "start": 26.134,
+        "end": 26.464,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 26.501,
+    "end": 28.453,
+    "words": [
+      {
+        "text": "BRITAIN’S",
+        "start": 26.501,
+        "end": 27.379,
+        "hi": "GOLD"
+      },
+      {
+        "text": "HALFTIME",
+        "start": 27.477,
+        "end": 28.356,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 28.453,
+    "end": 29.351,
+    "words": [
+      {
+        "text": "SURGE!",
+        "start": 28.453,
+        "end": 29.191,
+        "hi": "GOLD"
+      }
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "id": "ep19",
+  "slug": "ep19-why-pipes-never-straight",
+  "title": "Why Giant Industrial Pipes NEVER Go Straight (U-Loop Engineering)",
+  "duration_s": 30.8,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 16.54,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 5.3,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 10.63,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 16.42,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 22.67,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why Factory & Pipeline Tubes Have Giant U-Bends Instead of Going Straight! #shorts",
+    "description": "Ever wondered why PIPES make giant U-TURNS across flat ground?!\n\nVerified: Steel thermal linear expansion (~1.2e-5 /°C) lengthens hot 100m pipeline sections by 10+ cm; rigidly straight pipes generate massive axial stress that buckles supports or shears pump nozzles, while expansion U-loops deflect elastically without leaks.\n\nLIKE IF NEVER NOTICED · SUB FOR HALFTIME GRID SURGE!\n\n#shorts #engineering #thermalexpansion #civilengineering #sciencefacts",
+    "tags": [
+      "shorts",
+      "engineering",
+      "thermal expansion",
+      "civil engineering",
+      "science facts"
+    ],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en"
+  },
+  "instagram": {
+    "caption": "Why Giant Industrial Pipes NEVER Go Straight (U-Loop Engineering)\n\nDOES THE U-BEND HOLD STEAM, OR DO SOMETHING SMARTER?\nLIKE IF NEVER NOTICED · SUB FOR HALFTIME GRID SURGE!\n\n#Shorts #Storytime #ScienceFacts"
+  }
+}

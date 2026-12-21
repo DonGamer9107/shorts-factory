@@ -271,8 +271,8 @@ def build_snapshot(fetch_github=True):
     # HeyGen credit reset targets
     today_ist_date = now_ist.date()
     heygen_windows = [
-        {'reset_date': '2026-12-31', 'target_ep': 'ep12-papa-ki-purani-cycle', 'publish_date': '2027-01-01', 'note': 'New Year Special (Rajan voice swap)'},
-        {'reset_date': '2027-01-31', 'target_ep': 'ep42-jan-finale-blank-cheque / Season 2 Day 1', 'publish_date': '2027-01-31 / 2027-02-01', 'note': 'Month-end reset hero upgrade'},
+        {'reset_date': '2026-12-31', 'target_ep': 'ep12-papa-ki-purani-cycle', 'publish_date': '2027-01-01', 'note': 'New Year Special (English HeyGen Hero swap)'},
+        {'reset_date': '2027-01-31', 'target_ep': 'ep43-feb-opener-morning-express', 'publish_date': '2027-02-01', 'note': 'Season 2 Day 1 HeyGen Hero upgrade'},
     ]
     next_reset = next((w for w in heygen_windows if dt.date.fromisoformat(w['reset_date']) >= today_ist_date), heygen_windows[-1])
 

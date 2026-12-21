@@ -1,0 +1,466 @@
+{
+  "duration": 28.366,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Poke",
+      "start_time": 0.1,
+      "end_time": 0.35
+    },
+    {
+      "text": "a",
+      "start_time": 0.361,
+      "end_time": 0.421
+    },
+    {
+      "text": "hole",
+      "start_time": 0.407,
+      "end_time": 0.657
+    },
+    {
+      "text": "under",
+      "start_time": 0.668,
+      "end_time": 0.839
+    },
+    {
+      "text": "a",
+      "start_time": 0.85,
+      "end_time": 0.93
+    },
+    {
+      "text": "water",
+      "start_time": 0.941,
+      "end_time": 1.293
+    },
+    {
+      "text": "bottle",
+      "start_time": 1.305,
+      "end_time": 1.611
+    },
+    {
+      "text": "and",
+      "start_time": 1.623,
+      "end_time": 1.683
+    },
+    {
+      "text": "the",
+      "start_time": 1.68,
+      "end_time": 1.74
+    },
+    {
+      "text": "stream",
+      "start_time": 1.748,
+      "end_time": 2.089
+    },
+    {
+      "text": "weakens",
+      "start_time": 2.1,
+      "end_time": 2.395
+    },
+    {
+      "text": "as",
+      "start_time": 2.407,
+      "end_time": 2.498
+    },
+    {
+      "text": "water",
+      "start_time": 2.509,
+      "end_time": 2.805
+    },
+    {
+      "text": "drops",
+      "start_time": 2.816,
+      "end_time": 3.18
+    },
+    {
+      "text": "so",
+      "start_time": 3.407,
+      "end_time": 3.52
+    },
+    {
+      "text": "why",
+      "start_time": 3.532,
+      "end_time": 3.668
+    },
+    {
+      "text": "do",
+      "start_time": 3.68,
+      "end_time": 3.827
+    },
+    {
+      "text": "hourglasses",
+      "start_time": 3.839,
+      "end_time": 4.43
+    },
+    {
+      "text": "never",
+      "start_time": 4.441,
+      "end_time": 4.68
+    },
+    {
+      "text": "slow",
+      "start_time": 4.691,
+      "end_time": 5.055
+    },
+    {
+      "text": "pause",
+      "start_time": 5.205,
+      "end_time": 5.205
+    },
+    {
+      "text": "Water",
+      "start_time": 5.605,
+      "end_time": 5.957
+    },
+    {
+      "text": "obeys",
+      "start_time": 5.969,
+      "end_time": 6.298
+    },
+    {
+      "text": "Torricelli's",
+      "start_time": 6.31,
+      "end_time": 6.98
+    },
+    {
+      "text": "Law",
+      "start_time": 6.991,
+      "end_time": 7.298
+    },
+    {
+      "text": "meaning",
+      "start_time": 7.514,
+      "end_time": 7.798
+    },
+    {
+      "text": "pressure",
+      "start_time": 7.81,
+      "end_time": 8.15
+    },
+    {
+      "text": "drops",
+      "start_time": 8.162,
+      "end_time": 8.503
+    },
+    {
+      "text": "whenever",
+      "start_time": 8.514,
+      "end_time": 8.775
+    },
+    {
+      "text": "the",
+      "start_time": 8.787,
+      "end_time": 8.866
+    },
+    {
+      "text": "liquid",
+      "start_time": 8.878,
+      "end_time": 9.139
+    },
+    {
+      "text": "height",
+      "start_time": 9.15,
+      "end_time": 9.389
+    },
+    {
+      "text": "shrinks",
+      "start_time": 9.4,
+      "end_time": 9.73
+    },
+    {
+      "text": "above",
+      "start_time": 9.741,
+      "end_time": 9.957
+    },
+    {
+      "text": "the",
+      "start_time": 9.969,
+      "end_time": 10.037
+    },
+    {
+      "text": "exit",
+      "start_time": 10.048,
+      "end_time": 10.344
+    },
+    {
+      "text": "hole",
+      "start_time": 10.355,
+      "end_time": 10.707
+    },
+    {
+      "text": "pause",
+      "start_time": 10.857,
+      "end_time": 10.857
+    },
+    {
+      "text": "Sand",
+      "start_time": 11.257,
+      "end_time": 11.587
+    },
+    {
+      "text": "grains",
+      "start_time": 11.598,
+      "end_time": 11.848
+    },
+    {
+      "text": "work",
+      "start_time": 11.859,
+      "end_time": 12.064
+    },
+    {
+      "text": "completely",
+      "start_time": 12.075,
+      "end_time": 12.598
+    },
+    {
+      "text": "differently",
+      "start_time": 12.609,
+      "end_time": 13.098
+    },
+    {
+      "text": "because",
+      "start_time": 13.109,
+      "end_time": 13.382
+    },
+    {
+      "text": "friction",
+      "start_time": 13.393,
+      "end_time": 13.746
+    },
+    {
+      "text": "forces",
+      "start_time": 13.757,
+      "end_time": 14.143
+    },
+    {
+      "text": "grains",
+      "start_time": 14.155,
+      "end_time": 14.496
+    },
+    {
+      "text": "into",
+      "start_time": 14.507,
+      "end_time": 14.655
+    },
+    {
+      "text": "sideways",
+      "start_time": 14.666,
+      "end_time": 15.246
+    },
+    {
+      "text": "arches",
+      "start_time": 15.257,
+      "end_time": 15.609
+    },
+    {
+      "text": "bracing",
+      "start_time": 15.621,
+      "end_time": 16.064
+    },
+    {
+      "text": "against",
+      "start_time": 16.075,
+      "end_time": 16.371
+    },
+    {
+      "text": "the",
+      "start_time": 16.382,
+      "end_time": 16.442
+    },
+    {
+      "text": "glass",
+      "start_time": 16.45,
+      "end_time": 16.95
+    },
+    {
+      "text": "pause",
+      "start_time": 17.1,
+      "end_time": 17.1
+    },
+    {
+      "text": "Because",
+      "start_time": 17.5,
+      "end_time": 17.818
+    },
+    {
+      "text": "wall",
+      "start_time": 17.83,
+      "end_time": 18.068
+    },
+    {
+      "text": "friction",
+      "start_time": 18.08,
+      "end_time": 18.477
+    },
+    {
+      "text": "supports",
+      "start_time": 18.489,
+      "end_time": 18.92
+    },
+    {
+      "text": "most",
+      "start_time": 18.932,
+      "end_time": 19.239
+    },
+    {
+      "text": "of",
+      "start_time": 19.25,
+      "end_time": 19.31
+    },
+    {
+      "text": "the",
+      "start_time": 19.318,
+      "end_time": 19.378
+    },
+    {
+      "text": "sand",
+      "start_time": 19.386,
+      "end_time": 19.693
+    },
+    {
+      "text": "weight",
+      "start_time": 19.705,
+      "end_time": 19.932
+    },
+    {
+      "text": "bottom",
+      "start_time": 20.284,
+      "end_time": 20.58
+    },
+    {
+      "text": "pressure",
+      "start_time": 20.591,
+      "end_time": 20.898
+    },
+    {
+      "text": "locks",
+      "start_time": 20.909,
+      "end_time": 21.182
+    },
+    {
+      "text": "steady",
+      "start_time": 21.193,
+      "end_time": 21.591
+    },
+    {
+      "text": "until",
+      "start_time": 21.614,
+      "end_time": 21.83
+    },
+    {
+      "text": "the",
+      "start_time": 21.841,
+      "end_time": 21.901
+    },
+    {
+      "text": "final",
+      "start_time": 21.909,
+      "end_time": 22.261
+    },
+    {
+      "text": "grains",
+      "start_time": 22.273,
+      "end_time": 22.568
+    },
+    {
+      "text": "drop",
+      "start_time": 22.58,
+      "end_time": 22.943
+    },
+    {
+      "text": "pause",
+      "start_time": 23.093,
+      "end_time": 23.093
+    },
+    {
+      "text": "Drop",
+      "start_time": 23.493,
+      "end_time": 23.766
+    },
+    {
+      "text": "a",
+      "start_time": 23.777,
+      "end_time": 23.837
+    },
+    {
+      "text": "stopwatch",
+      "start_time": 23.834,
+      "end_time": 24.3
+    },
+    {
+      "text": "check",
+      "start_time": 24.311,
+      "end_time": 24.55
+    },
+    {
+      "text": "on",
+      "start_time": 24.561,
+      "end_time": 24.641
+    },
+    {
+      "text": "that",
+      "start_time": 24.652,
+      "end_time": 24.777
+    },
+    {
+      "text": "tomorrow",
+      "start_time": 24.788,
+      "end_time": 25.175
+    },
+    {
+      "text": "Hit",
+      "start_time": 25.5,
+      "end_time": 25.659
+    },
+    {
+      "text": "like",
+      "start_time": 25.67,
+      "end_time": 25.807
+    },
+    {
+      "text": "if",
+      "start_time": 25.818,
+      "end_time": 25.898
+    },
+    {
+      "text": "science",
+      "start_time": 25.909,
+      "end_time": 26.284
+    },
+    {
+      "text": "surprised",
+      "start_time": 26.295,
+      "end_time": 26.807
+    },
+    {
+      "text": "you",
+      "start_time": 26.818,
+      "end_time": 26.932
+    },
+    {
+      "text": "and",
+      "start_time": 26.943,
+      "end_time": 27.034
+    },
+    {
+      "text": "comment",
+      "start_time": 27.045,
+      "end_time": 27.443
+    },
+    {
+      "text": "sand",
+      "start_time": 27.454,
+      "end_time": 27.75
+    },
+    {
+      "text": "or",
+      "start_time": 27.761,
+      "end_time": 27.863
+    },
+    {
+      "text": "water",
+      "start_time": 27.875,
+      "end_time": 28.216
+    }
+  ]
+}

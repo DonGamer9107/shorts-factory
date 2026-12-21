@@ -1,0 +1,410 @@
+[
+  {
+    "start": 0.1,
+    "end": 1.745,
+    "words": [
+      {
+        "text": "Only",
+        "start": 0.1,
+        "end": 0.523,
+        "hi": null
+      },
+      {
+        "text": "ONE",
+        "start": 0.57,
+        "end": 0.887,
+        "hi": "GOLD"
+      },
+      {
+        "text": "ghost",
+        "start": 0.923,
+        "end": 1.451,
+        "hi": null
+      },
+      {
+        "text": "in",
+        "start": 1.51,
+        "end": 1.722,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.745,
+    "end": 3.625,
+    "words": [
+      {
+        "text": "PAC-MAN",
+        "start": 1.745,
+        "end": 2.38,
+        "hi": "GOLD"
+      },
+      {
+        "text": "is",
+        "start": 2.45,
+        "end": 2.662,
+        "hi": null
+      },
+      {
+        "text": "actually",
+        "start": 2.685,
+        "end": 3.531,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 3.625,
+    "end": 5.682,
+    "words": [
+      {
+        "text": "CHASING",
+        "start": 3.625,
+        "end": 4.365,
+        "hi": "GOLD"
+      },
+      {
+        "text": "your",
+        "start": 4.448,
+        "end": 4.871,
+        "hi": null
+      },
+      {
+        "text": "tile!",
+        "start": 4.918,
+        "end": 5.522,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 6.139,
+    "end": 7.627,
+    "words": [
+      {
+        "text": "Red",
+        "start": 6.139,
+        "end": 6.426,
+        "hi": null
+      },
+      {
+        "text": "BLINKY",
+        "start": 6.458,
+        "end": 7.032,
+        "hi": "GOLD"
+      },
+      {
+        "text": "locks",
+        "start": 7.096,
+        "end": 7.574,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 7.627,
+    "end": 9.328,
+    "words": [
+      {
+        "text": "straight",
+        "start": 7.627,
+        "end": 8.392,
+        "hi": null
+      },
+      {
+        "text": "onto",
+        "start": 8.477,
+        "end": 8.86,
+        "hi": null
+      },
+      {
+        "text": "your",
+        "start": 8.902,
+        "end": 9.285,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 9.328,
+    "end": 11.49,
+    "words": [
+      {
+        "text": "EXACT",
+        "start": 9.328,
+        "end": 9.806,
+        "hi": "GOLD"
+      },
+      {
+        "text": "square",
+        "start": 9.859,
+        "end": 10.433,
+        "hi": null
+      },
+      {
+        "text": "nonstop!",
+        "start": 10.497,
+        "end": 11.33,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 11.973,
+    "end": 13.538,
+    "words": [
+      {
+        "text": "PINK",
+        "start": 11.973,
+        "end": 12.349,
+        "hi": "GOLD"
+      },
+      {
+        "text": "aims",
+        "start": 12.39,
+        "end": 12.766,
+        "hi": null
+      },
+      {
+        "text": "4",
+        "start": 12.807,
+        "end": 12.995,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "TILES",
+        "start": 13.016,
+        "end": 13.485,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 13.538,
+    "end": 14.998,
+    "words": [
+      {
+        "text": "AHEAD",
+        "start": 13.538,
+        "end": 14.007,
+        "hi": "GOLD"
+      },
+      {
+        "text": "while",
+        "start": 14.059,
+        "end": 14.529,
+        "hi": null
+      },
+      {
+        "text": "CYAN",
+        "start": 14.581,
+        "end": 14.956,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 14.998,
+    "end": 17.05,
+    "words": [
+      {
+        "text": "flanks",
+        "start": 14.998,
+        "end": 15.561,
+        "hi": null
+      },
+      {
+        "text": "from",
+        "start": 15.624,
+        "end": 15.999,
+        "hi": null
+      },
+      {
+        "text": "the",
+        "start": 16.041,
+        "end": 16.323,
+        "hi": null
+      },
+      {
+        "text": "side!",
+        "start": 16.354,
+        "end": 16.89,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 17.5,
+    "end": 19.277,
+    "words": [
+      {
+        "text": "Orange",
+        "start": 17.5,
+        "end": 18.033,
+        "hi": null
+      },
+      {
+        "text": "CLYDE",
+        "start": 18.092,
+        "end": 18.537,
+        "hi": "GOLD"
+      },
+      {
+        "text": "gets",
+        "start": 18.586,
+        "end": 18.942,
+        "hi": null
+      },
+      {
+        "text": "shy",
+        "start": 18.981,
+        "end": 19.248,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 19.277,
+    "end": 20.857,
+    "words": [
+      {
+        "text": "within",
+        "start": 19.277,
+        "end": 19.811,
+        "hi": null
+      },
+      {
+        "text": "8",
+        "start": 19.87,
+        "end": 20.047,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "TILES",
+        "start": 20.067,
+        "end": 20.512,
+        "hi": "GOLD"
+      },
+      {
+        "text": "and",
+        "start": 20.561,
+        "end": 20.828,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 20.857,
+    "end": 22.779,
+    "words": [
+      {
+        "text": "runs",
+        "start": 20.857,
+        "end": 21.213,
+        "hi": null
+      },
+      {
+        "text": "AWAY",
+        "start": 21.252,
+        "end": 21.608,
+        "hi": "GOLD"
+      },
+      {
+        "text": "to",
+        "start": 21.647,
+        "end": 21.825,
+        "hi": null
+      },
+      {
+        "text": "scatter!",
+        "start": 21.845,
+        "end": 22.619,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 23.255,
+    "end": 24.764,
+    "words": [
+      {
+        "text": "4",
+        "start": 23.255,
+        "end": 23.436,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "tiny",
+        "start": 23.456,
+        "end": 23.818,
+        "hi": null
+      },
+      {
+        "text": "RULES",
+        "start": 23.859,
+        "end": 24.311,
+        "hi": "GOLD"
+      },
+      {
+        "text": "made",
+        "start": 24.362,
+        "end": 24.724,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 24.764,
+    "end": 26.144,
+    "words": [
+      {
+        "text": "ARCADE",
+        "start": 24.764,
+        "end": 25.307,
+        "hi": "GOLD"
+      },
+      {
+        "text": "GENIUS!",
+        "start": 25.368,
+        "end": 26.066,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 26.144,
+    "end": 27.251,
+    "words": [
+      {
+        "text": "SUB",
+        "start": 26.144,
+        "end": 26.416,
+        "hi": "GOLD"
+      },
+      {
+        "text": "for",
+        "start": 26.446,
+        "end": 26.717,
+        "hi": null
+      },
+      {
+        "text": "PIPES",
+        "start": 26.748,
+        "end": 27.2,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 27.251,
+    "end": 28.29,
+    "words": [
+      {
+        "text": "TOMORROW!",
+        "start": 27.251,
+        "end": 28.13,
+        "hi": "GOLD"
+      }
+    ]
+  }
+]

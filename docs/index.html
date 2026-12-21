@@ -284,7 +284,7 @@
       <article class="kpi-card">
         <div class="kpi-label">Scheduled Horizon</div>
         <div class="kpi-val mono" id="kpiTotal">--</div>
-        <div class="kpi-sub" id="kpiHorizonSub">Through 2027-01-31</div>
+        <div class="kpi-sub" id="kpiHorizonSub">Through 2027-02-28</div>
       </article>
       <article class="kpi-card">
         <div class="kpi-label">Zapier Scheduler</div>
@@ -733,7 +733,7 @@
           months[ym][ep.publish_at_ist.slice(0, 10)] = ep;
         });
 
-        const monthNames = { '2026-12': 'December 2026', '2027-01': 'January 2027' };
+        const monthNames = { '2026-12': 'December 2026', '2027-01': 'January 2027', '2027-02': 'February 2027' };
         const dows = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
         let calHtml = '';
         Object.keys(months).sort().forEach(ym => {

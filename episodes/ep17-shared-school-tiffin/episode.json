@@ -1,0 +1,72 @@
+{
+  "id": "ep17",
+  "slug": "ep17-shared-school-tiffin",
+  "title": "The Half Lunchbox Kid Who Bought Every Student Hot Meals",
+  "duration_s": 30.11,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 16.92,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 5.11,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 11.19,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 16.8,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 23.24,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The Kid Who Never Opened His Lunchbox — What Happened 12 Years Later | Story #shorts",
+    "description": "In 6th grade, Noah said he WASN’T HUNGRY—until a friend noticed.\n\nSeason 1 Story: Quiet childhood generosity creating lifelong community impact without ever bragging.\n\nLIKE IF THIS WARMED YOUR DAY · COMMENT A KIND MEMORY!\n\n#shorts #emotionalstory #kindness #schoolstory #lifelesson",
+    "tags": [
+      "shorts",
+      "emotional story",
+      "kindness",
+      "school story",
+      "life lesson"
+    ],
+    "category_id": "24",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en"
+  },
+  "instagram": {
+    "caption": "The Half Lunchbox Kid Who Bought Every Student Hot Meals\n\nWOULD YOU SHARE YOUR HALF WITHOUT ASKING WHY?\nLIKE IF THIS WARMED YOUR DAY · COMMENT A KIND MEMORY!\n\n#Shorts #Storytime #ScienceFacts"
+  }
+}

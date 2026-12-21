@@ -213,7 +213,7 @@
     {
       "id": "ep12",
       "slug": "ep12-papa-ki-purani-cycle",
-      "title": "New Year Special: Dad's Rusty Old Bicycle",
+      "title": "New Year Special: Dad's Rusty Old Bicycle vs The Brand-New Car",
       "status": "ready",
       "publish_at_ist": "2027-01-01T19:30:00+05:30",
       "publish_at_utc": "2027-01-01T14:00:00Z",
@@ -227,16 +227,16 @@
           "subscribe"
         ],
         "mid_tag": "MIND TEST",
-        "mid": "WHY KEEP AN OLD BIKE AFTER BUYING A NEW CAR?",
-        "end_tag": "NEW YEAR",
-        "end": "COMMENT THANK YOU DAD · SUB FOR JAN 2 STORY!"
+        "mid": "WHY WASH A RUSTY BIKE WHEN A CAR SITS OUTSIDE?",
+        "end_tag": "NEW YEAR QUEST",
+        "end": "LIKE FOR PARENTS · SUB FOR TOMORROW’S HOURGLASS MYSTERY!"
       },
       "language": "en"
     },
     {
       "id": "ep13",
-      "slug": "ep13-phone-corner-crack-physics",
-      "title": "Why Phones Survive Flat Drops But Shatter on the Corner",
+      "slug": "ep13-hourglass-never-slows",
+      "title": "Why Hourglass Sand Never Slows Down While Water Does",
       "status": "ready",
       "publish_at_ist": "2027-01-02T19:30:00+05:30",
       "publish_at_utc": "2027-01-02T14:00:00Z",
@@ -246,41 +246,42 @@
       "side_quest": {
         "goal": [
           "like",
-          "comment"
+          "comment",
+          "subscribe"
         ],
-        "mid_tag": "THINK FAST",
-        "mid": "WHY IS A CORNER HIT 10X WORSE ON THE SAME FLOOR?",
-        "end_tag": "ASK + LIKE",
-        "end": "COMMENT HOW MANY SCREENS YOU BROKE · DOUBLE-TAP!"
+        "mid_tag": "PHYSICS TRAP",
+        "mid": "HALF EMPTY: DOES SAND SLOW DOWN LIKE WATER?",
+        "end_tag": "MIND BLOWN?",
+        "end": "COMMENT WATER OR SAND · LIKE & SUB FOR PAC-MAN AI!"
       },
       "language": "en"
     },
     {
       "id": "ep14",
-      "slug": "ep14-contagious-yawn-brain",
-      "title": "Why Watching Someone Yawn Forces Your Brain to Copy Them",
+      "slug": "ep14-why-yawning-is-contagious",
+      "title": "Did You Just Yawn Reading That Word? Brain Mirror Science!",
       "status": "ready",
       "publish_at_ist": "2027-01-03T19:30:00+05:30",
       "publish_at_utc": "2027-01-03T14:00:00Z",
       "engine": "auto-producer-v1",
-      "pillar": "body",
+      "pillar": "science",
       "heygen_hero": false,
       "side_quest": {
         "goal": [
-          "comment",
-          "like"
+          "like",
+          "comment"
         ],
         "mid_tag": "MIND GAME",
-        "mid": "CHALLENGE: DO NOT YAWN BEFORE THIS VIDEO ENDS!",
-        "end_tag": "CAUGHT YOU!",
-        "end": "BE HONEST: DID YOU YAWN? COMMENT YES OR NO!"
+        "mid": "DO NOT YAWN IN THE NEXT 5 SECONDS—DID YOU WIN?",
+        "end_tag": "EMPATHY SCORE",
+        "end": "COMMENT YAWNED OR RESISTED · DOUBLE-TAP NOW!"
       },
       "language": "en"
     },
     {
       "id": "ep15",
-      "slug": "ep15-airplane-food-bland-science",
-      "title": "Why Airplane Food Tastes Bland (Not the Chef’s Fault!)",
+      "slug": "ep15-airplane-food-taste-myth",
+      "title": "Why Airplane Meals Taste Bland at 35,000 Feet (Except One Drink!)",
       "status": "ready",
       "publish_at_ist": "2027-01-04T19:30:00+05:30",
       "publish_at_utc": "2027-01-04T14:00:00Z",
@@ -292,22 +293,22 @@
           "like",
           "subscribe"
         ],
-        "mid_tag": "QUIZ",
-        "mid": "HOW MUCH SWEET/SALTY TASTE DROPS: 5% OR 30%?",
-        "end_tag": "LIKE + SUB",
-        "end": "DOUBLE-TAP FOR FLIGHT HACK · SUB FOR SPACE SPECIAL!"
+        "mid_tag": "TRAVEL SECRET",
+        "mid": "WHICH ONE FLAVOR SURVIVES AT 35,000 FEET?",
+        "end_tag": "SAVED FOR FLIGHT",
+        "end": "DOUBLE-TAP BEFORE FLYING · SUB FOR PAC-MAN AI TOMORROW!"
       },
       "language": "en"
     },
     {
       "id": "ep16",
-      "slug": "ep16-chandrayaan-3-budget",
-      "title": "Moon Landing For Half the Budget of Interstellar Movie!",
-      "status": "planned",
+      "slug": "ep16-pacman-only-red-chases",
+      "title": "Why Only the Red Ghost Actually Chases You in Pac-Man!",
+      "status": "ready",
       "publish_at_ist": "2027-01-05T19:30:00+05:30",
       "publish_at_utc": "2027-01-05T14:00:00Z",
       "engine": "auto-producer-v1",
-      "pillar": "history",
+      "pillar": "science",
       "heygen_hero": false,
       "side_quest": {
         "goal": [
@@ -315,20 +316,86 @@
           "comment",
           "subscribe"
         ],
-        "mid_tag": "SALUTE",
-        "mid": "DOUBLE-TAP TO CHEER AUG 23 SOUTH POLE LANDING!",
-        "end_tag": "SPACE PRIDE",
-        "end": "TYPE 'MOON' IN COMMENTS · SUB FOR WI-FI SECRETS!"
+        "mid_tag": "ARCADE QUIZ",
+        "mid": "WHICH COLOR ACTUALLY RUNS AWAY NEAR PAC-MAN?",
+        "end_tag": "GAMER CHECK",
+        "end": "COMMENT YOUR HIGH SCORE · SUB FOR TOMORROW’S STEAM SCIENCE!"
       },
       "language": "en"
     },
     {
       "id": "ep17",
-      "slug": "ep17-wifi-24-vs-5ghz-walls",
-      "title": "Why 5GHz Wi-Fi Is Blazing Fast Until You Walk Behind One Wall",
-      "status": "planned",
+      "slug": "ep17-shared-school-tiffin",
+      "title": "The Half Lunchbox Kid Who Bought Every Student Hot Meals",
+      "status": "ready",
       "publish_at_ist": "2027-01-06T19:30:00+05:30",
       "publish_at_utc": "2027-01-06T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "story",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "CHECK THIS",
+        "mid": "WOULD YOU SHARE YOUR HALF WITHOUT ASKING WHY?",
+        "end_tag": "LIKE + COMMENT",
+        "end": "LIKE IF THIS WARMED YOUR DAY · COMMENT A KIND MEMORY!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep18",
+      "slug": "ep18-wifi-wall-physics",
+      "title": "Why 5 GHz Wi-Fi Dies Behind One Wall While 2.4 GHz Reaches",
+      "status": "ready",
+      "publish_at_ist": "2027-01-07T19:30:00+05:30",
+      "publish_at_utc": "2027-01-07T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "mind_game",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "ROUTER QUIZ",
+        "mid": "GAMING BEHIND TWO CONCRETE WALLS: 2.4 OR 5 GHZ?",
+        "end_tag": "TECH FIX",
+        "end": "COMMENT YOUR PICK · DOUBLE-TAP IF THIS FIXED SLOW WIFI!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep19",
+      "slug": "ep19-why-pipes-never-straight",
+      "title": "Why Giant Industrial Pipes NEVER Go Straight (U-Loop Engineering)",
+      "status": "ready",
+      "publish_at_ist": "2027-01-08T19:30:00+05:30",
+      "publish_at_utc": "2027-01-08T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "subscribe"
+        ],
+        "mid_tag": "ENGINEER TEST",
+        "mid": "DOES THE U-BEND HOLD STEAM, OR DO SOMETHING SMARTER?",
+        "end_tag": "PROVEN PHYSICS",
+        "end": "LIKE IF NEVER NOTICED · SUB FOR HALFTIME GRID SURGE!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep20",
+      "slug": "ep20-identical-twins-fingerprints",
+      "title": "Identical Twins Share 100% DNA — So Why Not Fingerprints?",
+      "status": "planned",
+      "publish_at_ist": "2027-01-09T19:30:00+05:30",
+      "publish_at_utc": "2027-01-09T14:00:00Z",
       "engine": "auto-producer-v1",
       "pillar": "science",
       "heygen_hero": false,
@@ -337,84 +404,17 @@
           "like",
           "comment"
         ],
-        "mid_tag": "QUIZ",
-        "mid": "BEDROOM FAR FROM ROUTER: PICK 2.4 GHZ OR 5 GHZ?",
-        "end_tag": "TECH TIP",
-        "end": "LIKE TO SAVE · COMMENT WHICH WIFI BAND YOU USE!"
-      },
-      "language": "en"
-    },
-    {
-      "id": "ep18",
-      "slug": "ep18-tiffin-aadha-roti",
-      "title": "Grandma's Old Lunchbox & The Secret of Two Half Sandwiches",
-      "status": "planned",
-      "publish_at_ist": "2027-01-07T19:30:00+05:30",
-      "publish_at_utc": "2027-01-07T14:00:00Z",
-      "engine": "auto-producer-v1",
-      "pillar": "story",
-      "heygen_hero": false,
-      "side_quest": {
-        "goal": [
-          "comment",
-          "subscribe"
-        ],
-        "mid_tag": "THINK",
-        "mid": "WHY DID SHE NEVER PACK A WHOLE UNBROKEN SLICE?",
-        "end_tag": "COMMENT",
-        "end": "DROP A HEART FOR YOUR FAMILY · SUB FOR NEXT!"
-      },
-      "language": "en"
-    },
-    {
-      "id": "ep19",
-      "slug": "ep19-twins-different-fingerprints",
-      "title": "Identical Twins Share 100% DNA, So Why Are Fingerprints Different?",
-      "status": "planned",
-      "publish_at_ist": "2027-01-08T19:30:00+05:30",
-      "publish_at_utc": "2027-01-08T14:00:00Z",
-      "engine": "auto-producer-v1",
-      "pillar": "body",
-      "heygen_hero": false,
-      "side_quest": {
-        "goal": [
-          "comment",
-          "like"
-        ],
-        "mid_tag": "DNA TRAP",
-        "mid": "CAN ONE TWIN UNLOCK THE OTHER PHONE? YES OR NO?",
-        "end_tag": "ASK + LIKE",
-        "end": "TAG YOUR TWIN FRIEND OR LIKE FOR SCIENCE!"
-      },
-      "language": "en"
-    },
-    {
-      "id": "ep20",
-      "slug": "ep20-aryabhata-zero-499ce",
-      "title": "499 AD: How Zero Built Every Modern Computer & Phone",
-      "status": "planned",
-      "publish_at_ist": "2027-01-09T19:30:00+05:30",
-      "publish_at_utc": "2027-01-09T14:00:00Z",
-      "engine": "auto-producer-v1",
-      "pillar": "history",
-      "heygen_hero": false,
-      "side_quest": {
-        "goal": [
-          "like",
-          "comment",
-          "subscribe"
-        ],
-        "mid_tag": "THINK!",
-        "mid": "COULD 0 & 1 COMPUTER BINARY WORK WITHOUT ZERO?",
-        "end_tag": "HISTORY",
-        "end": "LIKE + COMMENT YOUR FAVORITE ANCIENT DISCOVERY!"
+        "mid_tag": "BIO FACT",
+        "mid": "IF DNA IS 100% MATCHED, CAN TWO BABIES SHARE ONE PRINT?",
+        "end_tag": "MIND-BLOWN",
+        "end": "DOUBLE-TAP · COMMENT IF YOU KNOW IDENTICAL TWINS!"
       },
       "language": "en"
     },
     {
       "id": "ep21",
-      "slug": "ep21-sky-blue-not-violet",
-      "title": "Physics Says the Sky Scatters More Violet, So Why Is It Blue?!",
+      "slug": "ep21-uk-halftime-tea-surge",
+      "title": "Why Britain Needs Hidden Mountain Hydro Dams for TV Halftimes!",
       "status": "planned",
       "publish_at_ist": "2027-01-10T19:30:00+05:30",
       "publish_at_utc": "2027-01-10T14:00:00Z",
@@ -423,86 +423,86 @@
       "heygen_hero": false,
       "side_quest": {
         "goal": [
-          "comment",
+          "like",
           "subscribe"
         ],
-        "mid_tag": "PARADOX!",
-        "mid": "PHYSICS SCATTERS MORE VIOLET—SO WHY BLUE SKY?",
-        "end_tag": "BRAIN BLOWN",
-        "end": "DOUBLE-TAP IF NEW · COMMENT YOUR GUESS!"
+        "mid_tag": "GRID CHALLENGE",
+        "mid": "HOW FAST CAN ENGINEERS STOP A 2.8 GW BLACKOUT?",
+        "end_tag": "ENGINEERED!",
+        "end": "LIKE FOR DINORWIG DAM · SUB FOR WATER COMPUTER TOMORROW!"
       },
       "language": "en"
     },
     {
       "id": "ep22",
-      "slug": "ep22-auto-bhaiya-qr-sticker",
-      "title": "The Cab Driver's Scratched QR Sticker Secret",
+      "slug": "ep22-aryabhata-zero-binary",
+      "title": "How One Missing Digit Built Every Phone & AI Model Today",
       "status": "planned",
       "publish_at_ist": "2027-01-11T19:30:00+05:30",
       "publish_at_utc": "2027-01-11T14:00:00Z",
-      "engine": "auto-producer-v1",
-      "pillar": "story",
-      "heygen_hero": false,
-      "side_quest": {
-        "goal": [
-          "like",
-          "comment"
-        ],
-        "mid_tag": "SCAN TRAP",
-        "mid": "WHY DID THE DRIVER SMILE EVEN THOUGH SCAN FAILED?",
-        "end_tag": "KINDNESS",
-        "end": "LIKE IF YOU HELPED SOMEONE · COMMENT YOUR THOUGHT!"
-      },
-      "language": "en"
-    },
-    {
-      "id": "ep23",
-      "slug": "ep23-mosquito-bite-histamine",
-      "title": "Why Mosquito Bites Itch (It Is Not the Needle!)",
-      "status": "planned",
-      "publish_at_ist": "2027-01-12T19:30:00+05:30",
-      "publish_at_utc": "2027-01-12T14:00:00Z",
-      "engine": "auto-producer-v1",
-      "pillar": "body",
-      "heygen_hero": false,
-      "side_quest": {
-        "goal": [
-          "like",
-          "comment"
-        ],
-        "mid_tag": "MIND FACT",
-        "mid": "IS THE NEEDLE CAUSING THAT ITCH? FALSE!",
-        "end_tag": "TIP + ASK",
-        "end": "LIKE TO STOP SCRATCHING · COMMENT YOUR BEST TIP!"
-      },
-      "language": "en"
-    },
-    {
-      "id": "ep24",
-      "slug": "ep24-why-steel-ship-floats",
-      "title": "Why a Steel Bolt Sinks Immediately Yet a 100,000-Ton Ship Floats",
-      "status": "planned",
-      "publish_at_ist": "2027-01-13T19:30:00+05:30",
-      "publish_at_utc": "2027-01-13T14:00:00Z",
       "engine": "auto-producer-v1",
       "pillar": "science",
       "heygen_hero": false,
       "side_quest": {
         "goal": [
-          "comment",
+          "like",
+          "comment"
+        ],
+        "mid_tag": "HISTORY QUIZ",
+        "mid": "TRY WRITING $1,005 WITH ZERO PLACEHOLDER—IMPOSSIBLE?",
+        "end_tag": "SHARE RESPECT",
+        "end": "DOUBLE-TAP FOR MATH HISTORY · COMMENT BINARY!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep23",
+      "slug": "ep23-1949-water-computer",
+      "title": "In 1949 an Engineer Simulated a Whole Economy Using Water Tanks!",
+      "status": "planned",
+      "publish_at_ist": "2027-01-12T19:30:00+05:30",
+      "publish_at_utc": "2027-01-12T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
           "subscribe"
         ],
-        "mid_tag": "PUZZLE",
-        "mid": "SAME METAL, DIFFERENT FATE: WHAT CHANGED?",
-        "end_tag": "ARCHIMEDES",
-        "end": "COMMENT IF CLEAR · SUB FOR TOMORROW NIGHT STORY!"
+        "mid_tag": "1949 GENIUS",
+        "mid": "CAN COLORED WATER REALLY SOLVE ECONOMIC EQUATIONS?",
+        "end_tag": "VERIFIED REAL!",
+        "end": "LIKE THIS 1949 BUILD · SUB FOR OUTRUN THE SUNSET!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep24",
+      "slug": "ep24-why-sky-blue-not-violet",
+      "title": "Wait—If Violet Scatters More Than Blue, Why Isn’t the Sky Purple?",
+      "status": "planned",
+      "publish_at_ist": "2027-01-13T19:30:00+05:30",
+      "publish_at_utc": "2027-01-13T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "mind_game",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "TRICK QUIZ",
+        "mid": "WHICH SCATTERS HARDER IN AIR: BLUE LIGHT OR VIOLET?",
+        "end_tag": "OPTICS HACK",
+        "end": "COMMENT BLUE OR VIOLET · LIKE IF YOU JUST LEARNED THIS!"
       },
       "language": "en"
     },
     {
       "id": "ep25",
-      "slug": "ep25-station-bench-coat",
-      "title": "Freezing Night: The Warm Coat Left Behind on a Train Bench",
+      "slug": "ep25-late-night-cab-driver",
+      "title": "Why the Midnight Cab Driver Turned His Meter Off for 45 Minutes",
       "status": "planned",
       "publish_at_ist": "2027-01-14T19:30:00+05:30",
       "publish_at_utc": "2027-01-14T14:00:00Z",
@@ -514,17 +514,17 @@
           "like",
           "comment"
         ],
-        "mid_tag": "OBSERVE",
-        "mid": "WHY DID HE LEAVE HIS WARM COAT ON THE BENCH?",
-        "end_tag": "HUMANITY",
-        "end": "DOUBLE-TAP IF TOUCHED · COMMENT KINDNESS!"
+        "mid_tag": "FIRST THOUGHT",
+        "mid": "WOULD YOU BE FURIOUS AT 45 MIN DELAY OR CHECK FIRST?",
+        "end_tag": "FAITH RESTORED",
+        "end": "LIKE FOR KIND DRIVERS · COMMENT RESPECT BELOW!"
       },
       "language": "en"
     },
     {
       "id": "ep26",
-      "slug": "ep26-why-bananas-are-curved",
-      "title": "Why Bananas Grow Curved Instead of Straight (Sun & Gravity Twist!)",
+      "slug": "ep26-outrun-sunset-jet",
+      "title": "Can a Normal Passenger Jet Outrun Sunset Forever? (Exact Latitude Math)",
       "status": "planned",
       "publish_at_ist": "2027-01-15T19:30:00+05:30",
       "publish_at_utc": "2027-01-15T14:00:00Z",
@@ -533,43 +533,42 @@
       "heygen_hero": false,
       "side_quest": {
         "goal": [
-          "comment",
+          "like",
           "subscribe"
         ],
-        "mid_tag": "QUIZ",
-        "mid": "DO BABY BANANAS START STRAIGHT OR ALREADY CURVED?",
-        "end_tag": "SUBSCRIBE",
-        "end": "LIKE IF MIND BLOWN · SUB FOR ANCIENT CLOCK!"
+        "mid_tag": "FLIGHT MATH",
+        "mid": "AT EQUATOR VS NORWAY—WHERE DOES A JET BEAT THE SUN?",
+        "end_tag": "SKY SPEED!",
+        "end": "LIKE FOR EARTH MATH · SUB TO SEE COPPER BRAKE A MAGNET!"
       },
       "language": "en"
     },
     {
       "id": "ep27",
-      "slug": "ep27-konark-stone-sundial",
-      "title": "13th-Century Stone Chariot Wheel That Tells Time to 3 Minutes!",
+      "slug": "ep27-heavy-steel-ship-floats",
+      "title": "How a Tiny Steel Nail Sinks While a 50,000-Ton Ship Floats",
       "status": "planned",
       "publish_at_ist": "2027-01-16T19:30:00+05:30",
       "publish_at_utc": "2027-01-16T14:00:00Z",
       "engine": "auto-producer-v1",
-      "pillar": "history",
+      "pillar": "science",
       "heygen_hero": false,
       "side_quest": {
         "goal": [
           "like",
-          "comment",
-          "subscribe"
+          "comment"
         ],
-        "mid_tag": "TIME QUIZ",
-        "mid": "HOW MANY HOURS BETWEEN MAJOR SPOKES: 1 OR 3 HRS?",
-        "end_tag": "HISTORY",
-        "end": "COMMENT 'SUNDIAL' IF AMAZED · LIKE FOR HERITAGE!"
+        "mid_tag": "FLOAT CHECK",
+        "mid": "CRUSH A 50,000-TON SHIP INTO ONE CUBE—DOES IT SINK?",
+        "end_tag": "MIND CLICKED",
+        "end": "COMMENT FLOAT OR SINK · LIKE FOR ARCHIMEDES PHYSICS!"
       },
       "language": "en"
     },
     {
       "id": "ep28",
-      "slug": "ep28-onion-tears-enzyme",
-      "title": "The Chemical Defense Weapon Hiding Inside Every Onion (+ Kitchen Hack)",
+      "slug": "ep28-curved-bananas-geotropism",
+      "title": "Why Every Banana Curves Upward Instead of Hanging Straight",
       "status": "planned",
       "publish_at_ist": "2027-01-17T19:30:00+05:30",
       "publish_at_utc": "2027-01-17T14:00:00Z",
@@ -581,39 +580,39 @@
           "like",
           "comment"
         ],
-        "mid_tag": "KITCHEN QUIZ",
-        "mid": "DOES A SHARPER KNIFE MAKE FEWER OR MORE TEARS?",
-        "end_tag": "SHARE + COMMENT",
-        "end": "LIKE FOR THE HACK · COMMENT YOUR ONION TRICK!"
+        "mid_tag": "NATURE FACT",
+        "mid": "DID YOU THINK GRAVITY PULLED THEM OR SUN PULLED THEM UP?",
+        "end_tag": "FUN FACT!",
+        "end": "DOUBLE-TAP · COMMENT YOUR FAVORITE FRUIT FACT!"
       },
       "language": "en"
     },
     {
       "id": "ep29",
-      "slug": "ep29-watchman-result-letter",
-      "title": "The Ten-Year-Old Envelope Kept Inside the Guard’s Uniform",
+      "slug": "ep29-magnet-copper-slowmo",
+      "title": "Dropping a Magnet Through Copper Looks Like Fake Zero Gravity!",
       "status": "planned",
       "publish_at_ist": "2027-01-18T19:30:00+05:30",
       "publish_at_utc": "2027-01-18T14:00:00Z",
       "engine": "auto-producer-v1",
-      "pillar": "story",
+      "pillar": "science",
       "heygen_hero": false,
       "side_quest": {
         "goal": [
-          "comment",
+          "like",
           "subscribe"
         ],
-        "mid_tag": "CALLBACK",
-        "mid": "REMEMBER THE BROKEN WATCH FROM EPISODE 01?!",
-        "end_tag": "SERIES QUEST",
-        "end": "COMMENT 'EP01' IF REMEMBERED · SUB FOR THUNDER SCIENCE!"
+        "mid_tag": "FAKE OR REAL?",
+        "mid": "DOES A MAGNET EVEN STICK TO A COPPER PIPE?",
+        "end_tag": "ZERO TRICKERY",
+        "end": "LIKE THIS REAL EXPERIMENT · SUB FOR BRAIN BLINK HACK!"
       },
       "language": "en"
     },
     {
       "id": "ep30",
-      "slug": "ep30-lightning-before-thunder",
-      "title": "Why You See Lightning First & Hear Thunder Seconds Later (Distance Math!)",
+      "slug": "ep30-onions-make-you-cry",
+      "title": "The Tiny Chemical Gas Weapon Hidden Inside Every Onion",
       "status": "planned",
       "publish_at_ist": "2027-01-19T19:30:00+05:30",
       "publish_at_utc": "2027-01-19T14:00:00Z",
@@ -622,45 +621,23 @@
       "heygen_hero": false,
       "side_quest": {
         "goal": [
-          "comment",
-          "like"
+          "like",
+          "comment"
         ],
-        "mid_tag": "MATH QUIZ",
-        "mid": "6 SECONDS BETWEEN FLASH AND BOOM = HOW FAR?",
-        "end_tag": "COMMENT QUIZ",
-        "end": "COMMENT THE 6-SECOND DISTANCE · LIKE FOR PHYSICS!"
+        "mid_tag": "KITCHEN TIP",
+        "mid": "DOES CHILLING AN ONION OR BURNING A MATCH WORK BETTER?",
+        "end_tag": "CHEF SAVED!",
+        "end": "COMMENT YOUR NO-TEARS TRICK · DOUBLE-TAP TO SAVE!"
       },
       "language": "en"
     },
     {
       "id": "ep31",
-      "slug": "ep31-why-honey-never-spoils",
-      "title": "Why 3,000-Year-Old Egyptian Tomb Honey Still Never Spoils!",
+      "slug": "ep31-old-coat-pocket-secret",
+      "title": "What Was Stitched Inside a $5 Secondhand Winter Coat Lining",
       "status": "planned",
       "publish_at_ist": "2027-01-20T19:30:00+05:30",
       "publish_at_utc": "2027-01-20T14:00:00Z",
-      "engine": "auto-producer-v1",
-      "pillar": "science",
-      "heygen_hero": false,
-      "side_quest": {
-        "goal": [
-          "like",
-          "comment"
-        ],
-        "mid_tag": "SURPRISE!",
-        "mid": "WHY CAN NO BACTERIA SURVIVE INSIDE HONEY?",
-        "end_tag": "COMMENT + LIKE",
-        "end": "LIKE IF SHOCKED · COMMENT YOUR FAVORITE FOOD FACT!"
-      },
-      "language": "en"
-    },
-    {
-      "id": "ep32",
-      "slug": "ep32-library-phatti-kitab",
-      "title": "Why Every Student Fought Over the Most Tattered Book in the Library",
-      "status": "planned",
-      "publish_at_ist": "2027-01-21T19:30:00+05:30",
-      "publish_at_utc": "2027-01-21T14:00:00Z",
       "engine": "auto-producer-v1",
       "pillar": "story",
       "heygen_hero": false,
@@ -669,17 +646,39 @@
           "like",
           "comment"
         ],
-        "mid_tag": "MYSTERY",
-        "mid": "WHY IGNORE SHINY NEW BOOKS FOR ONE TORN COPY?",
-        "end_tag": "PAY IT FORWARD",
-        "end": "TAG OR COMMENT A FRIEND WHO HELPED YOU PASS!"
+        "mid_tag": "HONEST CHOICE",
+        "mid": "FIND $1,200 + AN ADDRESS INSIDE: KEEP IT OR RETURN IT?",
+        "end_tag": "RESPECT +",
+        "end": "COMMENT KEEP OR RETURN · LIKE IF HONESTY STILL WINS!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep32",
+      "slug": "ep32-why-blinking-no-blackout",
+      "title": "Why the World Never Flashes Black When Your Eyelids Shut",
+      "status": "planned",
+      "publish_at_ist": "2027-01-21T19:30:00+05:30",
+      "publish_at_utc": "2027-01-21T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "mind_game",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "COUNT NOW!",
+        "mid": "HOW MANY HOURS A YEAR ARE YOUR EYES CLOSED BLINKING?",
+        "end_tag": "MIND-BENDING",
+        "end": "LIKE IF YOU JUST NOTICED BLINKING · COMMENT GUESS BELOW!"
       },
       "language": "en"
     },
     {
       "id": "ep33",
-      "slug": "ep33-why-manholes-are-round",
-      "title": "Why Manhole Covers Are Round (Classic Tech Interview Question!)",
+      "slug": "ep33-3000-year-honey-safe",
+      "title": "Why Ancient 3,000-Year-Old Tomb Honey Is Still Perfectly Safe to Eat",
       "status": "planned",
       "publish_at_ist": "2027-01-22T19:30:00+05:30",
       "publish_at_utc": "2027-01-22T14:00:00Z",
@@ -688,42 +687,42 @@
       "heygen_hero": false,
       "side_quest": {
         "goal": [
-          "comment",
-          "like"
+          "like",
+          "comment"
         ],
-        "mid_tag": "INTERVIEW!",
-        "mid": "HOW COULD A SQUARE COVER DROP DOWN ITS OWN HOLE?",
-        "end_tag": "GENIUS QUIZ",
-        "end": "COMMENT IF YOU KNEW · LIKE FOR GEOMETRY!"
+        "mid_tag": "FOOD MYTH",
+        "mid": "SUGAR CRYSTALLIZED IN OLD HONEY: SPOILED OR STILL SAFE?",
+        "end_tag": "FOOD SAVED",
+        "end": "COMMENT SAFE OR SPOILED · DOUBLE-TAP FOR CHEMISTRY!"
       },
       "language": "en"
     },
     {
       "id": "ep34",
-      "slug": "ep34-cat-land-on-feet",
-      "title": "How Cats Spin Midair & Land on Their Feet Without Pushing Off Anything",
+      "slug": "ep34-manhole-covers-round",
+      "title": "The Genius Life-Saving Geometry Reason Street Manhole Covers Are Round",
       "status": "planned",
       "publish_at_ist": "2027-01-23T19:30:00+05:30",
       "publish_at_utc": "2027-01-23T14:00:00Z",
       "engine": "auto-producer-v1",
-      "pillar": "body",
+      "pillar": "mind_game",
       "heygen_hero": false,
       "side_quest": {
         "goal": [
           "like",
-          "subscribe"
+          "comment"
         ],
-        "mid_tag": "PHYSICS?!",
-        "mid": "HOW CAN IT SPIN IN MIDAIR WITH ZERO PUSH?!",
-        "end_tag": "CAT + SUB",
-        "end": "DOUBLE-TAP FOR NINJA CAT · SUB FOR MIRROR TRICK!"
+        "mid_tag": "GEOMETRY QUIZ",
+        "mid": "ROTATE A SQUARE LID DIAGONALLY: WHY DOES IT VANISH?",
+        "end_tag": "CITY GENIUS!",
+        "end": "COMMENT ROUND OR REULEAUX · LIKE FOR STREET MATH!"
       },
       "language": "en"
     },
     {
       "id": "ep35",
-      "slug": "ep35-mirror-front-back-illusion",
-      "title": "Mirrors Do Not Flip Left & Right—Your Brain Plays This Trick!",
+      "slug": "ep35-cats-land-on-feet",
+      "title": "How a Falling Cat Rotates Midair Without Violating Physics!",
       "status": "planned",
       "publish_at_ist": "2027-01-24T19:30:00+05:30",
       "publish_at_utc": "2027-01-24T14:00:00Z",
@@ -732,42 +731,42 @@
       "heygen_hero": false,
       "side_quest": {
         "goal": [
-          "comment",
-          "like"
+          "like",
+          "comment"
         ],
-        "mid_tag": "MIND TRICK",
-        "mid": "RAISE YOUR RIGHT HAND NOW—DID THE MIRROR SWAP IT?",
-        "end_tag": "BLOWN UP!",
-        "end": "LIKE IF MIND BLOWN · COMMENT 'Z-AXIS'!"
+        "mid_tag": "PHYSICS PARADOX",
+        "mid": "ZERO PUSH IN MIDAIR—HOW DOES NET SPIN STAY ZERO?",
+        "end_tag": "CAT PHYSICS!",
+        "end": "COMMENT YOUR CAT’S RECORD · LIKE THIS SLOW-MO PROOF!"
       },
       "language": "en"
     },
     {
       "id": "ep36",
-      "slug": "ep36-hundred-rupee-note-number",
-      "title": "The Phone Number Handwritten on a Returned Twenty Dollar Bill",
+      "slug": "ep36-mirror-flip-truth",
+      "title": "Wait—Mirrors Don’t Flip Left & Right! Here’s What Actually Flips!",
       "status": "planned",
       "publish_at_ist": "2027-01-25T19:30:00+05:30",
       "publish_at_utc": "2027-01-25T14:00:00Z",
       "engine": "auto-producer-v1",
-      "pillar": "story",
+      "pillar": "mind_game",
       "heygen_hero": false,
       "side_quest": {
         "goal": [
           "like",
-          "subscribe"
+          "comment"
         ],
-        "mid_tag": "WHY NUMBER?",
-        "mid": "WHY WAS A PHONE NUMBER WRITTEN ON THAT BILL?",
-        "end_tag": "REUNITING",
-        "end": "LIKE TO SHARE WARMTH · SUB FOR JAN 26 SPACE SPECIAL!"
+        "mid_tag": "HOLD TEXT UP",
+        "mid": "IF MIRRORS DON’T FLIP LEFT-RIGHT, WHY IS SHIRT TEXT BACKWARDS?",
+        "end_tag": "BRAIN GLITCH!",
+        "end": "COMMENT LEFT OR Z-AXIS · DOUBLE-TAP IF MIND BLOWN!"
       },
       "language": "en"
     },
     {
       "id": "ep37",
-      "slug": "ep37-republic-day-stars-vs-planets",
-      "title": "Night Sky Special: Why Stars Twinkle While Planets Shine Steady!",
+      "slug": "ep37-stars-vs-planets-night-sky",
+      "title": "How to Spot Real Planets in the Night Sky in 3 Seconds!",
       "status": "planned",
       "publish_at_ist": "2027-01-26T19:30:00+05:30",
       "publish_at_utc": "2027-01-26T14:00:00Z",
@@ -783,14 +782,14 @@
         "mid_tag": "NIGHT QUIZ",
         "mid": "LOOK UP TONIGHT: STEADY GLOW = STAR OR PLANET?",
         "end_tag": "STARGAZER",
-        "end": "COMMENT 'PLANET' IF SPOTTED · DOUBLE-TAP FOR SKY HACK!"
+        "end": "COMMENT PLANET OR STAR · SUB FOR TOMORROW’S 3,650-DAY CSV!"
       },
       "language": "en"
     },
     {
       "id": "ep38",
-      "slug": "ep38-chai-100-csv-10yr-proof",
-      "title": "$5 a Day vs 10-Year Compounding (3,650-Day Real CSV Proof!)",
+      "slug": "ep38-5usd-csv-10yr-proof",
+      "title": "$5 a Day vs 10-Year Compounding (3,650-Row Real CSV Proof!)",
       "status": "planned",
       "publish_at_ist": "2027-01-27T19:30:00+05:30",
       "publish_at_utc": "2027-01-27T14:00:00Z",
@@ -802,10 +801,10 @@
           "comment",
           "subscribe"
         ],
-        "mid_tag": "QUIZ",
-        "mid": "$5/DAY × 10 YEARS: $18,250 OR ~$35,287 AT 12%?",
-        "end_tag": "MATH TRAP",
-        "end": "COMMENT YOUR DAILY SAVING HABIT · SUB FOR POPCORN LAB!"
+        "mid_tag": "MATH TRAP",
+        "mid": "$5/DAY × 10 YEARS: $18,250 CASH OR ~$35,287 INVESTED?",
+        "end_tag": "CSV VERIFIED",
+        "end": "COMMENT YOUR SAVING HABIT · SUB FOR 135 PSI POPCORN!"
       },
       "language": "en"
     },
@@ -825,39 +824,38 @@
           "comment"
         ],
         "mid_tag": "FOOD LAB",
-        "mid": "WHY DOES REGULAR SWEET CORN NEVER POP LIKE THIS?",
-        "end_tag": "LIKE + COMMENT",
+        "mid": "WHY DOES ORDINARY SWEET CORN NEVER POP LIKE THIS?",
+        "end_tag": "CHEF + SCIENCE",
         "end": "LIKE IF HUNGRY NOW · COMMENT BUTTER OR CARAMEL!"
       },
       "language": "en"
     },
     {
       "id": "ep40",
-      "slug": "ep40-exam-hall-chhata",
-      "title": "The Soaked Umbrella Outside the Final Exam Hall",
+      "slug": "ep40-eiffel-tower-taller-summer",
+      "title": "Why the Eiffel Tower Grows 6 Inches Taller Every July!",
       "status": "planned",
       "publish_at_ist": "2027-01-29T19:30:00+05:30",
       "publish_at_utc": "2027-01-29T14:00:00Z",
       "engine": "auto-producer-v1",
-      "pillar": "story",
+      "pillar": "mind_game",
       "heygen_hero": false,
       "side_quest": {
         "goal": [
           "like",
-          "comment",
-          "subscribe"
+          "comment"
         ],
-        "mid_tag": "EXAM PANIC",
-        "mid": "WHY STAND SOAKED IN RAIN FOR A STRANGER?",
-        "end_tag": "REAL HERO",
-        "end": "COMMENT 'HERO' FOR SELFLESS HELP · SUB FOR EIFFEL FACT!"
+        "mid_tag": "TRUE OR FALSE",
+        "mid": "DOES IRON ACTUALLY STRETCH THIS MUCH EVERY JULY?",
+        "end_tag": "SUMMER QUIZ",
+        "end": "COMMENT TRAIN TRACK SECRET · DOUBLE-TAP NOW!"
       },
       "language": "en"
     },
     {
       "id": "ep41",
-      "slug": "ep41-eiffel-tower-summer-growth",
-      "title": "Why the Eiffel Tower Grows 15 CM Taller Every Summer (Not Magic!)",
+      "slug": "ep41-mosquito-bite-itch",
+      "title": "Why Mosquito Bites Don’t Hurt Until Long After She Flies Away",
       "status": "planned",
       "publish_at_ist": "2027-01-30T19:30:00+05:30",
       "publish_at_utc": "2027-01-30T14:00:00Z",
@@ -869,17 +867,17 @@
           "like",
           "comment"
         ],
-        "mid_tag": "TRUE/FALSE?",
-        "mid": "DOES ITS HEIGHT ACTUALLY CHANGE BETWEEN SEASONS?",
-        "end_tag": "REMEMBER?",
-        "end": "LIKE IF NEVER GUESSED · COMMENT TRAIN TRACK SECRET!"
+        "mid_tag": "BIOLOGY FACT",
+        "mid": "WHY DOES SCRATCHING A BITE MAKE THE ITCH DOUBLE?",
+        "end_tag": "ITCH REVEALED",
+        "end": "DOUBLE-TAP IF YOU HATE SUMMER BITES · COMMENT REMEDY!"
       },
       "language": "en"
     },
     {
       "id": "ep42",
       "slug": "ep42-jan-finale-blank-cheque",
-      "title": "January Finale: Grandma’s Blank Checkbook & The First Digit Lesson",
+      "title": "Jan Finale: Grandma’s Blank Checkbook & What Moves Into Feb Season 2",
       "status": "planned",
       "publish_at_ist": "2027-01-31T19:30:00+05:30",
       "publish_at_utc": "2027-01-31T14:00:00Z",
@@ -891,14 +889,631 @@
           "comment",
           "subscribe"
         ],
-        "mid_tag": "FINALE TWIST",
-        "mid": "WHY WRITE JUST ONE ZERO ON A BLANK CHECK?",
-        "end_tag": "SEASON 2 VOTE!",
-        "end": "COMMENT NEXT TOPIC FOR FEB 2027 · SUBSCRIBE NOW!"
+        "mid_tag": "SEASON 2 READY",
+        "mid": "BRIDGE TEETH, 320X240 GRAPHICS OR SNOWBALL EARTH NEXT?",
+        "end_tag": "SUB FOR FEB 1",
+        "end": "COMMENT YOUR TOP TOPIC · SUB NOW FOR SEASON 2 TOMORROW!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep43",
+      "slug": "ep43-feb-opener-morning-express",
+      "title": "Feb Season 2 Hero: The Last Empty Seat on the 7 AM Commuter Train",
+      "status": "planned",
+      "publish_at_ist": "2027-02-01T19:30:00+05:30",
+      "publish_at_utc": "2027-02-01T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "story",
+      "heygen_hero": true,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "MORNING CHECK",
+        "mid": "WOULD YOU TAKE THE LAST SEAT OR CHECK WHO STOOD FIRST?",
+        "end_tag": "SEASON 2 HERO",
+        "end": "LIKE FOR QUIET EMPATHY · SUB FOR BRIDGE TEETH TOMORROW!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep44",
+      "slug": "ep44-why-bridges-have-metal-teeth",
+      "title": "Why Giant Bridges Have Interlocking Steel Teeth Across the Road!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-02T19:30:00+05:30",
+      "publish_at_utc": "2027-02-02T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "subscribe"
+        ],
+        "mid_tag": "DRIVING SECRET",
+        "mid": "ARE THOSE STEEL TEETH DECORATION OR KEEPING SPANS ALIVE?",
+        "end_tag": "SMOOTH RIDE!",
+        "end": "LIKE IF HEARD ON BRIDGES · SUB FOR N64 320X240 TOMORROW!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep45",
+      "slug": "ep45-n64-blurry-320x240-secret",
+      "title": "Why Nintendo 64 Games Look Blurrier Than PlayStation (Only 4 KB Secret!)",
+      "status": "planned",
+      "publish_at_ist": "2027-02-03T19:30:00+05:30",
+      "publish_at_utc": "2027-02-03T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "RETRO CHECK",
+        "mid": "SHARP PS1 PIXEL SHIMMER OR SMOOTH N64 FOG BLUR?",
+        "end_tag": "90S GAMING",
+        "end": "COMMENT YOUR PICK · LIKE FOR 90S HARDWARE GENIUS!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep46",
+      "slug": "ep46-torn-bus-stop-umbrella",
+      "title": "The Broken Umbrella That Walked Three Strangers Home Safely",
+      "status": "planned",
+      "publish_at_ist": "2027-02-04T19:30:00+05:30",
+      "publish_at_utc": "2027-02-04T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "story",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "RAIN TEST",
+        "mid": "ONLY ONE BENT SPOKE LEFT—KEEP WALKING OR SHARE ROOM?",
+        "end_tag": "PURE WARMTH",
+        "end": "LIKE FOR RAINY HELPERS · COMMENT YOUR MONSOON MEMORY!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep47",
+      "slug": "ep47-plant-apocalypse-snowball-earth",
+      "title": "How Tiny Ancient Ocean Life Almost Froze Earth Solid!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-05T19:30:00+05:30",
+      "publish_at_utc": "2027-02-05T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "subscribe"
+        ],
+        "mid_tag": "ANCIENT EARTH",
+        "mid": "CAN TOO MUCH OXYGEN ACTUALLY FREEZE A WHOLE PLANET?",
+        "end_tag": "TRUE HISTORY!",
+        "end": "LIKE FOR EARTH LORE · SUB FOR 750-YR SUN CLOCK TOMORROW!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep48",
+      "slug": "ep48-750-yr-konark-sun-clock",
+      "title": "How a 750-Year-Old Carved Stone Wheel Still Tells Exact Time Today!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-06T19:30:00+05:30",
+      "publish_at_utc": "2027-02-06T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "TIME CHECK",
+        "mid": "HOW DO BEADS BETWEEN SPOKES MEASURE MINUTES BY SHADOW?",
+        "end_tag": "HERITAGE TECH",
+        "end": "COMMENT WHAT CITY WATCHES YOU FROM HOME · DOUBLE-TAP!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep49",
+      "slug": "ep49-aircraft-200psi-nitrogen-tires",
+      "title": "Why Airliner Tires Take 200 PSI Nitrogen — Plus Self-Deflating Plugs!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-07T19:30:00+05:30",
+      "publish_at_utc": "2027-02-07T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "LANDING QUIZ",
+        "mid": "IF BRAKES GLOW RED HOT AT 200°C, WHY DON’T TIRES EXPLODE?",
+        "end_tag": "SAFE FLIGHT!",
+        "end": "COMMENT GUESS · DOUBLE-TAP FOR AVIATION ENGINEERING!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep50",
+      "slug": "ep50-cookbook-margin-notes",
+      "title": "Why Grandma’s Hand-Copied Cookbook Had Two Totally Different Handwritings",
+      "status": "planned",
+      "publish_at_ist": "2027-02-08T19:30:00+05:30",
+      "publish_at_utc": "2027-02-08T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "story",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "DISH MEMORY",
+        "mid": "WHAT ONE FAMILY RECIPE REMINDS YOU OF HOME IMMEDIATELY?",
+        "end_tag": "PURE HEART",
+        "end": "COMMENT YOUR DISH · LIKE FOR PARENTS IN THE KITCHEN!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep51",
+      "slug": "ep51-why-cut-apples-brown-lemon",
+      "title": "The Exact Enzyme Rust Turning Cut Apples Brown — And How Lemon Stops It",
+      "status": "planned",
+      "publish_at_ist": "2027-02-09T19:30:00+05:30",
+      "publish_at_utc": "2027-02-09T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "KITCHEN HACK",
+        "mid": "DOES LEMON HIDE THE BROWN OR HALT THE ENZYME?",
+        "end_tag": "FOOD HACKED",
+        "end": "LIKE FOR SNACK SAVERS · COMMENT WATER, SALT OR LEMON!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep52",
+      "slug": "ep52-5sec-lightning-thunder-rule",
+      "title": "Count Seconds After Lightning—Why Every 5 Seconds = 1 Mile!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-10T19:30:00+05:30",
+      "publish_at_utc": "2027-02-10T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "mind_game",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "STORM MATH",
+        "mid": "FLASH AT 0s -> BOOM AT 10s: HOW FAR AWAY DID IT STRIKE?",
+        "end_tag": "STAY SAFE",
+        "end": "COMMENT YOUR ANSWER · DOUBLE-TAP TO SAVE THIS RULE!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep53",
+      "slug": "ep53-chili-peppers-arent-actually-hot",
+      "title": "Chili Peppers Aren’t Actually Hot—They Trick Your 43°C Pain Sensor!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-11T19:30:00+05:30",
+      "publish_at_utc": "2027-02-11T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "SPICE QUIZ",
+        "mid": "WHY DOES WATER MAKE SPICY HEAT WORSE WHILE MILK HELPS?",
+        "end_tag": "FOOD GENIUS!",
+        "end": "COMMENT WATER OR MILK · LIKE IF YOU LOVE EXTRA SPICE!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep54",
+      "slug": "ep54-is-old-glass-slow-liquid",
+      "title": "Why 400-Year-Old Cathedral Windows Are Thick at the Bottom (Not Liquid!)",
+      "status": "planned",
+      "publish_at_ist": "2027-02-12T19:30:00+05:30",
+      "publish_at_utc": "2027-02-12T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "MYTH CHECK",
+        "mid": "HAVE YOU EVER BEEN TOLD GLASS FLOWS LIKE MOLASSES?",
+        "end_tag": "MYTH BUSTED",
+        "end": "COMMENT CAUGHT OR KNEW IT · DOUBLE-TAP FOR PHYSICS!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep55",
+      "slug": "ep55-chandrayaan-moon-75m",
+      "title": "Landing Near the Moon’s South Pole for Less Than One Blockbuster ($75M)",
+      "status": "planned",
+      "publish_at_ist": "2027-02-13T19:30:00+05:30",
+      "publish_at_utc": "2027-02-13T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "SPACE STATS",
+        "mid": "WHY TAKE 40 DAYS SLINGSHOTTING EARTH INSTEAD OF 4 DAYS DIRECT?",
+        "end_tag": "SMARTER FUEL",
+        "end": "COMMENT YOUR FAVORITE SPACECRAFT · LIKE FOR SPACE TECH!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep56",
+      "slug": "ep56-10-pages-csv-365-days",
+      "title": "10 Pages a Day = How Many Books in 1 Year? (365-Row Real CSV Proof!)",
+      "status": "planned",
+      "publish_at_ist": "2027-02-14T19:30:00+05:30",
+      "publish_at_utc": "2027-02-14T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "csv_math",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "HABIT MATH",
+        "mid": "10 PAGES BEFORE SLEEP = 6 BOOKS OR ~15 BOOKS A YEAR?",
+        "end_tag": "365-ROW PROOF",
+        "end": "COMMENT CURRENT BOOK · SUB FOR UNDERWATER SOUND TOMORROW!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep57",
+      "slug": "ep57-sound-4x-faster-underwater",
+      "title": "Why Sound Travels 4.3x Faster Underwater — And Breaks Your Direction Sense!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-15T19:30:00+05:30",
+      "publish_at_utc": "2027-02-15T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "POOL TEST",
+        "mid": "SUBMERGE UNDERWATER—WHY DO ALL SOUNDS COME FROM EVERYWHERE?",
+        "end_tag": "OCEAN MATH",
+        "end": "DOUBLE-TAP IF SWAM BEFORE · COMMENT YES OR NO BELOW!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep58",
+      "slug": "ep58-phone-corner-shatters-screen",
+      "title": "Why Phone Screens Survive Flat Drops — Yet Shatter on One Tiny Corner",
+      "status": "planned",
+      "publish_at_ist": "2027-02-16T19:30:00+05:30",
+      "publish_at_utc": "2027-02-16T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "CASE TEST",
+        "mid": "FLAT SCREEN DROP OR TINY CORNER NICK—WHICH HURTS MORE?",
+        "end_tag": "PROTECT CORNERS!",
+        "end": "COMMENT BROKEN OR SAFE · LIKE FOR CASE CORNER BUMPERS!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep59",
+      "slug": "ep59-microwave-door-mesh-physics",
+      "title": "Why Food Waves Stay Trapped Inside Microwave Glass With Huge Holes!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-17T19:30:00+05:30",
+      "publish_at_utc": "2027-02-17T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "FARADAY DOOR",
+        "mid": "WHY DOESN’T LIGHT GET TRAPPED BY THE SAME METAL GRID?",
+        "end_tag": "SIZE MATTERS!",
+        "end": "LIKE FOR FARADAY PHYSICS · COMMENT IF EVER STARED AT FOOD!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep60",
+      "slug": "ep60-bus-fare-quarters-story",
+      "title": "Why an Overnight Bus Kept Two Dusty Quarters Taped to the Dashboard",
+      "status": "planned",
+      "publish_at_ist": "2027-02-18T19:30:00+05:30",
+      "publish_at_utc": "2027-02-18T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "story",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "BUS CHECK",
+        "mid": "EVER BEEN SHORT 50 CENTS WHEN RAIN WAS POURING DOWN?",
+        "end_tag": "PASS IT ON!",
+        "end": "COMMENT YES OR NO · LIKE FOR KIND TRANSIT DRIVERS!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep61",
+      "slug": "ep61-knuckle-popping-cavitation-mri",
+      "title": "Not Bones Grinding! What Actually Pops When You Crack Your Knuckles",
+      "status": "planned",
+      "publish_at_ist": "2027-02-19T19:30:00+05:30",
+      "publish_at_utc": "2027-02-19T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "MYTH BUSTED",
+        "mid": "CRACKING FOR 60 YRS ON ONE HAND: DID IT CAUSE ARTHRITIS?",
+        "end_tag": "MRI PROVED!",
+        "end": "COMMENT CRACKER OR NEVER · LIKE FOR REAL MRI SCIENCE!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep62",
+      "slug": "ep62-peeled-orange-sinks-physics",
+      "title": "Why Whole Oranges Float Like Boats — Until You Peel Them!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-20T19:30:00+05:30",
+      "publish_at_utc": "2027-02-20T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "mind_game",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "KITCHEN TEST",
+        "mid": "LIGHTER PEELED ORANGE = FLOATS HIGHER OR SINKS STRAIGHT?",
+        "end_tag": "TRY AT HOME",
+        "end": "COMMENT SINKS OR FLOATS · DOUBLE-TAP IF TRICKED!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep63",
+      "slug": "ep63-bakers-4am-light-switch",
+      "title": "Why the Neighborhood Baker Flipped His Porch Lamp Before 4 AM Daily",
+      "status": "planned",
+      "publish_at_ist": "2027-02-21T19:30:00+05:30",
+      "publish_at_utc": "2027-02-21T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "story",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "MORNING HERO",
+        "mid": "WHO DOES ONE UNSEEN THING HELPING YOUR STREET BEFORE DAWN?",
+        "end_tag": "QUIET LIGHT",
+        "end": "COMMENT THEIR JOB · LIKE FOR EARLY WORKERS!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep64",
+      "slug": "ep64-coned-train-wheels-steer",
+      "title": "Train Wheels Have NO Steering Wheel—So How Do Curves Never Derail?",
+      "status": "planned",
+      "publish_at_ist": "2027-02-22T19:30:00+05:30",
+      "publish_at_utc": "2027-02-22T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "subscribe"
+        ],
+        "mid_tag": "RAIL QUIZ",
+        "mid": "DO METAL FLANGES TURN TRAINS, OR DOES WHEEL SHAPE?",
+        "end_tag": "CLEVER MATH!",
+        "end": "LIKE FOR RAIL GENIUS · SUB FOR WHY SALT MELTS ICE!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep65",
+      "slug": "ep65-why-salt-melts-road-ice",
+      "title": "Salt Isn’t Warm—So How Does Sprinkling Salt Melt Frozen Roads Below Zero?",
+      "status": "planned",
+      "publish_at_ist": "2027-02-23T19:30:00+05:30",
+      "publish_at_utc": "2027-02-23T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "FREEZE TEST",
+        "mid": "HOLDING ICE + SALT IN HAND BURNS COLD—WHY DOES TEMP DROP?",
+        "end_tag": "COLD CHEMISTRY",
+        "end": "COMMENT BELOW · DOUBLE-TAP TO SAVE THIS WINTER FACT!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep66",
+      "slug": "ep66-why-black-boxes-are-orange",
+      "title": "Why Every Plane’s “Black Box” Is Painted Neon Blaze Orange!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-24T19:30:00+05:30",
+      "publish_at_utc": "2027-02-24T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "ORIGIN CHECK",
+        "mid": "SO WHY DID PEOPLE CALL IT A BLACK BOX ORIGINALLY?",
+        "end_tag": "REAL NAME!",
+        "end": "COMMENT GUESS · LIKE FOR INCREDIBLE CRASH ENGINEERING!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep67",
+      "slug": "ep67-spare-key-under-pot",
+      "title": "Why the Locked-Out Stranger Left Two Extra Groceries Under the Porch Pot",
+      "status": "planned",
+      "publish_at_ist": "2027-02-25T19:30:00+05:30",
+      "publish_at_utc": "2027-02-25T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "story",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "TRUST CHECK",
+        "mid": "DO YOU EVEN KNOW YOUR NEXT-DOOR NEIGHBOR’S FIRST NAME?",
+        "end_tag": "REAL COMMUNITY",
+        "end": "COMMENT YES OR NO · LIKE FOR TRUSTING NEIGHBORS!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep68",
+      "slug": "ep68-12-year-unmailed-letter",
+      "title": "The 12-Year Unmailed Letter Tucked Inside a Returned Paperback",
+      "status": "planned",
+      "publish_at_ist": "2027-02-26T19:30:00+05:30",
+      "publish_at_utc": "2027-02-26T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "story",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "HONEST ASK",
+        "mid": "WHO DESERVES ONE SIMPLE MESSAGE FROM YOU THIS WEEK?",
+        "end_tag": "BRIDGE REBUILT",
+        "end": "LIKE TO LET PRIDE GO · SUB FOR PENCIL NOBEL SCIENCE!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep69",
+      "slug": "ep69-pencil-zero-lead-nobel-graphene",
+      "title": "There Is 0% Lead in Pencils — And Scotch Tape Turned One Into a Nobel Prize!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-27T19:30:00+05:30",
+      "publish_at_utc": "2027-02-27T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "science",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "mid_tag": "SCHOOL MYTH",
+        "mid": "WHY DO WE STILL CALL IT \"PENCIL LEAD\" WHEN IT’S 0% LEAD?",
+        "end_tag": "2010 NOBEL!",
+        "end": "DOUBLE-TAP · COMMENT IF TAPE HACK BLEW YOUR MIND!"
+      },
+      "language": "en"
+    },
+    {
+      "id": "ep70",
+      "slug": "ep70-feb-finale-invisible-1pct",
+      "title": "Feb Season 2 Finale: Why 1% Daily Barely Shows Today — Until Day 60!",
+      "status": "planned",
+      "publish_at_ist": "2027-02-28T19:30:00+05:30",
+      "publish_at_utc": "2027-02-28T14:00:00Z",
+      "engine": "auto-producer-v1",
+      "pillar": "story",
+      "heygen_hero": false,
+      "side_quest": {
+        "goal": [
+          "comment",
+          "subscribe"
+        ],
+        "mid_tag": "SEASON 3 VOTE!",
+        "mid": "MORE WILD GAMING AI, ANCIENT TECH, OR REAL CSV LABS IN MARCH?",
+        "end_tag": "JOIN SEASON 3",
+        "end": "COMMENT YOUR MARCH PICK · SUBSCRIBE FOR EP71 MAR 1!"
       },
       "language": "en"
     }
   ],
-  "horizon_end_ist": "2027-01-31T19:30:00+05:30",
+  "horizon_end_ist": "2027-02-28T19:30:00+05:30",
   "language": "en"
 }

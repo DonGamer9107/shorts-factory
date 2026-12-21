@@ -1,0 +1,72 @@
+{
+  "id": "ep13",
+  "slug": "ep13-hourglass-never-slows",
+  "title": "Why Hourglass Sand Never Slows Down While Water Does",
+  "duration_s": 29.76,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 17.1,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 5.09,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 10.74,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 16.98,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 23.04,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why Hourglass Sand Flows at a Constant Speed! (Janssen Effect) #shorts",
+    "description": "Water streams WEAKEN as bottles drain—why does SAND stay STEADY?!\n\nVerified: Water outflow follows Torricelli’s law proportional to sqrt(2gh), slowing as depth h drops. Sand forms arching force chains pushing weight onto container walls (1895 Janssen Effect), leaving bottom pressure constant so Beverloo discharge rate stays steady.\n\nCOMMENT WATER OR SAND · LIKE & SUB FOR PAC-MAN AI!\n\n#shorts #hourglassphysics #jansseneffect #scienceexplained #physics",
+    "tags": [
+      "shorts",
+      "hourglass physics",
+      "janssen effect",
+      "science explained",
+      "physics"
+    ],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en"
+  },
+  "instagram": {
+    "caption": "Why Hourglass Sand Never Slows Down While Water Does\n\nHALF EMPTY: DOES SAND SLOW DOWN LIKE WATER?\nCOMMENT WATER OR SAND · LIKE & SUB FOR PAC-MAN AI!\n\n#Shorts #Storytime #ScienceFacts"
+  }
+}

@@ -1,0 +1,416 @@
+[
+  {
+    "start": 0.1,
+    "end": 1.73,
+    "words": [
+      {
+        "text": "Water",
+        "start": 0.1,
+        "end": 0.508,
+        "hi": null
+      },
+      {
+        "text": "streams",
+        "start": 0.553,
+        "end": 1.123,
+        "hi": null
+      },
+      {
+        "text": "WEAKEN",
+        "start": 1.187,
+        "end": 1.676,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 1.73,
+    "end": 3.27,
+    "words": [
+      {
+        "text": "as",
+        "start": 1.73,
+        "end": 1.893,
+        "hi": null
+      },
+      {
+        "text": "bottles",
+        "start": 1.911,
+        "end": 2.482,
+        "hi": null
+      },
+      {
+        "text": "drain",
+        "start": 2.545,
+        "end": 2.953,
+        "hi": null
+      },
+      {
+        "text": "why",
+        "start": 2.998,
+        "end": 3.242,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 3.27,
+    "end": 4.356,
+    "words": [
+      {
+        "text": "does",
+        "start": 3.27,
+        "end": 3.596,
+        "hi": null
+      },
+      {
+        "text": "SAND",
+        "start": 3.632,
+        "end": 3.958,
+        "hi": "GOLD"
+      },
+      {
+        "text": "stay",
+        "start": 3.994,
+        "end": 4.32,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 4.356,
+    "end": 5.145,
+    "words": [
+      {
+        "text": "STEADY?!",
+        "start": 4.356,
+        "end": 4.985,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 5.605,
+    "end": 6.724,
+    "words": [
+      {
+        "text": "Water",
+        "start": 5.605,
+        "end": 6.025,
+        "hi": null
+      },
+      {
+        "text": "follows",
+        "start": 6.071,
+        "end": 6.659,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 6.724,
+    "end": 8.402,
+    "words": [
+      {
+        "text": "TORRICELLI'S",
+        "start": 6.724,
+        "end": 7.647,
+        "hi": "GOLD"
+      },
+      {
+        "text": "LAW:",
+        "start": 7.75,
+        "end": 8.001,
+        "hi": "GOLD"
+      },
+      {
+        "text": "less",
+        "start": 8.029,
+        "end": 8.365,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 8.402,
+    "end": 9.801,
+    "words": [
+      {
+        "text": "HEIGHT",
+        "start": 8.402,
+        "end": 8.906,
+        "hi": "GOLD"
+      },
+      {
+        "text": "means",
+        "start": 8.962,
+        "end": 9.382,
+        "hi": null
+      },
+      {
+        "text": "less",
+        "start": 9.428,
+        "end": 9.764,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 9.801,
+    "end": 10.776,
+    "words": [
+      {
+        "text": "PRESSURE!",
+        "start": 9.801,
+        "end": 10.616,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 11.257,
+    "end": 12.994,
+    "words": [
+      {
+        "text": "Sand",
+        "start": 11.257,
+        "end": 11.625,
+        "hi": null
+      },
+      {
+        "text": "grains",
+        "start": 11.666,
+        "end": 12.218,
+        "hi": null
+      },
+      {
+        "text": "jam",
+        "start": 12.279,
+        "end": 12.555,
+        "hi": null
+      },
+      {
+        "text": "into",
+        "start": 12.585,
+        "end": 12.953,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 12.994,
+    "end": 14.425,
+    "words": [
+      {
+        "text": "ARCHES",
+        "start": 12.994,
+        "end": 13.546,
+        "hi": "GOLD"
+      },
+      {
+        "text": "pressing",
+        "start": 13.607,
+        "end": 14.343,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 14.425,
+    "end": 16.264,
+    "words": [
+      {
+        "text": "sideways",
+        "start": 14.425,
+        "end": 15.16,
+        "hi": null
+      },
+      {
+        "text": "against",
+        "start": 15.242,
+        "end": 15.886,
+        "hi": null
+      },
+      {
+        "text": "the",
+        "start": 15.957,
+        "end": 16.233,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 16.264,
+    "end": 17.041,
+    "words": [
+      {
+        "text": "GLASS!",
+        "start": 16.264,
+        "end": 16.881,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 17.5,
+    "end": 19.265,
+    "words": [
+      {
+        "text": "Glass",
+        "start": 17.5,
+        "end": 17.967,
+        "hi": null
+      },
+      {
+        "text": "WALLS",
+        "start": 18.019,
+        "end": 18.486,
+        "hi": "GOLD"
+      },
+      {
+        "text": "hold",
+        "start": 18.538,
+        "end": 18.912,
+        "hi": null
+      },
+      {
+        "text": "the",
+        "start": 18.953,
+        "end": 19.234,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 19.265,
+    "end": 21.208,
+    "words": [
+      {
+        "text": "weight,",
+        "start": 19.265,
+        "end": 19.986,
+        "hi": null
+      },
+      {
+        "text": "locking",
+        "start": 20.066,
+        "end": 20.72,
+        "hi": null
+      },
+      {
+        "text": "FLOW",
+        "start": 20.792,
+        "end": 21.166,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 21.208,
+    "end": 23.023,
+    "words": [
+      {
+        "text": "SPEED",
+        "start": 21.208,
+        "end": 21.675,
+        "hi": "GOLD"
+      },
+      {
+        "text": "rock",
+        "start": 21.727,
+        "end": 22.101,
+        "hi": null
+      },
+      {
+        "text": "steady!",
+        "start": 22.142,
+        "end": 22.863,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 23.493,
+    "end": 25.12,
+    "words": [
+      {
+        "text": "Nature’s",
+        "start": 23.493,
+        "end": 24.072,
+        "hi": null
+      },
+      {
+        "text": "1895",
+        "start": 24.136,
+        "end": 24.466,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "TIMER!",
+        "start": 24.503,
+        "end": 25.058,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 25.12,
+    "end": 26.406,
+    "words": [
+      {
+        "text": "LIKE",
+        "start": 25.12,
+        "end": 25.45,
+        "hi": "GOLD"
+      },
+      {
+        "text": "this",
+        "start": 25.487,
+        "end": 25.818,
+        "hi": null
+      },
+      {
+        "text": "hack",
+        "start": 25.855,
+        "end": 26.185,
+        "hi": null
+      },
+      {
+        "text": "&",
+        "start": 26.222,
+        "end": 26.387,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 26.406,
+    "end": 28.314,
+    "words": [
+      {
+        "text": "COMMENT",
+        "start": 26.406,
+        "end": 26.984,
+        "hi": "GOLD"
+      },
+      {
+        "text": "SAND",
+        "start": 27.048,
+        "end": 27.379,
+        "hi": "GOLD"
+      },
+      {
+        "text": "OR",
+        "start": 27.416,
+        "end": 27.581,
+        "hi": "GOLD"
+      },
+      {
+        "text": "WATER!",
+        "start": 27.599,
+        "end": 28.154,
+        "hi": "GOLD"
+      }
+    ]
+  }
+]

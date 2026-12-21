@@ -1,0 +1,486 @@
+{
+  "duration": 29.423,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Ever",
+      "start_time": 0.1,
+      "end_time": 0.35
+    },
+    {
+      "text": "spotted",
+      "start_time": 0.361,
+      "end_time": 0.702
+    },
+    {
+      "text": "giant",
+      "start_time": 0.714,
+      "end_time": 1.032
+    },
+    {
+      "text": "square",
+      "start_time": 1.043,
+      "end_time": 1.339
+    },
+    {
+      "text": "U-turns",
+      "start_time": 1.35,
+      "end_time": 1.759
+    },
+    {
+      "text": "sticking",
+      "start_time": 1.77,
+      "end_time": 2.089
+    },
+    {
+      "text": "straight",
+      "start_time": 2.1,
+      "end_time": 2.407
+    },
+    {
+      "text": "out",
+      "start_time": 2.418,
+      "end_time": 2.543
+    },
+    {
+      "text": "of",
+      "start_time": 2.555,
+      "end_time": 2.634
+    },
+    {
+      "text": "refinery",
+      "start_time": 2.645,
+      "end_time": 3.145
+    },
+    {
+      "text": "pipelines",
+      "start_time": 3.157,
+      "end_time": 3.68
+    },
+    {
+      "text": "across",
+      "start_time": 3.691,
+      "end_time": 4.032
+    },
+    {
+      "text": "totally",
+      "start_time": 4.043,
+      "end_time": 4.395
+    },
+    {
+      "text": "flat",
+      "start_time": 4.407,
+      "end_time": 4.702
+    },
+    {
+      "text": "open",
+      "start_time": 4.714,
+      "end_time": 4.964
+    },
+    {
+      "text": "land",
+      "start_time": 4.975,
+      "end_time": 5.27
+    },
+    {
+      "text": "pause",
+      "start_time": 5.42,
+      "end_time": 5.42
+    },
+    {
+      "text": "Those",
+      "start_time": 5.82,
+      "end_time": 6.093
+    },
+    {
+      "text": "loops",
+      "start_time": 6.104,
+      "end_time": 6.343
+    },
+    {
+      "text": "have",
+      "start_time": 6.354,
+      "end_time": 6.479
+    },
+    {
+      "text": "nothing",
+      "start_time": 6.49,
+      "end_time": 6.775
+    },
+    {
+      "text": "to",
+      "start_time": 6.786,
+      "end_time": 6.846
+    },
+    {
+      "text": "do",
+      "start_time": 6.854,
+      "end_time": 7.047
+    },
+    {
+      "text": "with",
+      "start_time": 7.059,
+      "end_time": 7.184
+    },
+    {
+      "text": "slowing",
+      "start_time": 7.195,
+      "end_time": 7.581
+    },
+    {
+      "text": "fluid",
+      "start_time": 7.593,
+      "end_time": 7.9
+    },
+    {
+      "text": "down",
+      "start_time": 7.911,
+      "end_time": 8.206
+    },
+    {
+      "text": "straight",
+      "start_time": 8.411,
+      "end_time": 8.718
+    },
+    {
+      "text": "pipes",
+      "start_time": 8.729,
+      "end_time": 8.99
+    },
+    {
+      "text": "waste",
+      "start_time": 9.002,
+      "end_time": 9.286
+    },
+    {
+      "text": "less",
+      "start_time": 9.297,
+      "end_time": 9.49
+    },
+    {
+      "text": "metal",
+      "start_time": 9.502,
+      "end_time": 9.831
+    },
+    {
+      "text": "and",
+      "start_time": 9.843,
+      "end_time": 9.911
+    },
+    {
+      "text": "flow",
+      "start_time": 9.922,
+      "end_time": 10.172
+    },
+    {
+      "text": "cleaner",
+      "start_time": 10.184,
+      "end_time": 10.604
+    },
+    {
+      "text": "pause",
+      "start_time": 10.754,
+      "end_time": 10.754
+    },
+    {
+      "text": "Pump",
+      "start_time": 11.154,
+      "end_time": 11.404
+    },
+    {
+      "text": "boiling",
+      "start_time": 11.415,
+      "end_time": 11.734
+    },
+    {
+      "text": "steam",
+      "start_time": 11.745,
+      "end_time": 12.097
+    },
+    {
+      "text": "through",
+      "start_time": 12.109,
+      "end_time": 12.256
+    },
+    {
+      "text": "a",
+      "start_time": 12.268,
+      "end_time": 12.328
+    },
+    {
+      "text": "hundred",
+      "start_time": 12.336,
+      "end_time": 12.688
+    },
+    {
+      "text": "meters",
+      "start_time": 12.699,
+      "end_time": 13.052
+    },
+    {
+      "text": "of",
+      "start_time": 13.063,
+      "end_time": 13.154
+    },
+    {
+      "text": "steel",
+      "start_time": 13.165,
+      "end_time": 13.643
+    },
+    {
+      "text": "and",
+      "start_time": 13.654,
+      "end_time": 13.734
+    },
+    {
+      "text": "thermal",
+      "start_time": 13.745,
+      "end_time": 14.086
+    },
+    {
+      "text": "expansion",
+      "start_time": 14.097,
+      "end_time": 14.62
+    },
+    {
+      "text": "stretches",
+      "start_time": 14.631,
+      "end_time": 15.018
+    },
+    {
+      "text": "the",
+      "start_time": 15.029,
+      "end_time": 15.109
+    },
+    {
+      "text": "whole",
+      "start_time": 15.12,
+      "end_time": 15.393
+    },
+    {
+      "text": "pipe",
+      "start_time": 15.404,
+      "end_time": 15.711
+    },
+    {
+      "text": "inches",
+      "start_time": 15.734,
+      "end_time": 15.972
+    },
+    {
+      "text": "longer",
+      "start_time": 15.984,
+      "end_time": 16.393
+    },
+    {
+      "text": "pause",
+      "start_time": 16.543,
+      "end_time": 16.543
+    },
+    {
+      "text": "With",
+      "start_time": 16.943,
+      "end_time": 17.136
+    },
+    {
+      "text": "nowhere",
+      "start_time": 17.148,
+      "end_time": 17.398
+    },
+    {
+      "text": "to",
+      "start_time": 17.409,
+      "end_time": 17.469
+    },
+    {
+      "text": "stretch",
+      "start_time": 17.477,
+      "end_time": 17.966
+    },
+    {
+      "text": "straight",
+      "start_time": 18.204,
+      "end_time": 18.5
+    },
+    {
+      "text": "locked",
+      "start_time": 18.511,
+      "end_time": 18.738
+    },
+    {
+      "text": "pipes",
+      "start_time": 18.75,
+      "end_time": 19.011
+    },
+    {
+      "text": "snap",
+      "start_time": 19.023,
+      "end_time": 19.318
+    },
+    {
+      "text": "heavy",
+      "start_time": 19.329,
+      "end_time": 19.579
+    },
+    {
+      "text": "flanges",
+      "start_time": 19.591,
+      "end_time": 20.011
+    },
+    {
+      "text": "cleanly",
+      "start_time": 20.023,
+      "end_time": 20.409
+    },
+    {
+      "text": "in",
+      "start_time": 20.42,
+      "end_time": 20.523
+    },
+    {
+      "text": "half",
+      "start_time": 20.534,
+      "end_time": 20.92
+    },
+    {
+      "text": "unless",
+      "start_time": 21.182,
+      "end_time": 21.432
+    },
+    {
+      "text": "built",
+      "start_time": 21.443,
+      "end_time": 21.682
+    },
+    {
+      "text": "as",
+      "start_time": 21.693,
+      "end_time": 21.773
+    },
+    {
+      "text": "a",
+      "start_time": 21.784,
+      "end_time": 21.844
+    },
+    {
+      "text": "springy",
+      "start_time": 21.841,
+      "end_time": 22.17
+    },
+    {
+      "text": "U-loop",
+      "start_time": 22.182,
+      "end_time": 22.568
+    },
+    {
+      "text": "pause",
+      "start_time": 22.718,
+      "end_time": 22.718
+    },
+    {
+      "text": "Zero",
+      "start_time": 23.118,
+      "end_time": 23.504
+    },
+    {
+      "text": "moving",
+      "start_time": 23.516,
+      "end_time": 23.732
+    },
+    {
+      "text": "gaskets",
+      "start_time": 23.743,
+      "end_time": 24.186
+    },
+    {
+      "text": "to",
+      "start_time": 24.198,
+      "end_time": 24.288
+    },
+    {
+      "text": "leak",
+      "start_time": 24.3,
+      "end_time": 24.47
+    },
+    {
+      "text": "for",
+      "start_time": 24.482,
+      "end_time": 24.584
+    },
+    {
+      "text": "fifty",
+      "start_time": 24.595,
+      "end_time": 24.868
+    },
+    {
+      "text": "years",
+      "start_time": 24.879,
+      "end_time": 25.288
+    },
+    {
+      "text": "Like",
+      "start_time": 25.613,
+      "end_time": 25.829
+    },
+    {
+      "text": "if",
+      "start_time": 25.841,
+      "end_time": 25.909
+    },
+    {
+      "text": "you’ll",
+      "start_time": 25.92,
+      "end_time": 26.0
+    },
+    {
+      "text": "notice",
+      "start_time": 26.011,
+      "end_time": 26.295
+    },
+    {
+      "text": "U-bends",
+      "start_time": 26.307,
+      "end_time": 26.648
+    },
+    {
+      "text": "forever",
+      "start_time": 26.659,
+      "end_time": 27.182
+    },
+    {
+      "text": "and",
+      "start_time": 27.204,
+      "end_time": 27.273
+    },
+    {
+      "text": "subscribe",
+      "start_time": 27.284,
+      "end_time": 27.807
+    },
+    {
+      "text": "for",
+      "start_time": 27.818,
+      "end_time": 27.954
+    },
+    {
+      "text": "Britain’s",
+      "start_time": 27.966,
+      "end_time": 28.295
+    },
+    {
+      "text": "TV",
+      "start_time": 28.307,
+      "end_time": 28.636
+    },
+    {
+      "text": "tea",
+      "start_time": 28.648,
+      "end_time": 28.841
+    },
+    {
+      "text": "surge",
+      "start_time": 28.852,
+      "end_time": 29.273
+    }
+  ]
+}

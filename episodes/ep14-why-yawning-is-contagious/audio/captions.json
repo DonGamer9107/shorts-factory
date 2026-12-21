@@ -1,0 +1,428 @@
+[
+  {
+    "start": 0.1,
+    "end": 1.643,
+    "words": [
+      {
+        "text": "Quick",
+        "start": 0.1,
+        "end": 0.508,
+        "hi": null
+      },
+      {
+        "text": "BRAIN",
+        "start": 0.554,
+        "end": 0.962,
+        "hi": "GOLD"
+      },
+      {
+        "text": "TRAP:",
+        "start": 1.007,
+        "end": 1.334,
+        "hi": "GOLD"
+      },
+      {
+        "text": "try",
+        "start": 1.37,
+        "end": 1.615,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.643,
+    "end": 3.185,
+    "words": [
+      {
+        "text": "NOT",
+        "start": 1.643,
+        "end": 1.888,
+        "hi": "GOLD"
+      },
+      {
+        "text": "copying",
+        "start": 1.915,
+        "end": 2.486,
+        "hi": null
+      },
+      {
+        "text": "the",
+        "start": 2.55,
+        "end": 2.795,
+        "hi": null
+      },
+      {
+        "text": "urge",
+        "start": 2.822,
+        "end": 3.149,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 3.185,
+    "end": 4.72,
+    "words": [
+      {
+        "text": "to",
+        "start": 3.185,
+        "end": 3.348,
+        "hi": null
+      },
+      {
+        "text": "YAWN",
+        "start": 3.367,
+        "end": 3.693,
+        "hi": "GOLD"
+      },
+      {
+        "text": "right",
+        "start": 3.73,
+        "end": 4.138,
+        "hi": null
+      },
+      {
+        "text": "now!",
+        "start": 4.183,
+        "end": 4.568,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 5.161,
+    "end": 6.269,
+    "words": [
+      {
+        "text": "Just",
+        "start": 5.161,
+        "end": 5.468,
+        "hi": null
+      },
+      {
+        "text": "seeing",
+        "start": 5.502,
+        "end": 5.963,
+        "hi": null
+      },
+      {
+        "text": "one",
+        "start": 6.014,
+        "end": 6.244,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 6.269,
+    "end": 7.548,
+    "words": [
+      {
+        "text": "activates",
+        "start": 6.269,
+        "end": 6.96,
+        "hi": null
+      },
+      {
+        "text": "MIRROR",
+        "start": 7.037,
+        "end": 7.497,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 7.548,
+    "end": 8.657,
+    "words": [
+      {
+        "text": "NEURONS",
+        "start": 7.548,
+        "end": 8.086,
+        "hi": "GOLD"
+      },
+      {
+        "text": "tied",
+        "start": 8.145,
+        "end": 8.452,
+        "hi": null
+      },
+      {
+        "text": "to",
+        "start": 8.486,
+        "end": 8.64,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 8.657,
+    "end": 9.486,
+    "words": [
+      {
+        "text": "EMPATHY!",
+        "start": 8.657,
+        "end": 9.326,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 9.95,
+    "end": 11.904,
+    "words": [
+      {
+        "text": "Dogs",
+        "start": 9.95,
+        "end": 10.341,
+        "hi": null
+      },
+      {
+        "text": "and",
+        "start": 10.384,
+        "end": 10.677,
+        "hi": null
+      },
+      {
+        "text": "CHIMPS",
+        "start": 10.71,
+        "end": 11.296,
+        "hi": "GOLD"
+      },
+      {
+        "text": "catch",
+        "start": 11.361,
+        "end": 11.849,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 11.904,
+    "end": 13.64,
+    "words": [
+      {
+        "text": "yawns",
+        "start": 11.904,
+        "end": 12.392,
+        "hi": null
+      },
+      {
+        "text": "fastest",
+        "start": 12.446,
+        "end": 13.13,
+        "hi": null
+      },
+      {
+        "text": "from",
+        "start": 13.206,
+        "end": 13.597,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 13.64,
+    "end": 15.878,
+    "words": [
+      {
+        "text": "people",
+        "start": 13.64,
+        "end": 14.226,
+        "hi": null
+      },
+      {
+        "text": "they",
+        "start": 14.291,
+        "end": 14.682,
+        "hi": null
+      },
+      {
+        "text": "BOND",
+        "start": 14.726,
+        "end": 15.116,
+        "hi": "GOLD"
+      },
+      {
+        "text": "WITH!",
+        "start": 15.16,
+        "end": 15.718,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 16.33,
+    "end": 18.03,
+    "words": [
+      {
+        "text": "Deep",
+        "start": 16.33,
+        "end": 16.738,
+        "hi": null
+      },
+      {
+        "text": "BREATH",
+        "start": 16.783,
+        "end": 17.396,
+        "hi": "GOLD"
+      },
+      {
+        "text": "cools",
+        "start": 17.464,
+        "end": 17.974,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 18.03,
+    "end": 20.184,
+    "words": [
+      {
+        "text": "drowsy",
+        "start": 18.03,
+        "end": 18.643,
+        "hi": null
+      },
+      {
+        "text": "brain",
+        "start": 18.711,
+        "end": 19.221,
+        "hi": null
+      },
+      {
+        "text": "tissue",
+        "start": 19.277,
+        "end": 19.89,
+        "hi": null
+      },
+      {
+        "text": "to",
+        "start": 19.958,
+        "end": 20.162,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 20.184,
+    "end": 21.823,
+    "words": [
+      {
+        "text": "keep",
+        "start": 20.184,
+        "end": 20.592,
+        "hi": null
+      },
+      {
+        "text": "you",
+        "start": 20.638,
+        "end": 20.944,
+        "hi": null
+      },
+      {
+        "text": "ALERT!",
+        "start": 20.978,
+        "end": 21.663,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 22.289,
+    "end": 23.654,
+    "words": [
+      {
+        "text": "Be",
+        "start": 22.289,
+        "end": 22.465,
+        "hi": null
+      },
+      {
+        "text": "HONEST:",
+        "start": 22.484,
+        "end": 23.011,
+        "hi": "GOLD"
+      },
+      {
+        "text": "did",
+        "start": 23.069,
+        "end": 23.332,
+        "hi": null
+      },
+      {
+        "text": "you",
+        "start": 23.362,
+        "end": 23.625,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 23.654,
+    "end": 24.699,
+    "words": [
+      {
+        "text": "YAWN",
+        "start": 23.654,
+        "end": 24.005,
+        "hi": "GOLD"
+      },
+      {
+        "text": "or",
+        "start": 24.044,
+        "end": 24.22,
+        "hi": null
+      },
+      {
+        "text": "WIN?!",
+        "start": 24.239,
+        "end": 24.653,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 24.699,
+    "end": 26.357,
+    "words": [
+      {
+        "text": "COMMENT",
+        "start": 24.699,
+        "end": 25.313,
+        "hi": "GOLD"
+      },
+      {
+        "text": "below",
+        "start": 25.382,
+        "end": 25.82,
+        "hi": null
+      },
+      {
+        "text": "&",
+        "start": 25.869,
+        "end": 26.045,
+        "hi": null
+      },
+      {
+        "text": "HIT",
+        "start": 26.064,
+        "end": 26.328,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 26.357,
+    "end": 27.018,
+    "words": [
+      {
+        "text": "LIKE!",
+        "start": 26.357,
+        "end": 26.858,
+        "hi": "GOLD"
+      }
+    ]
+  }
+]

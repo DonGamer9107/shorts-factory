@@ -1,0 +1,451 @@
+{
+  "duration": 28.378,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Every",
+      "start_time": 0.1,
+      "end_time": 0.384
+    },
+    {
+      "text": "nineteen-eighties",
+      "start_time": 0.395,
+      "end_time": 1.066
+    },
+    {
+      "text": "gamer",
+      "start_time": 1.077,
+      "end_time": 1.35
+    },
+    {
+      "text": "swore",
+      "start_time": 1.361,
+      "end_time": 1.611
+    },
+    {
+      "text": "four",
+      "start_time": 1.623,
+      "end_time": 1.85
+    },
+    {
+      "text": "Pac-Man",
+      "start_time": 1.861,
+      "end_time": 2.373
+    },
+    {
+      "text": "ghosts",
+      "start_time": 2.384,
+      "end_time": 2.702
+    },
+    {
+      "text": "hunted",
+      "start_time": 2.714,
+      "end_time": 2.93
+    },
+    {
+      "text": "them",
+      "start_time": 2.941,
+      "end_time": 3.032
+    },
+    {
+      "text": "nonstop",
+      "start_time": 3.043,
+      "end_time": 3.555
+    },
+    {
+      "text": "yet",
+      "start_time": 3.884,
+      "end_time": 3.964
+    },
+    {
+      "text": "only",
+      "start_time": 3.986,
+      "end_time": 4.168
+    },
+    {
+      "text": "one",
+      "start_time": 4.18,
+      "end_time": 4.361
+    },
+    {
+      "text": "ghost",
+      "start_time": 4.373,
+      "end_time": 4.645
+    },
+    {
+      "text": "truly",
+      "start_time": 4.657,
+      "end_time": 4.975
+    },
+    {
+      "text": "chases",
+      "start_time": 4.986,
+      "end_time": 5.407
+    },
+    {
+      "text": "you",
+      "start_time": 5.418,
+      "end_time": 5.589
+    },
+    {
+      "text": "pause",
+      "start_time": 5.739,
+      "end_time": 5.739
+    },
+    {
+      "text": "Red",
+      "start_time": 6.139,
+      "end_time": 6.4
+    },
+    {
+      "text": "Blinky",
+      "start_time": 6.412,
+      "end_time": 6.707
+    },
+    {
+      "text": "locks",
+      "start_time": 6.719,
+      "end_time": 7.094
+    },
+    {
+      "text": "onto",
+      "start_time": 7.105,
+      "end_time": 7.366
+    },
+    {
+      "text": "your",
+      "start_time": 7.378,
+      "end_time": 7.491
+    },
+    {
+      "text": "exact",
+      "start_time": 7.503,
+      "end_time": 7.912
+    },
+    {
+      "text": "grid",
+      "start_time": 7.923,
+      "end_time": 8.105
+    },
+    {
+      "text": "square",
+      "start_time": 8.116,
+      "end_time": 8.423
+    },
+    {
+      "text": "directly",
+      "start_time": 8.434,
+      "end_time": 8.923
+    },
+    {
+      "text": "forcing",
+      "start_time": 9.116,
+      "end_time": 9.412
+    },
+    {
+      "text": "panic",
+      "start_time": 9.423,
+      "end_time": 9.764
+    },
+    {
+      "text": "while",
+      "start_time": 9.787,
+      "end_time": 9.912
+    },
+    {
+      "text": "his",
+      "start_time": 9.923,
+      "end_time": 10.048
+    },
+    {
+      "text": "teammates",
+      "start_time": 10.059,
+      "end_time": 10.48
+    },
+    {
+      "text": "set",
+      "start_time": 10.491,
+      "end_time": 10.639
+    },
+    {
+      "text": "clever",
+      "start_time": 10.65,
+      "end_time": 10.912
+    },
+    {
+      "text": "traps",
+      "start_time": 10.923,
+      "end_time": 11.423
+    },
+    {
+      "text": "pause",
+      "start_time": 11.573,
+      "end_time": 11.573
+    },
+    {
+      "text": "Pink",
+      "start_time": 11.973,
+      "end_time": 12.2
+    },
+    {
+      "text": "targets",
+      "start_time": 12.212,
+      "end_time": 12.587
+    },
+    {
+      "text": "four",
+      "start_time": 12.598,
+      "end_time": 12.803
+    },
+    {
+      "text": "squares",
+      "start_time": 12.814,
+      "end_time": 13.121
+    },
+    {
+      "text": "ahead",
+      "start_time": 13.132,
+      "end_time": 13.371
+    },
+    {
+      "text": "to",
+      "start_time": 13.382,
+      "end_time": 13.442
+    },
+    {
+      "text": "ambush",
+      "start_time": 13.45,
+      "end_time": 13.837
+    },
+    {
+      "text": "you",
+      "start_time": 13.848,
+      "end_time": 13.973
+    },
+    {
+      "text": "while",
+      "start_time": 14.234,
+      "end_time": 14.371
+    },
+    {
+      "text": "Cyan",
+      "start_time": 14.382,
+      "end_time": 14.803
+    },
+    {
+      "text": "uses",
+      "start_time": 14.814,
+      "end_time": 15.121
+    },
+    {
+      "text": "Blinky’s",
+      "start_time": 15.132,
+      "end_time": 15.496
+    },
+    {
+      "text": "position",
+      "start_time": 15.507,
+      "end_time": 15.905
+    },
+    {
+      "text": "to",
+      "start_time": 15.916,
+      "end_time": 15.984
+    },
+    {
+      "text": "pincer",
+      "start_time": 15.996,
+      "end_time": 16.314
+    },
+    {
+      "text": "from",
+      "start_time": 16.325,
+      "end_time": 16.45
+    },
+    {
+      "text": "behind",
+      "start_time": 16.462,
+      "end_time": 16.95
+    },
+    {
+      "text": "pause",
+      "start_time": 17.1,
+      "end_time": 17.1
+    },
+    {
+      "text": "Orange",
+      "start_time": 17.5,
+      "end_time": 17.852
+    },
+    {
+      "text": "Clyde",
+      "start_time": 17.864,
+      "end_time": 18.136
+    },
+    {
+      "text": "gets",
+      "start_time": 18.148,
+      "end_time": 18.295
+    },
+    {
+      "text": "shy",
+      "start_time": 18.307,
+      "end_time": 18.625
+    },
+    {
+      "text": "once",
+      "start_time": 18.989,
+      "end_time": 19.159
+    },
+    {
+      "text": "within",
+      "start_time": 19.17,
+      "end_time": 19.42
+    },
+    {
+      "text": "eight",
+      "start_time": 19.432,
+      "end_time": 19.568
+    },
+    {
+      "text": "tiles",
+      "start_time": 19.58,
+      "end_time": 19.943
+    },
+    {
+      "text": "he",
+      "start_time": 20.125,
+      "end_time": 20.193
+    },
+    {
+      "text": "stops",
+      "start_time": 20.205,
+      "end_time": 20.477
+    },
+    {
+      "text": "chasing",
+      "start_time": 20.489,
+      "end_time": 20.864
+    },
+    {
+      "text": "altogether",
+      "start_time": 20.875,
+      "end_time": 21.455
+    },
+    {
+      "text": "and",
+      "start_time": 21.545,
+      "end_time": 21.67
+    },
+    {
+      "text": "runs",
+      "start_time": 21.682,
+      "end_time": 21.92
+    },
+    {
+      "text": "back",
+      "start_time": 21.932,
+      "end_time": 22.148
+    },
+    {
+      "text": "to",
+      "start_time": 22.159,
+      "end_time": 22.219
+    },
+    {
+      "text": "his",
+      "start_time": 22.227,
+      "end_time": 22.341
+    },
+    {
+      "text": "corner",
+      "start_time": 22.352,
+      "end_time": 22.705
+    },
+    {
+      "text": "pause",
+      "start_time": 22.855,
+      "end_time": 22.855
+    },
+    {
+      "text": "Drop",
+      "start_time": 23.255,
+      "end_time": 23.528
+    },
+    {
+      "text": "your",
+      "start_time": 23.539,
+      "end_time": 23.619
+    },
+    {
+      "text": "classic",
+      "start_time": 23.63,
+      "end_time": 24.05
+    },
+    {
+      "text": "arcade",
+      "start_time": 24.062,
+      "end_time": 24.414
+    },
+    {
+      "text": "score",
+      "start_time": 24.425,
+      "end_time": 24.653
+    },
+    {
+      "text": "below",
+      "start_time": 24.664,
+      "end_time": 24.982
+    },
+    {
+      "text": "Hit",
+      "start_time": 25.307,
+      "end_time": 25.5
+    },
+    {
+      "text": "subscribe",
+      "start_time": 25.512,
+      "end_time": 26.0
+    },
+    {
+      "text": "so",
+      "start_time": 26.012,
+      "end_time": 26.148
+    },
+    {
+      "text": "you",
+      "start_time": 26.16,
+      "end_time": 26.273
+    },
+    {
+      "text": "catch",
+      "start_time": 26.285,
+      "end_time": 26.5
+    },
+    {
+      "text": "tomorrow’s",
+      "start_time": 26.512,
+      "end_time": 26.921
+    },
+    {
+      "text": "wild",
+      "start_time": 26.932,
+      "end_time": 27.216
+    },
+    {
+      "text": "factory",
+      "start_time": 27.228,
+      "end_time": 27.671
+    },
+    {
+      "text": "pipe",
+      "start_time": 27.682,
+      "end_time": 27.932
+    },
+    {
+      "text": "trick",
+      "start_time": 27.944,
+      "end_time": 28.228
+    }
+  ]
+}

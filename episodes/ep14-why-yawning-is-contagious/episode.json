@@ -1,0 +1,72 @@
+{
+  "id": "ep14",
+  "slug": "ep14-why-yawning-is-contagious",
+  "title": "Did You Just Yawn Reading That Word? Brain Mirror Science!",
+  "duration_s": 28.47,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 15.93,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 4.64,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 9.43,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 15.81,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 21.84,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why Seeing Someone Yawn Forces Your Brain to Copy It! #shorts",
+    "description": "Quick BRAIN TRAP: try NOT copying the urge to YAWN right now!\n\nVerified: Contagious yawning engages mirror-like neural networks and social empathy circuits (chimpanzees and dogs also catch human yawns).\n\nCOMMENT YAWNED OR RESISTED · DOUBLE-TAP NOW!\n\n#shorts #yawning #neuroscience #brainfacts #psychology",
+    "tags": [
+      "shorts",
+      "yawning",
+      "neuroscience",
+      "brain facts",
+      "psychology"
+    ],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en"
+  },
+  "instagram": {
+    "caption": "Did You Just Yawn Reading That Word? Brain Mirror Science!\n\nDO NOT YAWN IN THE NEXT 5 SECONDS—DID YOU WIN?\nCOMMENT YAWNED OR RESISTED · DOUBLE-TAP NOW!\n\n#Shorts #Storytime #ScienceFacts"
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "duration": 28.718,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Back",
+      "start_time": 0.1,
+      "end_time": 0.384
+    },
+    {
+      "text": "in",
+      "start_time": 0.395,
+      "end_time": 0.475
+    },
+    {
+      "text": "sixth",
+      "start_time": 0.486,
+      "end_time": 0.77
+    },
+    {
+      "text": "grade",
+      "start_time": 0.782,
+      "end_time": 1.134
+    },
+    {
+      "text": "Noah",
+      "start_time": 1.43,
+      "end_time": 1.691
+    },
+    {
+      "text": "kept",
+      "start_time": 1.702,
+      "end_time": 1.918
+    },
+    {
+      "text": "his",
+      "start_time": 1.93,
+      "end_time": 2.055
+    },
+    {
+      "text": "lunchbox",
+      "start_time": 2.066,
+      "end_time": 2.555
+    },
+    {
+      "text": "shut",
+      "start_time": 2.566,
+      "end_time": 2.85
+    },
+    {
+      "text": "and",
+      "start_time": 2.895,
+      "end_time": 3.02
+    },
+    {
+      "text": "claimed",
+      "start_time": 3.032,
+      "end_time": 3.361
+    },
+    {
+      "text": "he",
+      "start_time": 3.373,
+      "end_time": 3.452
+    },
+    {
+      "text": "hated",
+      "start_time": 3.464,
+      "end_time": 3.793
+    },
+    {
+      "text": "food",
+      "start_time": 3.805,
+      "end_time": 4.1
+    },
+    {
+      "text": "until",
+      "start_time": 4.111,
+      "end_time": 4.35
+    },
+    {
+      "text": "someone",
+      "start_time": 4.361,
+      "end_time": 4.634
+    },
+    {
+      "text": "noticed",
+      "start_time": 4.645,
+      "end_time": 5.077
+    },
+    {
+      "text": "pause",
+      "start_time": 5.227,
+      "end_time": 5.227
+    },
+    {
+      "text": "After",
+      "start_time": 5.627,
+      "end_time": 5.911
+    },
+    {
+      "text": "spotting",
+      "start_time": 5.922,
+      "end_time": 6.263
+    },
+    {
+      "text": "an",
+      "start_time": 6.275,
+      "end_time": 6.354
+    },
+    {
+      "text": "empty",
+      "start_time": 6.366,
+      "end_time": 6.57
+    },
+    {
+      "text": "tin",
+      "start_time": 6.582,
+      "end_time": 6.763
+    },
+    {
+      "text": "inside",
+      "start_time": 6.775,
+      "end_time": 7.218
+    },
+    {
+      "text": "classmate",
+      "start_time": 7.422,
+      "end_time": 7.934
+    },
+    {
+      "text": "Sam",
+      "start_time": 7.945,
+      "end_time": 8.229
+    },
+    {
+      "text": "quietly",
+      "start_time": 8.241,
+      "end_time": 8.684
+    },
+    {
+      "text": "slid",
+      "start_time": 8.695,
+      "end_time": 8.991
+    },
+    {
+      "text": "half",
+      "start_time": 9.002,
+      "end_time": 9.218
+    },
+    {
+      "text": "his",
+      "start_time": 9.229,
+      "end_time": 9.332
+    },
+    {
+      "text": "sandwich",
+      "start_time": 9.343,
+      "end_time": 9.741
+    },
+    {
+      "text": "over",
+      "start_time": 9.752,
+      "end_time": 9.991
+    },
+    {
+      "text": "every",
+      "start_time": 10.002,
+      "end_time": 10.218
+    },
+    {
+      "text": "day",
+      "start_time": 10.229,
+      "end_time": 10.502
+    },
+    {
+      "text": "without",
+      "start_time": 10.525,
+      "end_time": 10.797
+    },
+    {
+      "text": "a",
+      "start_time": 10.809,
+      "end_time": 10.869
+    },
+    {
+      "text": "word",
+      "start_time": 10.866,
+      "end_time": 11.161
+    },
+    {
+      "text": "pause",
+      "start_time": 11.311,
+      "end_time": 11.311
+    },
+    {
+      "text": "Neither",
+      "start_time": 11.711,
+      "end_time": 12.029
+    },
+    {
+      "text": "boy",
+      "start_time": 12.041,
+      "end_time": 12.256
+    },
+    {
+      "text": "ever",
+      "start_time": 12.268,
+      "end_time": 12.472
+    },
+    {
+      "text": "mentioned",
+      "start_time": 12.484,
+      "end_time": 12.779
+    },
+    {
+      "text": "money",
+      "start_time": 12.791,
+      "end_time": 13.018
+    },
+    {
+      "text": "once",
+      "start_time": 13.029,
+      "end_time": 13.461
+    },
+    {
+      "text": "turning",
+      "start_time": 13.552,
+      "end_time": 13.813
+    },
+    {
+      "text": "silent",
+      "start_time": 13.825,
+      "end_time": 14.166
+    },
+    {
+      "text": "hunger",
+      "start_time": 14.177,
+      "end_time": 14.472
+    },
+    {
+      "text": "into",
+      "start_time": 14.484,
+      "end_time": 14.654
+    },
+    {
+      "text": "two",
+      "start_time": 14.666,
+      "end_time": 14.927
+    },
+    {
+      "text": "full",
+      "start_time": 14.938,
+      "end_time": 15.166
+    },
+    {
+      "text": "years",
+      "start_time": 15.177,
+      "end_time": 15.45
+    },
+    {
+      "text": "of",
+      "start_time": 15.461,
+      "end_time": 15.529
+    },
+    {
+      "text": "shared",
+      "start_time": 15.541,
+      "end_time": 15.813
+    },
+    {
+      "text": "lunchtime",
+      "start_time": 15.825,
+      "end_time": 16.313
+    },
+    {
+      "text": "jokes",
+      "start_time": 16.325,
+      "end_time": 16.768
+    },
+    {
+      "text": "pause",
+      "start_time": 16.918,
+      "end_time": 16.918
+    },
+    {
+      "text": "Twelve",
+      "start_time": 17.318,
+      "end_time": 17.602
+    },
+    {
+      "text": "years",
+      "start_time": 17.613,
+      "end_time": 17.841
+    },
+    {
+      "text": "later",
+      "start_time": 17.852,
+      "end_time": 18.159
+    },
+    {
+      "text": "Noah",
+      "start_time": 18.398,
+      "end_time": 18.636
+    },
+    {
+      "text": "opened",
+      "start_time": 18.648,
+      "end_time": 18.909
+    },
+    {
+      "text": "an",
+      "start_time": 18.92,
+      "end_time": 19.0
+    },
+    {
+      "text": "engineering",
+      "start_time": 19.023,
+      "end_time": 19.443
+    },
+    {
+      "text": "firm",
+      "start_time": 19.454,
+      "end_time": 19.818
+    },
+    {
+      "text": "and",
+      "start_time": 19.932,
+      "end_time": 20.023
+    },
+    {
+      "text": "funded",
+      "start_time": 20.034,
+      "end_time": 20.341
+    },
+    {
+      "text": "free",
+      "start_time": 20.352,
+      "end_time": 20.625
+    },
+    {
+      "text": "hot",
+      "start_time": 20.636,
+      "end_time": 20.886
+    },
+    {
+      "text": "cafeteria",
+      "start_time": 20.898,
+      "end_time": 21.568
+    },
+    {
+      "text": "meals",
+      "start_time": 21.579,
+      "end_time": 21.818
+    },
+    {
+      "text": "across",
+      "start_time": 21.829,
+      "end_time": 22.204
+    },
+    {
+      "text": "that",
+      "start_time": 22.216,
+      "end_time": 22.329
+    },
+    {
+      "text": "entire",
+      "start_time": 22.341,
+      "end_time": 22.773
+    },
+    {
+      "text": "school",
+      "start_time": 22.784,
+      "end_time": 23.136
+    },
+    {
+      "text": "pause",
+      "start_time": 23.286,
+      "end_time": 23.286
+    },
+    {
+      "text": "Half",
+      "start_time": 23.686,
+      "end_time": 23.902
+    },
+    {
+      "text": "a",
+      "start_time": 23.913,
+      "end_time": 23.973
+    },
+    {
+      "text": "lunch",
+      "start_time": 23.959,
+      "end_time": 24.266
+    },
+    {
+      "text": "never",
+      "start_time": 24.277,
+      "end_time": 24.527
+    },
+    {
+      "text": "empties",
+      "start_time": 24.538,
+      "end_time": 24.788
+    },
+    {
+      "text": "your",
+      "start_time": 24.8,
+      "end_time": 24.902
+    },
+    {
+      "text": "plate",
+      "start_time": 24.913,
+      "end_time": 25.243
+    },
+    {
+      "text": "it",
+      "start_time": 25.561,
+      "end_time": 25.621
+    },
+    {
+      "text": "feeds",
+      "start_time": 25.629,
+      "end_time": 25.891
+    },
+    {
+      "text": "someone’s",
+      "start_time": 25.902,
+      "end_time": 26.22
+    },
+    {
+      "text": "future",
+      "start_time": 26.231,
+      "end_time": 26.663
+    },
+    {
+      "text": "Like",
+      "start_time": 26.988,
+      "end_time": 27.284
+    },
+    {
+      "text": "and",
+      "start_time": 27.295,
+      "end_time": 27.355
+    },
+    {
+      "text": "share",
+      "start_time": 27.363,
+      "end_time": 27.591
+    },
+    {
+      "text": "a",
+      "start_time": 27.602,
+      "end_time": 27.662
+    },
+    {
+      "text": "school",
+      "start_time": 27.659,
+      "end_time": 27.92
+    },
+    {
+      "text": "memory",
+      "start_time": 27.931,
+      "end_time": 28.216
+    },
+    {
+      "text": "below",
+      "start_time": 28.227,
+      "end_time": 28.568
+    }
+  ]
+}

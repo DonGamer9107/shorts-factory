@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>New Year Special: Dad's Rusty Old Bicycle — Shorts Factory</title>
+<title>New Year Special: Dad's Rusty Old Bicycle vs The Brand-New Car — Shorts Factory</title>
 <style>
   html, body { margin: 0; background: #070B19; display: grid; place-items: center; height: 100vh; overflow: hidden; }
   canvas { height: min(100vh, 177.78vw); width: auto; max-width: 100vw; box-shadow: 0 24px 80px rgba(0,0,0,0.65); }
@@ -11,14 +11,14 @@
 <body>
 <canvas id="c" width="1080" height="1920"></canvas>
 <script>
-const W = 1080, H = 1920, FPS = 30, DUR = 27.04, FRAMES = Math.round(FPS * DUR);
+const W = 1080, H = 1920, FPS = 30, DUR = 29.9, FRAMES = Math.round(FPS * DUR);
 const cv = document.getElementById('c'); cv.width = W; cv.height = H;
 const ctx = cv.getContext('2d');
 
-const EP = {"id": "ep12", "title": "New Year Special: Dad's Rusty Old Bicycle", "pillar": "story", "visual": "moral_cycle", "palette": ["#1E293B", "#451A03", "#FACC15", "#10B981"], "quest": {"goal": ["like", "comment", "subscribe"], "mid_tag": "MIND TEST", "mid": "WHY KEEP AN OLD BIKE AFTER BUYING A NEW CAR?", "end_tag": "NEW YEAR", "end": "COMMENT THANK YOU DAD · SUB FOR JAN 2 STORY!"}, "beats": [{"badge": "JAN 1 SPECIAL · DAD'S OLD BIKE?", "color": "GOLD"}, {"badge": "WHY NOT SELL THIS OLD BIKE?", "color": "CRIMSON"}, {"badge": "12 MILES DAILY · COLLEGE TUITION", "color": "GOLD"}, {"badge": "EVERY SCRATCH HOLDS A PROMISE", "color": "TEAL"}, {"badge": "OLD WHEELS BUILT OUR NEW ROADS", "color": "GOLD"}], "csv": null};
-const CUES = [5.9, 10.76, 16.28, 20.72];
-const SHOW_CLOSING = 25.731;
-const CAPTION_PAGES = [{"start":0.1,"end":1.442,"words":[{"text":"On","start":0.1,"end":0.254,"hi":null},{"text":"JAN","start":0.271,"end":0.501,"hi":"GOLD"},{"text":"1","start":0.527,"end":0.681,"hi":"CRIMSON"},{"text":"morning,","start":0.698,"end":1.367,"hi":null}]},{"start":1.442,"end":3.211,"words":[{"text":"neighbors","start":1.442,"end":2.134,"hi":null},{"text":"washed","start":2.21,"end":2.671,"hi":null},{"text":"CARS,","start":2.723,"end":3.162,"hi":"GOLD"}]},{"start":3.211,"end":4.748,"words":[{"text":"while","start":3.211,"end":3.595,"hi":null},{"text":"Dad","start":3.638,"end":3.868,"hi":null},{"text":"cleaned","start":3.894,"end":4.432,"hi":null},{"text":"his","start":4.492,"end":4.722,"hi":null}]},{"start":4.748,"end":5.834,"words":[{"text":"OLD","start":4.748,"end":4.978,"hi":"GOLD"},{"text":"BICYCLE.","start":5.004,"end":5.674,"hi":"GOLD"}]},{"start":6.298,"end":7.427,"words":[{"text":"His","start":6.298,"end":6.505,"hi":null},{"text":"son","start":6.528,"end":6.735,"hi":null},{"text":"asked,","start":6.758,"end":7.222,"hi":null},{"text":"I","start":7.273,"end":7.411,"hi":null}]},{"start":7.427,"end":8.479,"words":[{"text":"have","start":7.427,"end":7.703,"hi":null},{"text":"a","start":7.734,"end":7.872,"hi":null},{"text":"JOB","start":7.887,"end":8.094,"hi":"GOLD"},{"text":"now,","start":8.117,"end":8.443,"hi":null}]},{"start":8.479,"end":9.553,"words":[{"text":"why","start":8.479,"end":8.686,"hi":null},{"text":"not","start":8.709,"end":8.916,"hi":null},{"text":"SELL","start":8.939,"end":9.215,"hi":"GOLD"},{"text":"this","start":9.246,"end":9.522,"hi":null}]},{"start":9.553,"end":10.72,"words":[{"text":"old","start":9.553,"end":9.76,"hi":null},{"text":"scrap","start":9.783,"end":10.128,"hi":null},{"text":"bike?","start":10.167,"end":10.561,"hi":null}]},{"start":11.155,"end":12.495,"words":[{"text":"Dad","start":11.155,"end":11.396,"hi":null},{"text":"smiled:","start":11.423,"end":11.905,"hi":null},{"text":"riding","start":11.959,"end":12.441,"hi":null}]},{"start":12.495,"end":13.924,"words":[{"text":"this","start":12.495,"end":12.817,"hi":null},{"text":"WORN","start":12.852,"end":13.174,"hi":"GOLD"},{"text":"seat","start":13.21,"end":13.531,"hi":null},{"text":"paid","start":13.567,"end":13.889,"hi":null}]},{"start":13.924,"end":15.354,"words":[{"text":"your","start":13.924,"end":14.246,"hi":null},{"text":"FIRST","start":14.282,"end":14.684,"hi":"GOLD"},{"text":"COLLEGE","start":14.728,"end":15.291,"hi":"GOLD"}]},{"start":15.354,"end":16.214,"words":[{"text":"TUITION!","start":15.354,"end":16.054,"hi":"GOLD"}]},{"start":16.682,"end":17.968,"words":[{"text":"When","start":16.682,"end":16.926,"hi":null},{"text":"the","start":16.953,"end":17.135,"hi":null},{"text":"CHAIN","start":17.156,"end":17.46,"hi":"GOLD"},{"text":"snapped","start":17.494,"end":17.92,"hi":null}]},{"start":17.968,"end":18.963,"words":[{"text":"in","start":17.968,"end":18.089,"hi":null},{"text":"rain,","start":18.103,"end":18.451,"hi":null},{"text":"I","start":18.49,"end":18.611,"hi":null},{"text":"swore","start":18.625,"end":18.929,"hi":null}]},{"start":18.963,"end":20.114,"words":[{"text":"you","start":18.963,"end":19.146,"hi":null},{"text":"would","start":19.166,"end":19.471,"hi":null},{"text":"NEVER","start":19.505,"end":19.809,"hi":"GOLD"},{"text":"walk","start":19.843,"end":20.087,"hi":null}]},{"start":20.114,"end":20.68,"words":[{"text":"alone.","start":20.114,"end":20.523,"hi":null}]},{"start":21.118,"end":22.317,"words":[{"text":"Did","start":21.118,"end":21.349,"hi":null},{"text":"you","start":21.375,"end":21.606,"hi":null},{"text":"judge","start":21.632,"end":22.017,"hi":null},{"text":"too","start":22.06,"end":22.291,"hi":null}]},{"start":22.317,"end":22.807,"words":[{"text":"fast?","start":22.317,"end":22.758,"hi":null}]},{"start":22.807,"end":23.663,"words":[{"text":"Drop","start":22.807,"end":23.115,"hi":null},{"text":"a","start":23.149,"end":23.303,"hi":null},{"text":"❤️","start":23.32,"end":23.475,"hi":null},{"text":"in","start":23.492,"end":23.646,"hi":null}]},{"start":23.663,"end":24.605,"words":[{"text":"COMMENTS","start":23.663,"end":24.28,"hi":"GOLD"},{"text":"and","start":24.348,"end":24.58,"hi":null}]},{"start":24.605,"end":25.591,"words":[{"text":"SUBSCRIBE!","start":24.605,"end":25.431,"hi":"GOLD"}]}];
+const EP = {"id": "ep12", "title": "New Year Special: Dad's Rusty Old Bicycle vs The Brand-New Car", "pillar": "story", "visual": "moral_cycle", "palette": ["#1E293B", "#451A03", "#FACC15", "#10B981"], "quest": {"goal": ["like", "comment", "subscribe"], "mid_tag": "MIND TEST", "mid": "WHY WASH A RUSTY BIKE WHEN A CAR SITS OUTSIDE?", "end_tag": "NEW YEAR QUEST", "end": "LIKE FOR PARENTS · SUB FOR TOMORROW’S HOURGLASS MYSTERY!"}, "beats": [{"badge": "WHY WASH A WRECK?", "color": "GOLD"}, {"badge": "RUSTY FRAME VS SHINY SEDAN", "color": "CRIMSON"}, {"badge": "12 MILES DAILY IN THE RAIN", "color": "TEAL"}, {"badge": "THE BIKE FUNDED EVERYTHING", "color": "GOLD"}, {"badge": "RESPECT YOUR FIRST STEP!", "color": "TEAL"}], "csv": null};
+const CUES = [5.19, 10.66, 17.12, 22.45];
+const SHOW_CLOSING = 28.586;
+const CAPTION_PAGES = [{"start":0.1,"end":1.916,"words":[{"text":"Everyone","start":0.1,"end":0.788,"hi":null},{"text":"stared","start":0.865,"end":1.381,"hi":null},{"text":"as","start":1.438,"end":1.61,"hi":null},{"text":"Dad","start":1.629,"end":1.887,"hi":null}]},{"start":1.916,"end":3.445,"words":[{"text":"washed","start":1.916,"end":2.432,"hi":null},{"text":"his","start":2.49,"end":2.748,"hi":null},{"text":"OLD","start":2.776,"end":3.034,"hi":"GOLD"},{"text":"BIKE","start":3.063,"end":3.407,"hi":"GOLD"}]},{"start":3.445,"end":5.15,"words":[{"text":"before","start":3.445,"end":3.962,"hi":null},{"text":"his","start":4.019,"end":4.277,"hi":null},{"text":"NEW","start":4.306,"end":4.564,"hi":"GOLD"},{"text":"CAR!","start":4.592,"end":4.998,"hi":"GOLD"}]},{"start":5.593,"end":6.979,"words":[{"text":"His","start":5.593,"end":5.86,"hi":null},{"text":"son","start":5.89,"end":6.157,"hi":null},{"text":"asked","start":6.187,"end":6.632,"hi":null},{"text":"why","start":6.682,"end":6.949,"hi":null}]},{"start":6.979,"end":8.562,"words":[{"text":"scrub","start":6.979,"end":7.424,"hi":null},{"text":"RUST","start":7.473,"end":7.83,"hi":"GOLD"},{"text":"while","start":7.869,"end":8.315,"hi":null},{"text":"a","start":8.364,"end":8.542,"hi":null}]},{"start":8.562,"end":10.607,"words":[{"text":"SEDAN","start":8.562,"end":9.007,"hi":"GOLD"},{"text":"sat","start":9.057,"end":9.324,"hi":null},{"text":"right","start":9.354,"end":9.799,"hi":null},{"text":"there!","start":9.849,"end":10.447,"hi":null}]},{"start":11.063,"end":13.044,"words":[{"text":"Dad","start":11.063,"end":11.378,"hi":null},{"text":"pedaled","start":11.413,"end":12.147,"hi":null},{"text":"12","start":12.228,"end":12.438,"hi":"CRIMSON"},{"text":"RAINY","start":12.461,"end":12.986,"hi":"GOLD"}]},{"start":13.044,"end":14.675,"words":[{"text":"MILES","start":13.044,"end":13.568,"hi":"GOLD"},{"text":"every","start":13.626,"end":14.151,"hi":null},{"text":"dawn","start":14.209,"end":14.628,"hi":null}]},{"start":14.675,"end":17.03,"words":[{"text":"before","start":14.675,"end":15.304,"hi":null},{"text":"buses","start":15.374,"end":15.898,"hi":null},{"text":"arrived.","start":15.957,"end":16.87,"hi":null}]},{"start":17.522,"end":19.058,"words":[{"text":"That","start":17.522,"end":17.868,"hi":null},{"text":"OLD","start":17.906,"end":18.165,"hi":"GOLD"},{"text":"FRAME","start":18.194,"end":18.626,"hi":"GOLD"},{"text":"paid","start":18.674,"end":19.02,"hi":null}]},{"start":19.058,"end":20.594,"words":[{"text":"every","start":19.058,"end":19.49,"hi":null},{"text":"TUITION","start":19.538,"end":20.143,"hi":"GOLD"},{"text":"BILL","start":20.21,"end":20.556,"hi":"GOLD"}]},{"start":20.594,"end":22.41,"words":[{"text":"that","start":20.594,"end":20.94,"hi":null},{"text":"bought","start":20.978,"end":21.497,"hi":null},{"text":"the","start":21.554,"end":21.814,"hi":null},{"text":"CAR!","start":21.842,"end":22.25,"hi":"GOLD"}]},{"start":22.845,"end":24.565,"words":[{"text":"NEVER","start":22.845,"end":23.361,"hi":"GOLD"},{"text":"forget","start":23.418,"end":24.037,"hi":null},{"text":"what","start":24.106,"end":24.519,"hi":null}]},{"start":24.565,"end":25.908,"words":[{"text":"carried","start":24.565,"end":25.287,"hi":null},{"text":"you!","start":25.367,"end":25.854,"hi":null}]},{"start":25.908,"end":27.283,"words":[{"text":"LIKE","start":25.908,"end":26.32,"hi":"GOLD"},{"text":"&","start":26.366,"end":26.573,"hi":null},{"text":"SUB","start":26.595,"end":26.905,"hi":"GOLD"},{"text":"for","start":26.939,"end":27.249,"hi":null}]},{"start":27.283,"end":28.446,"words":[{"text":"TOMORROW!","start":27.283,"end":28.286,"hi":"GOLD"}]}];
 
 const INK = '#0F172A', PAPER = '#F1F5F9', CARD = '#E2E8F0', CRIMSON = '#E11D48', GOLD = '#F59E0B', GOLD_BRIGHT = '#FACC15', TEAL = '#10B981', SKY = '#38BDF8', SAFFRON = '#EA580C';
 const FONT_UI = '900 {s}px "Arial Black", "Segoe UI", Arial, sans-serif';
@@ -52,16 +52,16 @@ function pillPath(c, x, y, w, h, r) {
   c.quadraticCurveTo(x, y, x + r, y); c.closePath();
 }
 
-function drawFactBadge(id, text, colorKey, x, y, rot = -0.015) {
+function drawFactBadge(id, text, colorKey, x, y, rot = -0.015, isHeroPoster = false) {
   const [bg, fg] = BADGE_MAP[colorKey] || [GOLD_BRIGHT, INK];
   ctx.save();
-  let fs = 31; ctx.font = FONT_UI.replace('{s}', fs);
-  while (fs > 20 && ctx.measureText(text).width > 820) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
-  const w = clamp(ctx.measureText(text).width + 64, 280, 900), h = 68;
+  let fs = isHeroPoster ? 46 : 31; ctx.font = FONT_UI.replace('{s}', fs);
+  while (fs > 20 && ctx.measureText(text).width > (isHeroPoster ? 860 : 820)) { fs--; ctx.font = FONT_UI.replace('{s}', fs); }
+  const w = clamp(ctx.measureText(text).width + 68, 300, 920), h = isHeroPoster ? 86 : 68;
   ctx.translate(x, y); ctx.rotate(rot);
-  ctx.fillStyle = 'rgba(0,0,0,0.34)'; ctx.fillRect(-w / 2 + 5, -h / 2 + 7, w, h);
+  ctx.fillStyle = 'rgba(0,0,0,0.38)'; ctx.fillRect(-w / 2 + 5, -h / 2 + 8, w, h);
   ctx.fillStyle = bg; ctx.fillRect(-w / 2, -h / 2, w, h);
-  ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.strokeRect(-w / 2, -h / 2, w, h);
+  ctx.lineWidth = isHeroPoster ? 5.5 : 4.5; ctx.strokeStyle = INK; ctx.strokeRect(-w / 2, -h / 2, w, h);
   ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 2);
   ctx.restore();
   claim(id, 'text', x - w / 2 - 8, y - h / 2 - 8, w + 16, h + 16);
@@ -285,14 +285,143 @@ function drawHeroVisual(shot, lt, t) {
     const days = EP.csv ? EP.csv.days : 3650;
     const simp = EP.csv ? EP.csv.simple_total : 18250;
     const comp = EP.csv ? EP.csv.compound_total : 35287;
-    const lines = [
+    const unit = EP.csv && EP.csv.unit ? EP.csv.unit : '$';
+    const isPages = unit === 'pages';
+    const lines = isPages ? [
+      { s: `FILE: ${EP.csv.file}`, c: GOLD_BRIGHT },
+      { s: `ROWS VERIFIED : ${days.toLocaleString('en-US')} DAYS`, c: SKY },
+      { s: `DAILY HABIT   : ${dRs} PAGES / DAY`, c: PAPER },
+      { s: `TOTAL READ    : ${simp.toLocaleString('en-US')} PAGES`, c: TEAL },
+      { s: `AVERAGE RATE  : ~${Math.round((simp / 250) / Math.max(1, days / 365))} BOOKS / YR!`, c: GOLD_BRIGHT },
+    ] : [
       { s: `FILE: ${EP.csv ? EP.csv.file : 'ten_year_habit_log.csv'}`, c: GOLD_BRIGHT },
       { s: `ROWS VERIFIED : ${days.toLocaleString('en-US')} DAYS`, c: SKY },
-      { s: `DAILY HABIT   : $${dRs} / DAY`, c: PAPER },
-      { s: `CASH JAR      : $${simp.toLocaleString('en-US')}`, c: CRIMSON },
-      { s: `12% COMPOUND  : $${comp.toLocaleString('en-US')}!`, c: TEAL },
+      { s: `DAILY HABIT   : ${unit}${dRs} / DAY`, c: PAPER },
+      { s: `CASH JAR      : ${unit}${simp.toLocaleString('en-US')}`, c: CRIMSON },
+      { s: `12% COMPOUND  : ${unit}${comp.toLocaleString('en-US')}!`, c: TEAL },
     ];
     lines.forEach((ln, i) => { ctx.fillStyle = ln.c; ctx.fillText(ln.s, 175, 535 + i * 74); });
+  } else if (vis === 'pac_man_ai') {
+    pillPath(ctx, 130, 445, 820, 490, 26); ctx.fillStyle = '#070B19'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = '#2563EB'; ctx.stroke();
+    ctx.strokeStyle = '#1D4ED8'; ctx.lineWidth = 8; ctx.strokeRect(200, 515, 680, 350);
+    // Pac-Man + target reticle
+    const px = 310 + Math.sin(t * 2) * 35, py = 740;
+    ctx.beginPath(); ctx.moveTo(px, py); ctx.arc(px, py, 56, 0.45, Math.PI * 2 - 0.45); ctx.closePath(); ctx.fillStyle = GOLD_BRIGHT; ctx.fill();
+    // Red Blinky direct line -> Pac-Man + Pinky target ahead + Clyde scatter
+    ctx.setLineDash([10, 8]); ctx.lineWidth = 4;
+    ctx.strokeStyle = CRIMSON; ctx.beginPath(); ctx.moveTo(740, 590); ctx.lineTo(px + 20, py - 10); ctx.stroke();
+    ctx.strokeStyle = '#F472B6'; ctx.beginPath(); ctx.moveTo(640, 620); ctx.lineTo(px + 170, py); ctx.stroke();
+    ctx.setLineDash([]);
+    [[740, 590, CRIMSON, 'BLINKY'], [640, 620, '#F472B6', 'PINKY +4'], [780, 790, SKY, 'INKY'], [260, 570, '#FB923C', 'CLYDE']].forEach(([gx, gy, gc, gl]) => {
+      ctx.beginPath(); ctx.arc(gx, gy, 34, Math.PI, 0); ctx.lineTo(gx + 34, gy + 36); ctx.lineTo(gx - 34, gy + 36); ctx.closePath();
+      ctx.fillStyle = gc; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 19); ctx.textAlign = 'center'; ctx.fillText(gl, gx, gy + 62);
+    });
+  } else if (vis === 'uk_halftime_grid') {
+    pillPath(ctx, 130, 445, 820, 490, 24); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = SKY; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx - 210, cy + 10, 105, 0, Math.PI * 2); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{s}', 28); ctx.textAlign = 'center'; ctx.fillText('HALFTIME', cx - 210, cy + 18);
+    const spikeH = shot >= 1 ? lerp(40, 240, easeOut(prog(lt, 0.2, 2.2))) : 60;
+    ctx.fillStyle = '#334155'; ctx.fillRect(cx + 120, cy + 120 - 250, 140, 250);
+    ctx.fillStyle = shot >= 2 ? TEAL : CRIMSON; ctx.fillRect(cx + 120, cy + 120 - spikeH, 140, spikeH);
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 34);
+    ctx.fillText(shot >= 2 ? '+2.8 GW HYDRO!' : 'POWER SURGE!', cx + 140, cy - 165);
+  } else if (vis === 'hourglass_sand') {
+    // Left Water (slows, Red X) vs Right Hourglass Sand (constant, Green Check)
+    [-210, 210].forEach((dx, idx) => {
+      const x0 = cx + dx;
+      ctx.save(); ctx.translate(x0, cy);
+      ctx.beginPath(); ctx.moveTo(-110, -190); ctx.lineTo(110, -190); ctx.lineTo(22, 0); ctx.lineTo(110, 190); ctx.lineTo(-110, 190); ctx.lineTo(-22, 0); ctx.closePath();
+      ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = idx === 0 ? CRIMSON : TEAL; ctx.stroke();
+      ctx.fillStyle = idx === 0 ? SKY : GOLD_BRIGHT;
+      ctx.beginPath(); ctx.moveTo(-78, -145); ctx.lineTo(78, -145); ctx.lineTo(16, -6); ctx.lineTo(-16, -6); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(-88, 184); ctx.lineTo(88, 184); ctx.lineTo(26, 90); ctx.lineTo(-26, 90); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 24); ctx.textAlign = 'center';
+      ctx.fillText(idx === 0 ? 'WATER SLOWS!' : 'SAND: STEADY!', 0, -215);
+      ctx.restore();
+    });
+  } else if (vis === 'pipe_expansion_u') {
+    // Top Straight Pipe Buckles (Red X) vs Bottom U-Loop Flexes Safely (Green Check)
+    ctx.lineWidth = 28; ctx.lineCap = 'round';
+    ctx.strokeStyle = CRIMSON; ctx.beginPath(); ctx.moveTo(180, cy - 110); ctx.quadraticCurveTo(cx, cy - (shot >= 1 ? 185 : 110), 900, cy - 110); ctx.stroke();
+    ctx.fillStyle = CRIMSON; ctx.font = FONT_UI.replace('{s}', 28); ctx.textAlign = 'center'; ctx.fillText('STRAIGHT = BUCKLES!', cx, cy - 195);
+    ctx.strokeStyle = TEAL; ctx.beginPath(); ctx.moveTo(180, cy + 120); ctx.lineTo(410, cy + 120); ctx.lineTo(410, cy + 10); ctx.lineTo(670, cy + 10); ctx.lineTo(670, cy + 120); ctx.lineTo(900, cy + 120); ctx.stroke();
+    ctx.fillStyle = TEAL; ctx.fillText('U-LOOP = FLEXES SAFE!', cx, cy + 185);
+  } else if (vis === 'water_computer') {
+    pillPath(ctx, 180, 445, 720, 490, 22); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = SKY; ctx.stroke();
+    [[340, 560, 140, 100, 'GDP FLOW'], [610, 560, 140, 100, 'TAXES'], [475, 760, 170, 110, 'MONIAC 1949']].forEach(([tx, ty, tw, th, lbl]) => {
+      pillPath(ctx, tx - tw / 2, ty - th / 2, tw, th, 14); ctx.fillStyle = '#0284C7'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = PAPER; ctx.stroke();
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 21); ctx.textAlign = 'center'; ctx.fillText(lbl, tx, ty + 6);
+    });
+    ctx.strokeStyle = '#38BDF8'; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(410, 560); ctx.lineTo(540, 560); ctx.lineTo(475, 705); ctx.stroke();
+  } else if (vis === 'outrun_sunset') {
+    ctx.beginPath(); ctx.arc(cx, cy + 20, 195, 0, Math.PI * 2); ctx.fillStyle = '#0369A1'; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy + 20, 195, -Math.PI / 2, Math.PI / 2); ctx.fillStyle = '#0F172A'; ctx.fill();
+    ctx.strokeStyle = CRIMSON; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(cx - 190, cy + 20); ctx.lineTo(cx + 190, cy + 20); ctx.stroke();
+    ctx.strokeStyle = TEAL; ctx.beginPath(); ctx.moveTo(cx - 105, cy - 125); ctx.lineTo(cx + 105, cy - 125); ctx.stroke();
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 23); ctx.textAlign = 'center';
+    ctx.fillText('60° LAT: 500 MPH', cx, cy - 145); ctx.fillText('JET: 550+ MPH!', cx, cy - 90); ctx.fillText('EQUATOR: 1,040 MPH', cx, cy + 52);
+  } else if (vis === 'magnet_copper') {
+    pillPath(ctx, cx - 95, 455, 190, 470, 22); ctx.fillStyle = '#B45309'; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke();
+    const my = 520 + ((t * 55) % 280);
+    ctx.fillStyle = '#64748B'; ctx.fillRect(cx - 56, my, 112, 66); ctx.lineWidth = 5; ctx.strokeStyle = PAPER; ctx.strokeRect(cx - 56, my, 112, 66);
+    ctx.fillStyle = CRIMSON; ctx.fillRect(cx - 56, my, 56, 66); ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 24); ctx.textAlign = 'center'; ctx.fillText('N', cx - 28, my + 40); ctx.fillText('S', cx + 28, my + 40);
+    ctx.strokeStyle = '#38BDF8'; ctx.lineWidth = 5; ctx.beginPath(); ctx.ellipse(cx, my - 26, 130, 24, 0, 0, Math.PI * 2); ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(cx, my + 92, 130, 24, 0, 0, Math.PI * 2); ctx.stroke();
+  } else if (vis === 'blink_reset') {
+    const lid = Math.abs(Math.sin(t * 2.2));
+    ctx.beginPath(); ctx.ellipse(cx, cy, 220, Math.max(14, 135 * lid), 0, 0, Math.PI * 2); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.stroke();
+    if (lid > 0.25) {
+      ctx.beginPath(); ctx.arc(cx, cy, 62, 0, Math.PI * 2); ctx.fillStyle = '#0284C7'; ctx.fill();
+      ctx.beginPath(); ctx.arc(cx, cy, 28, 0, Math.PI * 2); ctx.fillStyle = INK; ctx.fill();
+    }
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 28); ctx.textAlign = 'center'; ctx.fillText('CORTEX BRIDGES THE GAP!', cx, cy + 195);
+  } else if (vis === 'n64_pixels') {
+    [-200, 200].forEach((dx, idx) => {
+      pillPath(ctx, cx + dx - 165, cy - 170, 330, 340, 20); ctx.fillStyle = idx === 0 ? '#1E293B' : '#312E81'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = idx === 0 ? SKY : GOLD_BRIGHT; ctx.stroke();
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 28); ctx.textAlign = 'center';
+      ctx.fillText(idx === 0 ? 'RAW 320x240' : '3-POINT BLUR!', cx + dx, cy - 30);
+      ctx.fillStyle = idx === 0 ? SKY : CRIMSON; ctx.font = FONT_UI.replace('{s}', 24);
+      ctx.fillText(idx === 0 ? 'SHARP SQUARES' : 'ONLY 4 KB TMEM!', cx + dx, cy + 35);
+    });
+  } else if (vis === 'bridge_teeth') {
+    ctx.fillStyle = '#334155'; ctx.fillRect(140, cy - 90, 800, 180); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.strokeRect(140, cy - 90, 800, 180);
+    const gap = 34 + Math.sin(t * 2.5) * 26;
+    for (let k = 0; k < 5; k++) {
+      const fy = cy - 70 + k * 34;
+      ctx.fillStyle = GOLD_BRIGHT; ctx.fillRect(cx - 140, fy, 140 - gap * 0.4, 18);
+      ctx.fillStyle = SKY; ctx.fillRect(cx + gap * 0.4, fy + 10, 140, 18);
+    }
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 26); ctx.textAlign = 'center'; ctx.fillText('FINGER EXPANSION JOINTS', cx, cy + 145);
+  } else if (vis === 'plant_apocalypse') {
+    ctx.beginPath(); ctx.arc(cx, cy, 195, 0, Math.PI * 2);
+    ctx.fillStyle = shot >= 2 ? '#E0F2FE' : (shot === 1 ? TEAL : '#EA580C'); ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{s}', 30); ctx.textAlign = 'center';
+    ctx.fillText(shot >= 2 ? 'SNOWBALL EARTH!' : (shot === 1 ? 'O2 SPIKE -> NO CH4' : 'WARM METHANE SKY'), cx, cy + 8);
+  } else if (vis === 'aircraft_tire') {
+    ctx.beginPath(); ctx.arc(cx, cy, 195, 0, Math.PI * 2); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy, 98, 0, Math.PI * 2); ctx.fillStyle = '#475569'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = PAPER; ctx.stroke();
+    ctx.fillStyle = SKY; ctx.font = FONT_UI.replace('{s}', 34); ctx.textAlign = 'center'; ctx.fillText('200 PSI N2', cx, cy - 8);
+    ctx.fillStyle = TEAL; ctx.font = FONT_UI.replace('{s}', 22); ctx.fillText('0% O2 / 0% MOISTURE', cx, cy + 32);
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 24); ctx.fillText('FUSIBLE PLUG: 175°C SAFE', cx, cy + 148);
+  } else if (vis === 'apple_brown') {
+    [-195, 195].forEach((dx, idx) => {
+      pillPath(ctx, cx + dx - 160, cy - 180, 320, 360, 24);
+      ctx.fillStyle = idx === 0 ? '#78350F' : '#FEF3C7'; ctx.fill();
+      ctx.lineWidth = 6; ctx.strokeStyle = idx === 0 ? CRIMSON : TEAL; ctx.stroke();
+      ctx.fillStyle = idx === 0 ? PAPER : INK; ctx.font = FONT_UI.replace('{s}', 28); ctx.textAlign = 'center';
+      ctx.fillText(idx === 0 ? 'PPO + O2' : 'LEMON ACID', cx + dx, cy - 20);
+      ctx.fillStyle = idx === 0 ? GOLD_BRIGHT : '#0F766E'; ctx.font = FONT_UI.replace('{s}', 23);
+      ctx.fillText(idx === 0 ? 'MELANIN RUST' : 'PH DROPS = FRESH', cx + dx, cy + 36);
+    });
+  } else if (vis === 'chili_trpv1') {
+    pillPath(ctx, 130, 445, 820, 490, 26); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = CRIMSON; ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(cx - 170, cy + 10, 145, 58, -0.3, 0, Math.PI * 2);
+    ctx.fillStyle = CRIMSON; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 28); ctx.textAlign = 'center'; ctx.fillText('CAPSAICIN', cx - 170, cy + 18);
+    pillPath(ctx, cx + 25, cy - 110, 290, 230, 18); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = TEAL; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 26); ctx.fillText('TRPV1 SENSOR', cx + 170, cy - 24);
+    ctx.fillStyle = SKY; ctx.font = FONT_UI.replace('{s}', 23); ctx.fillText('43°C FIRE ALARM!', cx + 170, cy + 28);
   } else if (vis === 'popcorn_burst') {
     const sc = shot >= 2 ? 1.25 + Math.sin(t * 7) * 0.08 : 0.9;
     ctx.save(); ctx.translate(cx, cy); ctx.scale(sc, sc);
@@ -313,12 +442,65 @@ function drawHeroVisual(shot, lt, t) {
     ctx.beginPath(); ctx.arc(cx, cy + 20, 64, Math.PI, Math.PI * 2); ctx.fillStyle = CRIMSON; ctx.fill(); ctx.stroke();
     ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{s}', 30); ctx.textAlign = 'center';
     ctx.fillText('SALIVA -> HISTAMINE SWELLING!', cx, cy + 115);
+  } else if (vis === 'glass_liquid_myth') {
+    [-195, 195].forEach((dx, idx) => {
+      pillPath(ctx, cx + dx - 160, cy - 175, 320, 350, 22); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = idx === 0 ? CRIMSON : TEAL; ctx.stroke();
+      ctx.fillStyle = idx === 0 ? CRIMSON : TEAL; ctx.font = FONT_UI.replace('{s}', 27); ctx.textAlign = 'center';
+      ctx.fillText(idx === 0 ? 'FLOWS OVER TIME?' : 'CROWN GLASS SPIN!', cx + dx, cy - 45);
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 23);
+      ctx.fillText(idx === 0 ? 'MYTH (>10^30 YRS!)' : 'HEAVY EDGE SET AT BASE', cx + dx, cy + 25);
+    });
+  } else if (vis === 'sound_underwater') {
+    pillPath(ctx, 130, cy - 180, 820, 155, 22); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = SKY; ctx.stroke();
+    ctx.fillStyle = SKY; ctx.font = FONT_UI.replace('{s}', 32); ctx.textAlign = 'center'; ctx.fillText('IN AIR: 343 M/S (SPARSE)', cx, cy - 102);
+    pillPath(ctx, 130, cy + 25, 820, 165, 22); ctx.fillStyle = '#064E3B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = TEAL; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 34); ctx.fillText('IN WATER: 1,480 M/S (4.3X!)', cx, cy + 108);
+  } else if (vis === 'microwave_door_mesh') {
+    pillPath(ctx, 150, cy - 185, 780, 370, 24); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 30); ctx.textAlign = 'center'; ctx.fillText('2.45 GHZ WAVE: 122 MM WIDE', cx, cy - 95);
+    ctx.fillStyle = CRIMSON; ctx.fillText('MESH HOLES: 1-2 MM -> BLOCKED!', cx, cy - 5);
+    ctx.fillStyle = TEAL; ctx.fillText('LIGHT: 500 NM -> PASSES FREE!', cx, cy + 95);
+  } else if (vis === 'knuckle_pop_bubbles') {
+    pillPath(ctx, 160, cy - 160, 760, 320, 26); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = SKY; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy - 25, 62 + Math.sin(t * 7) * 14, 0, Math.PI * 2); ctx.fillStyle = SKY; ctx.fill();
+    ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{s}', 28); ctx.textAlign = 'center'; ctx.fillText('GAS BUBBLE!', cx, cy - 18);
+    ctx.fillStyle = GOLD_BRIGHT; ctx.fillText('CAVITATION POP (NO BONE GRIND)', cx, cy + 105);
+  } else if (vis === 'orange_peel_float') {
+    ctx.fillStyle = '#0369A1'; ctx.fillRect(100, cy + 20, 880, 175);
+    ctx.beginPath(); ctx.arc(cx - 200, cy + 15, 76, 0, Math.PI * 2); ctx.fillStyle = '#EA580C'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx + 200, cy + 125, 64, 0, Math.PI * 2); ctx.fillStyle = GOLD_BRIGHT; ctx.fill(); ctx.stroke();
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 24); ctx.textAlign = 'center';
+    ctx.fillText('WITH PEEL: FLOATS', cx - 200, cy - 90); ctx.fillText('PEELED: SINKS FAST!', cx + 200, cy - 90);
+  } else if (vis === 'train_wheel_coned') {
+    ctx.fillStyle = '#334155'; ctx.fillRect(160, cy + 85, 760, 36);
+    ctx.beginPath(); ctx.moveTo(cx - 220, cy - 95); ctx.lineTo(cx + 220, cy - 55); ctx.lineTo(cx + 220, cy + 55); ctx.lineTo(cx - 220, cy + 85); ctx.closePath();
+    ctx.fillStyle = '#94A3B8'; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 28); ctx.textAlign = 'center'; ctx.fillText('CONED TREAD -> SELF-STEERS!', cx, cy - 135);
+  } else if (vis === 'black_box_orange') {
+    pillPath(ctx, cx - 210, cy - 150, 420, 300, 26); ctx.fillStyle = '#EA580C'; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{s}', 34); ctx.textAlign = 'center'; ctx.fillText('FLIGHT RECORDER', cx, cy - 35);
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 26); ctx.fillText('3,400 G · 1,100°C FIRE SAFE', cx, cy + 35);
+  } else if (vis === 'salt_ice_road') {
+    [-195, 195].forEach((dx, idx) => {
+      pillPath(ctx, cx + dx - 160, cy - 165, 320, 330, 22); ctx.fillStyle = idx === 0 ? '#0369A1' : '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = idx === 0 ? SKY : TEAL; ctx.stroke();
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{s}', 28); ctx.textAlign = 'center';
+      ctx.fillText(idx === 0 ? 'PURE ICE: 0°C' : '+ NA+ CL- SALT', cx + dx, cy - 25);
+      ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 24);
+      ctx.fillText(idx === 0 ? 'CRYSTAL LOCKED' : 'MELTS DOWN TO -9°C!', cx + dx, cy + 38);
+    });
+  } else if (vis === 'pencil_graphene') {
+    pillPath(ctx, 130, cy - 175, 820, 350, 24); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{s}', 34); ctx.textAlign = 'center'; ctx.fillText('0% LEAD — PURE GRAPHITE!', cx, cy - 55);
+    ctx.fillStyle = TEAL; ctx.font = FONT_UI.replace('{s}', 26); ctx.fillText('SCOTCH TAPE -> 2010 NOBEL GRAPHENE', cx, cy + 45);
   } else {
     // Emotional Moral Story Duo (Cycles cleanly through character costumes + beat props)
     const storyProps = {
       moral_cycle: ['BIKE', 'TUITION'], moral_tiffin: ['LUNCH', 'SHARE'], moral_auto: ['SCAN', 'CARE'],
       moral_coat: ['COAT', 'WARM'], moral_letter: ['EP01', 'DOC'], moral_book: ['NOTES', '10YR'],
-      moral_note: ['$20', 'HOME'], moral_umbrella: ['RAIN', 'HERO'], moral_finale: ['ZERO+1', '2027']
+      moral_note: ['$20', 'HOME'], moral_umbrella: ['RAIN', 'HERO'], moral_finale: ['ZERO+1', '2027'],
+      moral_bench: ['SEAT', 'KIND'], moral_diary: ['RECIPE', 'MOM'], moral_token: ['FARE', 'TRUST'],
+      moral_clock: ['4 AM', 'LIGHT'], moral_key: ['KEY', 'DOOR'], moral_bridge: ['NOTE', 'PEACE'],
+      moral_feb_finale: ['1%+DAY', '2027']
     }[vis] || ['STORY', 'TRUTH'];
     drawCartoonPerson(cx - 200, cy + 60, 1.15, shot < 2 ? '#64748B' : TEAL, shot >= 2 ? 'smile' : 'sad', t, storyProps[0]);
     drawCartoonPerson(cx + 200, cy + 60, 1.10, shot >= 3 ? GOLD : '#475569', shot >= 3 ? 'smile' : 'calm', t, storyProps[1]);
@@ -378,7 +560,7 @@ function draw(frame) {
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
 
   const beat = EP.beats[shot];
-  drawFactBadge('top_badge', beat.badge, beat.color, W / 2, 228);
+  drawFactBadge('top_badge', beat.badge, beat.color, W / 2, shot === 0 ? 210 : 228, shot === 0 ? -0.01 : -0.015, shot === 0);
 
   if (shot === 0 && lt >= 1.8) {
     drawQuestPill('mid_quest', EP.quest.mid_tag, EP.quest.mid, '#0F172A', EP.palette[2], 95, 330, 890, 66, back(prog(lt, 1.8, 2.2)));

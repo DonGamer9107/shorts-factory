@@ -1,0 +1,436 @@
+{
+  "duration": 30.207,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Standing",
+      "start_time": 0.1,
+      "end_time": 0.532
+    },
+    {
+      "text": "beside",
+      "start_time": 0.543,
+      "end_time": 0.907
+    },
+    {
+      "text": "your",
+      "start_time": 0.918,
+      "end_time": 0.998
+    },
+    {
+      "text": "router",
+      "start_time": 1.009,
+      "end_time": 1.339
+    },
+    {
+      "text": "at",
+      "start_time": 1.35,
+      "end_time": 1.452
+    },
+    {
+      "text": "night",
+      "start_time": 1.464,
+      "end_time": 1.68
+    },
+    {
+      "text": "gets",
+      "start_time": 1.691,
+      "end_time": 1.861
+    },
+    {
+      "text": "blazing",
+      "start_time": 1.873,
+      "end_time": 2.225
+    },
+    {
+      "text": "speed",
+      "start_time": 2.236,
+      "end_time": 2.555
+    },
+    {
+      "text": "yet",
+      "start_time": 2.895,
+      "end_time": 2.998
+    },
+    {
+      "text": "walking",
+      "start_time": 3.009,
+      "end_time": 3.35
+    },
+    {
+      "text": "across",
+      "start_time": 3.361,
+      "end_time": 3.714
+    },
+    {
+      "text": "two",
+      "start_time": 3.725,
+      "end_time": 3.918
+    },
+    {
+      "text": "walls",
+      "start_time": 3.93,
+      "end_time": 4.305
+    },
+    {
+      "text": "leaves",
+      "start_time": 4.316,
+      "end_time": 4.532
+    },
+    {
+      "text": "pages",
+      "start_time": 4.543,
+      "end_time": 4.907
+    },
+    {
+      "text": "spinning",
+      "start_time": 4.918,
+      "end_time": 5.282
+    },
+    {
+      "text": "pause",
+      "start_time": 5.432,
+      "end_time": 5.432
+    },
+    {
+      "text": "Five",
+      "start_time": 5.832,
+      "end_time": 6.15
+    },
+    {
+      "text": "gigahertz",
+      "start_time": 6.162,
+      "end_time": 6.662
+    },
+    {
+      "text": "waves",
+      "start_time": 6.673,
+      "end_time": 6.912
+    },
+    {
+      "text": "vibrate",
+      "start_time": 6.923,
+      "end_time": 7.377
+    },
+    {
+      "text": "tightly",
+      "start_time": 7.389,
+      "end_time": 7.764
+    },
+    {
+      "text": "in",
+      "start_time": 7.775,
+      "end_time": 7.843
+    },
+    {
+      "text": "short",
+      "start_time": 7.855,
+      "end_time": 8.139
+    },
+    {
+      "text": "steps",
+      "start_time": 8.15,
+      "end_time": 8.537
+    },
+    {
+      "text": "carrying",
+      "start_time": 8.821,
+      "end_time": 9.196
+    },
+    {
+      "text": "massive",
+      "start_time": 9.207,
+      "end_time": 9.593
+    },
+    {
+      "text": "data",
+      "start_time": 9.605,
+      "end_time": 9.9
+    },
+    {
+      "text": "whenever",
+      "start_time": 9.912,
+      "end_time": 10.184
+    },
+    {
+      "text": "nothing",
+      "start_time": 10.196,
+      "end_time": 10.48
+    },
+    {
+      "text": "blocks",
+      "start_time": 10.491,
+      "end_time": 10.798
+    },
+    {
+      "text": "the",
+      "start_time": 10.809,
+      "end_time": 10.877
+    },
+    {
+      "text": "hallway",
+      "start_time": 10.889,
+      "end_time": 11.332
+    },
+    {
+      "text": "pause",
+      "start_time": 11.482,
+      "end_time": 11.482
+    },
+    {
+      "text": "Once",
+      "start_time": 11.882,
+      "end_time": 12.177
+    },
+    {
+      "text": "those",
+      "start_time": 12.189,
+      "end_time": 12.393
+    },
+    {
+      "text": "dense",
+      "start_time": 12.405,
+      "end_time": 12.655
+    },
+    {
+      "text": "high-frequency",
+      "start_time": 12.666,
+      "end_time": 13.314
+    },
+    {
+      "text": "ripples",
+      "start_time": 13.325,
+      "end_time": 13.609
+    },
+    {
+      "text": "hit",
+      "start_time": 13.621,
+      "end_time": 13.78
+    },
+    {
+      "text": "brick",
+      "start_time": 13.791,
+      "end_time": 14.075
+    },
+    {
+      "text": "or",
+      "start_time": 14.143,
+      "end_time": 14.203
+    },
+    {
+      "text": "tile",
+      "start_time": 14.212,
+      "end_time": 14.587
+    },
+    {
+      "text": "walls",
+      "start_time": 14.859,
+      "end_time": 15.121
+    },
+    {
+      "text": "absorb",
+      "start_time": 15.132,
+      "end_time": 15.496
+    },
+    {
+      "text": "and",
+      "start_time": 15.552,
+      "end_time": 15.632
+    },
+    {
+      "text": "scatter",
+      "start_time": 15.643,
+      "end_time": 16.052
+    },
+    {
+      "text": "energy",
+      "start_time": 16.064,
+      "end_time": 16.337
+    },
+    {
+      "text": "far",
+      "start_time": 16.348,
+      "end_time": 16.655
+    },
+    {
+      "text": "more",
+      "start_time": 16.666,
+      "end_time": 16.848
+    },
+    {
+      "text": "aggressively",
+      "start_time": 16.859,
+      "end_time": 17.416
+    },
+    {
+      "text": "pause",
+      "start_time": 17.566,
+      "end_time": 17.566
+    },
+    {
+      "text": "Switch",
+      "start_time": 17.966,
+      "end_time": 18.296
+    },
+    {
+      "text": "to",
+      "start_time": 18.307,
+      "end_time": 18.375
+    },
+    {
+      "text": "two-point-four",
+      "start_time": 18.386,
+      "end_time": 19.125
+    },
+    {
+      "text": "gigahertz",
+      "start_time": 19.136,
+      "end_time": 19.648
+    },
+    {
+      "text": "for",
+      "start_time": 19.659,
+      "end_time": 19.784
+    },
+    {
+      "text": "distant",
+      "start_time": 19.796,
+      "end_time": 20.136
+    },
+    {
+      "text": "bedrooms",
+      "start_time": 20.148,
+      "end_time": 20.625
+    },
+    {
+      "text": "wider",
+      "start_time": 20.966,
+      "end_time": 21.25
+    },
+    {
+      "text": "twelve-centimeter",
+      "start_time": 21.261,
+      "end_time": 22.034
+    },
+    {
+      "text": "waves",
+      "start_time": 22.046,
+      "end_time": 22.296
+    },
+    {
+      "text": "bend",
+      "start_time": 22.307,
+      "end_time": 22.557
+    },
+    {
+      "text": "comfortably",
+      "start_time": 22.568,
+      "end_time": 23.102
+    },
+    {
+      "text": "past",
+      "start_time": 23.114,
+      "end_time": 23.523
+    },
+    {
+      "text": "thick",
+      "start_time": 23.534,
+      "end_time": 23.693
+    },
+    {
+      "text": "walls",
+      "start_time": 23.705,
+      "end_time": 24.102
+    },
+    {
+      "text": "pause",
+      "start_time": 24.252,
+      "end_time": 24.252
+    },
+    {
+      "text": "Tag",
+      "start_time": 24.652,
+      "end_time": 24.959
+    },
+    {
+      "text": "that",
+      "start_time": 24.97,
+      "end_time": 25.072
+    },
+    {
+      "text": "family",
+      "start_time": 25.084,
+      "end_time": 25.447
+    },
+    {
+      "text": "member",
+      "start_time": 25.459,
+      "end_time": 25.743
+    },
+    {
+      "text": "always",
+      "start_time": 25.754,
+      "end_time": 26.129
+    },
+    {
+      "text": "blaming",
+      "start_time": 26.141,
+      "end_time": 26.504
+    },
+    {
+      "text": "the",
+      "start_time": 26.516,
+      "end_time": 26.595
+    },
+    {
+      "text": "ISP",
+      "start_time": 26.607,
+      "end_time": 27.232
+    },
+    {
+      "text": "Double-tap",
+      "start_time": 27.557,
+      "end_time": 28.057
+    },
+    {
+      "text": "for",
+      "start_time": 28.068,
+      "end_time": 28.182
+    },
+    {
+      "text": "saving",
+      "start_time": 28.193,
+      "end_time": 28.5
+    },
+    {
+      "text": "your",
+      "start_time": 28.511,
+      "end_time": 28.602
+    },
+    {
+      "text": "signal",
+      "start_time": 28.613,
+      "end_time": 29.091
+    },
+    {
+      "text": "and",
+      "start_time": 29.102,
+      "end_time": 29.193
+    },
+    {
+      "text": "comment",
+      "start_time": 29.204,
+      "end_time": 29.579
+    },
+    {
+      "text": "your",
+      "start_time": 29.591,
+      "end_time": 29.693
+    },
+    {
+      "text": "band",
+      "start_time": 29.704,
+      "end_time": 30.057
+    }
+  ]
+}

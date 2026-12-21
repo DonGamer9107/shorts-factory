@@ -1,0 +1,440 @@
+[
+  {
+    "start": 0.1,
+    "end": 1.463,
+    "words": [
+      {
+        "text": "Full",
+        "start": 0.1,
+        "end": 0.477,
+        "hi": null
+      },
+      {
+        "text": "bars",
+        "start": 0.519,
+        "end": 0.897,
+        "hi": null
+      },
+      {
+        "text": "by",
+        "start": 0.939,
+        "end": 1.127,
+        "hi": null
+      },
+      {
+        "text": "the",
+        "start": 1.148,
+        "end": 1.431,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.463,
+    "end": 3.245,
+    "words": [
+      {
+        "text": "ROUTER",
+        "start": 1.463,
+        "end": 2.029,
+        "hi": "GOLD"
+      },
+      {
+        "text": "zero",
+        "start": 2.092,
+        "end": 2.469,
+        "hi": null
+      },
+      {
+        "text": "loading",
+        "start": 2.511,
+        "end": 3.172,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 3.245,
+    "end": 4.788,
+    "words": [
+      {
+        "text": "BEHIND",
+        "start": 3.245,
+        "end": 3.811,
+        "hi": "GOLD"
+      },
+      {
+        "text": "ONE",
+        "start": 3.874,
+        "end": 4.157,
+        "hi": "GOLD"
+      },
+      {
+        "text": "WALL!",
+        "start": 4.189,
+        "end": 4.728,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 4.788,
+    "end": 5.39,
+    "words": [
+      {
+        "text": "Why?!",
+        "start": 4.788,
+        "end": 5.233,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 5.832,
+    "end": 7.293,
+    "words": [
+      {
+        "text": "5",
+        "start": 5.832,
+        "end": 6.02,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "GHz",
+        "start": 6.041,
+        "end": 6.322,
+        "hi": null
+      },
+      {
+        "text": "packs",
+        "start": 6.354,
+        "end": 6.823,
+        "hi": null
+      },
+      {
+        "text": "TINY",
+        "start": 6.875,
+        "end": 7.251,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 7.293,
+    "end": 9.066,
+    "words": [
+      {
+        "text": "WAVES",
+        "start": 7.293,
+        "end": 7.762,
+        "hi": "GOLD"
+      },
+      {
+        "text": "for",
+        "start": 7.814,
+        "end": 8.096,
+        "hi": null
+      },
+      {
+        "text": "huge",
+        "start": 8.127,
+        "end": 8.503,
+        "hi": null
+      },
+      {
+        "text": "speed",
+        "start": 8.545,
+        "end": 9.014,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 9.066,
+    "end": 10.11,
+    "words": [
+      {
+        "text": "ONLY",
+        "start": 9.066,
+        "end": 9.442,
+        "hi": "GOLD"
+      },
+      {
+        "text": "in",
+        "start": 9.484,
+        "end": 9.672,
+        "hi": null
+      },
+      {
+        "text": "OPEN",
+        "start": 9.692,
+        "end": 10.068,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 10.11,
+    "end": 11.37,
+    "words": [
+      {
+        "text": "SIGHTLINES!",
+        "start": 10.11,
+        "end": 11.21,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 11.882,
+    "end": 13.905,
+    "words": [
+      {
+        "text": "Hit",
+        "start": 11.882,
+        "end": 12.163,
+        "hi": null
+      },
+      {
+        "text": "brick,",
+        "start": 12.194,
+        "end": 12.824,
+        "hi": null
+      },
+      {
+        "text": "concrete,",
+        "start": 12.894,
+        "end": 13.804,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 13.905,
+    "end": 15.467,
+    "words": [
+      {
+        "text": "or",
+        "start": 13.905,
+        "end": 14.093,
+        "hi": null
+      },
+      {
+        "text": "water",
+        "start": 14.113,
+        "end": 14.582,
+        "hi": null
+      },
+      {
+        "text": "pipes",
+        "start": 14.634,
+        "end": 15.103,
+        "hi": null
+      },
+      {
+        "text": "and",
+        "start": 15.155,
+        "end": 15.436,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 15.467,
+    "end": 17.516,
+    "words": [
+      {
+        "text": "5",
+        "start": 15.467,
+        "end": 15.655,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "GHz",
+        "start": 15.675,
+        "end": 15.957,
+        "hi": null
+      },
+      {
+        "text": "SCATTERS",
+        "start": 15.988,
+        "end": 16.738,
+        "hi": "GOLD"
+      },
+      {
+        "text": "FAST!",
+        "start": 16.821,
+        "end": 17.356,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 17.966,
+    "end": 19.781,
+    "words": [
+      {
+        "text": "2.4",
+        "start": 17.966,
+        "end": 18.184,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "GHz",
+        "start": 18.208,
+        "end": 18.535,
+        "hi": null
+      },
+      {
+        "text": "sends",
+        "start": 18.571,
+        "end": 19.115,
+        "hi": null
+      },
+      {
+        "text": "wider",
+        "start": 19.176,
+        "end": 19.72,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 19.781,
+    "end": 21.838,
+    "words": [
+      {
+        "text": "12",
+        "start": 19.781,
+        "end": 19.999,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "CM",
+        "start": 20.023,
+        "end": 20.241,
+        "hi": "GOLD"
+      },
+      {
+        "text": "WAVES",
+        "start": 20.265,
+        "end": 20.809,
+        "hi": "GOLD"
+      },
+      {
+        "text": "sneaking",
+        "start": 20.87,
+        "end": 21.741,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 21.838,
+    "end": 24.181,
+    "words": [
+      {
+        "text": "easily",
+        "start": 21.838,
+        "end": 22.491,
+        "hi": null
+      },
+      {
+        "text": "around",
+        "start": 22.564,
+        "end": 23.217,
+        "hi": null
+      },
+      {
+        "text": "WALLS!",
+        "start": 23.29,
+        "end": 24.021,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 24.652,
+    "end": 26.714,
+    "words": [
+      {
+        "text": "Save",
+        "start": 24.652,
+        "end": 25.071,
+        "hi": null
+      },
+      {
+        "text": "for",
+        "start": 25.118,
+        "end": 25.432,
+        "hi": null
+      },
+      {
+        "text": "SLOW",
+        "start": 25.467,
+        "end": 25.886,
+        "hi": "GOLD"
+      },
+      {
+        "text": "ROOMS!",
+        "start": 25.933,
+        "end": 26.636,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 26.714,
+    "end": 28.81,
+    "words": [
+      {
+        "text": "DOUBLE-TAP",
+        "start": 26.714,
+        "end": 27.657,
+        "hi": "GOLD"
+      },
+      {
+        "text": "&",
+        "start": 27.762,
+        "end": 27.972,
+        "hi": null
+      },
+      {
+        "text": "COMMENT",
+        "start": 27.995,
+        "end": 28.728,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 28.81,
+    "end": 30.162,
+    "words": [
+      {
+        "text": "2.4",
+        "start": 28.81,
+        "end": 29.019,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "or",
+        "start": 29.043,
+        "end": 29.252,
+        "hi": null
+      },
+      {
+        "text": "5",
+        "start": 29.275,
+        "end": 29.485,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "GHz!",
+        "start": 29.508,
+        "end": 30.002,
+        "hi": null
+      }
+    ]
+  }
+]

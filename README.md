@@ -6,7 +6,7 @@ Built with **story-shorts-studio** (deterministic `1080×1920 @ 30fps` HTML5 Can
 
 ## Live Hourly Control Room Dashboard
 
-* **Dashboard UI ([docs/index.html](docs/index.html)):** Open directly locally (`file://`) or via GitHub Pages (`main` `/docs` folder). Pulls the hourly snapshot + live GitHub API updates (all `43` episodes, releases, workflow runs, git commits, Zapier wait slots, HeyGen resets, and Season 2 roadmap).
+* **Dashboard UI ([docs/index.html](docs/index.html)):** Open directly locally (`file://` or `http://127.0.0.1:8765/`) or via GitHub Pages (`main` `/docs` folder). Pulls the hourly snapshot + live GitHub API updates across all **`71` episodes (`ep00`–`ep70`)**, releases, workflow runs, git commits, Zapier wait slots, HeyGen resets, and expansion roadmap.
 * **Hourly Cloud Updater ([update-dashboard.yml](.github/workflows/update-dashboard.yml)) — Every Hour (`0 * * * *`) + on Release / Push:** Runs [scripts/build_dashboard.py](scripts/build_dashboard.py) (`--fetch-github`) and commits updated `docs/data/status.json` & `docs/data/status.js` cleanly with `[skip ci]`.
 
 ## Autonomous Cloud Loops (Works With Laptop Closed)
@@ -18,8 +18,8 @@ Built with **story-shorts-studio** (deterministic `1080×1920 @ 30fps` HTML5 Can
 3. **Zapier Workflow ([zapier/workflow_design.ts](zapier/workflow_design.ts))**:
    - Triggers automatically on **GitHub → New Release**, waits cleanly (`ctx.wait`) until the queued `19:30 IST` slot, and uploads the Short publicly to YouTube (`@divy_kakadiya_official`).
 
-## Next Month & Expansion Plans
+## Active 71-Episode Horizon (`2026-12-20` – `2027-02-28`)
 
-* **Dec 20 – Dec 30, 2026 (`ep00`–`ep10`):** Season 1 Launch Wave (`ep00` published live on YouTube; `ep01`–`ep10` converted to crisp English & ready).
-* **Dec 31, 2026 – Jan 31, 2027 (`ep11`–`ep42`):** 32 consecutive daily episodes planned in [episodes/next_month_slate.json](episodes/next_month_slate.json) with autonomous generation via [scripts/generate_episode.py](scripts/generate_episode.py).
-* **Future Roadmap & "Other Plans":** See [ROADMAP_OTHER_PLANS.md](ROADMAP_OTHER_PLANS.md) for HeyGen monthly hero quota upgrades (`2026-12-31` & `2027-01-31`), Instagram Reels reactivation steps, and February 2027 Season 2.
+* **Launch Wave (`2026-12-20` – `2026-12-30`, `ep00`–`ep10`):** `ep00` live on YouTube; `ep01` released & queued in Zapier (`19:30 IST` today); `ep02`–`ep10` upgraded with Frame-0 poster hooks & Playwright-verified `ready`.
+* **Re-Planned Outlier + Science & Story Slate (`2026-12-31` – `2027-02-28`, `ep11`–`ep70`):** `60` consecutive daily English episodes in [episodes/next_month_slate.json](episodes/next_month_slate.json) combining verified niche outliers (Pac-Man 4-ghost AI, Factory Pipe U-Loops, Hourglass Sand Janssen Effect, UK Halftime `2.8 GW` Surge, `1949` MONIAC Water Computer, N64 `320x240` Blur, Bridge Finger Teeth, Huronian Snowball Earth) with Season 2 stories & verified CSV proofs (`$5/day` 10-yr compounding & `10 pages/day` 365-day reading ledger).
+* **Future Roadmap & "Other Plans":** See [ROADMAP_OTHER_PLANS.md](ROADMAP_OTHER_PLANS.md) for HeyGen monthly hero quota upgrades (`2026-12-31` `ep12` & `2027-01-31` `ep43`), Instagram Reels reactivation steps, and March 2027 Season 3 (`ep71+`).

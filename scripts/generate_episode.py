@@ -88,14 +88,19 @@ def generate_csv_dataset(ep_dir, ep):
     start = dt.date(2026, 1, 1)
     simple_total = 0.0
     compound_total = 0.0
+    is_pages = spec.get('unit') == 'pages'
     with open(csv_p, 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f)
-        w.writerow(['day', 'date', 'daily_saved_usd', 'cumulative_principal_usd', 'compound_12pct_usd'])
+        if is_pages:
+            w.writerow(['day', 'date', 'daily_pages', 'cumulative_pages', 'est_books_250p'])
+        else:
+            w.writerow(['day', 'date', 'daily_saved_usd', 'cumulative_principal_usd', 'compound_12pct_usd'])
         for i in range(1, days + 1):
             d = start + dt.timedelta(days=i - 1)
             simple_total += daily_rs
             compound_total = (compound_total + daily_rs) * (1.0 + daily_rate)
-            w.writerow([i, d.isoformat(), int(daily_rs), round(simple_total, 2), round(compound_total, 2)])
+            col5 = round(simple_total / 250.0, 2) if is_pages else round(compound_total, 2)
+            w.writerow([i, d.isoformat(), int(daily_rs), round(simple_total, 2), col5])
 
     return {
         'file': str(csv_p.relative_to(ep_dir)),
@@ -103,6 +108,8 @@ def generate_csv_dataset(ep_dir, ep):
         'daily_rs': int(daily_rs),
         'simple_total': int(round(simple_total)),
         'compound_total': int(round(compound_total)),
+        'label': spec.get('label', 'HABIT'),
+        'unit': spec.get('unit', '$'),
     }
 
 
@@ -283,16 +290,16 @@ function pillPath(c, x, y, w, h, r) {{
   c.quadraticCurveTo(x, y, x + r, y); c.closePath();
 }}
 
-function drawFactBadge(id, text, colorKey, x, y, rot = -0.015) {{
+function drawFactBadge(id, text, colorKey, x, y, rot = -0.015, isHeroPoster = false) {{
   const [bg, fg] = BADGE_MAP[colorKey] || [GOLD_BRIGHT, INK];
   ctx.save();
-  let fs = 31; ctx.font = FONT_UI.replace('{{s}}', fs);
-  while (fs > 20 && ctx.measureText(text).width > 820) {{ fs--; ctx.font = FONT_UI.replace('{{s}}', fs); }}
-  const w = clamp(ctx.measureText(text).width + 64, 280, 900), h = 68;
+  let fs = isHeroPoster ? 46 : 31; ctx.font = FONT_UI.replace('{{s}}', fs);
+  while (fs > 20 && ctx.measureText(text).width > (isHeroPoster ? 860 : 820)) {{ fs--; ctx.font = FONT_UI.replace('{{s}}', fs); }}
+  const w = clamp(ctx.measureText(text).width + 68, 300, 920), h = isHeroPoster ? 86 : 68;
   ctx.translate(x, y); ctx.rotate(rot);
-  ctx.fillStyle = 'rgba(0,0,0,0.34)'; ctx.fillRect(-w / 2 + 5, -h / 2 + 7, w, h);
+  ctx.fillStyle = 'rgba(0,0,0,0.38)'; ctx.fillRect(-w / 2 + 5, -h / 2 + 8, w, h);
   ctx.fillStyle = bg; ctx.fillRect(-w / 2, -h / 2, w, h);
-  ctx.lineWidth = 4.5; ctx.strokeStyle = INK; ctx.strokeRect(-w / 2, -h / 2, w, h);
+  ctx.lineWidth = isHeroPoster ? 5.5 : 4.5; ctx.strokeStyle = INK; ctx.strokeRect(-w / 2, -h / 2, w, h);
   ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 2);
   ctx.restore();
   claim(id, 'text', x - w / 2 - 8, y - h / 2 - 8, w + 16, h + 16);
@@ -516,14 +523,143 @@ function drawHeroVisual(shot, lt, t) {{
     const days = EP.csv ? EP.csv.days : 3650;
     const simp = EP.csv ? EP.csv.simple_total : 18250;
     const comp = EP.csv ? EP.csv.compound_total : 35287;
-    const lines = [
+    const unit = EP.csv && EP.csv.unit ? EP.csv.unit : '$';
+    const isPages = unit === 'pages';
+    const lines = isPages ? [
+      {{ s: `FILE: ${{EP.csv.file}}`, c: GOLD_BRIGHT }},
+      {{ s: `ROWS VERIFIED : ${{days.toLocaleString('en-US')}} DAYS`, c: SKY }},
+      {{ s: `DAILY HABIT   : ${{dRs}} PAGES / DAY`, c: PAPER }},
+      {{ s: `TOTAL READ    : ${{simp.toLocaleString('en-US')}} PAGES`, c: TEAL }},
+      {{ s: `AVERAGE RATE  : ~${{Math.round((simp / 250) / Math.max(1, days / 365))}} BOOKS / YR!`, c: GOLD_BRIGHT }},
+    ] : [
       {{ s: `FILE: ${{EP.csv ? EP.csv.file : 'ten_year_habit_log.csv'}}`, c: GOLD_BRIGHT }},
       {{ s: `ROWS VERIFIED : ${{days.toLocaleString('en-US')}} DAYS`, c: SKY }},
-      {{ s: `DAILY HABIT   : $${{dRs}} / DAY`, c: PAPER }},
-      {{ s: `CASH JAR      : $${{simp.toLocaleString('en-US')}}`, c: CRIMSON }},
-      {{ s: `12% COMPOUND  : $${{comp.toLocaleString('en-US')}}!`, c: TEAL }},
+      {{ s: `DAILY HABIT   : ${{unit}}${{dRs}} / DAY`, c: PAPER }},
+      {{ s: `CASH JAR      : ${{unit}}${{simp.toLocaleString('en-US')}}`, c: CRIMSON }},
+      {{ s: `12% COMPOUND  : ${{unit}}${{comp.toLocaleString('en-US')}}!`, c: TEAL }},
     ];
     lines.forEach((ln, i) => {{ ctx.fillStyle = ln.c; ctx.fillText(ln.s, 175, 535 + i * 74); }});
+  }} else if (vis === 'pac_man_ai') {{
+    pillPath(ctx, 130, 445, 820, 490, 26); ctx.fillStyle = '#070B19'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = '#2563EB'; ctx.stroke();
+    ctx.strokeStyle = '#1D4ED8'; ctx.lineWidth = 8; ctx.strokeRect(200, 515, 680, 350);
+    // Pac-Man + target reticle
+    const px = 310 + Math.sin(t * 2) * 35, py = 740;
+    ctx.beginPath(); ctx.moveTo(px, py); ctx.arc(px, py, 56, 0.45, Math.PI * 2 - 0.45); ctx.closePath(); ctx.fillStyle = GOLD_BRIGHT; ctx.fill();
+    // Red Blinky direct line -> Pac-Man + Pinky target ahead + Clyde scatter
+    ctx.setLineDash([10, 8]); ctx.lineWidth = 4;
+    ctx.strokeStyle = CRIMSON; ctx.beginPath(); ctx.moveTo(740, 590); ctx.lineTo(px + 20, py - 10); ctx.stroke();
+    ctx.strokeStyle = '#F472B6'; ctx.beginPath(); ctx.moveTo(640, 620); ctx.lineTo(px + 170, py); ctx.stroke();
+    ctx.setLineDash([]);
+    [[740, 590, CRIMSON, 'BLINKY'], [640, 620, '#F472B6', 'PINKY +4'], [780, 790, SKY, 'INKY'], [260, 570, '#FB923C', 'CLYDE']].forEach(([gx, gy, gc, gl]) => {{
+      ctx.beginPath(); ctx.arc(gx, gy, 34, Math.PI, 0); ctx.lineTo(gx + 34, gy + 36); ctx.lineTo(gx - 34, gy + 36); ctx.closePath();
+      ctx.fillStyle = gc; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 19); ctx.textAlign = 'center'; ctx.fillText(gl, gx, gy + 62);
+    }});
+  }} else if (vis === 'uk_halftime_grid') {{
+    pillPath(ctx, 130, 445, 820, 490, 24); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = SKY; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx - 210, cy + 10, 105, 0, Math.PI * 2); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{{s}}', 28); ctx.textAlign = 'center'; ctx.fillText('HALFTIME', cx - 210, cy + 18);
+    const spikeH = shot >= 1 ? lerp(40, 240, easeOut(prog(lt, 0.2, 2.2))) : 60;
+    ctx.fillStyle = '#334155'; ctx.fillRect(cx + 120, cy + 120 - 250, 140, 250);
+    ctx.fillStyle = shot >= 2 ? TEAL : CRIMSON; ctx.fillRect(cx + 120, cy + 120 - spikeH, 140, spikeH);
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{{s}}', 34);
+    ctx.fillText(shot >= 2 ? '+2.8 GW HYDRO!' : 'POWER SURGE!', cx + 140, cy - 165);
+  }} else if (vis === 'hourglass_sand') {{
+    // Left Water (slows, Red X) vs Right Hourglass Sand (constant, Green Check)
+    [-210, 210].forEach((dx, idx) => {{
+      const x0 = cx + dx;
+      ctx.save(); ctx.translate(x0, cy);
+      ctx.beginPath(); ctx.moveTo(-110, -190); ctx.lineTo(110, -190); ctx.lineTo(22, 0); ctx.lineTo(110, 190); ctx.lineTo(-110, 190); ctx.lineTo(-22, 0); ctx.closePath();
+      ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = idx === 0 ? CRIMSON : TEAL; ctx.stroke();
+      ctx.fillStyle = idx === 0 ? SKY : GOLD_BRIGHT;
+      ctx.beginPath(); ctx.moveTo(-78, -145); ctx.lineTo(78, -145); ctx.lineTo(16, -6); ctx.lineTo(-16, -6); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(-88, 184); ctx.lineTo(88, 184); ctx.lineTo(26, 90); ctx.lineTo(-26, 90); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 24); ctx.textAlign = 'center';
+      ctx.fillText(idx === 0 ? 'WATER SLOWS!' : 'SAND: STEADY!', 0, -215);
+      ctx.restore();
+    }});
+  }} else if (vis === 'pipe_expansion_u') {{
+    // Top Straight Pipe Buckles (Red X) vs Bottom U-Loop Flexes Safely (Green Check)
+    ctx.lineWidth = 28; ctx.lineCap = 'round';
+    ctx.strokeStyle = CRIMSON; ctx.beginPath(); ctx.moveTo(180, cy - 110); ctx.quadraticCurveTo(cx, cy - (shot >= 1 ? 185 : 110), 900, cy - 110); ctx.stroke();
+    ctx.fillStyle = CRIMSON; ctx.font = FONT_UI.replace('{{s}}', 28); ctx.textAlign = 'center'; ctx.fillText('STRAIGHT = BUCKLES!', cx, cy - 195);
+    ctx.strokeStyle = TEAL; ctx.beginPath(); ctx.moveTo(180, cy + 120); ctx.lineTo(410, cy + 120); ctx.lineTo(410, cy + 10); ctx.lineTo(670, cy + 10); ctx.lineTo(670, cy + 120); ctx.lineTo(900, cy + 120); ctx.stroke();
+    ctx.fillStyle = TEAL; ctx.fillText('U-LOOP = FLEXES SAFE!', cx, cy + 185);
+  }} else if (vis === 'water_computer') {{
+    pillPath(ctx, 180, 445, 720, 490, 22); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = SKY; ctx.stroke();
+    [[340, 560, 140, 100, 'GDP FLOW'], [610, 560, 140, 100, 'TAXES'], [475, 760, 170, 110, 'MONIAC 1949']].forEach(([tx, ty, tw, th, lbl]) => {{
+      pillPath(ctx, tx - tw / 2, ty - th / 2, tw, th, 14); ctx.fillStyle = '#0284C7'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = PAPER; ctx.stroke();
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 21); ctx.textAlign = 'center'; ctx.fillText(lbl, tx, ty + 6);
+    }});
+    ctx.strokeStyle = '#38BDF8'; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(410, 560); ctx.lineTo(540, 560); ctx.lineTo(475, 705); ctx.stroke();
+  }} else if (vis === 'outrun_sunset') {{
+    ctx.beginPath(); ctx.arc(cx, cy + 20, 195, 0, Math.PI * 2); ctx.fillStyle = '#0369A1'; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy + 20, 195, -Math.PI / 2, Math.PI / 2); ctx.fillStyle = '#0F172A'; ctx.fill();
+    ctx.strokeStyle = CRIMSON; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(cx - 190, cy + 20); ctx.lineTo(cx + 190, cy + 20); ctx.stroke();
+    ctx.strokeStyle = TEAL; ctx.beginPath(); ctx.moveTo(cx - 105, cy - 125); ctx.lineTo(cx + 105, cy - 125); ctx.stroke();
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 23); ctx.textAlign = 'center';
+    ctx.fillText('60° LAT: 500 MPH', cx, cy - 145); ctx.fillText('JET: 550+ MPH!', cx, cy - 90); ctx.fillText('EQUATOR: 1,040 MPH', cx, cy + 52);
+  }} else if (vis === 'magnet_copper') {{
+    pillPath(ctx, cx - 95, 455, 190, 470, 22); ctx.fillStyle = '#B45309'; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke();
+    const my = 520 + ((t * 55) % 280);
+    ctx.fillStyle = '#64748B'; ctx.fillRect(cx - 56, my, 112, 66); ctx.lineWidth = 5; ctx.strokeStyle = PAPER; ctx.strokeRect(cx - 56, my, 112, 66);
+    ctx.fillStyle = CRIMSON; ctx.fillRect(cx - 56, my, 56, 66); ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 24); ctx.textAlign = 'center'; ctx.fillText('N', cx - 28, my + 40); ctx.fillText('S', cx + 28, my + 40);
+    ctx.strokeStyle = '#38BDF8'; ctx.lineWidth = 5; ctx.beginPath(); ctx.ellipse(cx, my - 26, 130, 24, 0, 0, Math.PI * 2); ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(cx, my + 92, 130, 24, 0, 0, Math.PI * 2); ctx.stroke();
+  }} else if (vis === 'blink_reset') {{
+    const lid = Math.abs(Math.sin(t * 2.2));
+    ctx.beginPath(); ctx.ellipse(cx, cy, 220, Math.max(14, 135 * lid), 0, 0, Math.PI * 2); ctx.fillStyle = PAPER; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.stroke();
+    if (lid > 0.25) {{
+      ctx.beginPath(); ctx.arc(cx, cy, 62, 0, Math.PI * 2); ctx.fillStyle = '#0284C7'; ctx.fill();
+      ctx.beginPath(); ctx.arc(cx, cy, 28, 0, Math.PI * 2); ctx.fillStyle = INK; ctx.fill();
+    }}
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{{s}}', 28); ctx.textAlign = 'center'; ctx.fillText('CORTEX BRIDGES THE GAP!', cx, cy + 195);
+  }} else if (vis === 'n64_pixels') {{
+    [-200, 200].forEach((dx, idx) => {{
+      pillPath(ctx, cx + dx - 165, cy - 170, 330, 340, 20); ctx.fillStyle = idx === 0 ? '#1E293B' : '#312E81'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = idx === 0 ? SKY : GOLD_BRIGHT; ctx.stroke();
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 28); ctx.textAlign = 'center';
+      ctx.fillText(idx === 0 ? 'RAW 320x240' : '3-POINT BLUR!', cx + dx, cy - 30);
+      ctx.fillStyle = idx === 0 ? SKY : CRIMSON; ctx.font = FONT_UI.replace('{{s}}', 24);
+      ctx.fillText(idx === 0 ? 'SHARP SQUARES' : 'ONLY 4 KB TMEM!', cx + dx, cy + 35);
+    }});
+  }} else if (vis === 'bridge_teeth') {{
+    ctx.fillStyle = '#334155'; ctx.fillRect(140, cy - 90, 800, 180); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.strokeRect(140, cy - 90, 800, 180);
+    const gap = 34 + Math.sin(t * 2.5) * 26;
+    for (let k = 0; k < 5; k++) {{
+      const fy = cy - 70 + k * 34;
+      ctx.fillStyle = GOLD_BRIGHT; ctx.fillRect(cx - 140, fy, 140 - gap * 0.4, 18);
+      ctx.fillStyle = SKY; ctx.fillRect(cx + gap * 0.4, fy + 10, 140, 18);
+    }}
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 26); ctx.textAlign = 'center'; ctx.fillText('FINGER EXPANSION JOINTS', cx, cy + 145);
+  }} else if (vis === 'plant_apocalypse') {{
+    ctx.beginPath(); ctx.arc(cx, cy, 195, 0, Math.PI * 2);
+    ctx.fillStyle = shot >= 2 ? '#E0F2FE' : (shot === 1 ? TEAL : '#EA580C'); ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{{s}}', 30); ctx.textAlign = 'center';
+    ctx.fillText(shot >= 2 ? 'SNOWBALL EARTH!' : (shot === 1 ? 'O2 SPIKE -> NO CH4' : 'WARM METHANE SKY'), cx, cy + 8);
+  }} else if (vis === 'aircraft_tire') {{
+    ctx.beginPath(); ctx.arc(cx, cy, 195, 0, Math.PI * 2); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy, 98, 0, Math.PI * 2); ctx.fillStyle = '#475569'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = PAPER; ctx.stroke();
+    ctx.fillStyle = SKY; ctx.font = FONT_UI.replace('{{s}}', 34); ctx.textAlign = 'center'; ctx.fillText('200 PSI N2', cx, cy - 8);
+    ctx.fillStyle = TEAL; ctx.font = FONT_UI.replace('{{s}}', 22); ctx.fillText('0% O2 / 0% MOISTURE', cx, cy + 32);
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{{s}}', 24); ctx.fillText('FUSIBLE PLUG: 175°C SAFE', cx, cy + 148);
+  }} else if (vis === 'apple_brown') {{
+    [-195, 195].forEach((dx, idx) => {{
+      pillPath(ctx, cx + dx - 160, cy - 180, 320, 360, 24);
+      ctx.fillStyle = idx === 0 ? '#78350F' : '#FEF3C7'; ctx.fill();
+      ctx.lineWidth = 6; ctx.strokeStyle = idx === 0 ? CRIMSON : TEAL; ctx.stroke();
+      ctx.fillStyle = idx === 0 ? PAPER : INK; ctx.font = FONT_UI.replace('{{s}}', 28); ctx.textAlign = 'center';
+      ctx.fillText(idx === 0 ? 'PPO + O2' : 'LEMON ACID', cx + dx, cy - 20);
+      ctx.fillStyle = idx === 0 ? GOLD_BRIGHT : '#0F766E'; ctx.font = FONT_UI.replace('{{s}}', 23);
+      ctx.fillText(idx === 0 ? 'MELANIN RUST' : 'PH DROPS = FRESH', cx + dx, cy + 36);
+    }});
+  }} else if (vis === 'chili_trpv1') {{
+    pillPath(ctx, 130, 445, 820, 490, 26); ctx.fillStyle = '#1E1B4B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = CRIMSON; ctx.stroke();
+    ctx.beginPath(); ctx.ellipse(cx - 170, cy + 10, 145, 58, -0.3, 0, Math.PI * 2);
+    ctx.fillStyle = CRIMSON; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 28); ctx.textAlign = 'center'; ctx.fillText('CAPSAICIN', cx - 170, cy + 18);
+    pillPath(ctx, cx + 25, cy - 110, 290, 230, 18); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = TEAL; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{{s}}', 26); ctx.fillText('TRPV1 SENSOR', cx + 170, cy - 24);
+    ctx.fillStyle = SKY; ctx.font = FONT_UI.replace('{{s}}', 23); ctx.fillText('43°C FIRE ALARM!', cx + 170, cy + 28);
   }} else if (vis === 'popcorn_burst') {{
     const sc = shot >= 2 ? 1.25 + Math.sin(t * 7) * 0.08 : 0.9;
     ctx.save(); ctx.translate(cx, cy); ctx.scale(sc, sc);
@@ -544,12 +680,65 @@ function drawHeroVisual(shot, lt, t) {{
     ctx.beginPath(); ctx.arc(cx, cy + 20, 64, Math.PI, Math.PI * 2); ctx.fillStyle = CRIMSON; ctx.fill(); ctx.stroke();
     ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{{s}}', 30); ctx.textAlign = 'center';
     ctx.fillText('SALIVA -> HISTAMINE SWELLING!', cx, cy + 115);
+  }} else if (vis === 'glass_liquid_myth') {{
+    [-195, 195].forEach((dx, idx) => {{
+      pillPath(ctx, cx + dx - 160, cy - 175, 320, 350, 22); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = idx === 0 ? CRIMSON : TEAL; ctx.stroke();
+      ctx.fillStyle = idx === 0 ? CRIMSON : TEAL; ctx.font = FONT_UI.replace('{{s}}', 27); ctx.textAlign = 'center';
+      ctx.fillText(idx === 0 ? 'FLOWS OVER TIME?' : 'CROWN GLASS SPIN!', cx + dx, cy - 45);
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 23);
+      ctx.fillText(idx === 0 ? 'MYTH (>10^30 YRS!)' : 'HEAVY EDGE SET AT BASE', cx + dx, cy + 25);
+    }});
+  }} else if (vis === 'sound_underwater') {{
+    pillPath(ctx, 130, cy - 180, 820, 155, 22); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = SKY; ctx.stroke();
+    ctx.fillStyle = SKY; ctx.font = FONT_UI.replace('{{s}}', 32); ctx.textAlign = 'center'; ctx.fillText('IN AIR: 343 M/S (SPARSE)', cx, cy - 102);
+    pillPath(ctx, 130, cy + 25, 820, 165, 22); ctx.fillStyle = '#064E3B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = TEAL; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{{s}}', 34); ctx.fillText('IN WATER: 1,480 M/S (4.3X!)', cx, cy + 108);
+  }} else if (vis === 'microwave_door_mesh') {{
+    pillPath(ctx, 150, cy - 185, 780, 370, 24); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{{s}}', 30); ctx.textAlign = 'center'; ctx.fillText('2.45 GHZ WAVE: 122 MM WIDE', cx, cy - 95);
+    ctx.fillStyle = CRIMSON; ctx.fillText('MESH HOLES: 1-2 MM -> BLOCKED!', cx, cy - 5);
+    ctx.fillStyle = TEAL; ctx.fillText('LIGHT: 500 NM -> PASSES FREE!', cx, cy + 95);
+  }} else if (vis === 'knuckle_pop_bubbles') {{
+    pillPath(ctx, 160, cy - 160, 760, 320, 26); ctx.fillStyle = '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = SKY; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy - 25, 62 + Math.sin(t * 7) * 14, 0, Math.PI * 2); ctx.fillStyle = SKY; ctx.fill();
+    ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{{s}}', 28); ctx.textAlign = 'center'; ctx.fillText('GAS BUBBLE!', cx, cy - 18);
+    ctx.fillStyle = GOLD_BRIGHT; ctx.fillText('CAVITATION POP (NO BONE GRIND)', cx, cy + 105);
+  }} else if (vis === 'orange_peel_float') {{
+    ctx.fillStyle = '#0369A1'; ctx.fillRect(100, cy + 20, 880, 175);
+    ctx.beginPath(); ctx.arc(cx - 200, cy + 15, 76, 0, Math.PI * 2); ctx.fillStyle = '#EA580C'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx + 200, cy + 125, 64, 0, Math.PI * 2); ctx.fillStyle = GOLD_BRIGHT; ctx.fill(); ctx.stroke();
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 24); ctx.textAlign = 'center';
+    ctx.fillText('WITH PEEL: FLOATS', cx - 200, cy - 90); ctx.fillText('PEELED: SINKS FAST!', cx + 200, cy - 90);
+  }} else if (vis === 'train_wheel_coned') {{
+    ctx.fillStyle = '#334155'; ctx.fillRect(160, cy + 85, 760, 36);
+    ctx.beginPath(); ctx.moveTo(cx - 220, cy - 95); ctx.lineTo(cx + 220, cy - 55); ctx.lineTo(cx + 220, cy + 55); ctx.lineTo(cx - 220, cy + 85); ctx.closePath();
+    ctx.fillStyle = '#94A3B8'; ctx.fill(); ctx.lineWidth = 7; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{{s}}', 28); ctx.textAlign = 'center'; ctx.fillText('CONED TREAD -> SELF-STEERS!', cx, cy - 135);
+  }} else if (vis === 'black_box_orange') {{
+    pillPath(ctx, cx - 210, cy - 150, 420, 300, 26); ctx.fillStyle = '#EA580C'; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = INK; ctx.font = FONT_UI.replace('{{s}}', 34); ctx.textAlign = 'center'; ctx.fillText('FLIGHT RECORDER', cx, cy - 35);
+    ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 26); ctx.fillText('3,400 G · 1,100°C FIRE SAFE', cx, cy + 35);
+  }} else if (vis === 'salt_ice_road') {{
+    [-195, 195].forEach((dx, idx) => {{
+      pillPath(ctx, cx + dx - 160, cy - 165, 320, 330, 22); ctx.fillStyle = idx === 0 ? '#0369A1' : '#0F172A'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = idx === 0 ? SKY : TEAL; ctx.stroke();
+      ctx.fillStyle = PAPER; ctx.font = FONT_UI.replace('{{s}}', 28); ctx.textAlign = 'center';
+      ctx.fillText(idx === 0 ? 'PURE ICE: 0°C' : '+ NA+ CL- SALT', cx + dx, cy - 25);
+      ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{{s}}', 24);
+      ctx.fillText(idx === 0 ? 'CRYSTAL LOCKED' : 'MELTS DOWN TO -9°C!', cx + dx, cy + 38);
+    }});
+  }} else if (vis === 'pencil_graphene') {{
+    pillPath(ctx, 130, cy - 175, 820, 350, 24); ctx.fillStyle = '#1E293B'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = GOLD_BRIGHT; ctx.stroke();
+    ctx.fillStyle = GOLD_BRIGHT; ctx.font = FONT_UI.replace('{{s}}', 34); ctx.textAlign = 'center'; ctx.fillText('0% LEAD — PURE GRAPHITE!', cx, cy - 55);
+    ctx.fillStyle = TEAL; ctx.font = FONT_UI.replace('{{s}}', 26); ctx.fillText('SCOTCH TAPE -> 2010 NOBEL GRAPHENE', cx, cy + 45);
   }} else {{
     // Emotional Moral Story Duo (Cycles cleanly through character costumes + beat props)
     const storyProps = {{
       moral_cycle: ['BIKE', 'TUITION'], moral_tiffin: ['LUNCH', 'SHARE'], moral_auto: ['SCAN', 'CARE'],
       moral_coat: ['COAT', 'WARM'], moral_letter: ['EP01', 'DOC'], moral_book: ['NOTES', '10YR'],
-      moral_note: ['$20', 'HOME'], moral_umbrella: ['RAIN', 'HERO'], moral_finale: ['ZERO+1', '2027']
+      moral_note: ['$20', 'HOME'], moral_umbrella: ['RAIN', 'HERO'], moral_finale: ['ZERO+1', '2027'],
+      moral_bench: ['SEAT', 'KIND'], moral_diary: ['RECIPE', 'MOM'], moral_token: ['FARE', 'TRUST'],
+      moral_clock: ['4 AM', 'LIGHT'], moral_key: ['KEY', 'DOOR'], moral_bridge: ['NOTE', 'PEACE'],
+      moral_feb_finale: ['1%+DAY', '2027']
     }}[vis] || ['STORY', 'TRUTH'];
     drawCartoonPerson(cx - 200, cy + 60, 1.15, shot < 2 ? '#64748B' : TEAL, shot >= 2 ? 'smile' : 'sad', t, storyProps[0]);
     drawCartoonPerson(cx + 200, cy + 60, 1.10, shot >= 3 ? GOLD : '#475569', shot >= 3 ? 'smile' : 'calm', t, storyProps[1]);
@@ -609,7 +798,7 @@ function draw(frame) {{
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
 
   const beat = EP.beats[shot];
-  drawFactBadge('top_badge', beat.badge, beat.color, W / 2, 228);
+  drawFactBadge('top_badge', beat.badge, beat.color, W / 2, shot === 0 ? 210 : 228, shot === 0 ? -0.01 : -0.015, shot === 0);
 
   if (shot === 0 && lt >= 1.8) {{
     drawQuestPill('mid_quest', EP.quest.mid_tag, EP.quest.mid, '#0F172A', EP.palette[2], 95, 330, 890, 66, back(prog(lt, 1.8, 2.2)));

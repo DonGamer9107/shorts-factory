@@ -1,0 +1,461 @@
+{
+  "duration": 27.064,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Quick",
+      "start_time": 0.1,
+      "end_time": 0.35
+    },
+    {
+      "text": "challenge",
+      "start_time": 0.361,
+      "end_time": 0.725
+    },
+    {
+      "text": "right",
+      "start_time": 0.736,
+      "end_time": 0.941
+    },
+    {
+      "text": "now",
+      "start_time": 0.952,
+      "end_time": 1.214
+    },
+    {
+      "text": "read",
+      "start_time": 1.611,
+      "end_time": 1.736
+    },
+    {
+      "text": "the",
+      "start_time": 1.748,
+      "end_time": 1.816
+    },
+    {
+      "text": "word",
+      "start_time": 1.827,
+      "end_time": 2.066
+    },
+    {
+      "text": "yawn",
+      "start_time": 2.077,
+      "end_time": 2.282
+    },
+    {
+      "text": "once",
+      "start_time": 2.293,
+      "end_time": 2.623
+    },
+    {
+      "text": "and",
+      "start_time": 2.634,
+      "end_time": 2.793
+    },
+    {
+      "text": "watch",
+      "start_time": 2.805,
+      "end_time": 3.009
+    },
+    {
+      "text": "how",
+      "start_time": 3.02,
+      "end_time": 3.18
+    },
+    {
+      "text": "fast",
+      "start_time": 3.191,
+      "end_time": 3.555
+    },
+    {
+      "text": "your",
+      "start_time": 3.566,
+      "end_time": 3.645
+    },
+    {
+      "text": "brain",
+      "start_time": 3.657,
+      "end_time": 3.941
+    },
+    {
+      "text": "wants",
+      "start_time": 3.952,
+      "end_time": 4.134
+    },
+    {
+      "text": "to",
+      "start_time": 4.145,
+      "end_time": 4.214
+    },
+    {
+      "text": "copy",
+      "start_time": 4.225,
+      "end_time": 4.611
+    },
+    {
+      "text": "pause",
+      "start_time": 4.761,
+      "end_time": 4.761
+    },
+    {
+      "text": "Seeing",
+      "start_time": 5.161,
+      "end_time": 5.57
+    },
+    {
+      "text": "or",
+      "start_time": 5.581,
+      "end_time": 5.741
+    },
+    {
+      "text": "reading",
+      "start_time": 5.752,
+      "end_time": 6.013
+    },
+    {
+      "text": "about",
+      "start_time": 6.025,
+      "end_time": 6.229
+    },
+    {
+      "text": "a",
+      "start_time": 6.241,
+      "end_time": 6.301
+    },
+    {
+      "text": "yawn",
+      "start_time": 6.286,
+      "end_time": 6.468
+    },
+    {
+      "text": "flips",
+      "start_time": 6.479,
+      "end_time": 6.843
+    },
+    {
+      "text": "on",
+      "start_time": 6.854,
+      "end_time": 6.968
+    },
+    {
+      "text": "mirror-related",
+      "start_time": 6.979,
+      "end_time": 7.57
+    },
+    {
+      "text": "circuits",
+      "start_time": 7.581,
+      "end_time": 7.968
+    },
+    {
+      "text": "linked",
+      "start_time": 7.979,
+      "end_time": 8.195
+    },
+    {
+      "text": "straight",
+      "start_time": 8.206,
+      "end_time": 8.547
+    },
+    {
+      "text": "to",
+      "start_time": 8.559,
+      "end_time": 8.638
+    },
+    {
+      "text": "social",
+      "start_time": 8.65,
+      "end_time": 9.013
+    },
+    {
+      "text": "empathy",
+      "start_time": 9.025,
+      "end_time": 9.4
+    },
+    {
+      "text": "pause",
+      "start_time": 9.55,
+      "end_time": 9.55
+    },
+    {
+      "text": "Brain",
+      "start_time": 9.95,
+      "end_time": 10.325
+    },
+    {
+      "text": "studies",
+      "start_time": 10.336,
+      "end_time": 10.643
+    },
+    {
+      "text": "show",
+      "start_time": 10.655,
+      "end_time": 10.916
+    },
+    {
+      "text": "empathetic",
+      "start_time": 10.927,
+      "end_time": 11.359
+    },
+    {
+      "text": "humans",
+      "start_time": 11.37,
+      "end_time": 11.825
+    },
+    {
+      "text": "dogs",
+      "start_time": 12.052,
+      "end_time": 12.541
+    },
+    {
+      "text": "and",
+      "start_time": 12.78,
+      "end_time": 12.87
+    },
+    {
+      "text": "chimpanzees",
+      "start_time": 12.882,
+      "end_time": 13.552
+    },
+    {
+      "text": "catch",
+      "start_time": 13.564,
+      "end_time": 13.78
+    },
+    {
+      "text": "yawns",
+      "start_time": 13.791,
+      "end_time": 14.052
+    },
+    {
+      "text": "faster",
+      "start_time": 14.064,
+      "end_time": 14.495
+    },
+    {
+      "text": "when",
+      "start_time": 14.518,
+      "end_time": 14.632
+    },
+    {
+      "text": "bonded",
+      "start_time": 14.643,
+      "end_time": 14.95
+    },
+    {
+      "text": "with",
+      "start_time": 14.961,
+      "end_time": 15.052
+    },
+    {
+      "text": "someone",
+      "start_time": 15.064,
+      "end_time": 15.382
+    },
+    {
+      "text": "nearby",
+      "start_time": 15.393,
+      "end_time": 15.78
+    },
+    {
+      "text": "pause",
+      "start_time": 15.93,
+      "end_time": 15.93
+    },
+    {
+      "text": "Deep",
+      "start_time": 16.33,
+      "end_time": 16.58
+    },
+    {
+      "text": "jaw",
+      "start_time": 16.591,
+      "end_time": 16.83
+    },
+    {
+      "text": "inhalation",
+      "start_time": 16.841,
+      "end_time": 17.398
+    },
+    {
+      "text": "also",
+      "start_time": 17.421,
+      "end_time": 17.716
+    },
+    {
+      "text": "pulls",
+      "start_time": 17.728,
+      "end_time": 17.989
+    },
+    {
+      "text": "cooler",
+      "start_time": 18.0,
+      "end_time": 18.353
+    },
+    {
+      "text": "air",
+      "start_time": 18.364,
+      "end_time": 18.489
+    },
+    {
+      "text": "across",
+      "start_time": 18.5,
+      "end_time": 18.853
+    },
+    {
+      "text": "blood",
+      "start_time": 18.864,
+      "end_time": 19.125
+    },
+    {
+      "text": "vessels",
+      "start_time": 19.137,
+      "end_time": 19.5
+    },
+    {
+      "text": "to",
+      "start_time": 19.535,
+      "end_time": 19.614
+    },
+    {
+      "text": "keep",
+      "start_time": 19.625,
+      "end_time": 19.83
+    },
+    {
+      "text": "drowsy",
+      "start_time": 19.841,
+      "end_time": 20.273
+    },
+    {
+      "text": "brains",
+      "start_time": 20.285,
+      "end_time": 20.614
+    },
+    {
+      "text": "alert",
+      "start_time": 20.625,
+      "end_time": 20.955
+    },
+    {
+      "text": "for",
+      "start_time": 20.966,
+      "end_time": 21.103
+    },
+    {
+      "text": "one",
+      "start_time": 21.114,
+      "end_time": 21.285
+    },
+    {
+      "text": "more",
+      "start_time": 21.296,
+      "end_time": 21.455
+    },
+    {
+      "text": "minute",
+      "start_time": 21.466,
+      "end_time": 21.739
+    },
+    {
+      "text": "pause",
+      "start_time": 21.889,
+      "end_time": 21.889
+    },
+    {
+      "text": "Be",
+      "start_time": 22.289,
+      "end_time": 22.494
+    },
+    {
+      "text": "honest",
+      "start_time": 22.505,
+      "end_time": 22.778
+    },
+    {
+      "text": "in",
+      "start_time": 22.789,
+      "end_time": 22.849
+    },
+    {
+      "text": "the",
+      "start_time": 22.857,
+      "end_time": 22.925
+    },
+    {
+      "text": "comments",
+      "start_time": 22.937,
+      "end_time": 23.437
+    },
+    {
+      "text": "did",
+      "start_time": 23.721,
+      "end_time": 23.834
+    },
+    {
+      "text": "this",
+      "start_time": 23.846,
+      "end_time": 23.948
+    },
+    {
+      "text": "Short",
+      "start_time": 23.959,
+      "end_time": 24.164
+    },
+    {
+      "text": "make",
+      "start_time": 24.175,
+      "end_time": 24.312
+    },
+    {
+      "text": "you",
+      "start_time": 24.323,
+      "end_time": 24.414
+    },
+    {
+      "text": "yawn",
+      "start_time": 24.425,
+      "end_time": 24.721
+    },
+    {
+      "text": "or",
+      "start_time": 25.13,
+      "end_time": 25.19
+    },
+    {
+      "text": "did",
+      "start_time": 25.198,
+      "end_time": 25.323
+    },
+    {
+      "text": "you",
+      "start_time": 25.334,
+      "end_time": 25.403
+    },
+    {
+      "text": "hold",
+      "start_time": 25.414,
+      "end_time": 25.63
+    },
+    {
+      "text": "strong",
+      "start_time": 25.641,
+      "end_time": 26.005
+    },
+    {
+      "text": "all",
+      "start_time": 26.016,
+      "end_time": 26.141
+    },
+    {
+      "text": "thirty",
+      "start_time": 26.153,
+      "end_time": 26.38
+    },
+    {
+      "text": "seconds",
+      "start_time": 26.391,
+      "end_time": 26.914
+    }
+  ]
+}

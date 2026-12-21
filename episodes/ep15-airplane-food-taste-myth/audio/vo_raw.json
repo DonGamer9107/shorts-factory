@@ -1,0 +1,441 @@
+{
+  "duration": 29.814,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Before",
+      "start_time": 0.1,
+      "end_time": 0.418
+    },
+    {
+      "text": "blaming",
+      "start_time": 0.43,
+      "end_time": 0.748
+    },
+    {
+      "text": "airline",
+      "start_time": 0.759,
+      "end_time": 1.1
+    },
+    {
+      "text": "chefs",
+      "start_time": 1.111,
+      "end_time": 1.43
+    },
+    {
+      "text": "again",
+      "start_time": 1.441,
+      "end_time": 1.759
+    },
+    {
+      "text": "know",
+      "start_time": 2.02,
+      "end_time": 2.123
+    },
+    {
+      "text": "the",
+      "start_time": 2.134,
+      "end_time": 2.225
+    },
+    {
+      "text": "real",
+      "start_time": 2.236,
+      "end_time": 2.486
+    },
+    {
+      "text": "reason",
+      "start_time": 2.498,
+      "end_time": 2.759
+    },
+    {
+      "text": "plane",
+      "start_time": 2.77,
+      "end_time": 3.043
+    },
+    {
+      "text": "meals",
+      "start_time": 3.055,
+      "end_time": 3.339
+    },
+    {
+      "text": "taste",
+      "start_time": 3.35,
+      "end_time": 3.634
+    },
+    {
+      "text": "cardboard",
+      "start_time": 3.645,
+      "end_time": 4.168
+    },
+    {
+      "text": "bland",
+      "start_time": 4.18,
+      "end_time": 4.555
+    },
+    {
+      "text": "at",
+      "start_time": 4.566,
+      "end_time": 4.657
+    },
+    {
+      "text": "thirty",
+      "start_time": 4.668,
+      "end_time": 4.952
+    },
+    {
+      "text": "five",
+      "start_time": 4.964,
+      "end_time": 5.248
+    },
+    {
+      "text": "thousand",
+      "start_time": 5.259,
+      "end_time": 5.611
+    },
+    {
+      "text": "feet",
+      "start_time": 5.623,
+      "end_time": 5.941
+    },
+    {
+      "text": "pause",
+      "start_time": 6.091,
+      "end_time": 6.091
+    },
+    {
+      "text": "Airline",
+      "start_time": 6.491,
+      "end_time": 6.946
+    },
+    {
+      "text": "cabins",
+      "start_time": 6.957,
+      "end_time": 7.389
+    },
+    {
+      "text": "match",
+      "start_time": 7.4,
+      "end_time": 7.639
+    },
+    {
+      "text": "an",
+      "start_time": 7.65,
+      "end_time": 7.764
+    },
+    {
+      "text": "eight-thousand-foot",
+      "start_time": 7.775,
+      "end_time": 8.457
+    },
+    {
+      "text": "mountain",
+      "start_time": 8.468,
+      "end_time": 8.809
+    },
+    {
+      "text": "with",
+      "start_time": 8.821,
+      "end_time": 8.946
+    },
+    {
+      "text": "dry",
+      "start_time": 8.957,
+      "end_time": 9.184
+    },
+    {
+      "text": "desert",
+      "start_time": 9.196,
+      "end_time": 9.582
+    },
+    {
+      "text": "air",
+      "start_time": 9.605,
+      "end_time": 9.786
+    },
+    {
+      "text": "below",
+      "start_time": 9.798,
+      "end_time": 10.036
+    },
+    {
+      "text": "twenty",
+      "start_time": 10.048,
+      "end_time": 10.343
+    },
+    {
+      "text": "percent",
+      "start_time": 10.355,
+      "end_time": 10.696
+    },
+    {
+      "text": "humidity",
+      "start_time": 10.707,
+      "end_time": 11.127
+    },
+    {
+      "text": "drying",
+      "start_time": 11.139,
+      "end_time": 11.411
+    },
+    {
+      "text": "your",
+      "start_time": 11.423,
+      "end_time": 11.525
+    },
+    {
+      "text": "nose",
+      "start_time": 11.536,
+      "end_time": 11.911
+    },
+    {
+      "text": "pause",
+      "start_time": 12.061,
+      "end_time": 12.061
+    },
+    {
+      "text": "Lab",
+      "start_time": 12.461,
+      "end_time": 12.779
+    },
+    {
+      "text": "tests",
+      "start_time": 12.791,
+      "end_time": 13.075
+    },
+    {
+      "text": "found",
+      "start_time": 13.086,
+      "end_time": 13.313
+    },
+    {
+      "text": "that",
+      "start_time": 13.325,
+      "end_time": 13.416
+    },
+    {
+      "text": "combination",
+      "start_time": 13.427,
+      "end_time": 14.006
+    },
+    {
+      "text": "dulls",
+      "start_time": 14.018,
+      "end_time": 14.256
+    },
+    {
+      "text": "sweet",
+      "start_time": 14.268,
+      "end_time": 14.597
+    },
+    {
+      "text": "and",
+      "start_time": 14.666,
+      "end_time": 14.734
+    },
+    {
+      "text": "salty",
+      "start_time": 14.745,
+      "end_time": 15.131
+    },
+    {
+      "text": "taste",
+      "start_time": 15.143,
+      "end_time": 15.438
+    },
+    {
+      "text": "sensitivity",
+      "start_time": 15.45,
+      "end_time": 16.109
+    },
+    {
+      "text": "by",
+      "start_time": 16.131,
+      "end_time": 16.279
+    },
+    {
+      "text": "roughly",
+      "start_time": 16.302,
+      "end_time": 16.643
+    },
+    {
+      "text": "thirty",
+      "start_time": 16.654,
+      "end_time": 16.961
+    },
+    {
+      "text": "percent",
+      "start_time": 16.972,
+      "end_time": 17.336
+    },
+    {
+      "text": "mid-flight",
+      "start_time": 17.347,
+      "end_time": 17.825
+    },
+    {
+      "text": "pause",
+      "start_time": 17.975,
+      "end_time": 17.975
+    },
+    {
+      "text": "Yet",
+      "start_time": 18.375,
+      "end_time": 18.591
+    },
+    {
+      "text": "savory",
+      "start_time": 18.602,
+      "end_time": 19.0
+    },
+    {
+      "text": "umami",
+      "start_time": 19.011,
+      "end_time": 19.352
+    },
+    {
+      "text": "flavors",
+      "start_time": 19.364,
+      "end_time": 19.761
+    },
+    {
+      "text": "stay",
+      "start_time": 19.773,
+      "end_time": 20.0
+    },
+    {
+      "text": "crystal",
+      "start_time": 20.011,
+      "end_time": 20.375
+    },
+    {
+      "text": "clear",
+      "start_time": 20.386,
+      "end_time": 20.75
+    },
+    {
+      "text": "making",
+      "start_time": 21.068,
+      "end_time": 21.284
+    },
+    {
+      "text": "tomato",
+      "start_time": 21.295,
+      "end_time": 21.636
+    },
+    {
+      "text": "juice",
+      "start_time": 21.648,
+      "end_time": 21.875
+    },
+    {
+      "text": "taste",
+      "start_time": 21.886,
+      "end_time": 22.17
+    },
+    {
+      "text": "mysteriously",
+      "start_time": 22.182,
+      "end_time": 22.852
+    },
+    {
+      "text": "delicious",
+      "start_time": 22.864,
+      "end_time": 23.295
+    },
+    {
+      "text": "only",
+      "start_time": 23.33,
+      "end_time": 23.591
+    },
+    {
+      "text": "above",
+      "start_time": 23.602,
+      "end_time": 23.818
+    },
+    {
+      "text": "the",
+      "start_time": 23.83,
+      "end_time": 23.898
+    },
+    {
+      "text": "clouds",
+      "start_time": 23.909,
+      "end_time": 24.455
+    },
+    {
+      "text": "pause",
+      "start_time": 24.605,
+      "end_time": 24.605
+    },
+    {
+      "text": "Double-tap",
+      "start_time": 25.005,
+      "end_time": 25.516
+    },
+    {
+      "text": "for",
+      "start_time": 25.528,
+      "end_time": 25.641
+    },
+    {
+      "text": "your",
+      "start_time": 25.653,
+      "end_time": 25.744
+    },
+    {
+      "text": "next",
+      "start_time": 25.755,
+      "end_time": 25.994
+    },
+    {
+      "text": "flight",
+      "start_time": 26.005,
+      "end_time": 26.289
+    },
+    {
+      "text": "order",
+      "start_time": 26.3,
+      "end_time": 26.641
+    },
+    {
+      "text": "and",
+      "start_time": 26.698,
+      "end_time": 26.778
+    },
+    {
+      "text": "subscribe",
+      "start_time": 26.789,
+      "end_time": 27.289
+    },
+    {
+      "text": "for",
+      "start_time": 27.3,
+      "end_time": 27.425
+    },
+    {
+      "text": "tomorrow’s",
+      "start_time": 27.437,
+      "end_time": 27.925
+    },
+    {
+      "text": "secret",
+      "start_time": 27.937,
+      "end_time": 28.3
+    },
+    {
+      "text": "behind",
+      "start_time": 28.312,
+      "end_time": 28.71
+    },
+    {
+      "text": "Pac-Man",
+      "start_time": 28.721,
+      "end_time": 29.13
+    },
+    {
+      "text": "ghosts",
+      "start_time": 29.141,
+      "end_time": 29.664
+    }
+  ]
+}

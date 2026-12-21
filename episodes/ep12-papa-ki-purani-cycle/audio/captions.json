@@ -1,510 +1,426 @@
 [
   {
     "start": 0.1,
-    "end": 1.442,
+    "end": 1.916,
     "words": [
       {
-        "text": "On",
+        "text": "Everyone",
         "start": 0.1,
-        "end": 0.254,
+        "end": 0.788,
         "hi": null
       },
       {
-        "text": "JAN",
-        "start": 0.271,
-        "end": 0.501,
-        "hi": "GOLD"
-      },
-      {
-        "text": "1",
-        "start": 0.527,
-        "end": 0.681,
-        "hi": "CRIMSON"
-      },
-      {
-        "text": "morning,",
-        "start": 0.698,
-        "end": 1.367,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 1.442,
-    "end": 3.211,
-    "words": [
-      {
-        "text": "neighbors",
-        "start": 1.442,
-        "end": 2.134,
+        "text": "stared",
+        "start": 0.865,
+        "end": 1.381,
         "hi": null
       },
       {
-        "text": "washed",
-        "start": 2.21,
-        "end": 2.671,
-        "hi": null
-      },
-      {
-        "text": "CARS,",
-        "start": 2.723,
-        "end": 3.162,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 3.211,
-    "end": 4.748,
-    "words": [
-      {
-        "text": "while",
-        "start": 3.211,
-        "end": 3.595,
+        "text": "as",
+        "start": 1.438,
+        "end": 1.61,
         "hi": null
       },
       {
         "text": "Dad",
-        "start": 3.638,
-        "end": 3.868,
+        "start": 1.629,
+        "end": 1.887,
         "hi": null
-      },
+      }
+    ]
+  },
+  {
+    "start": 1.916,
+    "end": 3.445,
+    "words": [
       {
-        "text": "cleaned",
-        "start": 3.894,
-        "end": 4.432,
+        "text": "washed",
+        "start": 1.916,
+        "end": 2.432,
         "hi": null
       },
       {
         "text": "his",
-        "start": 4.492,
-        "end": 4.722,
+        "start": 2.49,
+        "end": 2.748,
         "hi": null
-      }
-    ]
-  },
-  {
-    "start": 4.748,
-    "end": 5.834,
-    "words": [
+      },
       {
         "text": "OLD",
-        "start": 4.748,
-        "end": 4.978,
+        "start": 2.776,
+        "end": 3.034,
         "hi": "GOLD"
       },
       {
-        "text": "BICYCLE.",
-        "start": 5.004,
-        "end": 5.674,
+        "text": "BIKE",
+        "start": 3.063,
+        "end": 3.407,
         "hi": "GOLD"
       }
     ]
   },
   {
-    "start": 6.298,
-    "end": 7.427,
+    "start": 3.445,
+    "end": 5.15,
+    "words": [
+      {
+        "text": "before",
+        "start": 3.445,
+        "end": 3.962,
+        "hi": null
+      },
+      {
+        "text": "his",
+        "start": 4.019,
+        "end": 4.277,
+        "hi": null
+      },
+      {
+        "text": "NEW",
+        "start": 4.306,
+        "end": 4.564,
+        "hi": "GOLD"
+      },
+      {
+        "text": "CAR!",
+        "start": 4.592,
+        "end": 4.998,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 5.593,
+    "end": 6.979,
     "words": [
       {
         "text": "His",
-        "start": 6.298,
-        "end": 6.505,
+        "start": 5.593,
+        "end": 5.86,
         "hi": null
       },
       {
         "text": "son",
-        "start": 6.528,
-        "end": 6.735,
+        "start": 5.89,
+        "end": 6.157,
         "hi": null
       },
       {
-        "text": "asked,",
-        "start": 6.758,
-        "end": 7.222,
+        "text": "asked",
+        "start": 6.187,
+        "end": 6.632,
         "hi": null
       },
       {
-        "text": "I",
-        "start": 7.273,
-        "end": 7.411,
+        "text": "why",
+        "start": 6.682,
+        "end": 6.949,
         "hi": null
       }
     ]
   },
   {
-    "start": 7.427,
-    "end": 8.479,
+    "start": 6.979,
+    "end": 8.562,
     "words": [
       {
-        "text": "have",
-        "start": 7.427,
-        "end": 7.703,
+        "text": "scrub",
+        "start": 6.979,
+        "end": 7.424,
+        "hi": null
+      },
+      {
+        "text": "RUST",
+        "start": 7.473,
+        "end": 7.83,
+        "hi": "GOLD"
+      },
+      {
+        "text": "while",
+        "start": 7.869,
+        "end": 8.315,
         "hi": null
       },
       {
         "text": "a",
-        "start": 7.734,
-        "end": 7.872,
+        "start": 8.364,
+        "end": 8.542,
         "hi": null
-      },
+      }
+    ]
+  },
+  {
+    "start": 8.562,
+    "end": 10.607,
+    "words": [
       {
-        "text": "JOB",
-        "start": 7.887,
-        "end": 8.094,
+        "text": "SEDAN",
+        "start": 8.562,
+        "end": 9.007,
         "hi": "GOLD"
       },
       {
-        "text": "now,",
-        "start": 8.117,
-        "end": 8.443,
+        "text": "sat",
+        "start": 9.057,
+        "end": 9.324,
+        "hi": null
+      },
+      {
+        "text": "right",
+        "start": 9.354,
+        "end": 9.799,
+        "hi": null
+      },
+      {
+        "text": "there!",
+        "start": 9.849,
+        "end": 10.447,
         "hi": null
       }
     ]
   },
   {
-    "start": 8.479,
-    "end": 9.553,
-    "words": [
-      {
-        "text": "why",
-        "start": 8.479,
-        "end": 8.686,
-        "hi": null
-      },
-      {
-        "text": "not",
-        "start": 8.709,
-        "end": 8.916,
-        "hi": null
-      },
-      {
-        "text": "SELL",
-        "start": 8.939,
-        "end": 9.215,
-        "hi": "GOLD"
-      },
-      {
-        "text": "this",
-        "start": 9.246,
-        "end": 9.522,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 9.553,
-    "end": 10.72,
-    "words": [
-      {
-        "text": "old",
-        "start": 9.553,
-        "end": 9.76,
-        "hi": null
-      },
-      {
-        "text": "scrap",
-        "start": 9.783,
-        "end": 10.128,
-        "hi": null
-      },
-      {
-        "text": "bike?",
-        "start": 10.167,
-        "end": 10.561,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 11.155,
-    "end": 12.495,
+    "start": 11.063,
+    "end": 13.044,
     "words": [
       {
         "text": "Dad",
-        "start": 11.155,
-        "end": 11.396,
+        "start": 11.063,
+        "end": 11.378,
         "hi": null
       },
       {
-        "text": "smiled:",
-        "start": 11.423,
-        "end": 11.905,
+        "text": "pedaled",
+        "start": 11.413,
+        "end": 12.147,
         "hi": null
       },
       {
-        "text": "riding",
-        "start": 11.959,
-        "end": 12.441,
+        "text": "12",
+        "start": 12.228,
+        "end": 12.438,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "RAINY",
+        "start": 12.461,
+        "end": 12.986,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 13.044,
+    "end": 14.675,
+    "words": [
+      {
+        "text": "MILES",
+        "start": 13.044,
+        "end": 13.568,
+        "hi": "GOLD"
+      },
+      {
+        "text": "every",
+        "start": 13.626,
+        "end": 14.151,
+        "hi": null
+      },
+      {
+        "text": "dawn",
+        "start": 14.209,
+        "end": 14.628,
         "hi": null
       }
     ]
   },
   {
-    "start": 12.495,
-    "end": 13.924,
+    "start": 14.675,
+    "end": 17.03,
     "words": [
       {
-        "text": "this",
-        "start": 12.495,
-        "end": 12.817,
+        "text": "before",
+        "start": 14.675,
+        "end": 15.304,
         "hi": null
       },
       {
-        "text": "WORN",
-        "start": 12.852,
-        "end": 13.174,
+        "text": "buses",
+        "start": 15.374,
+        "end": 15.898,
+        "hi": null
+      },
+      {
+        "text": "arrived.",
+        "start": 15.957,
+        "end": 16.87,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 17.522,
+    "end": 19.058,
+    "words": [
+      {
+        "text": "That",
+        "start": 17.522,
+        "end": 17.868,
+        "hi": null
+      },
+      {
+        "text": "OLD",
+        "start": 17.906,
+        "end": 18.165,
         "hi": "GOLD"
       },
       {
-        "text": "seat",
-        "start": 13.21,
-        "end": 13.531,
-        "hi": null
+        "text": "FRAME",
+        "start": 18.194,
+        "end": 18.626,
+        "hi": "GOLD"
       },
       {
         "text": "paid",
-        "start": 13.567,
-        "end": 13.889,
+        "start": 18.674,
+        "end": 19.02,
         "hi": null
       }
     ]
   },
   {
-    "start": 13.924,
-    "end": 15.354,
+    "start": 19.058,
+    "end": 20.594,
     "words": [
       {
-        "text": "your",
-        "start": 13.924,
-        "end": 14.246,
+        "text": "every",
+        "start": 19.058,
+        "end": 19.49,
         "hi": null
       },
       {
-        "text": "FIRST",
-        "start": 14.282,
-        "end": 14.684,
+        "text": "TUITION",
+        "start": 19.538,
+        "end": 20.143,
         "hi": "GOLD"
       },
       {
-        "text": "COLLEGE",
-        "start": 14.728,
-        "end": 15.291,
+        "text": "BILL",
+        "start": 20.21,
+        "end": 20.556,
         "hi": "GOLD"
       }
     ]
   },
   {
-    "start": 15.354,
-    "end": 16.214,
+    "start": 20.594,
+    "end": 22.41,
     "words": [
       {
-        "text": "TUITION!",
-        "start": 15.354,
-        "end": 16.054,
-        "hi": "GOLD"
-      }
-    ]
-  },
-  {
-    "start": 16.682,
-    "end": 17.968,
-    "words": [
+        "text": "that",
+        "start": 20.594,
+        "end": 20.94,
+        "hi": null
+      },
       {
-        "text": "When",
-        "start": 16.682,
-        "end": 16.926,
+        "text": "bought",
+        "start": 20.978,
+        "end": 21.497,
         "hi": null
       },
       {
         "text": "the",
-        "start": 16.953,
-        "end": 17.135,
+        "start": 21.554,
+        "end": 21.814,
         "hi": null
       },
       {
-        "text": "CHAIN",
-        "start": 17.156,
-        "end": 17.46,
+        "text": "CAR!",
+        "start": 21.842,
+        "end": 22.25,
         "hi": "GOLD"
-      },
-      {
-        "text": "snapped",
-        "start": 17.494,
-        "end": 17.92,
-        "hi": null
       }
     ]
   },
   {
-    "start": 17.968,
-    "end": 18.963,
+    "start": 22.845,
+    "end": 24.565,
     "words": [
-      {
-        "text": "in",
-        "start": 17.968,
-        "end": 18.089,
-        "hi": null
-      },
-      {
-        "text": "rain,",
-        "start": 18.103,
-        "end": 18.451,
-        "hi": null
-      },
-      {
-        "text": "I",
-        "start": 18.49,
-        "end": 18.611,
-        "hi": null
-      },
-      {
-        "text": "swore",
-        "start": 18.625,
-        "end": 18.929,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 18.963,
-    "end": 20.114,
-    "words": [
-      {
-        "text": "you",
-        "start": 18.963,
-        "end": 19.146,
-        "hi": null
-      },
-      {
-        "text": "would",
-        "start": 19.166,
-        "end": 19.471,
-        "hi": null
-      },
       {
         "text": "NEVER",
-        "start": 19.505,
-        "end": 19.809,
+        "start": 22.845,
+        "end": 23.361,
         "hi": "GOLD"
       },
       {
-        "text": "walk",
-        "start": 19.843,
-        "end": 20.087,
+        "text": "forget",
+        "start": 23.418,
+        "end": 24.037,
+        "hi": null
+      },
+      {
+        "text": "what",
+        "start": 24.106,
+        "end": 24.519,
         "hi": null
       }
     ]
   },
   {
-    "start": 20.114,
-    "end": 20.68,
+    "start": 24.565,
+    "end": 25.908,
     "words": [
       {
-        "text": "alone.",
-        "start": 20.114,
-        "end": 20.523,
+        "text": "carried",
+        "start": 24.565,
+        "end": 25.287,
+        "hi": null
+      },
+      {
+        "text": "you!",
+        "start": 25.367,
+        "end": 25.854,
         "hi": null
       }
     ]
   },
   {
-    "start": 21.118,
-    "end": 22.317,
+    "start": 25.908,
+    "end": 27.283,
     "words": [
       {
-        "text": "Did",
-        "start": 21.118,
-        "end": 21.349,
-        "hi": null
-      },
-      {
-        "text": "you",
-        "start": 21.375,
-        "end": 21.606,
-        "hi": null
-      },
-      {
-        "text": "judge",
-        "start": 21.632,
-        "end": 22.017,
-        "hi": null
-      },
-      {
-        "text": "too",
-        "start": 22.06,
-        "end": 22.291,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 22.317,
-    "end": 22.807,
-    "words": [
-      {
-        "text": "fast?",
-        "start": 22.317,
-        "end": 22.758,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 22.807,
-    "end": 23.663,
-    "words": [
-      {
-        "text": "Drop",
-        "start": 22.807,
-        "end": 23.115,
-        "hi": null
-      },
-      {
-        "text": "a",
-        "start": 23.149,
-        "end": 23.303,
-        "hi": null
-      },
-      {
-        "text": "❤️",
-        "start": 23.32,
-        "end": 23.475,
-        "hi": null
-      },
-      {
-        "text": "in",
-        "start": 23.492,
-        "end": 23.646,
-        "hi": null
-      }
-    ]
-  },
-  {
-    "start": 23.663,
-    "end": 24.605,
-    "words": [
-      {
-        "text": "COMMENTS",
-        "start": 23.663,
-        "end": 24.28,
+        "text": "LIKE",
+        "start": 25.908,
+        "end": 26.32,
         "hi": "GOLD"
       },
       {
-        "text": "and",
-        "start": 24.348,
-        "end": 24.58,
+        "text": "&",
+        "start": 26.366,
+        "end": 26.573,
+        "hi": null
+      },
+      {
+        "text": "SUB",
+        "start": 26.595,
+        "end": 26.905,
+        "hi": "GOLD"
+      },
+      {
+        "text": "for",
+        "start": 26.939,
+        "end": 27.249,
         "hi": null
       }
     ]
   },
   {
-    "start": 24.605,
-    "end": 25.591,
+    "start": 27.283,
+    "end": 28.446,
     "words": [
       {
-        "text": "SUBSCRIBE!",
-        "start": 24.605,
-        "end": 25.431,
+        "text": "TOMORROW!",
+        "start": 27.283,
+        "end": 28.286,
         "hi": "GOLD"
       }
     ]
