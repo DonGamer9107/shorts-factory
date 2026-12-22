@@ -151,7 +151,7 @@ def build_snapshot(fetch_github=True):
 
     # Local episodes + merged queue records
     episodes_out = []
-    counts = {'published': 0, 'queued_to_zapier': 0, 'ready': 0, 'planned': 0, 'other': 0}
+    counts = {'published': 0, 'queued_to_zapier': 0, 'scheduled_youtube': 0, 'ready': 0, 'planned': 0, 'other': 0}
     released_count = 0
     ready_dates = []
     next_upcoming = None
@@ -312,6 +312,7 @@ def build_snapshot(fetch_github=True):
             'total_episodes': len(episodes_out),
             'published': counts['published'],
             'queued_to_zapier': counts['queued_to_zapier'],
+            'scheduled_youtube': counts['scheduled_youtube'],
             'ready': counts['ready'],
             'planned': counts['planned'],
             'released_on_github': released_count,

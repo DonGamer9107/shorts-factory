@@ -658,7 +658,7 @@
           : 'Auto-producer maintains 5-day buffer';
 
         el('kpiTotal').textContent = `${s.total_episodes ?? 0} Episodes`;
-        el('kpiHorizonSub').textContent = `${(s.published ?? 0) + (s.queued_to_zapier ?? 0)} live/queued · ${s.ready ?? 0} ready · ${s.planned ?? 0} planned`;
+        el('kpiHorizonSub').textContent = `${(s.published ?? 0) + (s.queued_to_zapier ?? 0) + (s.scheduled_youtube ?? 0)} live/scheduled · ${s.ready ?? 0} ready · ${s.planned ?? 0} planned`;
 
         const zRuns = (d.zapier && d.zapier.runs) || [];
         const activeZ = zRuns[0];
