@@ -1,0 +1,72 @@
+{
+  "id": "ep25",
+  "slug": "ep25-late-night-cab-driver",
+  "title": "Why the Midnight Cab Driver Turned His Meter Off for 45 Minutes",
+  "duration_s": 31.62,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 18.91,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 5.89,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 11.75,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 18.79,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 24.76,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "He Kept His Passenger Waiting 45 Mins With Meter Off — Then She Saw Why | Story #shorts",
+    "description": "At 11:30 PM outside the ER, her CAB halted 45 MINS—with METER OFF!\n\nSeason 1 Story: Quiet everyday integrity in late-night city transit when vulnerability calls for empathy first.\n\nLIKE FOR KIND DRIVERS · COMMENT RESPECT BELOW!\n\n#shorts #storytime #kindness #cabdriver #humanity",
+    "tags": [
+      "shorts",
+      "storytime",
+      "kindness",
+      "cab driver",
+      "humanity"
+    ],
+    "category_id": "24",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en"
+  },
+  "instagram": {
+    "caption": "Why the Midnight Cab Driver Turned His Meter Off for 45 Minutes\n\nWOULD YOU BE FURIOUS AT 45 MIN DELAY OR CHECK FIRST?\nLIKE FOR KIND DRIVERS · COMMENT RESPECT BELOW!\n\n#Shorts #Storytime #ScienceFacts"
+  }
+}

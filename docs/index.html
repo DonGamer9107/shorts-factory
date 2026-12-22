@@ -173,14 +173,18 @@
     .cal-dow { font-size: 0.72rem; color: var(--ink-muted); text-align: center; padding-bottom: 4px; }
     .cal-cell {
       background: var(--bg-canvas); border: 1px solid var(--border); border-radius: 6px;
-      padding: 7px; min-height: 78px; cursor: pointer; display: flex; flex-direction: column; justify-content: space-between;
+      padding: 6px; min-height: 92px; display: flex; flex-direction: column; gap: 4px;
     }
-    .cal-cell:hover { border-color: var(--status-queue); }
     .cal-cell.empty { border-style: dashed; opacity: 0.3; cursor: default; }
     .cal-cell.today { border-color: var(--accent-amber); }
-    .cal-day { font-size: 0.75rem; color: var(--ink-muted); display: flex; justify-content: space-between; align-items: center; }
-    .cal-ep-id { font-size: 0.77rem; font-weight: 600; color: var(--ink-primary); margin-top: 4px; }
-    .cal-ep-slug { font-size: 0.71rem; color: var(--ink-secondary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .cal-day { font-size: 0.74rem; color: var(--ink-muted); display: flex; justify-content: space-between; align-items: center; }
+    .cal-ep-pill {
+      background: var(--bg-surface); border: 1px solid var(--border); border-radius: 5px;
+      padding: 4px 5px; cursor: pointer; transition: border-color 0.12s ease;
+    }
+    .cal-ep-pill:hover { border-color: var(--status-queue); }
+    .cal-ep-id { font-size: 0.73rem; font-weight: 600; color: var(--ink-primary); display: flex; justify-content: space-between; align-items: center; gap: 4px; }
+    .cal-ep-slug { font-size: 0.69rem; color: var(--ink-secondary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
     /* Right Rail Lists */
     .list-item {
@@ -272,7 +276,7 @@
 
     <section class="kpi-strip" aria-label="Operational Summary">
       <article class="kpi-card priority">
-        <div class="kpi-label">Next Broadcast (19:30 IST)</div>
+        <div class="kpi-label">Next Broadcast (12h Dual-Peak)</div>
         <div class="kpi-val mono" id="kpiNextId">--</div>
         <div class="kpi-sub" id="kpiNextMeta">Checking schedule...</div>
       </article>
@@ -450,6 +454,7 @@
         }
         if (ep.status === 'scheduled_youtube') return '<span class="badge queued">&#9679; Scheduled (YT)</span>';
         if (ep.status === 'queued_to_zapier') return '<span class="badge queued">&#9679; Queued</span>';
+        if (ep.release && ep.release.published && ep.status === 'ready') return '<span class="badge ready">&#9675; MP4 Staged</span>';
         if (ep.status === 'ready') return '<span class="badge ready">&#9675; Ready</span>';
         return '<span class="badge planned">&#9643; Planned</span>';
       }
@@ -650,12 +655,13 @@
           const shortDate = (next.publish_at_ist || '').slice(0, 10);
           const shortTime = (next.publish_at_ist || '').slice(11, 16);
           el('kpiNextId').textContent = `${next.id.toUpperCase()} · ${shortTime} IST`;
-          el('kpiNextMeta').textContent = `${shortDate} · ${next.status === 'queued_to_zapier' ? 'Queued on Zapier' : 'Ready in CI'} · ${next.title || ''}`;
+          const nextStateText = next.status === 'queued_to_zapier' ? 'Queued on Zapier' : (next.status === 'scheduled_youtube' ? 'Scheduled in YT Studio' : 'Ready in CI');
+          el('kpiNextMeta').textContent = `${shortDate} · ${nextStateText} · ${next.title || ''}`;
         }
         el('kpiReady').textContent = `${s.ready ?? 0} Ready`;
         el('kpiReadySub').textContent = s.ready_runway_end_ist
           ? `Runway through ${s.ready_runway_end_ist.slice(0, 10)}`
-          : 'Auto-producer maintains 5-day buffer';
+          : 'Auto-producer maintains 8-slot buffer';
 
         el('kpiTotal').textContent = `${s.total_episodes ?? 0} Episodes`;
         el('kpiHorizonSub').textContent = `${(s.published ?? 0) + (s.queued_to_zapier ?? 0) + (s.scheduled_youtube ?? 0)} live/scheduled · ${s.ready ?? 0} ready · ${s.planned ?? 0} planned`;
@@ -676,7 +682,7 @@
         const q = state.search.trim().toLowerCase();
         return (d.episodes || []).filter(ep => {
           if (state.statusFilter === 'hero' && !ep.heygen_hero) return false;
-          if (state.statusFilter === 'queued_to_zapier' && ep.status !== 'queued_to_zapier' && ep.status !== 'published') return false;
+          if (state.statusFilter === 'queued_to_zapier' && ep.status !== 'queued_to_zapier' && ep.status !== 'published' && ep.status !== 'scheduled_youtube') return false;
           if (state.statusFilter !== 'all' && state.statusFilter !== 'hero' && state.statusFilter !== 'queued_to_zapier' && ep.status !== state.statusFilter) return false;
           if (state.pillarFilter !== 'all' && ep.pillar !== state.pillarFilter) return false;
           if (q) {
@@ -725,13 +731,15 @@
           });
         }
 
-        // Calendar grid grouped by YYYY-MM
+        // Calendar grid grouped by YYYY-MM (supports 12h multiple slots per day)
         const months = {};
         filtered.forEach(ep => {
           const ym = (ep.publish_at_ist || '').slice(0, 7);
-          if (!ym) return;
+          const ds = (ep.publish_at_ist || '').slice(0, 10);
+          if (!ym || !ds) return;
           if (!months[ym]) months[ym] = {};
-          months[ym][ep.publish_at_ist.slice(0, 10)] = ep;
+          if (!months[ym][ds]) months[ym][ds] = [];
+          months[ym][ds].push(ep);
         });
 
         const monthNames = { '2026-12': 'December 2026', '2027-01': 'January 2027', '2027-02': 'February 2027' };
@@ -746,26 +754,27 @@
           for (let i = 0; i < firstDay; i++) calHtml += `<div class="cal-cell empty"></div>`;
           for (let day = 1; day <= daysInMonth; day++) {
             const ds = `${ym}-${String(day).padStart(2, '0')}`;
-            const ep = months[ym][ds];
-            if (!ep) {
+            const dayEps = months[ym][ds] || [];
+            if (!dayEps.length) {
               calHtml += `<div class="cal-cell empty"><div class="cal-day"><span>${day}</span></div></div>`;
             } else {
-              const dotColor = (ep.status === 'queued_to_zapier' || ep.status === 'scheduled_youtube' || ep.status === 'published') ? 'var(--status-live)' : (ep.status === 'ready' ? 'var(--status-queue)' : 'var(--status-plan)');
-              calHtml += `
-                <div class="cal-cell" data-slug="${esc(ep.slug)}">
-                  <div class="cal-day"><span>${day}</span><span style="width:8px;height:8px;border-radius:50%;background:${dotColor};display:inline-block;"></span></div>
-                  <div>
-                    <div class="cal-ep-id">${esc(ep.id.toUpperCase())}${ep.heygen_hero ? ' *' : ''}</div>
-                    <div class="cal-ep-slug" title="${esc(ep.title)}">${esc(ep.title)}</div>
+              const pillsHtml = dayEps.map(ep => {
+                const dotColor = (ep.status === 'queued_to_zapier' || ep.status === 'scheduled_youtube' || ep.status === 'published') ? 'var(--status-live)' : (ep.status === 'ready' ? 'var(--status-queue)' : 'var(--status-plan)');
+                const hm = (ep.publish_at_ist || '').slice(11, 16);
+                return `
+                  <div class="cal-ep-pill" data-slug="${esc(ep.slug)}" title="${esc(ep.publish_at_ist || '')} · ${esc(ep.title)}">
+                    <div class="cal-ep-id"><span>${esc(ep.id.toUpperCase())}${ep.heygen_hero ? ' *' : ''} · <span class="mono muted" style="font-weight:400;">${esc(hm)}</span></span><span style="width:7px;height:7px;border-radius:50%;background:${dotColor};display:inline-block;flex-shrink:0;"></span></div>
+                    <div class="cal-ep-slug">${esc(ep.title)}</div>
                   </div>
-                </div>
-              `;
+                `;
+              }).join('');
+              calHtml += `<div class="cal-cell"><div class="cal-day"><span>${day}</span><span class="mono">${dayEps.length}x</span></div>${pillsHtml}</div>`;
             }
           }
           calHtml += `</div>`;
         });
         el('calView').innerHTML = calHtml || '<div class="empty-state">No calendar slots match filters.</div>';
-        el('calView').querySelectorAll('.cal-cell[data-slug]').forEach(c => {
+        el('calView').querySelectorAll('[data-slug]').forEach(c => {
           c.addEventListener('click', () => openDrawer(c.getAttribute('data-slug')));
         });
       }
@@ -807,9 +816,10 @@
           <div class="list-item">
             <div class="list-row">
               <span class="list-title">${esc(r.episode_id.toUpperCase())}: ${esc(r.slug)}</span>
-              <span class="badge ${r.error ? 'alert' : 'queued'}">${esc(r.execution_status || r.status)}</span>
+              <span class="badge ${r.error ? 'alert' : (r.warning ? 'hero' : 'queued')}">${esc(r.execution_status || r.status)}</span>
             </div>
             <div class="list-meta mono">${r.published_at_ist ? 'Published: ' + esc(r.published_at_ist) : 'Wait target: ' + esc(r.resume_at_ist || '--')}</div>
+            ${r.warning ? `<div class="list-meta" style="color:var(--accent-amber);">${esc(r.warning)}</div>` : ''}
             <div class="list-meta">Mode: ${esc(z.mode || 'youtube_only')} · Channel: ${esc(z.channel || '')}${r.youtube_url ? ` · <a href="${esc(r.youtube_url)}" target="_blank" rel="noopener">Watch on YouTube</a>` : ''}</div>
           </div>
         `).join('') + `<div class="list-meta" style="margin-top:8px;">Snapshot synced: <span class="mono">${esc(z.last_synced_utc || '--')}</span></div>`;
@@ -840,7 +850,7 @@
             <div class="list-meta">Waiting for IG Business account + Facebook Page link before adding Reels step in Zapier.</div>
           </div>
           <div class="list-item">
-            <div class="list-row"><span class="list-title">Season 2 (${esc(rm.season2_start || '2027-02-01')}+)</span></div>
+            <div class="list-row"><span class="list-title">Season 2 / Wave 2 (${esc(rm.season2_start || '2027-01-12')}+)</span></div>
             <ul style="margin:6px 0 0 18px;padding:0;font-size:0.8rem;color:var(--ink-secondary);">${pillars}</ul>
           </div>
         `;

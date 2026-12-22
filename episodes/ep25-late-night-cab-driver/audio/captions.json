@@ -1,0 +1,446 @@
+[
+  {
+    "start": 0.1,
+    "end": 1.717,
+    "words": [
+      {
+        "text": "At",
+        "start": 0.1,
+        "end": 0.294,
+        "hi": null
+      },
+      {
+        "text": "11:30",
+        "start": 0.316,
+        "end": 0.704,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "PM",
+        "start": 0.747,
+        "end": 0.941,
+        "hi": "GOLD"
+      },
+      {
+        "text": "outside",
+        "start": 0.963,
+        "end": 1.642,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.717,
+    "end": 3.088,
+    "words": [
+      {
+        "text": "the",
+        "start": 1.717,
+        "end": 2.009,
+        "hi": null
+      },
+      {
+        "text": "ER,",
+        "start": 2.041,
+        "end": 2.401,
+        "hi": "GOLD"
+      },
+      {
+        "text": "her",
+        "start": 2.441,
+        "end": 2.732,
+        "hi": null
+      },
+      {
+        "text": "CAB",
+        "start": 2.765,
+        "end": 3.056,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 3.088,
+    "end": 4.814,
+    "words": [
+      {
+        "text": "halted",
+        "start": 3.088,
+        "end": 3.671,
+        "hi": null
+      },
+      {
+        "text": "45",
+        "start": 3.735,
+        "end": 3.929,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "MINS",
+        "start": 3.951,
+        "end": 4.339,
+        "hi": "GOLD"
+      },
+      {
+        "text": "with",
+        "start": 4.382,
+        "end": 4.77,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 4.814,
+    "end": 5.97,
+    "words": [
+      {
+        "text": "METER",
+        "start": 4.814,
+        "end": 5.299,
+        "hi": "GOLD"
+      },
+      {
+        "text": "OFF!",
+        "start": 5.353,
+        "end": 5.81,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 6.411,
+    "end": 8.305,
+    "words": [
+      {
+        "text": "Annoyed",
+        "start": 6.411,
+        "end": 7.049,
+        "hi": null
+      },
+      {
+        "text": "at",
+        "start": 7.12,
+        "end": 7.302,
+        "hi": null
+      },
+      {
+        "text": "first,",
+        "start": 7.322,
+        "end": 7.934,
+        "hi": null
+      },
+      {
+        "text": "she",
+        "start": 8.002,
+        "end": 8.275,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 8.305,
+    "end": 10.229,
+    "words": [
+      {
+        "text": "stepped",
+        "start": 8.305,
+        "end": 8.943,
+        "hi": null
+      },
+      {
+        "text": "closer",
+        "start": 9.014,
+        "end": 9.56,
+        "hi": null
+      },
+      {
+        "text": "and",
+        "start": 9.621,
+        "end": 9.895,
+        "hi": null
+      },
+      {
+        "text": "saw",
+        "start": 9.925,
+        "end": 10.198,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 10.229,
+    "end": 11.8,
+    "words": [
+      {
+        "text": "an",
+        "start": 10.229,
+        "end": 10.411,
+        "hi": null
+      },
+      {
+        "text": "EMPTY",
+        "start": 10.431,
+        "end": 10.887,
+        "hi": "GOLD"
+      },
+      {
+        "text": "WALKER.",
+        "start": 10.937,
+        "end": 11.64,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 12.268,
+    "end": 14.445,
+    "words": [
+      {
+        "text": "He",
+        "start": 12.268,
+        "end": 12.529,
+        "hi": null
+      },
+      {
+        "text": "had",
+        "start": 12.558,
+        "end": 12.95,
+        "hi": null
+      },
+      {
+        "text": "escorted",
+        "start": 12.994,
+        "end": 14.038,
+        "hi": null
+      },
+      {
+        "text": "an",
+        "start": 14.155,
+        "end": 14.416,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 14.445,
+    "end": 16.767,
+    "words": [
+      {
+        "text": "82-YR-OLD",
+        "start": 14.445,
+        "end": 15.359,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "VET",
+        "start": 15.461,
+        "end": 15.852,
+        "hi": "GOLD"
+      },
+      {
+        "text": "all",
+        "start": 15.896,
+        "end": 16.288,
+        "hi": null
+      },
+      {
+        "text": "the",
+        "start": 16.331,
+        "end": 16.723,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 16.767,
+    "end": 18.791,
+    "words": [
+      {
+        "text": "way",
+        "start": 16.767,
+        "end": 17.159,
+        "hi": null
+      },
+      {
+        "text": "to",
+        "start": 17.202,
+        "end": 17.463,
+        "hi": null
+      },
+      {
+        "text": "CHECK-IN!",
+        "start": 17.492,
+        "end": 18.631,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 19.307,
+    "end": 21.285,
+    "words": [
+      {
+        "text": "He",
+        "start": 19.307,
+        "end": 19.505,
+        "hi": null
+      },
+      {
+        "text": "switched",
+        "start": 19.527,
+        "end": 20.318,
+        "hi": null
+      },
+      {
+        "text": "his",
+        "start": 20.406,
+        "end": 20.702,
+        "hi": null
+      },
+      {
+        "text": "METER",
+        "start": 20.735,
+        "end": 21.23,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 21.285,
+    "end": 22.933,
+    "words": [
+      {
+        "text": "OFF",
+        "start": 21.285,
+        "end": 21.581,
+        "hi": "GOLD"
+      },
+      {
+        "text": "so",
+        "start": 21.614,
+        "end": 21.812,
+        "hi": null
+      },
+      {
+        "text": "nobody",
+        "start": 21.834,
+        "end": 22.427,
+        "hi": null
+      },
+      {
+        "text": "paid",
+        "start": 22.493,
+        "end": 22.889,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 22.933,
+    "end": 24.712,
+    "words": [
+      {
+        "text": "for",
+        "start": 22.933,
+        "end": 23.229,
+        "hi": null
+      },
+      {
+        "text": "his",
+        "start": 23.262,
+        "end": 23.559,
+        "hi": null
+      },
+      {
+        "text": "KINDNESS!",
+        "start": 23.592,
+        "end": 24.552,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 25.209,
+    "end": 26.618,
+    "words": [
+      {
+        "text": "Goodness",
+        "start": 25.209,
+        "end": 25.843,
+        "hi": null
+      },
+      {
+        "text": "runs",
+        "start": 25.914,
+        "end": 26.231,
+        "hi": null
+      },
+      {
+        "text": "LATE",
+        "start": 26.266,
+        "end": 26.583,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 26.618,
+    "end": 27.914,
+    "words": [
+      {
+        "text": "SHIFTS",
+        "start": 26.618,
+        "end": 27.094,
+        "hi": "GOLD"
+      },
+      {
+        "text": "quietly!",
+        "start": 27.147,
+        "end": 27.837,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 27.914,
+    "end": 29.323,
+    "words": [
+      {
+        "text": "HIT",
+        "start": 27.914,
+        "end": 28.152,
+        "hi": "GOLD"
+      },
+      {
+        "text": "LIKE",
+        "start": 28.178,
+        "end": 28.496,
+        "hi": "GOLD"
+      },
+      {
+        "text": "&",
+        "start": 28.531,
+        "end": 28.689,
+        "hi": null
+      },
+      {
+        "text": "COMMENT",
+        "start": 28.707,
+        "end": 29.262,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 29.323,
+    "end": 30.174,
+    "words": [
+      {
+        "text": "RESPECT!",
+        "start": 29.323,
+        "end": 30.014,
+        "hi": "GOLD"
+      }
+    ]
+  }
+]

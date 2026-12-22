@@ -1,21 +1,21 @@
-# GitHub + Zapier Setup Guide (Zero-Secret YouTube Shorts Automation)
+# GitHub + Zapier Setup Guide (Zero-Secret 12-Hour YouTube Shorts Automation)
 
 Everything runs hands-free in the cloud with **zero manual GitHub Secrets or laptop uptime required**:
 1. **Hourly Dashboard Updater ([.github/workflows/update-dashboard.yml](.github/workflows/update-dashboard.yml))** wakes up every hour (`0 * * * *`), on releases, and on pushes to rebuild [docs/data/status.json](docs/data/status.json) & [docs/data/status.js](docs/data/status.js) for the live **Control Room Dashboard** ([docs/index.html](docs/index.html)).
-2. **Daily Cloud Producer ([.github/workflows/auto-produce-episodes.yml](.github/workflows/auto-produce-episodes.yml))** wakes up daily at `09:00 UTC` (`14:30 IST`), syncs released tags in `episodes/schedule.json`, and calls `python scripts/generate_episode.py --maintain-buffer 5` so the next `5` planned **English** episodes from `episodes/next_month_slate.json` are synthesized (`en-US-AndrewNeural`), static/Playwright-verified (`asset-audit.mjs` + `layout-check.mjs`), and pushed with `[skip ci]`.
-3. **Daily Cloud Builder & Release Publisher ([.github/workflows/shorts-factory.yml](.github/workflows/shorts-factory.yml))** wakes up daily at `12:00 UTC` (`17:30 IST`), maintains at least `1` ready unreleased episode, renders & QA-verifies (`-14.0 LUFS`, `1080×1920 @ 30fps`, `0` glare frames), and publishes a **GitHub Release** (`short-<id>-<slug>`).
-4. **Zapier (`YouTube Shorts Scheduler`)** watches **GitHub → New Release** on `DonGamer9107/shorts-factory` automatically, sleeps via `ctx.wait` until the queued `19:30 IST` slot, and uploads the Short publicly to YouTube (`@divy_kakadiya_official`).
+2. **12-Hour Cloud Producer ([.github/workflows/auto-produce-episodes.yml](.github/workflows/auto-produce-episodes.yml))** wakes up every 12h at `00:00 & 12:00 UTC` (`05:30 & 17:30 IST`), syncs released tags in `episodes/schedule.json`, and calls `python scripts/generate_episode.py --maintain-buffer 8` so the next `8` planned **English** episodes from `episodes/next_month_slate.json` are synthesized (`en-US-AndrewNeural`), static/Playwright-verified (`asset-audit.mjs` + `layout-check.mjs`), and pushed with `[skip ci]`.
+3. **12-Hour Cloud Builder & Release Publisher ([.github/workflows/shorts-factory.yml](.github/workflows/shorts-factory.yml))** wakes up every 12h at `00:30 & 12:30 UTC` (`06:00 & 18:00 IST`), maintains at least `1` ready unreleased episode, renders & QA-verifies (`-14.0 LUFS` / `-2.0 dBTP`, `1080×1920 @ 30fps`, `0` glare frames), and publishes a **GitHub Release** (`short-<id>-<slug>`).
+4. **Zapier (`YouTube Shorts Scheduler`)** watches **GitHub → New Release** on `DonGamer9107/shorts-factory` automatically and schedules directly in YouTube Studio (`privacy_status: "private"` + `publish_at: payload.publish_at_utc` for `07:30 IST` & `19:30 IST`) on `@divy_kakadiya_official`.
 
-## Live Links & Horizon (`2026-12-20` → `2027-02-28`)
+## Live Links & 12-Hour Horizon (`2026-12-20` → `2027-01-25`)
 
 * **GitHub Repository:** `https://github.com/DonGamer9107/shorts-factory`
 * **Live Zapier Workflow (`YouTube Shorts Scheduler`):** `https://zapier.com/workflow/01a28f36-b6ab-78b6-b827-1723669df6cc`
-* **Active Horizon:** `71` daily Shorts (`19:30 IST` daily through `2027-02-28`):
-  * `ep00-kabir-hidden-truth` (`2026-12-20 19:30 IST`): **Published live** on YouTube (`https://www.youtube.com/watch?v=RfZdbFLAuSk`).
-  * `ep01-tuta-hua-watch` (`2026-12-21 19:30 IST`): Released on GitHub (`short-ep01-ep01-tuta-hua-watch`), queued in Zapier (`en-US-AndrewNeural` + QA passed).
-  * `ep02`–`ep19` (`2026-12-22` → `2027-01-08`): **Upgraded with high-CTR Frame-0 poster hooks (`ep02`–`ep10`) and newly generated English Outlier buffer (`ep11`–`ep19` including `ep13` Hourglass Sand, `ep16` Pac-Man Ghost AI, and `ep19` Why Pipes Never Go Straight) — all Playwright-verified `ready`**.
-  * `ep20`–`ep70` (`2027-01-09` → `2027-02-28`): Re-planned 51 remaining daily English episodes spanning Month 1 (`ep20`–`ep42`) and Season 2 (`ep43`–`ep70`), featuring UK Halftime `2.8 GW` Surge, `1949` MONIAC Water Computer, Outrun Sunset, Bridge Metal Teeth, N64 `320x240` Blur, Snowball Earth, Aircraft `200 PSI` Nitrogen Tires, and both `$5/day` (`ep38`) + `10 pages/day` (`ep56`) verified CSV proofs.
-* **Future Expansion (`Season 3 Mar 2027`, HeyGen Hero Upgrades & Instagram Reels):** See [ROADMAP_OTHER_PLANS.md](ROADMAP_OTHER_PLANS.md).
+* **Active Horizon:** `71` Shorts on an unbroken 12-hour global dual-peak cadence (`07:30 IST` US Evening/PH/IN Morning + `19:30 IST` IN Prime Evening/US Morning, ending `2027-01-25 19:30 IST`):
+  * `ep00`–`ep01` (`2026-12-20`, `2026-12-21 19:30 IST`): **Published live** on YouTube (`RfZdbFLAuSk`, `kWof0qEGaRU`).
+  * `ep02`–`ep08` (`2026-12-22 19:30 IST` → `2026-12-25 19:30 IST`): Interleaved across Zapier (`ep02`, `ep03`, `ep05`, `ep07` at `19:30 IST`) and YouTube Studio Scheduled (`ep04`, `ep06`, `ep08` at `07:30 IST` mornings).
+  * `ep09`–`ep25` (`2026-12-26 07:30 IST` → `2027-01-03 07:30 IST`): **Materialized, TTS-synthesized (`en-US-AndrewNeural`), and Playwright-verified `ready`**.
+  * `ep26`–`ep70` (`2027-01-03 19:30 IST` → `2027-01-25 19:30 IST`): Planned remaining 45 English episodes across Wave 1 & Wave 2.
+* **Future Expansion (`Season 3 Jan 26+`, HeyGen Hero Upgrades & Instagram Reels):** See [ROADMAP_OTHER_PLANS.md](ROADMAP_OTHER_PLANS.md).
 
 ## Adding Instagram Reels Later
 

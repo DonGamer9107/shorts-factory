@@ -1,441 +1,446 @@
 {
-  "duration": 27.422,
+  "duration": 28.49,
   "model": "edge-tts:en-US-AndrewNeural",
   "original_words": [
     {
       "text": "Before",
       "start_time": 0.1,
-      "end_time": 0.441
+      "end_time": 0.464
     },
     {
-      "text": "the",
-      "start_time": 0.452,
-      "end_time": 0.512
-    },
-    {
-      "text": "year",
-      "start_time": 0.52,
-      "end_time": 0.714
-    },
-    {
-      "text": "ends",
-      "start_time": 0.725,
-      "end_time": 1.032
-    },
-    {
-      "text": "know",
-      "start_time": 1.18,
-      "end_time": 1.35
-    },
-    {
-      "text": "this",
-      "start_time": 1.361,
-      "end_time": 1.532
-    },
-    {
-      "text": "rule",
-      "start_time": 1.543,
-      "end_time": 1.782
-    },
-    {
-      "text": "pressing",
-      "start_time": 1.952,
-      "end_time": 2.282
-    },
-    {
-      "text": "down",
-      "start_time": 2.293,
-      "end_time": 2.498
-    },
-    {
-      "text": "on",
-      "start_time": 2.509,
-      "end_time": 2.589
-    },
-    {
-      "text": "a",
-      "start_time": 2.6,
-      "end_time": 2.66
-    },
-    {
-      "text": "swollen",
-      "start_time": 2.657,
-      "end_time": 3.077
-    },
-    {
-      "text": "phone",
-      "start_time": 3.089,
-      "end_time": 3.35
-    },
-    {
-      "text": "battery",
-      "start_time": 3.361,
-      "end_time": 3.793
-    },
-    {
-      "text": "is",
-      "start_time": 3.805,
-      "end_time": 3.93
-    },
-    {
-      "text": "a",
-      "start_time": 3.941,
-      "end_time": 4.009
-    },
-    {
-      "text": "dangerous",
-      "start_time": 4.02,
-      "end_time": 4.441
-    },
-    {
-      "text": "mistake",
-      "start_time": 4.452,
-      "end_time": 4.952
-    },
-    {
-      "text": "pause",
-      "start_time": 5.102,
-      "end_time": 5.102
-    },
-    {
-      "text": "Overcharging",
-      "start_time": 5.502,
-      "end_time": 6.263
-    },
-    {
-      "text": "and",
-      "start_time": 6.275,
-      "end_time": 6.377
-    },
-    {
-      "text": "extreme",
-      "start_time": 6.388,
-      "end_time": 6.809
-    },
-    {
-      "text": "heat",
-      "start_time": 6.82,
-      "end_time": 7.047
-    },
-    {
-      "text": "slowly",
-      "start_time": 7.07,
-      "end_time": 7.468
-    },
-    {
-      "text": "break",
-      "start_time": 7.479,
-      "end_time": 7.763
-    },
-    {
-      "text": "down",
-      "start_time": 7.775,
-      "end_time": 7.968
-    },
-    {
-      "text": "the",
-      "start_time": 7.979,
-      "end_time": 8.047
-    },
-    {
-      "text": "protective",
-      "start_time": 8.059,
-      "end_time": 8.536
-    },
-    {
-      "text": "SEI",
-      "start_time": 8.593,
-      "end_time": 9.013
-    },
-    {
-      "text": "barrier",
-      "start_time": 9.025,
-      "end_time": 9.457
-    },
-    {
-      "text": "inside",
-      "start_time": 9.468,
-      "end_time": 9.888
-    },
-    {
-      "text": "the",
-      "start_time": 9.9,
-      "end_time": 9.968
-    },
-    {
-      "text": "lithium",
-      "start_time": 9.979,
-      "end_time": 10.275
-    },
-    {
-      "text": "cell",
-      "start_time": 10.286,
-      "end_time": 10.604
-    },
-    {
-      "text": "pause",
-      "start_time": 10.754,
-      "end_time": 10.754
-    },
-    {
-      "text": "Once",
-      "start_time": 11.154,
-      "end_time": 11.449
-    },
-    {
-      "text": "that",
-      "start_time": 11.461,
-      "end_time": 11.586
-    },
-    {
-      "text": "barrier",
-      "start_time": 11.597,
-      "end_time": 11.949
-    },
-    {
-      "text": "fails",
-      "start_time": 11.961,
-      "end_time": 12.359
-    },
-    {
-      "text": "liquid",
-      "start_time": 12.518,
-      "end_time": 12.734
-    },
-    {
-      "text": "electrolyte",
-      "start_time": 12.745,
-      "end_time": 13.29
-    },
-    {
-      "text": "decomposes",
-      "start_time": 13.302,
-      "end_time": 13.995
-    },
-    {
-      "text": "into",
-      "start_time": 14.006,
-      "end_time": 14.154
-    },
-    {
-      "text": "trapped",
-      "start_time": 14.165,
-      "end_time": 14.518
-    },
-    {
-      "text": "gases",
-      "start_time": 14.529,
-      "end_time": 14.893
-    },
-    {
-      "text": "like",
-      "start_time": 14.904,
-      "end_time": 15.052
-    },
-    {
-      "text": "carbon",
-      "start_time": 15.063,
-      "end_time": 15.438
-    },
-    {
-      "text": "dioxide",
-      "start_time": 15.449,
-      "end_time": 16.143
-    },
-    {
-      "text": "and",
-      "start_time": 16.154,
-      "end_time": 16.222
-    },
-    {
-      "text": "methane",
-      "start_time": 16.234,
-      "end_time": 16.688
-    },
-    {
-      "text": "pause",
-      "start_time": 16.838,
-      "end_time": 16.838
-    },
-    {
-      "text": "Because",
-      "start_time": 17.238,
-      "end_time": 17.545
-    },
-    {
-      "text": "the",
-      "start_time": 17.556,
-      "end_time": 17.647
-    },
-    {
-      "text": "outer",
-      "start_time": 17.658,
-      "end_time": 17.897
-    },
-    {
-      "text": "pouch",
-      "start_time": 17.908,
-      "end_time": 18.147
-    },
-    {
-      "text": "stays",
-      "start_time": 18.158,
-      "end_time": 18.488
-    },
-    {
-      "text": "sealed",
-      "start_time": 18.499,
-      "end_time": 18.772
-    },
-    {
-      "text": "tight",
-      "start_time": 18.783,
-      "end_time": 19.056
-    },
-    {
-      "text": "trapped",
-      "start_time": 19.352,
-      "end_time": 19.636
-    },
-    {
-      "text": "gas",
-      "start_time": 19.647,
-      "end_time": 19.908
-    },
-    {
-      "text": "inflates",
-      "start_time": 19.92,
-      "end_time": 20.363
+      "text": "plugging",
+      "start_time": 0.475,
+      "end_time": 0.759
     },
     {
       "text": "your",
-      "start_time": 20.374,
-      "end_time": 20.465
+      "start_time": 0.77,
+      "end_time": 0.873
     },
     {
       "text": "phone",
-      "start_time": 20.477,
-      "end_time": 20.806
+      "start_time": 0.884,
+      "end_time": 1.145
     },
     {
-      "text": "like",
-      "start_time": 20.818,
-      "end_time": 20.954
+      "text": "in",
+      "start_time": 1.157,
+      "end_time": 1.236
     },
     {
-      "text": "a",
-      "start_time": 20.965,
-      "end_time": 21.025
+      "text": "overnight",
+      "start_time": 1.248,
+      "end_time": 1.725
     },
     {
-      "text": "pressurized",
-      "start_time": 21.022,
-      "end_time": 21.545
+      "text": "know",
+      "start_time": 2.032,
+      "end_time": 2.18
     },
     {
-      "text": "pillow",
-      "start_time": 21.556,
-      "end_time": 21.874
+      "text": "this",
+      "start_time": 2.191,
+      "end_time": 2.361
     },
     {
-      "text": "pause",
-      "start_time": 22.024,
-      "end_time": 22.024
+      "text": "rule",
+      "start_time": 2.373,
+      "end_time": 2.623
     },
     {
-      "text": "Never",
-      "start_time": 22.424,
-      "end_time": 22.742
+      "text": "pressing",
+      "start_time": 2.85,
+      "end_time": 3.18
     },
     {
-      "text": "poke",
-      "start_time": 22.754,
-      "end_time": 23.049
+      "text": "down",
+      "start_time": 3.191,
+      "end_time": 3.407
     },
     {
-      "text": "or",
-      "start_time": 23.072,
-      "end_time": 23.132
-    },
-    {
-      "text": "charge",
-      "start_time": 23.14,
-      "end_time": 23.435
+      "text": "on",
+      "start_time": 3.418,
+      "end_time": 3.498
     },
     {
       "text": "a",
-      "start_time": 23.447,
-      "end_time": 23.507
+      "start_time": 3.509,
+      "end_time": 3.569
     },
     {
       "text": "swollen",
-      "start_time": 23.492,
-      "end_time": 23.856
+      "start_time": 3.566,
+      "end_time": 3.975
     },
     {
-      "text": "cell",
-      "start_time": 23.867,
-      "end_time": 24.174
+      "text": "battery",
+      "start_time": 3.986,
+      "end_time": 4.464
     },
     {
-      "text": "Hit",
-      "start_time": 24.499,
-      "end_time": 24.669
+      "text": "is",
+      "start_time": 4.475,
+      "end_time": 4.589
     },
     {
-      "text": "like",
-      "start_time": 24.681,
-      "end_time": 24.794
+      "text": "a",
+      "start_time": 4.6,
+      "end_time": 4.668
     },
     {
-      "text": "to",
-      "start_time": 24.806,
-      "end_time": 24.866
+      "text": "dangerous",
+      "start_time": 4.68,
+      "end_time": 5.123
     },
     {
-      "text": "warn",
-      "start_time": 24.874,
-      "end_time": 25.113
+      "text": "mistake",
+      "start_time": 5.134,
+      "end_time": 5.611
     },
     {
-      "text": "others",
-      "start_time": 25.124,
-      "end_time": 25.476
+      "text": "pause",
+      "start_time": 5.761,
+      "end_time": 5.761
+    },
+    {
+      "text": "Overcharging",
+      "start_time": 6.161,
+      "end_time": 6.922
     },
     {
       "text": "and",
-      "start_time": 25.488,
-      "end_time": 25.579
+      "start_time": 6.934,
+      "end_time": 7.036
     },
     {
-      "text": "subscribe",
-      "start_time": 25.59,
-      "end_time": 26.067
+      "text": "extreme",
+      "start_time": 7.047,
+      "end_time": 7.468
     },
     {
-      "text": "for",
-      "start_time": 26.079,
+      "text": "heat",
+      "start_time": 7.479,
+      "end_time": 7.706
+    },
+    {
+      "text": "slowly",
+      "start_time": 7.729,
+      "end_time": 8.127
+    },
+    {
+      "text": "break",
+      "start_time": 8.138,
+      "end_time": 8.422
+    },
+    {
+      "text": "down",
+      "start_time": 8.434,
+      "end_time": 8.627
+    },
+    {
+      "text": "the",
+      "start_time": 8.638,
+      "end_time": 8.706
+    },
+    {
+      "text": "protective",
+      "start_time": 8.718,
+      "end_time": 9.195
+    },
+    {
+      "text": "SEI",
+      "start_time": 9.252,
+      "end_time": 9.672
+    },
+    {
+      "text": "barrier",
+      "start_time": 9.684,
+      "end_time": 10.116
+    },
+    {
+      "text": "inside",
+      "start_time": 10.127,
+      "end_time": 10.547
+    },
+    {
+      "text": "the",
+      "start_time": 10.559,
+      "end_time": 10.627
+    },
+    {
+      "text": "lithium",
+      "start_time": 10.638,
+      "end_time": 10.934
+    },
+    {
+      "text": "cell",
+      "start_time": 10.945,
+      "end_time": 11.263
+    },
+    {
+      "text": "pause",
+      "start_time": 11.413,
+      "end_time": 11.413
+    },
+    {
+      "text": "Once",
+      "start_time": 11.813,
+      "end_time": 12.108
+    },
+    {
+      "text": "that",
+      "start_time": 12.12,
+      "end_time": 12.245
+    },
+    {
+      "text": "barrier",
+      "start_time": 12.256,
+      "end_time": 12.608
+    },
+    {
+      "text": "fails",
+      "start_time": 12.62,
+      "end_time": 13.018
+    },
+    {
+      "text": "liquid",
+      "start_time": 13.177,
+      "end_time": 13.393
+    },
+    {
+      "text": "electrolyte",
+      "start_time": 13.404,
+      "end_time": 13.949
+    },
+    {
+      "text": "decomposes",
+      "start_time": 13.961,
+      "end_time": 14.654
+    },
+    {
+      "text": "into",
+      "start_time": 14.665,
+      "end_time": 14.813
+    },
+    {
+      "text": "trapped",
+      "start_time": 14.824,
+      "end_time": 15.177
+    },
+    {
+      "text": "gases",
+      "start_time": 15.188,
+      "end_time": 15.552
+    },
+    {
+      "text": "like",
+      "start_time": 15.563,
+      "end_time": 15.711
+    },
+    {
+      "text": "carbon",
+      "start_time": 15.722,
+      "end_time": 16.097
+    },
+    {
+      "text": "dioxide",
+      "start_time": 16.108,
+      "end_time": 16.802
+    },
+    {
+      "text": "and",
+      "start_time": 16.813,
+      "end_time": 16.881
+    },
+    {
+      "text": "methane",
+      "start_time": 16.893,
+      "end_time": 17.347
+    },
+    {
+      "text": "pause",
+      "start_time": 17.497,
+      "end_time": 17.497
+    },
+    {
+      "text": "Because",
+      "start_time": 17.897,
+      "end_time": 18.204
+    },
+    {
+      "text": "the",
+      "start_time": 18.215,
+      "end_time": 18.306
+    },
+    {
+      "text": "outer",
+      "start_time": 18.317,
+      "end_time": 18.556
+    },
+    {
+      "text": "pouch",
+      "start_time": 18.567,
+      "end_time": 18.806
+    },
+    {
+      "text": "stays",
+      "start_time": 18.817,
+      "end_time": 19.147
+    },
+    {
+      "text": "sealed",
+      "start_time": 19.158,
+      "end_time": 19.431
+    },
+    {
+      "text": "tight",
+      "start_time": 19.442,
+      "end_time": 19.715
+    },
+    {
+      "text": "trapped",
+      "start_time": 20.011,
+      "end_time": 20.295
+    },
+    {
+      "text": "gas",
+      "start_time": 20.306,
+      "end_time": 20.567
+    },
+    {
+      "text": "inflates",
+      "start_time": 20.579,
+      "end_time": 21.022
+    },
+    {
+      "text": "your",
+      "start_time": 21.033,
+      "end_time": 21.124
+    },
+    {
+      "text": "phone",
+      "start_time": 21.136,
+      "end_time": 21.465
+    },
+    {
+      "text": "like",
+      "start_time": 21.477,
+      "end_time": 21.613
+    },
+    {
+      "text": "a",
+      "start_time": 21.624,
+      "end_time": 21.684
+    },
+    {
+      "text": "pressurized",
+      "start_time": 21.681,
+      "end_time": 22.204
+    },
+    {
+      "text": "pillow",
+      "start_time": 22.215,
+      "end_time": 22.533
+    },
+    {
+      "text": "pause",
+      "start_time": 22.683,
+      "end_time": 22.683
+    },
+    {
+      "text": "Never",
+      "start_time": 23.083,
+      "end_time": 23.401
+    },
+    {
+      "text": "poke",
+      "start_time": 23.413,
+      "end_time": 23.708
+    },
+    {
+      "text": "or",
+      "start_time": 23.731,
+      "end_time": 23.791
+    },
+    {
+      "text": "charge",
+      "start_time": 23.799,
+      "end_time": 24.094
+    },
+    {
+      "text": "a",
+      "start_time": 24.106,
+      "end_time": 24.166
+    },
+    {
+      "text": "swollen",
+      "start_time": 24.151,
+      "end_time": 24.515
+    },
+    {
+      "text": "cell",
+      "start_time": 24.526,
+      "end_time": 24.833
+    },
+    {
+      "text": "Hit",
+      "start_time": 25.158,
+      "end_time": 25.328
+    },
+    {
+      "text": "like",
+      "start_time": 25.34,
+      "end_time": 25.453
+    },
+    {
+      "text": "to",
+      "start_time": 25.465,
+      "end_time": 25.525
+    },
+    {
+      "text": "warn",
+      "start_time": 25.533,
+      "end_time": 25.783
+    },
+    {
+      "text": "others",
+      "start_time": 25.794,
       "end_time": 26.169
     },
     {
-      "text": "tomorrow’s",
+      "text": "and",
       "start_time": 26.181,
-      "end_time": 26.601
+      "end_time": 26.272
     },
     {
-      "text": "New",
-      "start_time": 26.613,
-      "end_time": 26.783
+      "text": "subscribe",
+      "start_time": 26.283,
+      "end_time": 26.772
     },
     {
-      "text": "Year",
-      "start_time": 26.794,
-      "end_time": 26.954
+      "text": "for",
+      "start_time": 26.783,
+      "end_time": 26.897
     },
     {
-      "text": "film",
-      "start_time": 26.965,
-      "end_time": 27.272
+      "text": "Dad's",
+      "start_time": 26.908,
+      "end_time": 27.192
+    },
+    {
+      "text": "bicycle",
+      "start_time": 27.203,
+      "end_time": 27.647
+    },
+    {
+      "text": "story",
+      "start_time": 27.658,
+      "end_time": 27.942
+    },
+    {
+      "text": "next",
+      "start_time": 27.953,
+      "end_time": 28.34
     }
   ]
 }

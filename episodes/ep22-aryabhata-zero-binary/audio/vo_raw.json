@@ -1,0 +1,436 @@
+{
+  "duration": 31.65,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Imagine",
+      "start_time": 0.1,
+      "end_time": 0.566
+    },
+    {
+      "text": "programming",
+      "start_time": 0.577,
+      "end_time": 1.1
+    },
+    {
+      "text": "an",
+      "start_time": 1.111,
+      "end_time": 1.18
+    },
+    {
+      "text": "entire",
+      "start_time": 1.191,
+      "end_time": 1.657
+    },
+    {
+      "text": "computer",
+      "start_time": 1.668,
+      "end_time": 2.066
+    },
+    {
+      "text": "screen",
+      "start_time": 2.077,
+      "end_time": 2.395
+    },
+    {
+      "text": "without",
+      "start_time": 2.43,
+      "end_time": 2.748
+    },
+    {
+      "text": "ever",
+      "start_time": 2.77,
+      "end_time": 2.964
+    },
+    {
+      "text": "owning",
+      "start_time": 2.975,
+      "end_time": 3.202
+    },
+    {
+      "text": "a",
+      "start_time": 3.214,
+      "end_time": 3.274
+    },
+    {
+      "text": "symbol",
+      "start_time": 3.282,
+      "end_time": 3.668
+    },
+    {
+      "text": "for",
+      "start_time": 3.68,
+      "end_time": 3.805
+    },
+    {
+      "text": "nothing",
+      "start_time": 3.816,
+      "end_time": 4.134
+    },
+    {
+      "text": "inside",
+      "start_time": 4.145,
+      "end_time": 4.6
+    },
+    {
+      "text": "any",
+      "start_time": 4.736,
+      "end_time": 4.895
+    },
+    {
+      "text": "number",
+      "start_time": 4.907,
+      "end_time": 5.168
+    },
+    {
+      "text": "column",
+      "start_time": 5.18,
+      "end_time": 5.532
+    },
+    {
+      "text": "pause",
+      "start_time": 5.682,
+      "end_time": 5.682
+    },
+    {
+      "text": "Old",
+      "start_time": 6.082,
+      "end_time": 6.366
+    },
+    {
+      "text": "Roman",
+      "start_time": 6.377,
+      "end_time": 6.662
+    },
+    {
+      "text": "numerals",
+      "start_time": 6.673,
+      "end_time": 7.082
+    },
+    {
+      "text": "had",
+      "start_time": 7.105,
+      "end_time": 7.264
+    },
+    {
+      "text": "no",
+      "start_time": 7.275,
+      "end_time": 7.457
+    },
+    {
+      "text": "zero",
+      "start_time": 7.468,
+      "end_time": 7.764
+    },
+    {
+      "text": "placeholder",
+      "start_time": 7.775,
+      "end_time": 8.389
+    },
+    {
+      "text": "turning",
+      "start_time": 8.662,
+      "end_time": 8.934
+    },
+    {
+      "text": "simple",
+      "start_time": 8.946,
+      "end_time": 9.264
+    },
+    {
+      "text": "multi-digit",
+      "start_time": 9.275,
+      "end_time": 9.821
+    },
+    {
+      "text": "multiplication",
+      "start_time": 9.832,
+      "end_time": 10.65
+    },
+    {
+      "text": "into",
+      "start_time": 10.673,
+      "end_time": 10.821
+    },
+    {
+      "text": "slow",
+      "start_time": 10.832,
+      "end_time": 11.105
+    },
+    {
+      "text": "chalkboard",
+      "start_time": 11.116,
+      "end_time": 11.548
+    },
+    {
+      "text": "headaches",
+      "start_time": 11.559,
+      "end_time": 12.082
+    },
+    {
+      "text": "pause",
+      "start_time": 12.232,
+      "end_time": 12.232
+    },
+    {
+      "text": "In",
+      "start_time": 12.632,
+      "end_time": 12.802
+    },
+    {
+      "text": "four",
+      "start_time": 12.814,
+      "end_time": 12.95
+    },
+    {
+      "text": "ninety-nine",
+      "start_time": 12.962,
+      "end_time": 13.393
+    },
+    {
+      "text": "CE",
+      "start_time": 13.405,
+      "end_time": 13.837
+    },
+    {
+      "text": "Aryabhata",
+      "start_time": 13.893,
+      "end_time": 14.473
+    },
+    {
+      "text": "organized",
+      "start_time": 14.484,
+      "end_time": 15.075
+    },
+    {
+      "text": "place-value",
+      "start_time": 15.087,
+      "end_time": 15.666
+    },
+    {
+      "text": "columns",
+      "start_time": 15.677,
+      "end_time": 16.223
+    },
+    {
+      "text": "and",
+      "start_time": 16.45,
+      "end_time": 16.564
+    },
+    {
+      "text": "Brahmagupta",
+      "start_time": 16.575,
+      "end_time": 17.155
+    },
+    {
+      "text": "wrote",
+      "start_time": 17.166,
+      "end_time": 17.405
+    },
+    {
+      "text": "formal",
+      "start_time": 17.416,
+      "end_time": 17.814
+    },
+    {
+      "text": "arithmetic",
+      "start_time": 17.825,
+      "end_time": 18.325
+    },
+    {
+      "text": "rules",
+      "start_time": 18.337,
+      "end_time": 18.609
+    },
+    {
+      "text": "in",
+      "start_time": 18.621,
+      "end_time": 18.7
+    },
+    {
+      "text": "six",
+      "start_time": 18.712,
+      "end_time": 18.984
+    },
+    {
+      "text": "twenty-eight",
+      "start_time": 18.996,
+      "end_time": 19.484
+    },
+    {
+      "text": "pause",
+      "start_time": 19.634,
+      "end_time": 19.634
+    },
+    {
+      "text": "Those",
+      "start_time": 20.034,
+      "end_time": 20.284
+    },
+    {
+      "text": "positional",
+      "start_time": 20.295,
+      "end_time": 20.739
+    },
+    {
+      "text": "placeholders",
+      "start_time": 20.75,
+      "end_time": 21.386
+    },
+    {
+      "text": "gave",
+      "start_time": 21.398,
+      "end_time": 21.602
+    },
+    {
+      "text": "math",
+      "start_time": 21.614,
+      "end_time": 21.898
+    },
+    {
+      "text": "the",
+      "start_time": 21.909,
+      "end_time": 21.989
+    },
+    {
+      "text": "compactness",
+      "start_time": 22.0,
+      "end_time": 22.602
+    },
+    {
+      "text": "leading",
+      "start_time": 22.614,
+      "end_time": 22.875
+    },
+    {
+      "text": "to",
+      "start_time": 22.886,
+      "end_time": 22.954
+    },
+    {
+      "text": "zero-and-one",
+      "start_time": 22.966,
+      "end_time": 23.591
+    },
+    {
+      "text": "logic",
+      "start_time": 23.602,
+      "end_time": 23.943
+    },
+    {
+      "text": "gates",
+      "start_time": 23.954,
+      "end_time": 24.216
+    },
+    {
+      "text": "inside",
+      "start_time": 24.239,
+      "end_time": 24.67
+    },
+    {
+      "text": "your",
+      "start_time": 24.682,
+      "end_time": 24.761
+    },
+    {
+      "text": "device",
+      "start_time": 24.773,
+      "end_time": 25.136
+    },
+    {
+      "text": "right",
+      "start_time": 25.148,
+      "end_time": 25.341
+    },
+    {
+      "text": "now",
+      "start_time": 25.352,
+      "end_time": 25.625
+    },
+    {
+      "text": "pause",
+      "start_time": 25.775,
+      "end_time": 25.775
+    },
+    {
+      "text": "One",
+      "start_time": 26.175,
+      "end_time": 26.425
+    },
+    {
+      "text": "quiet",
+      "start_time": 26.436,
+      "end_time": 26.755
+    },
+    {
+      "text": "math",
+      "start_time": 26.766,
+      "end_time": 27.05
+    },
+    {
+      "text": "idea",
+      "start_time": 27.073,
+      "end_time": 27.459
+    },
+    {
+      "text": "quietly",
+      "start_time": 27.47,
+      "end_time": 27.936
+    },
+    {
+      "text": "runs",
+      "start_time": 27.948,
+      "end_time": 28.141
+    },
+    {
+      "text": "the",
+      "start_time": 28.152,
+      "end_time": 28.22
+    },
+    {
+      "text": "internet",
+      "start_time": 28.232,
+      "end_time": 28.675
+    },
+    {
+      "text": "Tap",
+      "start_time": 29.0,
+      "end_time": 29.307
+    },
+    {
+      "text": "like",
+      "start_time": 29.318,
+      "end_time": 29.545
+    },
+    {
+      "text": "and",
+      "start_time": 29.557,
+      "end_time": 29.67
+    },
+    {
+      "text": "wait",
+      "start_time": 29.682,
+      "end_time": 29.864
+    },
+    {
+      "text": "till",
+      "start_time": 29.875,
+      "end_time": 30.023
+    },
+    {
+      "text": "tomorrow’s",
+      "start_time": 30.034,
+      "end_time": 30.432
+    },
+    {
+      "text": "water-powered",
+      "start_time": 30.443,
+      "end_time": 31.045
+    },
+    {
+      "text": "computer",
+      "start_time": 31.057,
+      "end_time": 31.5
+    }
+  ]
+}

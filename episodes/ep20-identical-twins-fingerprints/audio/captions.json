@@ -1,0 +1,380 @@
+[
+  {
+    "start": 0.1,
+    "end": 1.959,
+    "words": [
+      {
+        "text": "Identical",
+        "start": 0.1,
+        "end": 0.892,
+        "hi": null
+      },
+      {
+        "text": "TWINS",
+        "start": 0.98,
+        "end": 1.421,
+        "hi": "GOLD"
+      },
+      {
+        "text": "share",
+        "start": 1.469,
+        "end": 1.91,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.959,
+    "end": 3.328,
+    "words": [
+      {
+        "text": "100%",
+        "start": 1.959,
+        "end": 2.311,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "DNA",
+        "start": 2.35,
+        "end": 2.614,
+        "hi": "GOLD"
+      },
+      {
+        "text": "yet",
+        "start": 2.643,
+        "end": 2.907,
+        "hi": null
+      },
+      {
+        "text": "ZERO",
+        "start": 2.937,
+        "end": 3.289,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 3.328,
+    "end": 5.478,
+    "words": [
+      {
+        "text": "MATCHING",
+        "start": 3.328,
+        "end": 4.032,
+        "hi": "GOLD"
+      },
+      {
+        "text": "FINGERPRINTS!",
+        "start": 4.111,
+        "end": 5.318,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 6.002,
+    "end": 7.737,
+    "words": [
+      {
+        "text": "Genes",
+        "start": 6.002,
+        "end": 6.49,
+        "hi": null
+      },
+      {
+        "text": "draw",
+        "start": 6.544,
+        "end": 6.935,
+        "hi": null
+      },
+      {
+        "text": "general",
+        "start": 6.978,
+        "end": 7.661,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 7.737,
+    "end": 9.147,
+    "words": [
+      {
+        "text": "PATTERNS",
+        "start": 7.737,
+        "end": 8.518,
+        "hi": "GOLD"
+      },
+      {
+        "text": "never",
+        "start": 8.605,
+        "end": 9.093,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 9.147,
+    "end": 10.774,
+    "words": [
+      {
+        "text": "millimeter-exact",
+        "start": 9.147,
+        "end": 10.611,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 10.774,
+    "end": 11.589,
+    "words": [
+      {
+        "text": "LINES!",
+        "start": 10.774,
+        "end": 11.429,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 12.052,
+    "end": 13.598,
+    "words": [
+      {
+        "text": "Weeks",
+        "start": 12.052,
+        "end": 12.549,
+        "hi": null
+      },
+      {
+        "text": "13–19",
+        "start": 12.604,
+        "end": 13.002,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "in",
+        "start": 13.046,
+        "end": 13.244,
+        "hi": null
+      },
+      {
+        "text": "the",
+        "start": 13.267,
+        "end": 13.565,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 13.598,
+    "end": 15.254,
+    "words": [
+      {
+        "text": "WOMB",
+        "start": 13.598,
+        "end": 13.995,
+        "hi": "GOLD"
+      },
+      {
+        "text": "shape",
+        "start": 14.039,
+        "end": 14.536,
+        "hi": null
+      },
+      {
+        "text": "unique",
+        "start": 14.591,
+        "end": 15.188,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 15.254,
+    "end": 16.8,
+    "words": [
+      {
+        "text": "ridges",
+        "start": 15.254,
+        "end": 15.85,
+        "hi": null
+      },
+      {
+        "text": "via",
+        "start": 15.916,
+        "end": 16.214,
+        "hi": null
+      },
+      {
+        "text": "FLUID",
+        "start": 16.248,
+        "end": 16.744,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 16.8,
+    "end": 17.627,
+    "words": [
+      {
+        "text": "FORCE!",
+        "start": 16.8,
+        "end": 17.467,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 18.091,
+    "end": 20.454,
+    "words": [
+      {
+        "text": "Every",
+        "start": 18.091,
+        "end": 18.651,
+        "hi": null
+      },
+      {
+        "text": "tiny",
+        "start": 18.713,
+        "end": 19.161,
+        "hi": null
+      },
+      {
+        "text": "tilt",
+        "start": 19.21,
+        "end": 19.658,
+        "hi": null
+      },
+      {
+        "text": "stamps",
+        "start": 19.708,
+        "end": 20.379,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 20.454,
+    "end": 22.071,
+    "words": [
+      {
+        "text": "patterns",
+        "start": 20.454,
+        "end": 21.349,
+        "hi": null
+      },
+      {
+        "text": "NEVER",
+        "start": 21.449,
+        "end": 22.008,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 22.071,
+    "end": 24.45,
+    "words": [
+      {
+        "text": "REPEATED",
+        "start": 22.071,
+        "end": 22.966,
+        "hi": "GOLD"
+      },
+      {
+        "text": "IN",
+        "start": 23.066,
+        "end": 23.289,
+        "hi": "GOLD"
+      },
+      {
+        "text": "HISTORY!",
+        "start": 23.314,
+        "end": 24.29,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 24.948,
+    "end": 26.874,
+    "words": [
+      {
+        "text": "Even",
+        "start": 24.948,
+        "end": 25.339,
+        "hi": null
+      },
+      {
+        "text": "CLONES",
+        "start": 25.383,
+        "end": 25.97,
+        "hi": "GOLD"
+      },
+      {
+        "text": "differ!",
+        "start": 26.035,
+        "end": 26.79,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 26.874,
+    "end": 28.614,
+    "words": [
+      {
+        "text": "DOUBLE-TAP",
+        "start": 26.874,
+        "end": 27.755,
+        "hi": "GOLD"
+      },
+      {
+        "text": "&",
+        "start": 27.853,
+        "end": 28.049,
+        "hi": null
+      },
+      {
+        "text": "TAG",
+        "start": 28.071,
+        "end": 28.364,
+        "hi": "GOLD"
+      },
+      {
+        "text": "a",
+        "start": 28.397,
+        "end": 28.593,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 28.614,
+    "end": 30.475,
+    "words": [
+      {
+        "text": "TWIN",
+        "start": 28.614,
+        "end": 29.006,
+        "hi": "GOLD"
+      },
+      {
+        "text": "or",
+        "start": 29.049,
+        "end": 29.245,
+        "hi": null
+      },
+      {
+        "text": "LOOKALIKE!",
+        "start": 29.267,
+        "end": 30.315,
+        "hi": "GOLD"
+      }
+    ]
+  }
+]

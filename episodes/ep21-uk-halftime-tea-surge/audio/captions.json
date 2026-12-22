@@ -1,0 +1,422 @@
+[
+  {
+    "start": 0.1,
+    "end": 1.884,
+    "words": [
+      {
+        "text": "Halftime",
+        "start": 0.1,
+        "end": 0.813,
+        "hi": null
+      },
+      {
+        "text": "whistles",
+        "start": 0.893,
+        "end": 1.606,
+        "hi": null
+      },
+      {
+        "text": "in",
+        "start": 1.685,
+        "end": 1.864,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 1.884,
+    "end": 3.469,
+    "words": [
+      {
+        "text": "BRITAIN",
+        "start": 1.884,
+        "end": 2.508,
+        "hi": "GOLD"
+      },
+      {
+        "text": "trigger",
+        "start": 2.577,
+        "end": 3.202,
+        "hi": null
+      },
+      {
+        "text": "a",
+        "start": 3.271,
+        "end": 3.449,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 3.469,
+    "end": 5.253,
+    "words": [
+      {
+        "text": "sudden",
+        "start": 3.469,
+        "end": 4.004,
+        "hi": null
+      },
+      {
+        "text": "NATIONAL",
+        "start": 4.064,
+        "end": 4.777,
+        "hi": "GOLD"
+      },
+      {
+        "text": "GRID",
+        "start": 4.856,
+        "end": 5.213,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 5.253,
+    "end": 6.011,
+    "words": [
+      {
+        "text": "ALERT!",
+        "start": 5.253,
+        "end": 5.851,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 6.468,
+    "end": 8.114,
+    "words": [
+      {
+        "text": "MILLIONS",
+        "start": 6.468,
+        "end": 7.209,
+        "hi": "GOLD"
+      },
+      {
+        "text": "flip",
+        "start": 7.291,
+        "end": 7.661,
+        "hi": null
+      },
+      {
+        "text": "3",
+        "start": 7.702,
+        "end": 7.887,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "kW",
+        "start": 7.908,
+        "end": 8.093,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 8.114,
+    "end": 10.068,
+    "words": [
+      {
+        "text": "ELECTRIC",
+        "start": 8.114,
+        "end": 8.854,
+        "hi": "GOLD"
+      },
+      {
+        "text": "KETTLES",
+        "start": 8.936,
+        "end": 9.584,
+        "hi": "GOLD"
+      },
+      {
+        "text": "on",
+        "start": 9.656,
+        "end": 9.842,
+        "hi": null
+      },
+      {
+        "text": "at",
+        "start": 9.862,
+        "end": 10.047,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 10.068,
+    "end": 11.765,
+    "words": [
+      {
+        "text": "the",
+        "start": 10.068,
+        "end": 10.345,
+        "hi": null
+      },
+      {
+        "text": "EXACT",
+        "start": 10.376,
+        "end": 10.839,
+        "hi": "GOLD"
+      },
+      {
+        "text": "SECOND!",
+        "start": 10.891,
+        "end": 11.605,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 12.234,
+    "end": 13.527,
+    "words": [
+      {
+        "text": "1990",
+        "start": 12.234,
+        "end": 12.622,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "World",
+        "start": 12.665,
+        "end": 13.15,
+        "hi": null
+      },
+      {
+        "text": "Cup",
+        "start": 13.204,
+        "end": 13.495,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 13.527,
+    "end": 15.683,
+    "words": [
+      {
+        "text": "halftime",
+        "start": 13.527,
+        "end": 14.303,
+        "hi": null
+      },
+      {
+        "text": "hit",
+        "start": 14.39,
+        "end": 14.681,
+        "hi": null
+      },
+      {
+        "text": "a",
+        "start": 14.713,
+        "end": 14.907,
+        "hi": null
+      },
+      {
+        "text": "massive",
+        "start": 14.929,
+        "end": 15.608,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 15.683,
+    "end": 17.788,
+    "words": [
+      {
+        "text": "2,800",
+        "start": 15.683,
+        "end": 16.071,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "MEGAWATT",
+        "start": 16.114,
+        "end": 16.89,
+        "hi": "GOLD"
+      },
+      {
+        "text": "SPIKE!",
+        "start": 16.976,
+        "end": 17.628,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 18.25,
+    "end": 20.806,
+    "words": [
+      {
+        "text": "Wales’s",
+        "start": 18.25,
+        "end": 18.977,
+        "hi": null
+      },
+      {
+        "text": "mountain",
+        "start": 19.057,
+        "end": 20.026,
+        "hi": null
+      },
+      {
+        "text": "HYDRO",
+        "start": 20.134,
+        "end": 20.739,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 20.806,
+    "end": 23.363,
+    "words": [
+      {
+        "text": "DAM",
+        "start": 20.806,
+        "end": 21.17,
+        "hi": "GOLD"
+      },
+      {
+        "text": "floods",
+        "start": 21.21,
+        "end": 21.937,
+        "hi": null
+      },
+      {
+        "text": "turbines",
+        "start": 22.017,
+        "end": 22.986,
+        "hi": null
+      },
+      {
+        "text": "in",
+        "start": 23.094,
+        "end": 23.336,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 23.363,
+    "end": 25.52,
+    "words": [
+      {
+        "text": "UNDER",
+        "start": 23.363,
+        "end": 23.968,
+        "hi": "GOLD"
+      },
+      {
+        "text": "16",
+        "start": 24.035,
+        "end": 24.278,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "SECONDS!",
+        "start": 24.305,
+        "end": 25.36,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 26.027,
+    "end": 28.078,
+    "words": [
+      {
+        "text": "A",
+        "start": 26.027,
+        "end": 26.244,
+        "hi": null
+      },
+      {
+        "text": "MOUNTAIN",
+        "start": 26.268,
+        "end": 27.137,
+        "hi": "GOLD"
+      },
+      {
+        "text": "DAM",
+        "start": 27.233,
+        "end": 27.559,
+        "hi": "GOLD"
+      },
+      {
+        "text": "just",
+        "start": 27.595,
+        "end": 28.03,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 28.078,
+    "end": 29.37,
+    "words": [
+      {
+        "text": "for",
+        "start": 28.078,
+        "end": 28.404,
+        "hi": null
+      },
+      {
+        "text": "HOT",
+        "start": 28.44,
+        "end": 28.766,
+        "hi": "GOLD"
+      },
+      {
+        "text": "TEA!",
+        "start": 28.802,
+        "end": 29.314,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 29.37,
+    "end": 31.663,
+    "words": [
+      {
+        "text": "SUB",
+        "start": 29.37,
+        "end": 29.696,
+        "hi": "GOLD"
+      },
+      {
+        "text": "for",
+        "start": 29.732,
+        "end": 30.058,
+        "hi": null
+      },
+      {
+        "text": "WATER",
+        "start": 30.094,
+        "end": 30.637,
+        "hi": "GOLD"
+      },
+      {
+        "text": "COMPUTER",
+        "start": 30.698,
+        "end": 31.566,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 31.663,
+    "end": 32.443,
+    "words": [
+      {
+        "text": "next!",
+        "start": 31.663,
+        "end": 32.283,
+        "hi": null
+      }
+    ]
+  }
+]

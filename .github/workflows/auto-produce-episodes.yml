@@ -2,14 +2,14 @@ name: Auto-Produce Next Shorts Buffer
 
 on:
   schedule:
-    # 09:00 UTC = 14:30 IST daily producer cron (runs 3 hours before the 12:00 UTC publisher)
-    - cron: "0 9 * * *"
+    # 00:00 UTC (05:30 IST) and 12:00 UTC (17:30 IST) — keeps 8-slot (4-day) buffer ahead of 12h schedule
+    - cron: "0 0,12 * * *"
   workflow_dispatch:
     inputs:
       buffer_size:
         description: "Minimum unreleased 'ready' episodes to maintain ahead of schedule"
         required: true
-        default: "5"
+        default: "8"
       episode_slug:
         description: "Optional specific episode ID or slug from next_month_slate.json (leave blank for buffer refill)"
         required: false
@@ -57,7 +57,7 @@ jobs:
       - name: Generate & Verify Upcoming Shorts Buffer
         run: |
           TARGET="${{ github.event.inputs.episode_slug }}"
-          BUF="${{ github.event.inputs.buffer_size || '5' }}"
+          BUF="${{ github.event.inputs.buffer_size || '8' }}"
           if [ -n "$TARGET" ]; then
             python scripts/generate_episode.py --episode "$TARGET" --skip-tags "${{ steps.releases.outputs.existing }}"
           else

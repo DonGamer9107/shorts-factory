@@ -6,7 +6,7 @@
   "channel": "@divy_kakadiya_official",
   "mode": "youtube_only",
   "instagram_status": "prewired_pending_business_page_link",
-  "last_synced_utc": "2026-12-22T01:10:00Z",
+  "last_synced_utc": "2026-12-22T10:00:00Z",
   "runs": [
     {
       "run_id": "run_8334782f",
@@ -16,12 +16,13 @@
       "status": "finished",
       "execution_status": "scheduled_youtube",
       "step_waiting": "scheduled_on_youtube",
-      "resume_at_utc": "2026-12-28T14:00:00Z",
-      "resume_at_ist": "2026-12-28T19:30:00+05:30",
+      "resume_at_utc": "2026-12-24T14:00:00Z",
+      "resume_at_ist": "2026-12-24T19:30:00+05:30",
       "created_at_utc": "2026-12-22T01:08:57Z",
       "error": null,
-      "published_at_utc": "2026-12-28T14:00:00Z",
-      "published_at_ist": "2026-12-28T19:30:00+05:30",
+      "warning": "Collision in YouTube Studio (Dec 24 19:30 overlaps ep05) -> queued for reschedule to 2026-12-25 07:30 IST",
+      "published_at_utc": "2026-12-24T14:00:00Z",
+      "published_at_ist": "2026-12-24T19:30:00+05:30",
       "youtube_url": "https://www.youtube.com/watch?v=3GO-PxSC_lk"
     },
     {
@@ -32,12 +33,13 @@
       "status": "finished",
       "execution_status": "scheduled_youtube",
       "step_waiting": "scheduled_on_youtube",
-      "resume_at_utc": "2026-12-27T14:00:00Z",
-      "resume_at_ist": "2026-12-27T19:30:00+05:30",
+      "resume_at_utc": "2026-12-23T14:00:00Z",
+      "resume_at_ist": "2026-12-23T19:30:00+05:30",
       "created_at_utc": "2026-12-22T01:08:37Z",
       "error": null,
-      "published_at_utc": "2026-12-27T14:00:00Z",
-      "published_at_ist": "2026-12-27T19:30:00+05:30",
+      "warning": "Collision in YouTube Studio (Dec 23 19:30 overlaps ep03) -> queued for reschedule to 2026-12-24 07:30 IST",
+      "published_at_utc": "2026-12-23T14:00:00Z",
+      "published_at_ist": "2026-12-23T19:30:00+05:30",
       "youtube_url": "https://www.youtube.com/watch?v=UtXMgTR2ctc"
     },
     {
@@ -48,12 +50,13 @@
       "status": "finished",
       "execution_status": "scheduled_youtube",
       "step_waiting": "scheduled_on_youtube",
-      "resume_at_utc": "2026-12-26T14:00:00Z",
-      "resume_at_ist": "2026-12-26T19:30:00+05:30",
+      "resume_at_utc": "2026-12-22T14:00:00Z",
+      "resume_at_ist": "2026-12-22T19:30:00+05:30",
       "created_at_utc": "2026-12-22T01:08:17Z",
       "error": null,
-      "published_at_utc": "2026-12-26T14:00:00Z",
-      "published_at_ist": "2026-12-26T19:30:00+05:30",
+      "warning": "URGENT TODAY collision (Dec 22 19:30 overlaps ep02) -> queued for reschedule to 2026-12-23 07:30 IST",
+      "published_at_utc": "2026-12-22T14:00:00Z",
+      "published_at_ist": "2026-12-22T19:30:00+05:30",
       "youtube_url": "https://www.youtube.com/watch?v=uGtT6VHQSU0"
     },
     {

@@ -1,471 +1,471 @@
 {
-  "duration": 28.547,
+  "duration": 28.945,
   "model": "edge-tts:en-US-AndrewNeural",
   "original_words": [
     {
       "text": "Everyone",
       "start_time": 0.1,
-      "end_time": 0.498
+      "end_time": 0.52
     },
     {
       "text": "stared",
-      "start_time": 0.509,
-      "end_time": 0.793
+      "start_time": 0.532,
+      "end_time": 0.895
     },
     {
-      "text": "on",
-      "start_time": 0.805,
-      "end_time": 0.93
+      "text": "early",
+      "start_time": 0.952,
+      "end_time": 1.248
     },
     {
-      "text": "New",
-      "start_time": 0.941,
-      "end_time": 1.1
+      "text": "one",
+      "start_time": 1.259,
+      "end_time": 1.464
     },
     {
-      "text": "Year's",
-      "start_time": 1.111,
-      "end_time": 1.384
+      "text": "freezing",
+      "start_time": 1.475,
+      "end_time": 1.839
     },
     {
       "text": "morning",
-      "start_time": 1.395,
-      "end_time": 1.782
-    },
-    {
-      "text": "as",
-      "start_time": 1.793,
-      "end_time": 1.907
-    },
-    {
-      "text": "Dad",
-      "start_time": 1.918,
+      "start_time": 1.85,
       "end_time": 2.18
     },
     {
-      "text": "washed",
+      "text": "as",
       "start_time": 2.191,
-      "end_time": 2.498
-    },
-    {
-      "text": "his",
-      "start_time": 2.509,
-      "end_time": 2.623
-    },
-    {
-      "text": "twenty-year-old",
-      "start_time": 2.634,
-      "end_time": 3.225
-    },
-    {
-      "text": "bicycle",
-      "start_time": 3.236,
-      "end_time": 3.725
-    },
-    {
-      "text": "instead",
-      "start_time": 3.748,
-      "end_time": 4.089
-    },
-    {
-      "text": "of",
-      "start_time": 4.1,
-      "end_time": 4.168
-    },
-    {
-      "text": "his",
-      "start_time": 4.18,
-      "end_time": 4.259
-    },
-    {
-      "text": "brand-new",
-      "start_time": 4.27,
-      "end_time": 4.645
-    },
-    {
-      "text": "car",
-      "start_time": 4.657,
-      "end_time": 5.043
-    },
-    {
-      "text": "pause",
-      "start_time": 5.193,
-      "end_time": 5.193
-    },
-    {
-      "text": "His",
-      "start_time": 5.593,
-      "end_time": 5.786
-    },
-    {
-      "text": "son",
-      "start_time": 5.798,
-      "end_time": 6.002
-    },
-    {
-      "text": "laughed",
-      "start_time": 6.013,
-      "end_time": 6.377
-    },
-    {
-      "text": "and",
-      "start_time": 6.445,
-      "end_time": 6.582
-    },
-    {
-      "text": "asked",
-      "start_time": 6.593,
-      "end_time": 6.877
-    },
-    {
-      "text": "why",
-      "start_time": 6.888,
-      "end_time": 7.059
-    },
-    {
-      "text": "anyone",
-      "start_time": 7.138,
-      "end_time": 7.479
-    },
-    {
-      "text": "would",
-      "start_time": 7.491,
-      "end_time": 7.593
-    },
-    {
-      "text": "scrub",
-      "start_time": 7.604,
-      "end_time": 7.911
-    },
-    {
-      "text": "chipped",
-      "start_time": 7.923,
-      "end_time": 8.173
-    },
-    {
-      "text": "paint",
-      "start_time": 8.184,
-      "end_time": 8.468
-    },
-    {
-      "text": "while",
-      "start_time": 8.479,
-      "end_time": 8.593
-    },
-    {
-      "text": "a",
-      "start_time": 8.604,
-      "end_time": 8.664
-    },
-    {
-      "text": "shiny",
-      "start_time": 8.65,
-      "end_time": 9.013
-    },
-    {
-      "text": "sedan",
-      "start_time": 9.025,
-      "end_time": 9.434
-    },
-    {
-      "text": "sat",
-      "start_time": 9.445,
-      "end_time": 9.741
-    },
-    {
-      "text": "unlocked",
-      "start_time": 9.752,
-      "end_time": 10.127
-    },
-    {
-      "text": "nearby",
-      "start_time": 10.138,
-      "end_time": 10.513
-    },
-    {
-      "text": "pause",
-      "start_time": 10.663,
-      "end_time": 10.663
+      "end_time": 2.305
     },
     {
       "text": "Dad",
-      "start_time": 11.063,
-      "end_time": 11.302
+      "start_time": 2.316,
+      "end_time": 2.577
     },
     {
-      "text": "wiped",
-      "start_time": 11.313,
-      "end_time": 11.518
-    },
-    {
-      "text": "the",
-      "start_time": 11.529,
-      "end_time": 11.589
-    },
-    {
-      "text": "handlebars",
-      "start_time": 11.597,
-      "end_time": 12.154
-    },
-    {
-      "text": "gently",
-      "start_time": 12.177,
-      "end_time": 12.563
-    },
-    {
-      "text": "and",
-      "start_time": 12.597,
-      "end_time": 12.688
-    },
-    {
-      "text": "recalled",
-      "start_time": 12.699,
-      "end_time": 13.086
-    },
-    {
-      "text": "pedaling",
-      "start_time": 13.097,
-      "end_time": 13.552
-    },
-    {
-      "text": "twelve",
-      "start_time": 13.563,
-      "end_time": 13.938
-    },
-    {
-      "text": "rainy",
-      "start_time": 13.949,
-      "end_time": 14.233
-    },
-    {
-      "text": "miles",
-      "start_time": 14.245,
-      "end_time": 14.665
-    },
-    {
-      "text": "every",
-      "start_time": 14.677,
-      "end_time": 14.915
-    },
-    {
-      "text": "dawn",
-      "start_time": 14.927,
-      "end_time": 15.222
-    },
-    {
-      "text": "before",
-      "start_time": 15.245,
-      "end_time": 15.608
-    },
-    {
-      "text": "buses",
-      "start_time": 15.62,
-      "end_time": 16.04
-    },
-    {
-      "text": "ever",
-      "start_time": 16.063,
-      "end_time": 16.256
-    },
-    {
-      "text": "reached",
-      "start_time": 16.268,
-      "end_time": 16.529
-    },
-    {
-      "text": "their",
-      "start_time": 16.54,
-      "end_time": 16.665
-    },
-    {
-      "text": "lane",
-      "start_time": 16.677,
-      "end_time": 16.972
-    },
-    {
-      "text": "pause",
-      "start_time": 17.122,
-      "end_time": 17.122
-    },
-    {
-      "text": "That",
-      "start_time": 17.522,
-      "end_time": 17.715
-    },
-    {
-      "text": "creaking",
-      "start_time": 17.727,
-      "end_time": 18.09
-    },
-    {
-      "text": "steel",
-      "start_time": 18.102,
-      "end_time": 18.363
-    },
-    {
-      "text": "frame",
-      "start_time": 18.374,
-      "end_time": 18.692
-    },
-    {
-      "text": "paid",
-      "start_time": 18.704,
-      "end_time": 19.011
-    },
-    {
-      "text": "every",
-      "start_time": 19.102,
-      "end_time": 19.317
-    },
-    {
-      "text": "tuition",
-      "start_time": 19.329,
-      "end_time": 19.727
-    },
-    {
-      "text": "bill",
-      "start_time": 19.738,
-      "end_time": 19.931
-    },
-    {
-      "text": "that",
-      "start_time": 19.942,
-      "end_time": 20.067
-    },
-    {
-      "text": "eventually",
-      "start_time": 20.09,
-      "end_time": 20.522
-    },
-    {
-      "text": "put",
-      "start_time": 20.533,
-      "end_time": 20.738
-    },
-    {
-      "text": "the",
-      "start_time": 20.749,
-      "end_time": 20.809
-    },
-    {
-      "text": "shiny",
-      "start_time": 20.817,
-      "end_time": 21.215
-    },
-    {
-      "text": "car",
-      "start_time": 21.227,
-      "end_time": 21.488
-    },
-    {
-      "text": "keys",
-      "start_time": 21.499,
-      "end_time": 21.715
-    },
-    {
-      "text": "in",
-      "start_time": 21.727,
-      "end_time": 21.787
+      "text": "washed",
+      "start_time": 2.589,
+      "end_time": 2.884
     },
     {
       "text": "his",
-      "start_time": 21.795,
-      "end_time": 21.92
+      "start_time": 2.895,
+      "end_time": 3.009
     },
     {
-      "text": "hand",
-      "start_time": 21.931,
-      "end_time": 22.295
+      "text": "twenty-year-old",
+      "start_time": 3.02,
+      "end_time": 3.634
+    },
+    {
+      "text": "bicycle",
+      "start_time": 3.645,
+      "end_time": 4.134
+    },
+    {
+      "text": "instead",
+      "start_time": 4.157,
+      "end_time": 4.498
+    },
+    {
+      "text": "of",
+      "start_time": 4.509,
+      "end_time": 4.577
+    },
+    {
+      "text": "his",
+      "start_time": 4.589,
+      "end_time": 4.668
+    },
+    {
+      "text": "brand-new",
+      "start_time": 4.68,
+      "end_time": 5.055
+    },
+    {
+      "text": "car",
+      "start_time": 5.066,
+      "end_time": 5.441
     },
     {
       "text": "pause",
-      "start_time": 22.445,
-      "end_time": 22.445
+      "start_time": 5.591,
+      "end_time": 5.591
     },
     {
-      "text": "Never",
-      "start_time": 22.845,
-      "end_time": 23.152
+      "text": "His",
+      "start_time": 5.991,
+      "end_time": 6.184
     },
     {
-      "text": "outgrow",
-      "start_time": 23.163,
-      "end_time": 23.459
+      "text": "son",
+      "start_time": 6.196,
+      "end_time": 6.4
     },
     {
-      "text": "what",
-      "start_time": 23.47,
-      "end_time": 23.64
-    },
-    {
-      "text": "carried",
-      "start_time": 23.652,
-      "end_time": 23.959
-    },
-    {
-      "text": "you",
-      "start_time": 23.97,
-      "end_time": 24.061
-    },
-    {
-      "text": "uphill",
-      "start_time": 24.072,
-      "end_time": 24.3
-    },
-    {
-      "text": "first",
-      "start_time": 24.311,
-      "end_time": 24.8
-    },
-    {
-      "text": "Like",
-      "start_time": 25.125,
-      "end_time": 25.34
-    },
-    {
-      "text": "for",
-      "start_time": 25.352,
-      "end_time": 25.465
-    },
-    {
-      "text": "hardworking",
-      "start_time": 25.477,
-      "end_time": 26.022
-    },
-    {
-      "text": "parents",
-      "start_time": 26.034,
-      "end_time": 26.409
+      "text": "laughed",
+      "start_time": 6.411,
+      "end_time": 6.775
     },
     {
       "text": "and",
-      "start_time": 26.42,
-      "end_time": 26.545
+      "start_time": 6.843,
+      "end_time": 6.98
     },
     {
-      "text": "subscribe",
-      "start_time": 26.556,
-      "end_time": 27.0
+      "text": "asked",
+      "start_time": 6.991,
+      "end_time": 7.275
+    },
+    {
+      "text": "why",
+      "start_time": 7.286,
+      "end_time": 7.457
+    },
+    {
+      "text": "anyone",
+      "start_time": 7.536,
+      "end_time": 7.877
+    },
+    {
+      "text": "would",
+      "start_time": 7.889,
+      "end_time": 7.991
+    },
+    {
+      "text": "scrub",
+      "start_time": 8.002,
+      "end_time": 8.309
+    },
+    {
+      "text": "chipped",
+      "start_time": 8.321,
+      "end_time": 8.571
+    },
+    {
+      "text": "paint",
+      "start_time": 8.582,
+      "end_time": 8.866
+    },
+    {
+      "text": "while",
+      "start_time": 8.877,
+      "end_time": 8.991
+    },
+    {
+      "text": "a",
+      "start_time": 9.002,
+      "end_time": 9.062
+    },
+    {
+      "text": "shiny",
+      "start_time": 9.048,
+      "end_time": 9.411
+    },
+    {
+      "text": "sedan",
+      "start_time": 9.423,
+      "end_time": 9.832
+    },
+    {
+      "text": "sat",
+      "start_time": 9.843,
+      "end_time": 10.139
+    },
+    {
+      "text": "unlocked",
+      "start_time": 10.15,
+      "end_time": 10.525
+    },
+    {
+      "text": "nearby",
+      "start_time": 10.536,
+      "end_time": 10.911
+    },
+    {
+      "text": "pause",
+      "start_time": 11.061,
+      "end_time": 11.061
+    },
+    {
+      "text": "Dad",
+      "start_time": 11.461,
+      "end_time": 11.7
+    },
+    {
+      "text": "wiped",
+      "start_time": 11.711,
+      "end_time": 11.916
+    },
+    {
+      "text": "the",
+      "start_time": 11.927,
+      "end_time": 11.987
+    },
+    {
+      "text": "handlebars",
+      "start_time": 11.995,
+      "end_time": 12.552
+    },
+    {
+      "text": "gently",
+      "start_time": 12.575,
+      "end_time": 12.961
+    },
+    {
+      "text": "and",
+      "start_time": 12.995,
+      "end_time": 13.086
+    },
+    {
+      "text": "recalled",
+      "start_time": 13.097,
+      "end_time": 13.484
+    },
+    {
+      "text": "pedaling",
+      "start_time": 13.495,
+      "end_time": 13.95
+    },
+    {
+      "text": "twelve",
+      "start_time": 13.961,
+      "end_time": 14.336
+    },
+    {
+      "text": "rainy",
+      "start_time": 14.347,
+      "end_time": 14.631
+    },
+    {
+      "text": "miles",
+      "start_time": 14.643,
+      "end_time": 15.063
+    },
+    {
+      "text": "every",
+      "start_time": 15.075,
+      "end_time": 15.313
+    },
+    {
+      "text": "dawn",
+      "start_time": 15.325,
+      "end_time": 15.62
+    },
+    {
+      "text": "before",
+      "start_time": 15.643,
+      "end_time": 16.006
+    },
+    {
+      "text": "buses",
+      "start_time": 16.018,
+      "end_time": 16.438
+    },
+    {
+      "text": "ever",
+      "start_time": 16.461,
+      "end_time": 16.654
+    },
+    {
+      "text": "reached",
+      "start_time": 16.666,
+      "end_time": 16.927
+    },
+    {
+      "text": "their",
+      "start_time": 16.938,
+      "end_time": 17.063
+    },
+    {
+      "text": "lane",
+      "start_time": 17.075,
+      "end_time": 17.37
+    },
+    {
+      "text": "pause",
+      "start_time": 17.52,
+      "end_time": 17.52
+    },
+    {
+      "text": "That",
+      "start_time": 17.92,
+      "end_time": 18.113
+    },
+    {
+      "text": "creaking",
+      "start_time": 18.125,
+      "end_time": 18.488
+    },
+    {
+      "text": "steel",
+      "start_time": 18.5,
+      "end_time": 18.761
+    },
+    {
+      "text": "frame",
+      "start_time": 18.772,
+      "end_time": 19.09
+    },
+    {
+      "text": "paid",
+      "start_time": 19.102,
+      "end_time": 19.409
+    },
+    {
+      "text": "every",
+      "start_time": 19.5,
+      "end_time": 19.715
+    },
+    {
+      "text": "tuition",
+      "start_time": 19.727,
+      "end_time": 20.125
+    },
+    {
+      "text": "bill",
+      "start_time": 20.136,
+      "end_time": 20.329
+    },
+    {
+      "text": "that",
+      "start_time": 20.34,
+      "end_time": 20.465
+    },
+    {
+      "text": "eventually",
+      "start_time": 20.488,
+      "end_time": 20.92
+    },
+    {
+      "text": "put",
+      "start_time": 20.931,
+      "end_time": 21.136
+    },
+    {
+      "text": "the",
+      "start_time": 21.147,
+      "end_time": 21.207
+    },
+    {
+      "text": "shiny",
+      "start_time": 21.215,
+      "end_time": 21.613
+    },
+    {
+      "text": "car",
+      "start_time": 21.625,
+      "end_time": 21.886
+    },
+    {
+      "text": "keys",
+      "start_time": 21.897,
+      "end_time": 22.113
+    },
+    {
+      "text": "in",
+      "start_time": 22.125,
+      "end_time": 22.185
+    },
+    {
+      "text": "his",
+      "start_time": 22.193,
+      "end_time": 22.318
+    },
+    {
+      "text": "hand",
+      "start_time": 22.329,
+      "end_time": 22.693
+    },
+    {
+      "text": "pause",
+      "start_time": 22.843,
+      "end_time": 22.843
+    },
+    {
+      "text": "Never",
+      "start_time": 23.243,
+      "end_time": 23.55
+    },
+    {
+      "text": "outgrow",
+      "start_time": 23.561,
+      "end_time": 23.857
+    },
+    {
+      "text": "what",
+      "start_time": 23.868,
+      "end_time": 24.038
+    },
+    {
+      "text": "carried",
+      "start_time": 24.05,
+      "end_time": 24.357
+    },
+    {
+      "text": "you",
+      "start_time": 24.368,
+      "end_time": 24.459
+    },
+    {
+      "text": "uphill",
+      "start_time": 24.47,
+      "end_time": 24.698
+    },
+    {
+      "text": "first",
+      "start_time": 24.709,
+      "end_time": 25.198
+    },
+    {
+      "text": "Like",
+      "start_time": 25.523,
+      "end_time": 25.738
     },
     {
       "text": "for",
-      "start_time": 27.011,
-      "end_time": 27.159
+      "start_time": 25.75,
+      "end_time": 25.863
+    },
+    {
+      "text": "hardworking",
+      "start_time": 25.875,
+      "end_time": 26.42
+    },
+    {
+      "text": "parents",
+      "start_time": 26.432,
+      "end_time": 26.807
+    },
+    {
+      "text": "and",
+      "start_time": 26.818,
+      "end_time": 26.943
+    },
+    {
+      "text": "subscribe",
+      "start_time": 26.954,
+      "end_time": 27.398
+    },
+    {
+      "text": "for",
+      "start_time": 27.409,
+      "end_time": 27.557
     },
     {
       "text": "Hourglass",
-      "start_time": 27.17,
-      "end_time": 27.647
+      "start_time": 27.568,
+      "end_time": 28.045
     },
     {
       "text": "Physics",
-      "start_time": 27.659,
-      "end_time": 27.988
+      "start_time": 28.057,
+      "end_time": 28.386
     },
     {
       "text": "next",
-      "start_time": 28.0,
-      "end_time": 28.397
+      "start_time": 28.398,
+      "end_time": 28.795
     }
   ]
 }

@@ -1,0 +1,441 @@
+{
+  "duration": 30.582,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Even",
+      "start_time": 0.1,
+      "end_time": 0.361
+    },
+    {
+      "text": "when",
+      "start_time": 0.373,
+      "end_time": 0.486
+    },
+    {
+      "text": "identical",
+      "start_time": 0.498,
+      "end_time": 1.009
+    },
+    {
+      "text": "twins",
+      "start_time": 1.02,
+      "end_time": 1.327
+    },
+    {
+      "text": "share",
+      "start_time": 1.339,
+      "end_time": 1.634
+    },
+    {
+      "text": "one",
+      "start_time": 1.645,
+      "end_time": 1.782
+    },
+    {
+      "text": "hundred",
+      "start_time": 1.793,
+      "end_time": 2.089
+    },
+    {
+      "text": "percent",
+      "start_time": 2.1,
+      "end_time": 2.452
+    },
+    {
+      "text": "of",
+      "start_time": 2.464,
+      "end_time": 2.543
+    },
+    {
+      "text": "their",
+      "start_time": 2.555,
+      "end_time": 2.691
+    },
+    {
+      "text": "DNA",
+      "start_time": 2.702,
+      "end_time": 3.111
+    },
+    {
+      "text": "code",
+      "start_time": 3.123,
+      "end_time": 3.464
+    },
+    {
+      "text": "not",
+      "start_time": 3.77,
+      "end_time": 3.964
+    },
+    {
+      "text": "one",
+      "start_time": 3.975,
+      "end_time": 4.123
+    },
+    {
+      "text": "fingerprint",
+      "start_time": 4.134,
+      "end_time": 4.657
+    },
+    {
+      "text": "matches",
+      "start_time": 4.668,
+      "end_time": 5.009
+    },
+    {
+      "text": "cleanly",
+      "start_time": 5.02,
+      "end_time": 5.452
+    },
+    {
+      "text": "pause",
+      "start_time": 5.602,
+      "end_time": 5.602
+    },
+    {
+      "text": "Your",
+      "start_time": 6.002,
+      "end_time": 6.207
+    },
+    {
+      "text": "DNA",
+      "start_time": 6.218,
+      "end_time": 6.604
+    },
+    {
+      "text": "supplies",
+      "start_time": 6.616,
+      "end_time": 7.161
+    },
+    {
+      "text": "general",
+      "start_time": 7.172,
+      "end_time": 7.502
+    },
+    {
+      "text": "skin",
+      "start_time": 7.513,
+      "end_time": 7.741
+    },
+    {
+      "text": "instructions",
+      "start_time": 7.752,
+      "end_time": 8.366
+    },
+    {
+      "text": "not",
+      "start_time": 8.502,
+      "end_time": 8.672
+    },
+    {
+      "text": "a",
+      "start_time": 8.684,
+      "end_time": 8.744
+    },
+    {
+      "text": "strict",
+      "start_time": 8.741,
+      "end_time": 9.07
+    },
+    {
+      "text": "millimeter",
+      "start_time": 9.082,
+      "end_time": 9.536
+    },
+    {
+      "text": "blueprint",
+      "start_time": 9.547,
+      "end_time": 9.957
+    },
+    {
+      "text": "for",
+      "start_time": 9.968,
+      "end_time": 10.127
+    },
+    {
+      "text": "every",
+      "start_time": 10.195,
+      "end_time": 10.411
+    },
+    {
+      "text": "looping",
+      "start_time": 10.422,
+      "end_time": 10.707
+    },
+    {
+      "text": "fingertip",
+      "start_time": 10.718,
+      "end_time": 11.161
+    },
+    {
+      "text": "ridge",
+      "start_time": 11.172,
+      "end_time": 11.502
+    },
+    {
+      "text": "pause",
+      "start_time": 11.652,
+      "end_time": 11.652
+    },
+    {
+      "text": "Between",
+      "start_time": 12.052,
+      "end_time": 12.45
+    },
+    {
+      "text": "thirteen",
+      "start_time": 12.461,
+      "end_time": 13.075
+    },
+    {
+      "text": "and",
+      "start_time": 13.086,
+      "end_time": 13.2
+    },
+    {
+      "text": "nineteen",
+      "start_time": 13.211,
+      "end_time": 13.666
+    },
+    {
+      "text": "weeks",
+      "start_time": 13.677,
+      "end_time": 13.916
+    },
+    {
+      "text": "in",
+      "start_time": 13.927,
+      "end_time": 13.987
+    },
+    {
+      "text": "the",
+      "start_time": 13.995,
+      "end_time": 14.075
+    },
+    {
+      "text": "womb",
+      "start_time": 14.086,
+      "end_time": 14.404
+    },
+    {
+      "text": "tiny",
+      "start_time": 14.688,
+      "end_time": 14.961
+    },
+    {
+      "text": "pressure",
+      "start_time": 14.972,
+      "end_time": 15.325
+    },
+    {
+      "text": "ripples",
+      "start_time": 15.336,
+      "end_time": 15.609
+    },
+    {
+      "text": "push",
+      "start_time": 15.62,
+      "end_time": 15.836
+    },
+    {
+      "text": "against",
+      "start_time": 15.847,
+      "end_time": 16.143
+    },
+    {
+      "text": "delicate",
+      "start_time": 16.166,
+      "end_time": 16.529
+    },
+    {
+      "text": "fetal",
+      "start_time": 16.541,
+      "end_time": 16.825
+    },
+    {
+      "text": "finger",
+      "start_time": 16.836,
+      "end_time": 17.132
+    },
+    {
+      "text": "pads",
+      "start_time": 17.143,
+      "end_time": 17.541
+    },
+    {
+      "text": "pause",
+      "start_time": 17.691,
+      "end_time": 17.691
+    },
+    {
+      "text": "Tiny",
+      "start_time": 18.091,
+      "end_time": 18.398
+    },
+    {
+      "text": "shifts",
+      "start_time": 18.409,
+      "end_time": 18.716
+    },
+    {
+      "text": "in",
+      "start_time": 18.727,
+      "end_time": 18.818
+    },
+    {
+      "text": "cord",
+      "start_time": 18.83,
+      "end_time": 19.148
+    },
+    {
+      "text": "touch",
+      "start_time": 19.159,
+      "end_time": 19.511
+    },
+    {
+      "text": "amniotic",
+      "start_time": 19.875,
+      "end_time": 20.364
+    },
+    {
+      "text": "fluid",
+      "start_time": 20.375,
+      "end_time": 20.705
+    },
+    {
+      "text": "current",
+      "start_time": 20.716,
+      "end_time": 21.057
+    },
+    {
+      "text": "and",
+      "start_time": 21.398,
+      "end_time": 21.458
+    },
+    {
+      "text": "hand",
+      "start_time": 21.466,
+      "end_time": 21.705
+    },
+    {
+      "text": "position",
+      "start_time": 21.716,
+      "end_time": 22.114
+    },
+    {
+      "text": "permanently",
+      "start_time": 22.125,
+      "end_time": 22.614
+    },
+    {
+      "text": "stamp",
+      "start_time": 22.625,
+      "end_time": 22.966
+    },
+    {
+      "text": "one-of-a-kind",
+      "start_time": 22.989,
+      "end_time": 23.534
+    },
+    {
+      "text": "friction",
+      "start_time": 23.546,
+      "end_time": 23.875
+    },
+    {
+      "text": "swirls",
+      "start_time": 23.886,
+      "end_time": 24.398
+    },
+    {
+      "text": "pause",
+      "start_time": 24.548,
+      "end_time": 24.548
+    },
+    {
+      "text": "Not",
+      "start_time": 24.948,
+      "end_time": 25.209
+    },
+    {
+      "text": "even",
+      "start_time": 25.221,
+      "end_time": 25.38
+    },
+    {
+      "text": "clones",
+      "start_time": 25.391,
+      "end_time": 25.709
+    },
+    {
+      "text": "could",
+      "start_time": 25.721,
+      "end_time": 25.868
+    },
+    {
+      "text": "match",
+      "start_time": 25.88,
+      "end_time": 26.118
+    },
+    {
+      "text": "prints",
+      "start_time": 26.13,
+      "end_time": 26.573
+    },
+    {
+      "text": "Double-tap",
+      "start_time": 26.898,
+      "end_time": 27.398
+    },
+    {
+      "text": "for",
+      "start_time": 27.409,
+      "end_time": 27.523
+    },
+    {
+      "text": "biology",
+      "start_time": 27.534,
+      "end_time": 28.125
+    },
+    {
+      "text": "and",
+      "start_time": 28.137,
+      "end_time": 28.25
+    },
+    {
+      "text": "tag",
+      "start_time": 28.262,
+      "end_time": 28.568
+    },
+    {
+      "text": "your",
+      "start_time": 28.58,
+      "end_time": 28.659
+    },
+    {
+      "text": "twin",
+      "start_time": 28.671,
+      "end_time": 29.091
+    },
+    {
+      "text": "or",
+      "start_time": 29.171,
+      "end_time": 29.273
+    },
+    {
+      "text": "closest",
+      "start_time": 29.284,
+      "end_time": 29.739
+    },
+    {
+      "text": "lookalike",
+      "start_time": 29.75,
+      "end_time": 30.103
+    },
+    {
+      "text": "below",
+      "start_time": 30.114,
+      "end_time": 30.432
+    }
+  ]
+}

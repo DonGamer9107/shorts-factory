@@ -2,7 +2,7 @@
   "id": "ep11",
   "slug": "ep11-phone-battery-swell",
   "title": "Why Do Phone Batteries Swell Up Like Pillows? (Safety Science)",
-  "duration_s": 28.79,
+  "duration_s": 29.88,
   "width": 1080,
   "height": 1920,
   "fps": 30,
@@ -16,34 +16,34 @@
   },
   "audio": {
     "voice": "audio/vo_raw.wav",
-    "switch_s": 16.84,
+    "switch_s": 17.5,
     "bgm1_vol": 0.48,
     "bgm2_vol": 0.45,
     "sfx": [
       {
         "file": "audio/sfx_whoosh.wav",
-        "at": 4.98,
+        "at": 5.64,
         "gain": 0.16,
         "lp": 1600,
         "trim": 0.42
       },
       {
         "file": "audio/sfx_whoosh.wav",
-        "at": 10.63,
+        "at": 11.29,
         "gain": 0.16,
         "lp": 1600,
         "trim": 0.42
       },
       {
         "file": "audio/sfx_whoosh.wav",
-        "at": 16.72,
+        "at": 17.38,
         "gain": 0.16,
         "lp": 1500,
         "trim": 0.42
       },
       {
         "file": "audio/sfx_chime.wav",
-        "at": 21.97,
+        "at": 22.63,
         "gain": 0.22,
         "lp": 2200,
         "trim": 1.3

@@ -1,0 +1,72 @@
+{
+  "id": "ep24",
+  "slug": "ep24-why-sky-blue-not-violet",
+  "title": "Wait—If Violet Scatters More Than Blue, Why Isn’t the Sky Purple?",
+  "duration_s": 31.86,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 17.58,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 6.3,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 12.18,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 17.46,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 24.81,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Why the Sky Isn’t Violet (Even Though Violet Scatters Way More!) #shorts",
+    "description": "Textbooks skip THIS: VIOLET actually scatters MORE than BLUE!\n\nVerified: Rayleigh scattering varies as 1/λ^4 so violet (~400nm) scatters stronger than blue (~450nm), yet solar irradiance emits less violet and human S/M/L cones respond strongly to sky light as desaturated blue + white.\n\nCOMMENT BLUE OR VIOLET · LIKE IF YOU JUST LEARNED THIS!\n\n#shorts #skyblue #physics #humaneye #sciencequiz",
+    "tags": [
+      "shorts",
+      "sky blue",
+      "physics",
+      "human eye",
+      "science quiz"
+    ],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en"
+  },
+  "instagram": {
+    "caption": "Wait—If Violet Scatters More Than Blue, Why Isn’t the Sky Purple?\n\nWHICH SCATTERS HARDER IN AIR: BLUE LIGHT OR VIOLET?\nCOMMENT BLUE OR VIOLET · LIKE IF YOU JUST LEARNED THIS!\n\n#Shorts #Storytime #ScienceFacts"
+  }
+}

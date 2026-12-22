@@ -1,0 +1,456 @@
+{
+  "duration": 32.502,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "When",
+      "start_time": 0.1,
+      "end_time": 0.282
+    },
+    {
+      "text": "the",
+      "start_time": 0.293,
+      "end_time": 0.361
+    },
+    {
+      "text": "referee",
+      "start_time": 0.373,
+      "end_time": 0.77
+    },
+    {
+      "text": "blows",
+      "start_time": 0.782,
+      "end_time": 1.111
+    },
+    {
+      "text": "halftime",
+      "start_time": 1.123,
+      "end_time": 1.634
+    },
+    {
+      "text": "during",
+      "start_time": 1.645,
+      "end_time": 1.861
+    },
+    {
+      "text": "a",
+      "start_time": 1.873,
+      "end_time": 1.933
+    },
+    {
+      "text": "major",
+      "start_time": 1.93,
+      "end_time": 2.327
+    },
+    {
+      "text": "football",
+      "start_time": 2.339,
+      "end_time": 2.725
+    },
+    {
+      "text": "match",
+      "start_time": 2.736,
+      "end_time": 2.975
+    },
+    {
+      "text": "in",
+      "start_time": 2.986,
+      "end_time": 3.066
+    },
+    {
+      "text": "Britain",
+      "start_time": 3.077,
+      "end_time": 3.464
+    },
+    {
+      "text": "national",
+      "start_time": 3.793,
+      "end_time": 4.168
+    },
+    {
+      "text": "power",
+      "start_time": 4.18,
+      "end_time": 4.509
+    },
+    {
+      "text": "operators",
+      "start_time": 4.52,
+      "end_time": 5.02
+    },
+    {
+      "text": "brace",
+      "start_time": 5.043,
+      "end_time": 5.339
+    },
+    {
+      "text": "immediately",
+      "start_time": 5.35,
+      "end_time": 5.918
+    },
+    {
+      "text": "pause",
+      "start_time": 6.068,
+      "end_time": 6.068
+    },
+    {
+      "text": "Millions",
+      "start_time": 6.468,
+      "end_time": 6.923
+    },
+    {
+      "text": "jump",
+      "start_time": 6.934,
+      "end_time": 7.116
+    },
+    {
+      "text": "off",
+      "start_time": 7.127,
+      "end_time": 7.252
+    },
+    {
+      "text": "the",
+      "start_time": 7.263,
+      "end_time": 7.343
+    },
+    {
+      "text": "couch",
+      "start_time": 7.354,
+      "end_time": 7.627
+    },
+    {
+      "text": "simultaneously",
+      "start_time": 7.638,
+      "end_time": 8.502
+    },
+    {
+      "text": "to",
+      "start_time": 8.525,
+      "end_time": 8.616
+    },
+    {
+      "text": "flip",
+      "start_time": 8.627,
+      "end_time": 8.923
+    },
+    {
+      "text": "on",
+      "start_time": 8.934,
+      "end_time": 9.036
+    },
+    {
+      "text": "three-kilowatt",
+      "start_time": 9.048,
+      "end_time": 9.65
+    },
+    {
+      "text": "electric",
+      "start_time": 9.673,
+      "end_time": 10.036
+    },
+    {
+      "text": "kettles",
+      "start_time": 10.048,
+      "end_time": 10.513
+    },
+    {
+      "text": "called",
+      "start_time": 10.638,
+      "end_time": 10.888
+    },
+    {
+      "text": "a",
+      "start_time": 10.9,
+      "end_time": 10.96
+    },
+    {
+      "text": "TV",
+      "start_time": 10.945,
+      "end_time": 11.286
+    },
+    {
+      "text": "pickup",
+      "start_time": 11.298,
+      "end_time": 11.684
+    },
+    {
+      "text": "pause",
+      "start_time": 11.834,
+      "end_time": 11.834
+    },
+    {
+      "text": "During",
+      "start_time": 12.234,
+      "end_time": 12.552
+    },
+    {
+      "text": "the",
+      "start_time": 12.564,
+      "end_time": 12.632
+    },
+    {
+      "text": "nineteen-ninety",
+      "start_time": 12.643,
+      "end_time": 13.348
+    },
+    {
+      "text": "World",
+      "start_time": 13.359,
+      "end_time": 13.711
+    },
+    {
+      "text": "Cup",
+      "start_time": 13.723,
+      "end_time": 13.927
+    },
+    {
+      "text": "semifinal",
+      "start_time": 13.939,
+      "end_time": 14.575
+    },
+    {
+      "text": "demand",
+      "start_time": 14.802,
+      "end_time": 15.109
+    },
+    {
+      "text": "surged",
+      "start_time": 15.12,
+      "end_time": 15.427
+    },
+    {
+      "text": "two",
+      "start_time": 15.439,
+      "end_time": 15.62
+    },
+    {
+      "text": "thousand",
+      "start_time": 15.632,
+      "end_time": 16.018
+    },
+    {
+      "text": "eight",
+      "start_time": 16.052,
+      "end_time": 16.177
+    },
+    {
+      "text": "hundred",
+      "start_time": 16.189,
+      "end_time": 16.507
+    },
+    {
+      "text": "megawatts",
+      "start_time": 16.518,
+      "end_time": 17.029
+    },
+    {
+      "text": "within",
+      "start_time": 17.041,
+      "end_time": 17.279
+    },
+    {
+      "text": "minutes",
+      "start_time": 17.291,
+      "end_time": 17.7
+    },
+    {
+      "text": "pause",
+      "start_time": 17.85,
+      "end_time": 17.85
+    },
+    {
+      "text": "To",
+      "start_time": 18.25,
+      "end_time": 18.409
+    },
+    {
+      "text": "prevent",
+      "start_time": 18.42,
+      "end_time": 18.739
+    },
+    {
+      "text": "rolling",
+      "start_time": 18.75,
+      "end_time": 19.034
+    },
+    {
+      "text": "blackouts",
+      "start_time": 19.045,
+      "end_time": 19.648
+    },
+    {
+      "text": "engineers",
+      "start_time": 19.818,
+      "end_time": 20.239
+    },
+    {
+      "text": "unlock",
+      "start_time": 20.25,
+      "end_time": 20.648
+    },
+    {
+      "text": "Wales’s",
+      "start_time": 20.659,
+      "end_time": 21.057
+    },
+    {
+      "text": "Dinorwig",
+      "start_time": 21.068,
+      "end_time": 21.511
+    },
+    {
+      "text": "hollow",
+      "start_time": 21.523,
+      "end_time": 21.818
+    },
+    {
+      "text": "mountain",
+      "start_time": 21.83,
+      "end_time": 22.159
+    },
+    {
+      "text": "dam",
+      "start_time": 22.17,
+      "end_time": 22.455
+    },
+    {
+      "text": "blasting",
+      "start_time": 22.784,
+      "end_time": 23.261
+    },
+    {
+      "text": "hydro",
+      "start_time": 23.273,
+      "end_time": 23.682
+    },
+    {
+      "text": "turbines",
+      "start_time": 23.693,
+      "end_time": 24.227
+    },
+    {
+      "text": "in",
+      "start_time": 24.239,
+      "end_time": 24.307
+    },
+    {
+      "text": "under",
+      "start_time": 24.318,
+      "end_time": 24.466
+    },
+    {
+      "text": "sixteen",
+      "start_time": 24.477,
+      "end_time": 24.955
+    },
+    {
+      "text": "seconds",
+      "start_time": 24.966,
+      "end_time": 25.477
+    },
+    {
+      "text": "pause",
+      "start_time": 25.627,
+      "end_time": 25.627
+    },
+    {
+      "text": "All",
+      "start_time": 26.027,
+      "end_time": 26.266
+    },
+    {
+      "text": "that",
+      "start_time": 26.277,
+      "end_time": 26.402
+    },
+    {
+      "text": "mountain",
+      "start_time": 26.413,
+      "end_time": 26.697
+    },
+    {
+      "text": "engineering",
+      "start_time": 26.709,
+      "end_time": 27.152
+    },
+    {
+      "text": "just",
+      "start_time": 27.175,
+      "end_time": 27.368
+    },
+    {
+      "text": "so",
+      "start_time": 27.379,
+      "end_time": 27.504
+    },
+    {
+      "text": "everyone",
+      "start_time": 27.516,
+      "end_time": 27.834
+    },
+    {
+      "text": "gets",
+      "start_time": 27.845,
+      "end_time": 28.016
+    },
+    {
+      "text": "tea",
+      "start_time": 28.027,
+      "end_time": 28.22
+    },
+    {
+      "text": "before",
+      "start_time": 28.232,
+      "end_time": 28.538
+    },
+    {
+      "text": "the",
+      "start_time": 28.55,
+      "end_time": 28.61
+    },
+    {
+      "text": "second",
+      "start_time": 28.618,
+      "end_time": 28.936
+    },
+    {
+      "text": "half",
+      "start_time": 28.947,
+      "end_time": 29.288
+    },
+    {
+      "text": "Subscribe",
+      "start_time": 29.613,
+      "end_time": 30.159
+    },
+    {
+      "text": "for",
+      "start_time": 30.17,
+      "end_time": 30.329
+    },
+    {
+      "text": "a",
+      "start_time": 30.341,
+      "end_time": 30.409
+    },
+    {
+      "text": "real",
+      "start_time": 30.42,
+      "end_time": 30.659
+    },
+    {
+      "text": "1949",
+      "start_time": 30.67,
+      "end_time": 31.647
+    },
+    {
+      "text": "water",
+      "start_time": 31.659,
+      "end_time": 31.909
+    },
+    {
+      "text": "computer",
+      "start_time": 31.92,
+      "end_time": 32.352
+    }
+  ]
+}

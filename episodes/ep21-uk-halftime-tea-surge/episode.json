@@ -1,0 +1,72 @@
+{
+  "id": "ep21",
+  "slug": "ep21-uk-halftime-tea-surge",
+  "title": "Why Britain Needs Hidden Mountain Hydro Dams for TV Halftimes!",
+  "duration_s": 33.89,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 17.85,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 5.95,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 11.71,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 17.73,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 25.58,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "TV Pickup: What Happens to the UK's Power Grid at Halftime! #shorts",
+    "description": "Halftime whistles in BRITAIN trigger a sudden NATIONAL GRID ALERT!\n\nVerified: UK \"TV Pickup\" sees sudden grid spikes when millions boil 2.5–3 kW electric kettles simultaneously at commercial/halftime breaks; the 1990 World Cup semifinal hit a ~2,800 MW surge, cushioned by fast pumped-storage plants like Dinorwig spinning up in <16 seconds.\n\nLIKE FOR DINORWIG DAM · SUB FOR WATER COMPUTER TOMORROW!\n\n#shorts #powergrid #uktea #engineering #electricity",
+    "tags": [
+      "shorts",
+      "power grid",
+      "uk tea",
+      "engineering",
+      "electricity"
+    ],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en"
+  },
+  "instagram": {
+    "caption": "Why Britain Needs Hidden Mountain Hydro Dams for TV Halftimes!\n\nHOW FAST CAN ENGINEERS STOP A 2.8 GW BLACKOUT?\nLIKE FOR DINORWIG DAM · SUB FOR WATER COMPUTER TOMORROW!\n\n#Shorts #Storytime #ScienceFacts"
+  }
+}

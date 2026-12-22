@@ -83,17 +83,13 @@ export default defineDurable({
       };
     }
 
-    const waitSeconds = await ctx.step("compute-wait-seconds", async () => {
+    const isFutureSlot = await ctx.step("check-publish-slot", async () => {
       if (payload.publish_at_utc) {
         const targetMs = Date.parse(payload.publish_at_utc);
-        if (!Number.isNaN(targetMs)) {
-          return Math.max(15, Math.min(2592000, Math.floor((targetMs - Date.now()) / 1000)));
-        }
+        return !Number.isNaN(targetMs) && targetMs > Date.now() + 60_000;
       }
-      return Math.max(15, payload.delay_seconds ?? 15);
+      return false;
     });
-
-    await ctx.wait("wait-until-ist-slot", waitSeconds);
 
     const youtubeResult = await ctx.step("upload-youtube-short", async () =>
       sdk.runAction({
@@ -107,19 +103,21 @@ export default defineDurable({
           tags: payload.youtube.tags ?? [],
           video: payload.video_url,
           category_id: payload.youtube.category_id ?? "24",
-          privacy_status: payload.youtube.privacy_status ?? "public",
+          privacy_status: isFutureSlot ? "private" : (payload.youtube.privacy_status ?? "public"),
+          ...(isFutureSlot && payload.publish_at_utc ? { publish_at: payload.publish_at_utc } : {}),
           made_for_kids: payload.youtube.made_for_kids ?? false,
-          default_language: payload.youtube.default_language ?? "hi",
-          default_audio_language: payload.youtube.default_audio_language ?? "hi",
+          default_language: payload.youtube.default_language ?? "en",
+          default_audio_language: payload.youtube.default_audio_language ?? "en",
           notify_subscribers: true,
         },
       }),
     );
 
     return {
-      status: "published",
+      status: isFutureSlot ? "scheduled" : "published",
       mode: "youtube_only",
       episode_id: payload.episode_id,
+      scheduled_for_utc: isFutureSlot ? payload.publish_at_utc : null,
       youtube: youtubeResult,
     };
   },

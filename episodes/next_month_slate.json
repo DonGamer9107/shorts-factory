@@ -1,12 +1,12 @@
 {
-  "month_plan": "2026-12-31 to 2027-02-28 (Season 1 + Season 2: 60-Episode English Outlier & Story Slate)",
+  "month_plan": "2026-12-27 to 2027-01-25 (12-Hour Dual-Peak Cadence: 07:30 IST / 19:30 IST — 60 Outlier & Story Episodes)",
   "language": "en",
   "count": 60,
   "episodes": [
     {
       "id": "ep11",
       "slug": "ep11-phone-battery-swell",
-      "date_ist": "2026-12-31",
+      "date_ist": "2026-12-27",
       "title": "Why Do Phone Batteries Swell Up Like Pillows? (Safety Science)",
       "yt_title": "Why Your Phone Battery Swells Like a Balloon! | Lithium-Ion Safety #shorts",
       "pillar": "science",
@@ -30,7 +30,7 @@
       },
       "beats": [
         {
-          "en": "Before the year ends, know this rule: pressing down on a swollen phone battery is a dangerous mistake.",
+          "en": "Before plugging your phone in overnight, know this rule: pressing down on a swollen battery is a dangerous mistake.",
           "rom": "Know this RULE: pressing down on a SWOLLEN BATTERY is a MISTAKE!",
           "badge": "DON'T POKE THIS!",
           "color": "CRIMSON"
@@ -54,8 +54,8 @@
           "color": "GOLD"
         },
         {
-          "en": "Never poke or charge a swollen cell. Hit like to warn others and subscribe for tomorrow’s New Year film.",
-          "rom": "NEVER poke or charge it! LIKE for safety & SUB for TOMORROW!",
+          "en": "Never poke or charge a swollen cell. Hit like to warn others and subscribe for Dad's bicycle story next!",
+          "rom": "NEVER poke or charge it! LIKE for safety & SUB for NEXT STORY!",
           "badge": "NEVER POKE OR CHARGE IT!",
           "color": "TEAL"
         }
@@ -68,15 +68,15 @@
         "lithium ion",
         "science facts"
       ],
-      "publish_at_ist": "2026-12-31T19:30:00+05:30",
-      "publish_at_utc": "2026-12-31T14:00:00Z"
+      "publish_at_ist": "2026-12-27T07:30:00+05:30",
+      "publish_at_utc": "2026-12-27T02:00:00Z"
     },
     {
       "id": "ep12",
       "slug": "ep12-papa-ki-purani-cycle",
-      "date_ist": "2027-01-01",
-      "title": "New Year Special: Dad's Rusty Old Bicycle vs The Brand-New Car",
-      "yt_title": "Why Dad Washes His Rusty Bicycle on New Year's Morning | Story #shorts",
+      "date_ist": "2026-12-27",
+      "title": "Special Story: Dad's Rusty Old Bicycle vs The Brand-New Car",
+      "yt_title": "Why Dad Washes His Rusty Old Bicycle Every Morning | Story #shorts",
       "pillar": "story",
       "visual": "moral_cycle",
       "heygen_hero": true,
@@ -94,12 +94,12 @@
         ],
         "mid_tag": "MIND TEST",
         "mid": "WHY WASH A RUSTY BIKE WHEN A CAR SITS OUTSIDE?",
-        "end_tag": "NEW YEAR QUEST",
-        "end": "LIKE FOR PARENTS · SUB FOR TOMORROW’S HOURGLASS MYSTERY!"
+        "end_tag": "FATHER STORY",
+        "end": "LIKE FOR PARENTS · SUB FOR HOURGLASS MYSTERY NEXT!"
       },
       "beats": [
         {
-          "en": "Everyone stared on New Year's morning as Dad washed his twenty-year-old bicycle instead of his brand-new car.",
+          "en": "Everyone stared early one freezing morning as Dad washed his twenty-year-old bicycle instead of his brand-new car.",
           "rom": "Everyone stared as Dad washed his OLD BIKE before his NEW CAR!",
           "badge": "WHY WASH A WRECK?",
           "color": "GOLD"
@@ -124,26 +124,26 @@
         },
         {
           "en": "Never outgrow what carried you uphill first. Like for hardworking parents and subscribe for Hourglass Physics next!",
-          "rom": "NEVER forget what carried you! LIKE & SUB for TOMORROW!",
+          "rom": "NEVER forget what carried you! LIKE & SUB for HOURGLASS!",
           "badge": "RESPECT YOUR FIRST STEP!",
           "color": "TEAL"
         }
       ],
-      "facts": "Season 1 New Year Hero Film: Gratitude over status—remembering every mile that funded education when the shiny milestone arrives.",
+      "facts": "Hero Feature Film: Gratitude over status—remembering every mile that funded education when the shiny milestone arrives.",
       "tags": [
         "shorts",
-        "new year story",
+        "dad sacrifice story",
         "dad sacrifice",
         "heartfelt story",
         "life lesson"
       ],
-      "publish_at_ist": "2027-01-01T19:30:00+05:30",
-      "publish_at_utc": "2027-01-01T14:00:00Z"
+      "publish_at_ist": "2026-12-27T19:30:00+05:30",
+      "publish_at_utc": "2026-12-27T14:00:00Z"
     },
     {
       "id": "ep13",
       "slug": "ep13-hourglass-never-slows",
-      "date_ist": "2027-01-02",
+      "date_ist": "2026-12-28",
       "title": "Why Hourglass Sand Never Slows Down While Water Does",
       "yt_title": "Why Hourglass Sand Flows at a Constant Speed! (Janssen Effect) #shorts",
       "pillar": "science",
@@ -206,13 +206,13 @@
         "science explained",
         "physics"
       ],
-      "publish_at_ist": "2027-01-02T19:30:00+05:30",
-      "publish_at_utc": "2027-01-02T14:00:00Z"
+      "publish_at_ist": "2026-12-28T07:30:00+05:30",
+      "publish_at_utc": "2026-12-28T02:00:00Z"
     },
     {
       "id": "ep14",
       "slug": "ep14-why-yawning-is-contagious",
-      "date_ist": "2027-01-03",
+      "date_ist": "2026-12-28",
       "title": "Did You Just Yawn Reading That Word? Brain Mirror Science!",
       "yt_title": "Why Seeing Someone Yawn Forces Your Brain to Copy It! #shorts",
       "pillar": "science",
@@ -274,13 +274,13 @@
         "brain facts",
         "psychology"
       ],
-      "publish_at_ist": "2027-01-03T19:30:00+05:30",
-      "publish_at_utc": "2027-01-03T14:00:00Z"
+      "publish_at_ist": "2026-12-28T19:30:00+05:30",
+      "publish_at_utc": "2026-12-28T14:00:00Z"
     },
     {
       "id": "ep15",
       "slug": "ep15-airplane-food-taste-myth",
-      "date_ist": "2027-01-04",
+      "date_ist": "2026-12-29",
       "title": "Why Airplane Meals Taste Bland at 35,000 Feet (Except One Drink!)",
       "yt_title": "Why Airplane Food Tastes Bland at 35,000 Feet — Except Tomato Juice! #shorts",
       "pillar": "science",
@@ -342,13 +342,13 @@
         "travel secrets",
         "umami"
       ],
-      "publish_at_ist": "2027-01-04T19:30:00+05:30",
-      "publish_at_utc": "2027-01-04T14:00:00Z"
+      "publish_at_ist": "2026-12-29T07:30:00+05:30",
+      "publish_at_utc": "2026-12-29T02:00:00Z"
     },
     {
       "id": "ep16",
       "slug": "ep16-pacman-only-red-chases",
-      "date_ist": "2027-01-05",
+      "date_ist": "2026-12-29",
       "title": "Why Only the Red Ghost Actually Chases You in Pac-Man!",
       "yt_title": "Only RED Chases You! The Genius AI Secret of All 4 Pac-Man Ghosts #shorts",
       "pillar": "science",
@@ -411,13 +411,13 @@
         "ai history",
         "retro gaming"
       ],
-      "publish_at_ist": "2027-01-05T19:30:00+05:30",
-      "publish_at_utc": "2027-01-05T14:00:00Z"
+      "publish_at_ist": "2026-12-29T19:30:00+05:30",
+      "publish_at_utc": "2026-12-29T14:00:00Z"
     },
     {
       "id": "ep17",
       "slug": "ep17-shared-school-tiffin",
-      "date_ist": "2027-01-06",
+      "date_ist": "2026-12-30",
       "title": "The Half Lunchbox Kid Who Bought Every Student Hot Meals",
       "yt_title": "The Kid Who Never Opened His Lunchbox — What Happened 12 Years Later | Story #shorts",
       "pillar": "story",
@@ -479,13 +479,13 @@
         "school story",
         "life lesson"
       ],
-      "publish_at_ist": "2027-01-06T19:30:00+05:30",
-      "publish_at_utc": "2027-01-06T14:00:00Z"
+      "publish_at_ist": "2026-12-30T07:30:00+05:30",
+      "publish_at_utc": "2026-12-30T02:00:00Z"
     },
     {
       "id": "ep18",
       "slug": "ep18-wifi-wall-physics",
-      "date_ist": "2027-01-07",
+      "date_ist": "2026-12-30",
       "title": "Why 5 GHz Wi-Fi Dies Behind One Wall While 2.4 GHz Reaches",
       "yt_title": "2.4 GHz vs 5 GHz Wi-Fi: Why Brick Walls Kill Fast Signal! #shorts",
       "pillar": "mind_game",
@@ -547,13 +547,13 @@
         "physics",
         "internet speed"
       ],
-      "publish_at_ist": "2027-01-07T19:30:00+05:30",
-      "publish_at_utc": "2027-01-07T14:00:00Z"
+      "publish_at_ist": "2026-12-30T19:30:00+05:30",
+      "publish_at_utc": "2026-12-30T14:00:00Z"
     },
     {
       "id": "ep19",
       "slug": "ep19-why-pipes-never-straight",
-      "date_ist": "2027-01-08",
+      "date_ist": "2026-12-31",
       "title": "Why Giant Industrial Pipes NEVER Go Straight (U-Loop Engineering)",
       "yt_title": "Why Factory & Pipeline Tubes Have Giant U-Bends Instead of Going Straight! #shorts",
       "pillar": "science",
@@ -615,13 +615,13 @@
         "civil engineering",
         "science facts"
       ],
-      "publish_at_ist": "2027-01-08T19:30:00+05:30",
-      "publish_at_utc": "2027-01-08T14:00:00Z"
+      "publish_at_ist": "2026-12-31T07:30:00+05:30",
+      "publish_at_utc": "2026-12-31T02:00:00Z"
     },
     {
       "id": "ep20",
       "slug": "ep20-identical-twins-fingerprints",
-      "date_ist": "2027-01-09",
+      "date_ist": "2026-12-31",
       "title": "Identical Twins Share 100% DNA — So Why Not Fingerprints?",
       "yt_title": "Identical Twins Have 100% Exact DNA — Why Never Identical Fingerprints? #shorts",
       "pillar": "science",
@@ -683,13 +683,13 @@
         "dna",
         "human body"
       ],
-      "publish_at_ist": "2027-01-09T19:30:00+05:30",
-      "publish_at_utc": "2027-01-09T14:00:00Z"
+      "publish_at_ist": "2026-12-31T19:30:00+05:30",
+      "publish_at_utc": "2026-12-31T14:00:00Z"
     },
     {
       "id": "ep21",
       "slug": "ep21-uk-halftime-tea-surge",
-      "date_ist": "2027-01-10",
+      "date_ist": "2027-01-01",
       "title": "Why Britain Needs Hidden Mountain Hydro Dams for TV Halftimes!",
       "yt_title": "TV Pickup: What Happens to the UK's Power Grid at Halftime! #shorts",
       "pillar": "science",
@@ -751,13 +751,13 @@
         "engineering",
         "electricity"
       ],
-      "publish_at_ist": "2027-01-10T19:30:00+05:30",
-      "publish_at_utc": "2027-01-10T14:00:00Z"
+      "publish_at_ist": "2027-01-01T07:30:00+05:30",
+      "publish_at_utc": "2027-01-01T02:00:00Z"
     },
     {
       "id": "ep22",
       "slug": "ep22-aryabhata-zero-binary",
-      "date_ist": "2027-01-11",
+      "date_ist": "2027-01-01",
       "title": "How One Missing Digit Built Every Phone & AI Model Today",
       "yt_title": "How Zero Unlocked Place Value & Binary Computing Centuries Ago #shorts",
       "pillar": "science",
@@ -819,13 +819,13 @@
         "aryabhata",
         "computer science"
       ],
-      "publish_at_ist": "2027-01-11T19:30:00+05:30",
-      "publish_at_utc": "2027-01-11T14:00:00Z"
+      "publish_at_ist": "2027-01-01T19:30:00+05:30",
+      "publish_at_utc": "2027-01-01T14:00:00Z"
     },
     {
       "id": "ep23",
       "slug": "ep23-1949-water-computer",
-      "date_ist": "2027-01-12",
+      "date_ist": "2027-01-02",
       "title": "In 1949 an Engineer Simulated a Whole Economy Using Water Tanks!",
       "yt_title": "MONIAC: The 1949 Computer Made of Plastic Water Tanks That Predicted Economics! #shorts",
       "pillar": "science",
@@ -887,13 +887,13 @@
         "water computer",
         "engineering"
       ],
-      "publish_at_ist": "2027-01-12T19:30:00+05:30",
-      "publish_at_utc": "2027-01-12T14:00:00Z"
+      "publish_at_ist": "2027-01-02T07:30:00+05:30",
+      "publish_at_utc": "2027-01-02T02:00:00Z"
     },
     {
       "id": "ep24",
       "slug": "ep24-why-sky-blue-not-violet",
-      "date_ist": "2027-01-13",
+      "date_ist": "2027-01-02",
       "title": "Wait—If Violet Scatters More Than Blue, Why Isn’t the Sky Purple?",
       "yt_title": "Why the Sky Isn’t Violet (Even Though Violet Scatters Way More!) #shorts",
       "pillar": "mind_game",
@@ -955,13 +955,13 @@
         "human eye",
         "science quiz"
       ],
-      "publish_at_ist": "2027-01-13T19:30:00+05:30",
-      "publish_at_utc": "2027-01-13T14:00:00Z"
+      "publish_at_ist": "2027-01-02T19:30:00+05:30",
+      "publish_at_utc": "2027-01-02T14:00:00Z"
     },
     {
       "id": "ep25",
       "slug": "ep25-late-night-cab-driver",
-      "date_ist": "2027-01-14",
+      "date_ist": "2027-01-03",
       "title": "Why the Midnight Cab Driver Turned His Meter Off for 45 Minutes",
       "yt_title": "He Kept His Passenger Waiting 45 Mins With Meter Off — Then She Saw Why | Story #shorts",
       "pillar": "story",
@@ -1023,13 +1023,13 @@
         "cab driver",
         "humanity"
       ],
-      "publish_at_ist": "2027-01-14T19:30:00+05:30",
-      "publish_at_utc": "2027-01-14T14:00:00Z"
+      "publish_at_ist": "2027-01-03T07:30:00+05:30",
+      "publish_at_utc": "2027-01-03T02:00:00Z"
     },
     {
       "id": "ep26",
       "slug": "ep26-outrun-sunset-jet",
-      "date_ist": "2027-01-15",
+      "date_ist": "2027-01-03",
       "title": "Can a Normal Passenger Jet Outrun Sunset Forever? (Exact Latitude Math)",
       "yt_title": "Can an Airplane Outrun Sunset? Yes—At 60° Latitude! (Earth Speed Math) #shorts",
       "pillar": "science",
@@ -1091,13 +1091,13 @@
         "aviation",
         "science"
       ],
-      "publish_at_ist": "2027-01-15T19:30:00+05:30",
-      "publish_at_utc": "2027-01-15T14:00:00Z"
+      "publish_at_ist": "2027-01-03T19:30:00+05:30",
+      "publish_at_utc": "2027-01-03T14:00:00Z"
     },
     {
       "id": "ep27",
       "slug": "ep27-heavy-steel-ship-floats",
-      "date_ist": "2027-01-16",
+      "date_ist": "2027-01-04",
       "title": "How a Tiny Steel Nail Sinks While a 50,000-Ton Ship Floats",
       "yt_title": "Steel Nail Sinks vs 50,000-Ton Steel Ship Floats — Archimedes Explained! #shorts",
       "pillar": "science",
@@ -1159,13 +1159,13 @@
         "buoyancy",
         "physics"
       ],
-      "publish_at_ist": "2027-01-16T19:30:00+05:30",
-      "publish_at_utc": "2027-01-16T14:00:00Z"
+      "publish_at_ist": "2027-01-04T07:30:00+05:30",
+      "publish_at_utc": "2027-01-04T02:00:00Z"
     },
     {
       "id": "ep28",
       "slug": "ep28-curved-bananas-geotropism",
-      "date_ist": "2027-01-17",
+      "date_ist": "2027-01-04",
       "title": "Why Every Banana Curves Upward Instead of Hanging Straight",
       "yt_title": "Why Bananas Grow Upside-Down Toward the Sun (Negative Geotropism) #shorts",
       "pillar": "science",
@@ -1227,13 +1227,13 @@
         "plant science",
         "nature"
       ],
-      "publish_at_ist": "2027-01-17T19:30:00+05:30",
-      "publish_at_utc": "2027-01-17T14:00:00Z"
+      "publish_at_ist": "2027-01-04T19:30:00+05:30",
+      "publish_at_utc": "2027-01-04T14:00:00Z"
     },
     {
       "id": "ep29",
       "slug": "ep29-magnet-copper-slowmo",
-      "date_ist": "2027-01-18",
+      "date_ist": "2027-01-05",
       "title": "Dropping a Magnet Through Copper Looks Like Fake Zero Gravity!",
       "yt_title": "Lenz's Law Slow-Mo: Why Copper Brakes a Falling Magnet Without Touching It! #shorts",
       "pillar": "science",
@@ -1295,13 +1295,13 @@
         "magnetism",
         "physics experiment"
       ],
-      "publish_at_ist": "2027-01-18T19:30:00+05:30",
-      "publish_at_utc": "2027-01-18T14:00:00Z"
+      "publish_at_ist": "2027-01-05T07:30:00+05:30",
+      "publish_at_utc": "2027-01-05T02:00:00Z"
     },
     {
       "id": "ep30",
       "slug": "ep30-onions-make-you-cry",
-      "date_ist": "2027-01-19",
+      "date_ist": "2027-01-05",
       "title": "The Tiny Chemical Gas Weapon Hidden Inside Every Onion",
       "yt_title": "Why Cutting One Onion Turns Your Eyes Into Fountains! #shorts",
       "pillar": "science",
@@ -1363,13 +1363,13 @@
         "cooking hack",
         "science"
       ],
-      "publish_at_ist": "2027-01-19T19:30:00+05:30",
-      "publish_at_utc": "2027-01-19T14:00:00Z"
+      "publish_at_ist": "2027-01-05T19:30:00+05:30",
+      "publish_at_utc": "2027-01-05T14:00:00Z"
     },
     {
       "id": "ep31",
       "slug": "ep31-old-coat-pocket-secret",
-      "date_ist": "2027-01-20",
+      "date_ist": "2027-01-06",
       "title": "What Was Stitched Inside a $5 Secondhand Winter Coat Lining",
       "yt_title": "He Paid $5 for an Old Jacket — What Was Sewn Inside Changed Everything | Story #shorts",
       "pillar": "story",
@@ -1431,13 +1431,13 @@
         "thrift find",
         "kindness"
       ],
-      "publish_at_ist": "2027-01-20T19:30:00+05:30",
-      "publish_at_utc": "2027-01-20T14:00:00Z"
+      "publish_at_ist": "2027-01-06T07:30:00+05:30",
+      "publish_at_utc": "2027-01-06T02:00:00Z"
     },
     {
       "id": "ep32",
       "slug": "ep32-why-blinking-no-blackout",
-      "date_ist": "2027-01-21",
+      "date_ist": "2027-01-06",
       "title": "Why the World Never Flashes Black When Your Eyelids Shut",
       "yt_title": "Your Lids Never Meet in Darkness: How Your Brain Edits Out Every Blink! #shorts",
       "pillar": "mind_game",
@@ -1499,13 +1499,13 @@
         "brain illusions",
         "human body"
       ],
-      "publish_at_ist": "2027-01-21T19:30:00+05:30",
-      "publish_at_utc": "2027-01-21T14:00:00Z"
+      "publish_at_ist": "2027-01-06T19:30:00+05:30",
+      "publish_at_utc": "2027-01-06T14:00:00Z"
     },
     {
       "id": "ep33",
       "slug": "ep33-3000-year-honey-safe",
-      "date_ist": "2027-01-22",
+      "date_ist": "2027-01-07",
       "title": "Why Ancient 3,000-Year-Old Tomb Honey Is Still Perfectly Safe to Eat",
       "yt_title": "Why Natural Honey Never Spoils Even After 3,000 Years! #shorts",
       "pillar": "science",
@@ -1567,13 +1567,13 @@
         "egypt",
         "chemistry"
       ],
-      "publish_at_ist": "2027-01-22T19:30:00+05:30",
-      "publish_at_utc": "2027-01-22T14:00:00Z"
+      "publish_at_ist": "2027-01-07T07:30:00+05:30",
+      "publish_at_utc": "2027-01-07T02:00:00Z"
     },
     {
       "id": "ep34",
       "slug": "ep34-manhole-covers-round",
-      "date_ist": "2027-01-23",
+      "date_ist": "2027-01-07",
       "title": "The Genius Life-Saving Geometry Reason Street Manhole Covers Are Round",
       "yt_title": "Why Square Street Covers Fall Down the Hole (Constant-Width Geometry) #shorts",
       "pillar": "mind_game",
@@ -1635,13 +1635,13 @@
         "street secrets",
         "math"
       ],
-      "publish_at_ist": "2027-01-23T19:30:00+05:30",
-      "publish_at_utc": "2027-01-23T14:00:00Z"
+      "publish_at_ist": "2027-01-07T19:30:00+05:30",
+      "publish_at_utc": "2027-01-07T14:00:00Z"
     },
     {
       "id": "ep35",
       "slug": "ep35-cats-land-on-feet",
-      "date_ist": "2027-01-24",
+      "date_ist": "2027-01-08",
       "title": "How a Falling Cat Rotates Midair Without Violating Physics!",
       "yt_title": "How Cats Twist 180° Midair With Nothing to Push Against! #shorts",
       "pillar": "science",
@@ -1703,13 +1703,13 @@
         "animals",
         "science"
       ],
-      "publish_at_ist": "2027-01-24T19:30:00+05:30",
-      "publish_at_utc": "2027-01-24T14:00:00Z"
+      "publish_at_ist": "2027-01-08T07:30:00+05:30",
+      "publish_at_utc": "2027-01-08T02:00:00Z"
     },
     {
       "id": "ep36",
       "slug": "ep36-mirror-flip-truth",
-      "date_ist": "2027-01-25",
+      "date_ist": "2027-01-08",
       "title": "Wait—Mirrors Don’t Flip Left & Right! Here’s What Actually Flips!",
       "yt_title": "Mirrors NEVER Flip Left & Right — They Flip Front & Back (Z-Axis)! #shorts",
       "pillar": "mind_game",
@@ -1771,13 +1771,13 @@
         "physics paradox",
         "mind trick"
       ],
-      "publish_at_ist": "2027-01-25T19:30:00+05:30",
-      "publish_at_utc": "2027-01-25T14:00:00Z"
+      "publish_at_ist": "2027-01-08T19:30:00+05:30",
+      "publish_at_utc": "2027-01-08T14:00:00Z"
     },
     {
       "id": "ep37",
       "slug": "ep37-stars-vs-planets-night-sky",
-      "date_ist": "2027-01-26",
+      "date_ist": "2027-01-09",
       "title": "How to Spot Real Planets in the Night Sky in 3 Seconds!",
       "yt_title": "Why Stars Twinkle While Planets Shine Steady (3-Second Night Sky Trick) #shorts",
       "pillar": "science",
@@ -1840,13 +1840,13 @@
         "planets",
         "space facts"
       ],
-      "publish_at_ist": "2027-01-26T19:30:00+05:30",
-      "publish_at_utc": "2027-01-26T14:00:00Z"
+      "publish_at_ist": "2027-01-09T07:30:00+05:30",
+      "publish_at_utc": "2027-01-09T02:00:00Z"
     },
     {
       "id": "ep38",
       "slug": "ep38-5usd-csv-10yr-proof",
-      "date_ist": "2027-01-27",
+      "date_ist": "2027-01-09",
       "title": "$5 a Day vs 10-Year Compounding (3,650-Row Real CSV Proof!)",
       "yt_title": "$5/Day for 10 Years: Cash Jar vs 12% Compound (Real 3,650-Row CSV!) #shorts",
       "pillar": "csv_math",
@@ -1908,8 +1908,8 @@
         "csv proof",
         "math"
       ],
-      "publish_at_ist": "2027-01-27T19:30:00+05:30",
-      "publish_at_utc": "2027-01-27T14:00:00Z",
+      "publish_at_ist": "2027-01-09T19:30:00+05:30",
+      "publish_at_utc": "2027-01-09T14:00:00Z",
       "csv_spec": {
         "filename": "ten_year_habit_log.csv",
         "daily_rs": 5,
@@ -1921,7 +1921,7 @@
     {
       "id": "ep39",
       "slug": "ep39-why-popcorn-pops-180c",
-      "date_ist": "2027-01-28",
+      "date_ist": "2027-01-10",
       "title": "Inside Every Popcorn Kernel Is a 135 PSI Steam Bomb!",
       "yt_title": "Why Popcorn Explodes Inside-Out at 180°C (While Sweet Corn Burns) #shorts",
       "pillar": "science",
@@ -1983,13 +1983,13 @@
         "pressure",
         "physics"
       ],
-      "publish_at_ist": "2027-01-28T19:30:00+05:30",
-      "publish_at_utc": "2027-01-28T14:00:00Z"
+      "publish_at_ist": "2027-01-10T07:30:00+05:30",
+      "publish_at_utc": "2027-01-10T02:00:00Z"
     },
     {
       "id": "ep40",
       "slug": "ep40-eiffel-tower-taller-summer",
-      "date_ist": "2027-01-29",
+      "date_ist": "2027-01-10",
       "title": "Why the Eiffel Tower Grows 6 Inches Taller Every July!",
       "yt_title": "Why the Eiffel Tower Shrinks in Winter & Grows 15 cm in Summer! #shorts",
       "pillar": "mind_game",
@@ -2051,13 +2051,13 @@
         "paris",
         "engineering"
       ],
-      "publish_at_ist": "2027-01-29T19:30:00+05:30",
-      "publish_at_utc": "2027-01-29T14:00:00Z"
+      "publish_at_ist": "2027-01-10T19:30:00+05:30",
+      "publish_at_utc": "2027-01-10T14:00:00Z"
     },
     {
       "id": "ep41",
       "slug": "ep41-mosquito-bite-itch",
-      "date_ist": "2027-01-30",
+      "date_ist": "2027-01-11",
       "title": "Why Mosquito Bites Don’t Hurt Until Long After She Flies Away",
       "yt_title": "Why You Never Feel a Mosquito Bite Until Hours Later! #shorts",
       "pillar": "science",
@@ -2119,15 +2119,15 @@
         "immune system",
         "science"
       ],
-      "publish_at_ist": "2027-01-30T19:30:00+05:30",
-      "publish_at_utc": "2027-01-30T14:00:00Z"
+      "publish_at_ist": "2027-01-11T07:30:00+05:30",
+      "publish_at_utc": "2027-01-11T02:00:00Z"
     },
     {
       "id": "ep42",
       "slug": "ep42-jan-finale-blank-cheque",
-      "date_ist": "2027-01-31",
-      "title": "Jan Finale: Grandma’s Blank Checkbook & What Moves Into Feb Season 2",
-      "yt_title": "Grandma's Blank Checkbook Twist + Feb Season 2 Unlocked! | Finale #shorts",
+      "date_ist": "2027-01-11",
+      "title": "Mid-Series Milestone: Grandma's Blank Checkbook & What Moves Into Wave 2",
+      "yt_title": "Grandma's Blank Checkbook Twist + Wave 2 Unlocked! | Story #shorts",
       "pillar": "story",
       "visual": "moral_finale",
       "heygen_hero": false,
@@ -2144,58 +2144,58 @@
         ],
         "mid_tag": "SEASON 2 READY",
         "mid": "BRIDGE TEETH, 320X240 GRAPHICS OR SNOWBALL EARTH NEXT?",
-        "end_tag": "SUB FOR FEB 1",
-        "end": "COMMENT YOUR TOP TOPIC · SUB NOW FOR SEASON 2 TOMORROW!"
+        "end_tag": "WAVE 2 VOTE!",
+        "end": "COMMENT YOUR TOP TOPIC · SUB NOW FOR WAVE 2 NEXT!"
       },
       "beats": [
         {
-          "en": "Closing our first full month tonight: Maya found a signed blank check hidden inside Grandma’s wooden bedside box.",
-          "rom": "JANUARY FINALE: Maya found GRANDMA’S signed BLANK CHECK waiting!",
+          "en": "Halfway through this seventy-episode run tonight: Maya found a signed blank check hidden inside Grandma’s wooden bedside box.",
+          "rom": "MID-SERIES FINALE: Maya found GRANDMA’S signed BLANK CHECK waiting!",
           "badge": "WRITE ONLY ONE ZERO!",
           "color": "SAFFRON"
         },
         {
-          "en": "Across the margin Grandma wrote a clue: fill your favorite month’s lesson first, never just one tall number.",
+          "en": "Across the margin Grandma wrote a clue: fill in your proudest lesson first, never just one tall number.",
           "rom": "Grandma’s margin note read: WRITE YOUR BIGGEST LESSON, NOT CASH!",
           "badge": "EMPTY LINE + WISE MARGIN",
           "color": "GOLD"
         },
         {
-          "en": "Maya remembered thirty-one days of curiosity, shared lunches, steady courage, and silent integrity stacking quietly forward.",
-          "rom": "Thirty-one tiny daily lessons quietly turned into lasting COURAGE!",
+          "en": "Maya remembered weeks of curiosity, shared lunches, steady courage, and silent integrity stacking quietly forward.",
+          "rom": "Weekly tiny lessons quietly turned into lasting COURAGE!",
           "badge": "31 SMALL STEPS COMPOUNDED",
           "color": "TEAL"
         },
         {
-          "en": "She locked the unsigned check away cleanly—promising to earn every zero by building Season Two together with you.",
-          "rom": "She saved the check—and launched 28 BRAND-NEW FEBRUARY EPISODES!",
-          "badge": "FEB SEASON 2: 28 NEW FILMS!",
+          "en": "She locked the unsigned check away cleanly—promising to earn every zero by building Wave Two together with you.",
+          "rom": "She saved the check—and launched 28 BRAND-NEW WAVE 2 EPISODES!",
+          "badge": "WAVE 2: 28 NEW FILMS!",
           "color": "GOLD"
         },
         {
-          "en": "Tomorrow opens Season Two with a HeyGen Hero story plus metal bridge teeth and N64 secrets! Subscribe right now.",
-          "rom": "SEASON 2 drops TOMORROW! COMMENT next pick & SUBSCRIBE NOW!",
-          "badge": "FEB SEASON 2 STARTS TOMORROW!",
+          "en": "Next episode opens Wave Two with a Hero story plus metal bridge teeth and N64 secrets! Subscribe right now.",
+          "rom": "WAVE 2 drops NEXT! COMMENT next pick & SUBSCRIBE NOW!",
+          "badge": "WAVE 2 STARTS NEXT!",
           "color": "SAFFRON"
         }
       ],
-      "facts": "Season 1 Finale: Bridging 32 January episodes into 28 all-new February 2027 Season 2 engineering, outlier, and story films.",
+      "facts": "Wave 1 Finale: Bridging 43 Wave 1 episodes into 28 all-new Wave 2 engineering, outlier, and story films.",
       "tags": [
         "shorts",
-        "january finale",
+        "wave 1 finale",
         "grandma story",
         "season 2",
         "life lesson"
       ],
-      "publish_at_ist": "2027-01-31T19:30:00+05:30",
-      "publish_at_utc": "2027-01-31T14:00:00Z"
+      "publish_at_ist": "2027-01-11T19:30:00+05:30",
+      "publish_at_utc": "2027-01-11T14:00:00Z"
     },
     {
       "id": "ep43",
       "slug": "ep43-feb-opener-morning-express",
-      "date_ist": "2027-02-01",
-      "title": "Feb Season 2 Hero: The Last Empty Seat on the 7 AM Commuter Train",
-      "yt_title": "Why He Stood 40 Minutes By an Empty Train Seat | Season 2 Hero Story #shorts",
+      "date_ist": "2027-01-12",
+      "title": "Wave 2 Hero: The Last Empty Seat on the 7 AM Commuter Train",
+      "yt_title": "Why He Stood 40 Minutes By an Empty Train Seat | Hero Story #shorts",
       "pillar": "story",
       "visual": "moral_bench",
       "heygen_hero": true,
@@ -2213,13 +2213,13 @@
         ],
         "mid_tag": "MORNING CHECK",
         "mid": "WOULD YOU TAKE THE LAST SEAT OR CHECK WHO STOOD FIRST?",
-        "end_tag": "SEASON 2 HERO",
+        "end_tag": "WAVE 2 HERO",
         "end": "LIKE FOR QUIET EMPATHY · SUB FOR BRIDGE TEETH TOMORROW!"
       },
       "beats": [
         {
-          "en": "Opening Season Two this morning: only one green window seat remained packed inside the seven AM commuter express.",
-          "rom": "FEBRUARY OPENER: one last EMPTY SEAT left on the 7 AM train!",
+          "en": "Opening Wave Two right now: only one green window seat remained packed inside the seven AM commuter express.",
+          "rom": "WAVE TWO OPENER: one last EMPTY SEAT left on the 7 AM train!",
           "badge": "WHY STAY STANDING?!",
           "color": "GOLD"
         },
@@ -2243,7 +2243,7 @@
         },
         {
           "en": "One observant glance upgrades somebody’s entire week! Like Season Two’s opener and subscribe for Bridge Teeth tomorrow!",
-          "rom": "SEASON 2 BEGINS! LIKE & SUB for WHY BRIDGES HAVE TEETH tomorrow!",
+          "rom": "WAVE 2 BEGINS! LIKE & SUB for WHY BRIDGES HAVE TEETH next!",
           "badge": "OBSERVE WHO NEEDS GRACE!",
           "color": "TEAL"
         }
@@ -2256,13 +2256,13 @@
         "kindness",
         "storytime"
       ],
-      "publish_at_ist": "2027-02-01T19:30:00+05:30",
-      "publish_at_utc": "2027-02-01T14:00:00Z"
+      "publish_at_ist": "2027-01-12T07:30:00+05:30",
+      "publish_at_utc": "2027-01-12T02:00:00Z"
     },
     {
       "id": "ep44",
       "slug": "ep44-why-bridges-have-metal-teeth",
-      "date_ist": "2027-02-02",
+      "date_ist": "2027-01-12",
       "title": "Why Giant Bridges Have Interlocking Steel Teeth Across the Road!",
       "yt_title": "Why Bridges Have Metal Finger Joints (Without These, Highways Snap!) #shorts",
       "pillar": "science",
@@ -2324,13 +2324,13 @@
         "roads",
         "science facts"
       ],
-      "publish_at_ist": "2027-02-02T19:30:00+05:30",
-      "publish_at_utc": "2027-02-02T14:00:00Z"
+      "publish_at_ist": "2027-01-12T19:30:00+05:30",
+      "publish_at_utc": "2027-01-12T14:00:00Z"
     },
     {
       "id": "ep45",
       "slug": "ep45-n64-blurry-320x240-secret",
-      "date_ist": "2027-02-03",
+      "date_ist": "2027-01-13",
       "title": "Why Nintendo 64 Games Look Blurrier Than PlayStation (Only 4 KB Secret!)",
       "yt_title": "Why N64 Looks So Blurry (320x240 + 4 KB Cache + 3-Point Filter) #shorts",
       "pillar": "science",
@@ -2392,13 +2392,13 @@
         "graphics",
         "tech history"
       ],
-      "publish_at_ist": "2027-02-03T19:30:00+05:30",
-      "publish_at_utc": "2027-02-03T14:00:00Z"
+      "publish_at_ist": "2027-01-13T07:30:00+05:30",
+      "publish_at_utc": "2027-01-13T02:00:00Z"
     },
     {
       "id": "ep46",
       "slug": "ep46-torn-bus-stop-umbrella",
-      "date_ist": "2027-02-04",
+      "date_ist": "2027-01-13",
       "title": "The Broken Umbrella That Walked Three Strangers Home Safely",
       "yt_title": "The Torn Bus-Stop Umbrella & Three Quiet Miles | Story #shorts",
       "pillar": "story",
@@ -2422,7 +2422,7 @@
       },
       "beats": [
         {
-          "en": "During an icy February cloudburst, one bent green umbrella had two torn spokes—yet refused to travel alone.",
+          "en": "During an icy evening cloudburst, one bent green umbrella had two torn spokes—yet refused to travel alone.",
           "rom": "One BENT UMBRELLA at a flooded stop refused walking ALONE.",
           "badge": "HALF-BROKEN HERO!",
           "color": "TEAL"
@@ -2460,13 +2460,13 @@
         "umbrella",
         "storytime"
       ],
-      "publish_at_ist": "2027-02-04T19:30:00+05:30",
-      "publish_at_utc": "2027-02-04T14:00:00Z"
+      "publish_at_ist": "2027-01-13T19:30:00+05:30",
+      "publish_at_utc": "2027-01-13T14:00:00Z"
     },
     {
       "id": "ep47",
       "slug": "ep47-plant-apocalypse-snowball-earth",
-      "date_ist": "2027-02-05",
+      "date_ist": "2027-01-14",
       "title": "How Tiny Ancient Ocean Life Almost Froze Earth Solid!",
       "yt_title": "Plant Apocalypse: How Oxygen Caused the Longest Ice Age on Earth! #shorts",
       "pillar": "science",
@@ -2528,13 +2528,13 @@
         "science",
         "paleontology"
       ],
-      "publish_at_ist": "2027-02-05T19:30:00+05:30",
-      "publish_at_utc": "2027-02-05T14:00:00Z"
+      "publish_at_ist": "2027-01-14T07:30:00+05:30",
+      "publish_at_utc": "2027-01-14T02:00:00Z"
     },
     {
       "id": "ep48",
       "slug": "ep48-750-yr-konark-sun-clock",
-      "date_ist": "2027-02-06",
+      "date_ist": "2027-01-14",
       "title": "How a 750-Year-Old Carved Stone Wheel Still Tells Exact Time Today!",
       "yt_title": "Konark Sun Temple Wheel: A 1250 CE Stone Clock Accurate Today! #shorts",
       "pillar": "science",
@@ -2596,13 +2596,13 @@
         "sundial",
         "history"
       ],
-      "publish_at_ist": "2027-02-06T19:30:00+05:30",
-      "publish_at_utc": "2027-02-06T14:00:00Z"
+      "publish_at_ist": "2027-01-14T19:30:00+05:30",
+      "publish_at_utc": "2027-01-14T14:00:00Z"
     },
     {
       "id": "ep49",
       "slug": "ep49-aircraft-200psi-nitrogen-tires",
-      "date_ist": "2027-02-07",
+      "date_ist": "2027-01-15",
       "title": "Why Airliner Tires Take 200 PSI Nitrogen — Plus Self-Deflating Plugs!",
       "yt_title": "Why Airplane Tires Don’t Blow Up Landing at 170 MPH (200 PSI + Nitrogen) #shorts",
       "pillar": "science",
@@ -2664,13 +2664,13 @@
         "airplanes",
         "science facts"
       ],
-      "publish_at_ist": "2027-02-07T19:30:00+05:30",
-      "publish_at_utc": "2027-02-07T14:00:00Z"
+      "publish_at_ist": "2027-01-15T07:30:00+05:30",
+      "publish_at_utc": "2027-01-15T02:00:00Z"
     },
     {
       "id": "ep50",
       "slug": "ep50-cookbook-margin-notes",
-      "date_ist": "2027-02-08",
+      "date_ist": "2027-01-15",
       "title": "Why Grandma’s Hand-Copied Cookbook Had Two Totally Different Handwritings",
       "yt_title": "What She Found Written in the Margins of an Old Cookbook | Story #shorts",
       "pillar": "story",
@@ -2732,13 +2732,13 @@
         "wholesome",
         "storytime"
       ],
-      "publish_at_ist": "2027-02-08T19:30:00+05:30",
-      "publish_at_utc": "2027-02-08T14:00:00Z"
+      "publish_at_ist": "2027-01-15T19:30:00+05:30",
+      "publish_at_utc": "2027-01-15T14:00:00Z"
     },
     {
       "id": "ep51",
       "slug": "ep51-why-cut-apples-brown-lemon",
-      "date_ist": "2027-02-09",
+      "date_ist": "2027-01-16",
       "title": "The Exact Enzyme Rust Turning Cut Apples Brown — And How Lemon Stops It",
       "yt_title": "Why Apples Turn Brown When Cut — And Why Lemon Juice Stops It! #shorts",
       "pillar": "science",
@@ -2800,13 +2800,13 @@
         "chemistry",
         "kitchen hack"
       ],
-      "publish_at_ist": "2027-02-09T19:30:00+05:30",
-      "publish_at_utc": "2027-02-09T14:00:00Z"
+      "publish_at_ist": "2027-01-16T07:30:00+05:30",
+      "publish_at_utc": "2027-01-16T02:00:00Z"
     },
     {
       "id": "ep52",
       "slug": "ep52-5sec-lightning-thunder-rule",
-      "date_ist": "2027-02-10",
+      "date_ist": "2027-01-16",
       "title": "Count Seconds After Lightning—Why Every 5 Seconds = 1 Mile!",
       "yt_title": "How to Measure Any Lightning Bolt’s Exact Distance With 5-Second Math! #shorts",
       "pillar": "mind_game",
@@ -2868,13 +2868,13 @@
         "physics",
         "storm safety"
       ],
-      "publish_at_ist": "2027-02-10T19:30:00+05:30",
-      "publish_at_utc": "2027-02-10T14:00:00Z"
+      "publish_at_ist": "2027-01-16T19:30:00+05:30",
+      "publish_at_utc": "2027-01-16T14:00:00Z"
     },
     {
       "id": "ep53",
       "slug": "ep53-chili-peppers-arent-actually-hot",
-      "date_ist": "2027-02-11",
+      "date_ist": "2027-01-17",
       "title": "Chili Peppers Aren’t Actually Hot—They Trick Your 43°C Pain Sensor!",
       "yt_title": "Why Chili Feels Like Literal Fire (Capsaicin Hacks Your TRPV1 Nerve!) #shorts",
       "pillar": "science",
@@ -2936,13 +2936,13 @@
         "chemistry",
         "chili pepper"
       ],
-      "publish_at_ist": "2027-02-11T19:30:00+05:30",
-      "publish_at_utc": "2027-02-11T14:00:00Z"
+      "publish_at_ist": "2027-01-17T07:30:00+05:30",
+      "publish_at_utc": "2027-01-17T02:00:00Z"
     },
     {
       "id": "ep54",
       "slug": "ep54-is-old-glass-slow-liquid",
-      "date_ist": "2027-02-12",
+      "date_ist": "2027-01-17",
       "title": "Why 400-Year-Old Cathedral Windows Are Thick at the Bottom (Not Liquid!)",
       "yt_title": "Is Glass Actually a Slow Liquid? Why Old Windows Are Thick at the Base! #shorts",
       "pillar": "science",
@@ -3004,13 +3004,13 @@
         "physics",
         "history"
       ],
-      "publish_at_ist": "2027-02-12T19:30:00+05:30",
-      "publish_at_utc": "2027-02-12T14:00:00Z"
+      "publish_at_ist": "2027-01-17T19:30:00+05:30",
+      "publish_at_utc": "2027-01-17T14:00:00Z"
     },
     {
       "id": "ep55",
       "slug": "ep55-chandrayaan-moon-75m",
-      "date_ist": "2027-02-13",
+      "date_ist": "2027-01-18",
       "title": "Landing Near the Moon’s South Pole for Less Than One Blockbuster ($75M)",
       "yt_title": "How ISRO Landed on the Moon’s South Pole for Just $75 Million! #shorts",
       "pillar": "science",
@@ -3072,13 +3072,13 @@
         "chandrayaan 3",
         "engineering"
       ],
-      "publish_at_ist": "2027-02-13T19:30:00+05:30",
-      "publish_at_utc": "2027-02-13T14:00:00Z"
+      "publish_at_ist": "2027-01-18T07:30:00+05:30",
+      "publish_at_utc": "2027-01-18T02:00:00Z"
     },
     {
       "id": "ep56",
       "slug": "ep56-10-pages-csv-365-days",
-      "date_ist": "2027-02-14",
+      "date_ist": "2027-01-18",
       "title": "10 Pages a Day = How Many Books in 1 Year? (365-Row Real CSV Proof!)",
       "yt_title": "10 Pages Every Morning for 365 Days (Verified Real CSV File!) #shorts",
       "pillar": "csv_math",
@@ -3126,7 +3126,7 @@
           "color": "TEAL"
         },
         {
-          "en": "Tiny systems quietly trounce massive New Year resolutions! Comment what book sits by your bed and subscribe for whale physics.",
+          "en": "Tiny systems quietly trounce massive resolutions! Comment what book sits by your bed and subscribe for whale physics.",
           "rom": "Small HABITS beat BIG PLANS! COMMENT book & SUB FOR WATER SOUND!",
           "badge": "10 PAGES STACKS MASSIVE!",
           "color": "GOLD"
@@ -3140,8 +3140,8 @@
         "csv proof",
         "self improvement"
       ],
-      "publish_at_ist": "2027-02-14T19:30:00+05:30",
-      "publish_at_utc": "2027-02-14T14:00:00Z",
+      "publish_at_ist": "2027-01-18T19:30:00+05:30",
+      "publish_at_utc": "2027-01-18T14:00:00Z",
       "csv_spec": {
         "filename": "reading_habit_365_csv.csv",
         "daily_rs": 10,
@@ -3154,7 +3154,7 @@
     {
       "id": "ep57",
       "slug": "ep57-sound-4x-faster-underwater",
-      "date_ist": "2027-02-15",
+      "date_ist": "2027-01-19",
       "title": "Why Sound Travels 4.3x Faster Underwater — And Breaks Your Direction Sense!",
       "yt_title": "Why Whale Clicks Travel 4.3x Faster Underwater (1,480 m/s Physics!) #shorts",
       "pillar": "science",
@@ -3216,13 +3216,13 @@
         "sound waves",
         "physics"
       ],
-      "publish_at_ist": "2027-02-15T19:30:00+05:30",
-      "publish_at_utc": "2027-02-15T14:00:00Z"
+      "publish_at_ist": "2027-01-19T07:30:00+05:30",
+      "publish_at_utc": "2027-01-19T02:00:00Z"
     },
     {
       "id": "ep58",
       "slug": "ep58-phone-corner-shatters-screen",
-      "date_ist": "2027-02-16",
+      "date_ist": "2027-01-19",
       "title": "Why Phone Screens Survive Flat Drops — Yet Shatter on One Tiny Corner",
       "yt_title": "Why Screens Survive Flat Belly-Flops But Spiderweb on One Corner! #shorts",
       "pillar": "science",
@@ -3284,13 +3284,13 @@
         "physics",
         "tech"
       ],
-      "publish_at_ist": "2027-02-16T19:30:00+05:30",
-      "publish_at_utc": "2027-02-16T14:00:00Z"
+      "publish_at_ist": "2027-01-19T19:30:00+05:30",
+      "publish_at_utc": "2027-01-19T14:00:00Z"
     },
     {
       "id": "ep59",
       "slug": "ep59-microwave-door-mesh-physics",
-      "date_ist": "2027-02-17",
+      "date_ist": "2027-01-20",
       "title": "Why Food Waves Stay Trapped Inside Microwave Glass With Huge Holes!",
       "yt_title": "How 2mm Door Mesh Traps Microwaves While Letting Visible Light Out! #shorts",
       "pillar": "science",
@@ -3352,13 +3352,13 @@
         "wavelengths",
         "engineering"
       ],
-      "publish_at_ist": "2027-02-17T19:30:00+05:30",
-      "publish_at_utc": "2027-02-17T14:00:00Z"
+      "publish_at_ist": "2027-01-20T07:30:00+05:30",
+      "publish_at_utc": "2027-01-20T02:00:00Z"
     },
     {
       "id": "ep60",
       "slug": "ep60-bus-fare-quarters-story",
-      "date_ist": "2027-02-18",
+      "date_ist": "2027-01-20",
       "title": "Why an Overnight Bus Kept Two Dusty Quarters Taped to the Dashboard",
       "yt_title": "Why Every Driver Refused Spending Two Quarters Taped Inside This Bus | Story #shorts",
       "pillar": "story",
@@ -3420,13 +3420,13 @@
         "storytime",
         "kindness"
       ],
-      "publish_at_ist": "2027-02-18T19:30:00+05:30",
-      "publish_at_utc": "2027-02-18T14:00:00Z"
+      "publish_at_ist": "2027-01-20T19:30:00+05:30",
+      "publish_at_utc": "2027-01-20T14:00:00Z"
     },
     {
       "id": "ep61",
       "slug": "ep61-knuckle-popping-cavitation-mri",
-      "date_ist": "2027-02-19",
+      "date_ist": "2027-01-21",
       "title": "Not Bones Grinding! What Actually Pops When You Crack Your Knuckles",
       "yt_title": "What Really Happens Inside Your Fingers When You Crack Your Knuckles! #shorts",
       "pillar": "science",
@@ -3488,13 +3488,13 @@
         "human body",
         "health myth"
       ],
-      "publish_at_ist": "2027-02-19T19:30:00+05:30",
-      "publish_at_utc": "2027-02-19T14:00:00Z"
+      "publish_at_ist": "2027-01-21T07:30:00+05:30",
+      "publish_at_utc": "2027-01-21T02:00:00Z"
     },
     {
       "id": "ep62",
       "slug": "ep62-peeled-orange-sinks-physics",
-      "date_ist": "2027-02-20",
+      "date_ist": "2027-01-21",
       "title": "Why Whole Oranges Float Like Boats — Until You Peel Them!",
       "yt_title": "Unpeeled Orange Floats vs Peeled Orange Sinks Immediately! (Why?) #shorts",
       "pillar": "mind_game",
@@ -3556,13 +3556,13 @@
         "oranges",
         "physics"
       ],
-      "publish_at_ist": "2027-02-20T19:30:00+05:30",
-      "publish_at_utc": "2027-02-20T14:00:00Z"
+      "publish_at_ist": "2027-01-21T19:30:00+05:30",
+      "publish_at_utc": "2027-01-21T14:00:00Z"
     },
     {
       "id": "ep63",
       "slug": "ep63-bakers-4am-light-switch",
-      "date_ist": "2027-02-21",
+      "date_ist": "2027-01-22",
       "title": "Why the Neighborhood Baker Flipped His Porch Lamp Before 4 AM Daily",
       "yt_title": "He Kept His 4 AM Porch Lamp Lit 20 Years Even Closed — Why | Story #shorts",
       "pillar": "story",
@@ -3624,13 +3624,13 @@
         "baker",
         "kindness"
       ],
-      "publish_at_ist": "2027-02-21T19:30:00+05:30",
-      "publish_at_utc": "2027-02-21T14:00:00Z"
+      "publish_at_ist": "2027-01-22T07:30:00+05:30",
+      "publish_at_utc": "2027-01-22T02:00:00Z"
     },
     {
       "id": "ep64",
       "slug": "ep64-coned-train-wheels-steer",
-      "date_ist": "2027-02-22",
+      "date_ist": "2027-01-22",
       "title": "Train Wheels Have NO Steering Wheel—So How Do Curves Never Derail?",
       "yt_title": "How Coned Train Wheels Automatically Steer Round Sharp Curves! #shorts",
       "pillar": "science",
@@ -3692,13 +3692,13 @@
         "railways",
         "physics"
       ],
-      "publish_at_ist": "2027-02-22T19:30:00+05:30",
-      "publish_at_utc": "2027-02-22T14:00:00Z"
+      "publish_at_ist": "2027-01-22T19:30:00+05:30",
+      "publish_at_utc": "2027-01-22T14:00:00Z"
     },
     {
       "id": "ep65",
       "slug": "ep65-why-salt-melts-road-ice",
-      "date_ist": "2027-02-23",
+      "date_ist": "2027-01-23",
       "title": "Salt Isn’t Warm—So How Does Sprinkling Salt Melt Frozen Roads Below Zero?",
       "yt_title": "How Cold Table Salt Forces Ice to Melt Below Zero! (Freezing Depression) #shorts",
       "pillar": "science",
@@ -3760,13 +3760,13 @@
         "ice melting",
         "physics"
       ],
-      "publish_at_ist": "2027-02-23T19:30:00+05:30",
-      "publish_at_utc": "2027-02-23T14:00:00Z"
+      "publish_at_ist": "2027-01-23T07:30:00+05:30",
+      "publish_at_utc": "2027-01-23T02:00:00Z"
     },
     {
       "id": "ep66",
       "slug": "ep66-why-black-boxes-are-orange",
-      "date_ist": "2027-02-24",
+      "date_ist": "2027-01-23",
       "title": "Why Every Plane’s “Black Box” Is Painted Neon Blaze Orange!",
       "yt_title": "Why Airplane Black Boxes Are Neon Orange — And Survive 1,100°C Fires! #shorts",
       "pillar": "science",
@@ -3828,13 +3828,13 @@
         "engineering",
         "safety"
       ],
-      "publish_at_ist": "2027-02-24T19:30:00+05:30",
-      "publish_at_utc": "2027-02-24T14:00:00Z"
+      "publish_at_ist": "2027-01-23T19:30:00+05:30",
+      "publish_at_utc": "2027-01-23T14:00:00Z"
     },
     {
       "id": "ep67",
       "slug": "ep67-spare-key-under-pot",
-      "date_ist": "2027-02-25",
+      "date_ist": "2027-01-24",
       "title": "Why the Locked-Out Stranger Left Two Extra Groceries Under the Porch Pot",
       "yt_title": "He Left a Spare Key Under His Porch Pot — What Came Back Moved Him | Story #shorts",
       "pillar": "story",
@@ -3896,13 +3896,13 @@
         "storytime",
         "kindness"
       ],
-      "publish_at_ist": "2027-02-25T19:30:00+05:30",
-      "publish_at_utc": "2027-02-25T14:00:00Z"
+      "publish_at_ist": "2027-01-24T07:30:00+05:30",
+      "publish_at_utc": "2027-01-24T02:00:00Z"
     },
     {
       "id": "ep68",
       "slug": "ep68-12-year-unmailed-letter",
-      "date_ist": "2027-02-26",
+      "date_ist": "2027-01-24",
       "title": "The 12-Year Unmailed Letter Tucked Inside a Returned Paperback",
       "yt_title": "He Lent a Book 12 Years Ago — When It Returned, This Note Fell Out | Story #shorts",
       "pillar": "story",
@@ -3964,13 +3964,13 @@
         "book story",
         "emotional"
       ],
-      "publish_at_ist": "2027-02-26T19:30:00+05:30",
-      "publish_at_utc": "2027-02-26T14:00:00Z"
+      "publish_at_ist": "2027-01-24T19:30:00+05:30",
+      "publish_at_utc": "2027-01-24T14:00:00Z"
     },
     {
       "id": "ep69",
       "slug": "ep69-pencil-zero-lead-nobel-graphene",
-      "date_ist": "2027-02-27",
+      "date_ist": "2027-01-25",
       "title": "There Is 0% Lead in Pencils — And Scotch Tape Turned One Into a Nobel Prize!",
       "yt_title": "0% Lead Inside Pencils — How Scotch Tape & Graphite Won the 2010 Nobel! #shorts",
       "pillar": "science",
@@ -4032,15 +4032,15 @@
         "physics",
         "chemistry"
       ],
-      "publish_at_ist": "2027-02-27T19:30:00+05:30",
-      "publish_at_utc": "2027-02-27T14:00:00Z"
+      "publish_at_ist": "2027-01-25T07:30:00+05:30",
+      "publish_at_utc": "2027-01-25T02:00:00Z"
     },
     {
       "id": "ep70",
       "slug": "ep70-feb-finale-invisible-1pct",
-      "date_ist": "2027-02-28",
-      "title": "Feb Season 2 Finale: Why 1% Daily Barely Shows Today — Until Day 60!",
-      "yt_title": "Season 2 Finale: Why 60 Quiet Days Completely Rewire Everything! #shorts",
+      "date_ist": "2027-01-25",
+      "title": "71-Episode Finale: Why 1% Daily Barely Shows at First — Until Wave 2!",
+      "yt_title": "71-Film Finale: Why 1% Quietly Rewires Everything Over Time! #shorts",
       "pillar": "story",
       "visual": "moral_feb_finale",
       "heygen_hero": false,
@@ -4056,15 +4056,15 @@
           "subscribe"
         ],
         "mid_tag": "SEASON 3 VOTE!",
-        "mid": "MORE WILD GAMING AI, ANCIENT TECH, OR REAL CSV LABS IN MARCH?",
+        "mid": "MORE WILD GAMING AI, ANCIENT TECH, OR REAL CSV LABS NEXT?",
         "end_tag": "JOIN SEASON 3",
-        "end": "COMMENT YOUR MARCH PICK · SUBSCRIBE FOR EP71 MAR 1!"
+        "end": "COMMENT YOUR PICK · SUBSCRIBE FOR EP71 NEXT!"
       },
       "beats": [
         {
-          "en": "Seventy daily films straight through February tonight—and Mia stared at her empty notebook thinking nothing changed yet.",
-          "rom": "DAY 71 SEASON 2 FINALE: why do 60 quiet steps feel INVISIBLE first?!",
-          "badge": "1% × 60 DAYS = ?",
+          "en": "Seventy-one films straight through this run tonight—and Mia stared at her notebook thinking nothing changed yet.",
+          "rom": "71-FILM FINALE: why do quiet steps feel INVISIBLE first?!",
+          "badge": "1% × 71 EPISODES = ?",
           "color": "SAFFRON"
         },
         {
@@ -4074,34 +4074,34 @@
           "color": "CRIMSON"
         },
         {
-          "en": "Over sixty straight evenings we packed twenty-eight outlier mysteries, bridge engineering, Nobel tape, and human grit together.",
+          "en": "Together we packed outlier engineering, bridge teeth, Nobel tape, CSV proofs, and human grit into every single drop.",
           "rom": "Together we explored PIPES, PAC-MAN AI, NOBEL TAPE & HUMANITY!",
-          "badge": "71 EPISODES BUILT DAILY!",
+          "badge": "71 EPISODES ON 12H DROP!",
           "color": "GOLD"
         },
         {
-          "en": "Look backward across eight quiet weeks and every single brick now stands towering tall beneath your feet!",
-          "rom": "Every quiet day quietly stacked ONE BRICK nobody could knock over!",
+          "en": "Look backward across thirty-five nonstop days and every single brick now stands towering tall beneath your feet!",
+          "rom": "Every quiet slot stacked ONE BRICK nobody could knock over!",
           "badge": "QUIET STEPS = UNSTOPPABLE!",
           "color": "TEAL"
         },
         {
-          "en": "Tell us what Season Three brings for March: more gaming AI, space science, or CSV challenges? Comment and subscribe!",
-          "rom": "MARCH SEASON 3 starts next! COMMENT your TOPIC & SUBSCRIBE!",
-          "badge": "COMMENT MARCH SEASON 3 PICK!",
+          "en": "Tell us what Season Three brings next: more gaming AI, space science, or CSV challenges? Comment and subscribe!",
+          "rom": "SEASON 3 starts next! COMMENT your TOPIC & SUBSCRIBE!",
+          "badge": "COMMENT SEASON 3 PICK!",
           "color": "SAFFRON"
         }
       ],
-      "facts": "Season 2 Finale: Celebrating 71 published/ready episodes across Season 1 & Season 2 (`ep00`–`ep70`) and crowdsourcing Season 3 March 2027 topics.",
+      "facts": "Season Finale: Celebrating 71 published/ready episodes (`ep00`–`ep70`) on a 12-hour schedule and crowdsourcing Season 3 topics.",
       "tags": [
         "shorts",
         "season 2 finale",
         "1 percent better",
         "discipline",
-        "march season 3"
+        "season 3"
       ],
-      "publish_at_ist": "2027-02-28T19:30:00+05:30",
-      "publish_at_utc": "2027-02-28T14:00:00Z"
+      "publish_at_ist": "2027-01-25T19:30:00+05:30",
+      "publish_at_utc": "2027-01-25T14:00:00Z"
     }
   ]
 }

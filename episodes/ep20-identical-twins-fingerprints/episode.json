@@ -1,0 +1,72 @@
+{
+  "id": "ep20",
+  "slug": "ep20-identical-twins-fingerprints",
+  "title": "Identical Twins Share 100% DNA — So Why Not Fingerprints?",
+  "duration_s": 31.93,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 17.69,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 5.48,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 11.53,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 17.57,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 24.5,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Identical Twins Have 100% Exact DNA — Why Never Identical Fingerprints? #shorts",
+    "description": "Identical TWINS share 100% DNA—yet ZERO MATCHING FINGERPRINTS!\n\nVerified: Monozygotic twins share DNA, yet fingerprints form at ~13–19 weeks gestation shaped by micro-variations in amniotic fluid flow, blood pressure, and umbilical contact against fetal volar pads.\n\nDOUBLE-TAP · COMMENT IF YOU KNOW IDENTICAL TWINS!\n\n#shorts #identicaltwins #biology #dna #humanbody",
+    "tags": [
+      "shorts",
+      "identical twins",
+      "biology",
+      "dna",
+      "human body"
+    ],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en"
+  },
+  "instagram": {
+    "caption": "Identical Twins Share 100% DNA — So Why Not Fingerprints?\n\nIF DNA IS 100% MATCHED, CAN TWO BABIES SHARE ONE PRINT?\nDOUBLE-TAP · COMMENT IF YOU KNOW IDENTICAL TWINS!\n\n#Shorts #Storytime #ScienceFacts"
+  }
+}

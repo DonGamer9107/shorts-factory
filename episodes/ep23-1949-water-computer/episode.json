@@ -1,0 +1,72 @@
+{
+  "id": "ep23",
+  "slug": "ep23-1949-water-computer",
+  "title": "In 1949 an Engineer Simulated a Whole Economy Using Water Tanks!",
+  "duration_s": 33.86,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "html": "story.html",
+  "voice_provider": "edge-tts-andrew",
+  "tts": {
+    "voice": "en-US-AndrewNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "pause_ms": 300
+  },
+  "audio": {
+    "voice": "audio/vo_raw.wav",
+    "switch_s": 20.08,
+    "bgm1_vol": 0.48,
+    "bgm2_vol": 0.45,
+    "sfx": [
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 6.69,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 13.39,
+        "gain": 0.16,
+        "lp": 1600,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_whoosh.wav",
+        "at": 19.96,
+        "gain": 0.16,
+        "lp": 1500,
+        "trim": 0.42
+      },
+      {
+        "file": "audio/sfx_chime.wav",
+        "at": 26.67,
+        "gain": 0.22,
+        "lp": 2200,
+        "trim": 1.3
+      }
+    ]
+  },
+  "youtube": {
+    "title": "MONIAC: The 1949 Computer Made of Plastic Water Tanks That Predicted Economics! #shorts",
+    "description": "Zero CHIPS—a 1949 engineer ran an ECONOMY on COLORED WATER!\n\nVerified: Built in 1949 by economist/engineer Bill Phillips at the LSE for ~£400, MONIAC used colored water flows, sluice gates, tanks, and floats to solve macroeconomic differential equations accurately (~2% error).\n\nLIKE THIS 1949 BUILD · SUB FOR OUTRUN THE SUNSET!\n\n#shorts #moniac #computerhistory #watercomputer #engineering",
+    "tags": [
+      "shorts",
+      "moniac",
+      "computer history",
+      "water computer",
+      "engineering"
+    ],
+    "category_id": "27",
+    "privacy_status": "public",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en"
+  },
+  "instagram": {
+    "caption": "In 1949 an Engineer Simulated a Whole Economy Using Water Tanks!\n\nCAN COLORED WATER REALLY SOLVE ECONOMIC EQUATIONS?\nLIKE THIS 1949 BUILD · SUB FOR OUTRUN THE SUNSET!\n\n#Shorts #Storytime #ScienceFacts"
+  }
+}

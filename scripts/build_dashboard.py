@@ -101,6 +101,7 @@ def build_snapshot(fetch_github=True):
     sched = read_json(EPISODES_DIR / 'schedule.json', {'queue': []})
     slate = read_json(EPISODES_DIR / 'next_month_slate.json', {'episodes': []})
     zapier = read_json(EPISODES_DIR / 'zapier_status.json', {'runs': []})
+    prev_snap = read_json(DOCS_DATA_DIR / 'status.json', {})
     slate_by_slug = {ep['slug']: ep for ep in slate.get('episodes', [])}
     zap_by_slug = {r['slug']: r for r in zapier.get('runs', []) if r.get('slug')}
 
@@ -120,34 +121,42 @@ def build_snapshot(fetch_github=True):
 
     releases_by_tag = {}
     releases_list = []
-    for rel in releases_raw:
-        tag = rel.get('tag_name', '')
-        payload = parse_release_payload(rel.get('body', ''))
-        assets = {}
-        for a in rel.get('assets', []):
-            name = a.get('name', '')
-            if name.endswith('.mp4'):
-                assets['mp4_url'] = a.get('browser_download_url')
-                assets['mp4_bytes'] = a.get('size')
-            elif name.endswith('_contact_sheet.jpg'):
-                assets['sheet_url'] = a.get('browser_download_url')
-        qa_obj = payload.get('qa') if isinstance(payload, dict) else None
-        rel_entry = {
-            'tag': tag,
-            'name': rel.get('name'),
-            'html_url': rel.get('html_url'),
-            'published_at': rel.get('published_at'),
-            'published_at_ist': to_ist_str(rel.get('published_at')),
-            'episode_id': payload.get('episode_id') if isinstance(payload, dict) else None,
-            'slug': payload.get('slug') if isinstance(payload, dict) else None,
-            'publish_at_ist': payload.get('publish_at_ist') if isinstance(payload, dict) else None,
-            'qa': qa_obj,
-            **assets,
-        }
-        releases_by_tag[tag] = rel_entry
-        if payload and payload.get('slug'):
-            releases_by_tag[payload['slug']] = rel_entry
-        releases_list.append(rel_entry)
+    if releases_raw:
+        for rel in releases_raw:
+            tag = rel.get('tag_name', '')
+            payload = parse_release_payload(rel.get('body', ''))
+            assets = {}
+            for a in rel.get('assets', []):
+                name = a.get('name', '')
+                if name.endswith('.mp4'):
+                    assets['mp4_url'] = a.get('browser_download_url')
+                    assets['mp4_bytes'] = a.get('size')
+                elif name.endswith('_contact_sheet.jpg'):
+                    assets['sheet_url'] = a.get('browser_download_url')
+            qa_obj = payload.get('qa') if isinstance(payload, dict) else None
+            rel_entry = {
+                'tag': tag,
+                'name': rel.get('name'),
+                'html_url': rel.get('html_url'),
+                'published_at': rel.get('published_at'),
+                'published_at_ist': to_ist_str(rel.get('published_at')),
+                'episode_id': payload.get('episode_id') if isinstance(payload, dict) else None,
+                'slug': payload.get('slug') if isinstance(payload, dict) else None,
+                'publish_at_ist': payload.get('publish_at_ist') if isinstance(payload, dict) else None,
+                'qa': qa_obj,
+                **assets,
+            }
+            releases_by_tag[tag] = rel_entry
+            if payload and payload.get('slug'):
+                releases_by_tag[payload['slug']] = rel_entry
+            releases_list.append(rel_entry)
+    elif prev_snap.get('releases'):
+        releases_list = list(prev_snap.get('releases', []))
+        for rel_entry in releases_list:
+            if rel_entry.get('tag'):
+                releases_by_tag[rel_entry['tag']] = rel_entry
+            if rel_entry.get('slug'):
+                releases_by_tag[rel_entry['slug']] = rel_entry
 
     # Local episodes + merged queue records
     episodes_out = []
@@ -220,7 +229,7 @@ def build_snapshot(fetch_github=True):
             'publish_at_utc': item.get('publish_at_utc'),
             'pillar': item.get('pillar') or slate_ep.get('pillar') or ('science' if (ep_cfg.get('youtube') or {}).get('category_id') == '27' else 'story'),
             'heygen_hero': bool(item.get('heygen_hero', False) or ep_cfg.get('voice_provider', '').startswith('heygen')),
-            'voice_provider': ep_cfg.get('voice_provider') or ('heygen-swap-target' if item.get('heygen_hero') else 'edge-tts-madhur'),
+            'voice_provider': ep_cfg.get('voice_provider') or ('heygen-swap-target' if item.get('heygen_hero') else 'edge-tts-andrew'),
             'duration_s': ep_cfg.get('duration_s'),
             'side_quest': item.get('side_quest') or slate_ep.get('quest') or {},
             'facts': slate_ep.get('facts') or '',
@@ -247,32 +256,39 @@ def build_snapshot(fetch_github=True):
     # Group recent workflow runs
     wf_map = {}
     recent_runs = []
-    for run in runs_raw:
-        wf_name = run.get('name') or 'Workflow'
-        wf_path = pathlib.Path(run.get('path') or '').name
-        rec = {
-            'id': run.get('id'),
-            'name': wf_name,
-            'file': wf_path,
-            'status': run.get('status'),
-            'conclusion': run.get('conclusion'),
-            'event': run.get('event'),
-            'created_at': run.get('created_at'),
-            'created_at_ist': to_ist_str(run.get('created_at')),
-            'updated_at_ist': to_ist_str(run.get('updated_at')),
-            'html_url': run.get('html_url'),
-        }
-        recent_runs.append(rec)
-        if wf_path and wf_path not in wf_map:
-            wf_map[wf_path] = rec
+    if runs_raw:
+        for run in runs_raw:
+            wf_name = run.get('name') or 'Workflow'
+            wf_path = pathlib.Path(run.get('path') or '').name
+            rec = {
+                'id': run.get('id'),
+                'name': wf_name,
+                'file': wf_path,
+                'status': run.get('status'),
+                'conclusion': run.get('conclusion'),
+                'event': run.get('event'),
+                'created_at': run.get('created_at'),
+                'created_at_ist': to_ist_str(run.get('created_at')),
+                'updated_at_ist': to_ist_str(run.get('updated_at')),
+                'html_url': run.get('html_url'),
+            }
+            recent_runs.append(rec)
+            if wf_path and wf_path not in wf_map:
+                wf_map[wf_path] = rec
+    elif prev_snap.get('workflows'):
+        recent_runs = list(prev_snap.get('workflows', []))
+        for rec in recent_runs:
+            wf_path = rec.get('file')
+            if wf_path and wf_path not in wf_map:
+                wf_map[wf_path] = rec
 
     commits = read_git_commits(25)
 
     # HeyGen credit reset targets
     today_ist_date = now_ist.date()
     heygen_windows = [
-        {'reset_date': '2026-12-31', 'target_ep': 'ep12-papa-ki-purani-cycle', 'publish_date': '2027-01-01', 'note': 'New Year Special (English HeyGen Hero swap)'},
-        {'reset_date': '2027-01-31', 'target_ep': 'ep43-feb-opener-morning-express', 'publish_date': '2027-02-01', 'note': 'Season 2 Day 1 HeyGen Hero upgrade'},
+        {'reset_date': '2026-12-31', 'target_ep': 'ep25-late-night-cab-driver', 'publish_date': '2027-01-03', 'note': 'Post-Reset Hero Story upgrade (HeyGen English voice swap)'},
+        {'reset_date': '2027-01-31', 'target_ep': 'ep71-season3-opener', 'publish_date': '2027-01-26', 'note': 'Season 3 Kickoff Hero upgrade (monthly credit refresh)'},
     ]
     next_reset = next((w for w in heygen_windows if dt.date.fromisoformat(w['reset_date']) >= today_ist_date), heygen_windows[-1])
 
@@ -306,7 +322,7 @@ def build_snapshot(fetch_github=True):
         'generated_at_utc': now_utc.strftime('%Y-%m-%dT%H:%M:%SZ'),
         'generated_at_ist': now_ist.strftime('%Y-%m-%d %H:%M:%S IST'),
         'timezone': sched.get('timezone', 'Asia/Kolkata (+05:30)'),
-        'default_publish_time_ist': sched.get('default_publish_time_ist', '19:30'),
+        'default_publish_time_ist': sched.get('default_publish_time_ist', '07:30 & 19:30 (Every 12h)'),
         'horizon_end_ist': sched.get('horizon_end_ist'),
         'summary': {
             'total_episodes': len(episodes_out),
@@ -332,16 +348,16 @@ def build_snapshot(fetch_github=True):
             },
             {
                 'id': 'daily-producer',
-                'name': 'Daily Auto-Producer (5-Day Buffer)',
-                'cadence': '09:00 UTC (14:30 IST) daily',
+                'name': '12-Hour Auto-Producer (8-Slot Buffer)',
+                'cadence': '00:00 & 12:00 UTC (05:30 & 17:30 IST) every 12h',
                 'layer': 'GitHub Actions (Cloud)',
                 'workflow_file': '.github/workflows/auto-produce-episodes.yml',
                 'last_run': wf_map.get('auto-produce-episodes.yml'),
             },
             {
                 'id': 'daily-release',
-                'name': 'Daily Build, QA & Release Publisher',
-                'cadence': '12:00 UTC (17:30 IST) daily',
+                'name': '12-Hour Build, QA & Release Publisher',
+                'cadence': '00:30 & 12:30 UTC (06:00 & 18:00 IST) every 12h',
                 'layer': 'GitHub Actions (Cloud)',
                 'workflow_file': '.github/workflows/shorts-factory.yml',
                 'last_run': wf_map.get('shorts-factory.yml'),
@@ -349,7 +365,7 @@ def build_snapshot(fetch_github=True):
             {
                 'id': 'zapier-scheduler',
                 'name': zapier.get('workflow_name', 'YouTube Shorts Scheduler'),
-                'cadence': 'On GitHub Release -> waits to 19:30 IST',
+                'cadence': 'On GitHub Release -> schedules 07:30 / 19:30 IST (12h)',
                 'layer': f"Zapier ({zapier.get('channel', '@divy_kakadiya_official')})",
                 'url': zapier.get('workflow_url'),
                 'mode': zapier.get('mode', 'youtube_only'),
@@ -371,7 +387,9 @@ def build_snapshot(fetch_github=True):
         'roadmap': {
             'heygen_windows': heygen_windows,
             'instagram_status': zapier.get('instagram_status', 'prewired_pending_business_page_link'),
-            'season2_start': '2027-02-01',
+            'season2_start': '2027-01-12',
+            'cadence_hours': 12,
+            'best_slots_ist': ['07:30 IST (02:00 UTC — US Evening Peak + PH/IN Morning)', '19:30 IST (14:00 UTC — IN Prime Evening Wave + US/EU Morning)'],
             'season2_pillars': [
                 'Mon: Emotional Story Twist',
                 'Tue: Verified Everyday Science',

@@ -1,0 +1,471 @@
+{
+  "duration": 32.492,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Before",
+      "start_time": 0.1,
+      "end_time": 0.464
+    },
+    {
+      "text": "microchips",
+      "start_time": 0.475,
+      "end_time": 1.043
+    },
+    {
+      "text": "even",
+      "start_time": 1.1,
+      "end_time": 1.293
+    },
+    {
+      "text": "existed",
+      "start_time": 1.305,
+      "end_time": 1.782
+    },
+    {
+      "text": "one",
+      "start_time": 2.145,
+      "end_time": 2.305
+    },
+    {
+      "text": "engineer",
+      "start_time": 2.316,
+      "end_time": 2.645
+    },
+    {
+      "text": "simulated",
+      "start_time": 2.657,
+      "end_time": 3.18
+    },
+    {
+      "text": "an",
+      "start_time": 3.191,
+      "end_time": 3.27
+    },
+    {
+      "text": "entire",
+      "start_time": 3.282,
+      "end_time": 3.782
+    },
+    {
+      "text": "country’s",
+      "start_time": 3.793,
+      "end_time": 4.157
+    },
+    {
+      "text": "economy",
+      "start_time": 4.168,
+      "end_time": 4.657
+    },
+    {
+      "text": "using",
+      "start_time": 4.668,
+      "end_time": 4.941
+    },
+    {
+      "text": "garden",
+      "start_time": 4.952,
+      "end_time": 5.305
+    },
+    {
+      "text": "hoses",
+      "start_time": 5.316,
+      "end_time": 5.77
+    },
+    {
+      "text": "and",
+      "start_time": 5.782,
+      "end_time": 5.918
+    },
+    {
+      "text": "water",
+      "start_time": 5.93,
+      "end_time": 6.225
+    },
+    {
+      "text": "tanks",
+      "start_time": 6.236,
+      "end_time": 6.657
+    },
+    {
+      "text": "pause",
+      "start_time": 6.807,
+      "end_time": 6.807
+    },
+    {
+      "text": "Wait",
+      "start_time": 7.207,
+      "end_time": 7.434
+    },
+    {
+      "text": "until",
+      "start_time": 7.446,
+      "end_time": 7.65
+    },
+    {
+      "text": "you",
+      "start_time": 7.662,
+      "end_time": 7.741
+    },
+    {
+      "text": "see",
+      "start_time": 7.752,
+      "end_time": 7.934
+    },
+    {
+      "text": "MONIAC",
+      "start_time": 7.946,
+      "end_time": 8.502
+    },
+    {
+      "text": "hand-built",
+      "start_time": 8.889,
+      "end_time": 9.252
+    },
+    {
+      "text": "in",
+      "start_time": 9.264,
+      "end_time": 9.343
+    },
+    {
+      "text": "nineteen",
+      "start_time": 9.355,
+      "end_time": 9.787
+    },
+    {
+      "text": "forty-nine",
+      "start_time": 9.798,
+      "end_time": 10.355
+    },
+    {
+      "text": "at",
+      "start_time": 10.366,
+      "end_time": 10.446
+    },
+    {
+      "text": "the",
+      "start_time": 10.457,
+      "end_time": 10.537
+    },
+    {
+      "text": "London",
+      "start_time": 10.548,
+      "end_time": 10.821
+    },
+    {
+      "text": "School",
+      "start_time": 10.832,
+      "end_time": 11.139
+    },
+    {
+      "text": "of",
+      "start_time": 11.15,
+      "end_time": 11.252
+    },
+    {
+      "text": "Economics",
+      "start_time": 11.287,
+      "end_time": 11.855
+    },
+    {
+      "text": "for",
+      "start_time": 11.866,
+      "end_time": 12.025
+    },
+    {
+      "text": "roughly",
+      "start_time": 12.037,
+      "end_time": 12.298
+    },
+    {
+      "text": "four",
+      "start_time": 12.309,
+      "end_time": 12.605
+    },
+    {
+      "text": "hundred",
+      "start_time": 12.616,
+      "end_time": 12.855
+    },
+    {
+      "text": "pounds",
+      "start_time": 12.866,
+      "end_time": 13.355
+    },
+    {
+      "text": "pause",
+      "start_time": 13.505,
+      "end_time": 13.505
+    },
+    {
+      "text": "As",
+      "start_time": 13.905,
+      "end_time": 14.098
+    },
+    {
+      "text": "dyed",
+      "start_time": 14.11,
+      "end_time": 14.36
+    },
+    {
+      "text": "water",
+      "start_time": 14.371,
+      "end_time": 14.632
+    },
+    {
+      "text": "flowed",
+      "start_time": 14.644,
+      "end_time": 14.916
+    },
+    {
+      "text": "down",
+      "start_time": 14.928,
+      "end_time": 15.132
+    },
+    {
+      "text": "tubes",
+      "start_time": 15.144,
+      "end_time": 15.485
+    },
+    {
+      "text": "valves",
+      "start_time": 15.621,
+      "end_time": 15.86
+    },
+    {
+      "text": "modeled",
+      "start_time": 15.871,
+      "end_time": 16.235
+    },
+    {
+      "text": "tax",
+      "start_time": 16.246,
+      "end_time": 16.541
+    },
+    {
+      "text": "hikes",
+      "start_time": 16.553,
+      "end_time": 16.791
+    },
+    {
+      "text": "while",
+      "start_time": 16.803,
+      "end_time": 16.962
+    },
+    {
+      "text": "upper",
+      "start_time": 16.973,
+      "end_time": 17.178
+    },
+    {
+      "text": "tanks",
+      "start_time": 17.189,
+      "end_time": 17.473
+    },
+    {
+      "text": "mirrored",
+      "start_time": 17.485,
+      "end_time": 17.791
+    },
+    {
+      "text": "spending",
+      "start_time": 17.803,
+      "end_time": 18.269
+    },
+    {
+      "text": "savings",
+      "start_time": 18.553,
+      "end_time": 19.11
+    },
+    {
+      "text": "and",
+      "start_time": 19.235,
+      "end_time": 19.36
+    },
+    {
+      "text": "imports",
+      "start_time": 19.371,
+      "end_time": 19.928
+    },
+    {
+      "text": "pause",
+      "start_time": 20.078,
+      "end_time": 20.078
+    },
+    {
+      "text": "Floating",
+      "start_time": 20.478,
+      "end_time": 20.876
+    },
+    {
+      "text": "pointers",
+      "start_time": 20.887,
+      "end_time": 21.228
+    },
+    {
+      "text": "plotted",
+      "start_time": 21.239,
+      "end_time": 21.58
+    },
+    {
+      "text": "full",
+      "start_time": 21.592,
+      "end_time": 21.876
+    },
+    {
+      "text": "macroeconomic",
+      "start_time": 21.887,
+      "end_time": 22.683
+    },
+    {
+      "text": "curves",
+      "start_time": 22.694,
+      "end_time": 23.069
+    },
+    {
+      "text": "within",
+      "start_time": 23.08,
+      "end_time": 23.41
+    },
+    {
+      "text": "roughly",
+      "start_time": 23.421,
+      "end_time": 23.728
+    },
+    {
+      "text": "two",
+      "start_time": 23.739,
+      "end_time": 23.955
+    },
+    {
+      "text": "percent",
+      "start_time": 23.967,
+      "end_time": 24.33
+    },
+    {
+      "text": "accuracy",
+      "start_time": 24.342,
+      "end_time": 24.933
+    },
+    {
+      "text": "without",
+      "start_time": 24.955,
+      "end_time": 25.273
+    },
+    {
+      "text": "a",
+      "start_time": 25.285,
+      "end_time": 25.345
+    },
+    {
+      "text": "single",
+      "start_time": 25.342,
+      "end_time": 25.705
+    },
+    {
+      "text": "line",
+      "start_time": 25.717,
+      "end_time": 25.933
+    },
+    {
+      "text": "of",
+      "start_time": 25.944,
+      "end_time": 26.012
+    },
+    {
+      "text": "software",
+      "start_time": 26.023,
+      "end_time": 26.569
+    },
+    {
+      "text": "pause",
+      "start_time": 26.719,
+      "end_time": 26.719
+    },
+    {
+      "text": "Talk",
+      "start_time": 27.119,
+      "end_time": 27.38
+    },
+    {
+      "text": "about",
+      "start_time": 27.392,
+      "end_time": 27.574
+    },
+    {
+      "text": "a",
+      "start_time": 27.585,
+      "end_time": 27.645
+    },
+    {
+      "text": "liquid",
+      "start_time": 27.642,
+      "end_time": 27.926
+    },
+    {
+      "text": "economy",
+      "start_time": 27.937,
+      "end_time": 28.38
+    },
+    {
+      "text": "literally",
+      "start_time": 28.392,
+      "end_time": 28.869
+    },
+    {
+      "text": "overflowing",
+      "start_time": 28.88,
+      "end_time": 29.46
+    },
+    {
+      "text": "Subscribe",
+      "start_time": 29.785,
+      "end_time": 30.364
+    },
+    {
+      "text": "to",
+      "start_time": 30.376,
+      "end_time": 30.436
+    },
+    {
+      "text": "outrun",
+      "start_time": 30.444,
+      "end_time": 30.796
+    },
+    {
+      "text": "the",
+      "start_time": 30.808,
+      "end_time": 30.876
+    },
+    {
+      "text": "setting",
+      "start_time": 30.887,
+      "end_time": 31.171
+    },
+    {
+      "text": "sun",
+      "start_time": 31.183,
+      "end_time": 31.399
+    },
+    {
+      "text": "tomorrow",
+      "start_time": 31.41,
+      "end_time": 31.83
+    },
+    {
+      "text": "in",
+      "start_time": 31.842,
+      "end_time": 31.955
+    },
+    {
+      "text": "a",
+      "start_time": 31.967,
+      "end_time": 32.027
+    },
+    {
+      "text": "jet",
+      "start_time": 32.024,
+      "end_time": 32.342
+    }
+  ]
+}

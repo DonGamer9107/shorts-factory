@@ -1,0 +1,422 @@
+[
+  {
+    "start": 0.1,
+    "end": 2.039,
+    "words": [
+      {
+        "text": "Zero",
+        "start": 0.1,
+        "end": 0.565,
+        "hi": null
+      },
+      {
+        "text": "CHIPS",
+        "start": 0.617,
+        "end": 1.199,
+        "hi": "GOLD"
+      },
+      {
+        "text": "a",
+        "start": 1.264,
+        "end": 1.496,
+        "hi": null
+      },
+      {
+        "text": "1949",
+        "start": 1.522,
+        "end": 1.988,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 2.039,
+    "end": 3.72,
+    "words": [
+      {
+        "text": "engineer",
+        "start": 2.039,
+        "end": 2.97,
+        "hi": null
+      },
+      {
+        "text": "ran",
+        "start": 3.074,
+        "end": 3.423,
+        "hi": null
+      },
+      {
+        "text": "an",
+        "start": 3.462,
+        "end": 3.694,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 3.72,
+    "end": 5.789,
+    "words": [
+      {
+        "text": "ECONOMY",
+        "start": 3.72,
+        "end": 4.535,
+        "hi": "GOLD"
+      },
+      {
+        "text": "on",
+        "start": 4.625,
+        "end": 4.858,
+        "hi": null
+      },
+      {
+        "text": "COLORED",
+        "start": 4.884,
+        "end": 5.698,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 5.789,
+    "end": 6.73,
+    "words": [
+      {
+        "text": "WATER!",
+        "start": 5.789,
+        "end": 6.57,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 7.207,
+    "end": 8.695,
+    "words": [
+      {
+        "text": "Built",
+        "start": 7.207,
+        "end": 7.722,
+        "hi": null
+      },
+      {
+        "text": "in",
+        "start": 7.779,
+        "end": 7.985,
+        "hi": null
+      },
+      {
+        "text": "1949",
+        "start": 8.008,
+        "end": 8.42,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "at",
+        "start": 8.466,
+        "end": 8.672,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 8.695,
+    "end": 10.183,
+    "words": [
+      {
+        "text": "LSE",
+        "start": 8.695,
+        "end": 9.004,
+        "hi": "GOLD"
+      },
+      {
+        "text": "for",
+        "start": 9.038,
+        "end": 9.347,
+        "hi": null
+      },
+      {
+        "text": "~£400:",
+        "start": 9.382,
+        "end": 9.691,
+        "hi": "CRIMSON"
+      },
+      {
+        "text": "meet",
+        "start": 9.725,
+        "end": 10.137,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 10.183,
+    "end": 12.243,
+    "words": [
+      {
+        "text": "the",
+        "start": 10.183,
+        "end": 10.492,
+        "hi": null
+      },
+      {
+        "text": "MONIAC",
+        "start": 10.526,
+        "end": 11.144,
+        "hi": "GOLD"
+      },
+      {
+        "text": "hydraulic",
+        "start": 11.213,
+        "end": 12.14,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 12.243,
+    "end": 13.404,
+    "words": [
+      {
+        "text": "computer!",
+        "start": 12.243,
+        "end": 13.244,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 13.905,
+    "end": 15.738,
+    "words": [
+      {
+        "text": "Pumped",
+        "start": 13.905,
+        "end": 14.455,
+        "hi": null
+      },
+      {
+        "text": "WATER",
+        "start": 14.516,
+        "end": 14.974,
+        "hi": "GOLD"
+      },
+      {
+        "text": "tracked",
+        "start": 15.025,
+        "end": 15.667,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 15.738,
+    "end": 17.615,
+    "words": [
+      {
+        "text": "TAXES,",
+        "start": 15.738,
+        "end": 16.353,
+        "hi": "GOLD"
+      },
+      {
+        "text": "EXPORTS,",
+        "start": 16.422,
+        "end": 17.221,
+        "hi": "GOLD"
+      },
+      {
+        "text": "and",
+        "start": 17.309,
+        "end": 17.584,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 17.615,
+    "end": 18.328,
+    "words": [
+      {
+        "text": "SAVINGS",
+        "start": 17.615,
+        "end": 18.256,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 18.328,
+    "end": 19.928,
+    "words": [
+      {
+        "text": "simultaneously!",
+        "start": 18.328,
+        "end": 19.768,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 20.478,
+    "end": 22.083,
+    "words": [
+      {
+        "text": "Mechanical",
+        "start": 20.478,
+        "end": 21.381,
+        "hi": null
+      },
+      {
+        "text": "FLOATS",
+        "start": 21.481,
+        "end": 22.023,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 22.083,
+    "end": 23.889,
+    "words": [
+      {
+        "text": "solved",
+        "start": 22.083,
+        "end": 22.625,
+        "hi": null
+      },
+      {
+        "text": "differential",
+        "start": 22.685,
+        "end": 23.769,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 23.889,
+    "end": 25.594,
+    "words": [
+      {
+        "text": "equations",
+        "start": 23.889,
+        "end": 24.702,
+        "hi": null
+      },
+      {
+        "text": "within",
+        "start": 24.792,
+        "end": 25.334,
+        "hi": null
+      },
+      {
+        "text": "~2%",
+        "start": 25.394,
+        "end": 25.574,
+        "hi": "CRIMSON"
+      }
+    ]
+  },
+  {
+    "start": 25.594,
+    "end": 26.632,
+    "words": [
+      {
+        "text": "ACCURACY!",
+        "start": 25.594,
+        "end": 26.472,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 27.119,
+    "end": 28.884,
+    "words": [
+      {
+        "text": "Real",
+        "start": 27.119,
+        "end": 27.478,
+        "hi": null
+      },
+      {
+        "text": "LIQUID",
+        "start": 27.517,
+        "end": 28.055,
+        "hi": "GOLD"
+      },
+      {
+        "text": "ASSETS!",
+        "start": 28.115,
+        "end": 28.807,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 28.884,
+    "end": 29.98,
+    "words": [
+      {
+        "text": "LIKE",
+        "start": 28.884,
+        "end": 29.242,
+        "hi": "GOLD"
+      },
+      {
+        "text": "&",
+        "start": 29.282,
+        "end": 29.462,
+        "hi": null
+      },
+      {
+        "text": "SUB",
+        "start": 29.481,
+        "end": 29.75,
+        "hi": "GOLD"
+      },
+      {
+        "text": "to",
+        "start": 29.78,
+        "end": 29.96,
+        "hi": null
+      }
+    ]
+  },
+  {
+    "start": 29.98,
+    "end": 31.374,
+    "words": [
+      {
+        "text": "OUTRUN",
+        "start": 29.98,
+        "end": 30.518,
+        "hi": "GOLD"
+      },
+      {
+        "text": "THE",
+        "start": 30.577,
+        "end": 30.846,
+        "hi": "GOLD"
+      },
+      {
+        "text": "NIGHT",
+        "start": 30.876,
+        "end": 31.324,
+        "hi": "GOLD"
+      }
+    ]
+  },
+  {
+    "start": 31.374,
+    "end": 32.405,
+    "words": [
+      {
+        "text": "tomorrow!",
+        "start": 31.374,
+        "end": 32.245,
+        "hi": null
+      }
+    ]
+  }
+]

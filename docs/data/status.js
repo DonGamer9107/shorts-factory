@@ -2,21 +2,21 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-22T04:31:07Z",
-  "generated_at_ist": "2026-12-22 10:01:07 IST",
+  "generated_at_utc": "2026-12-22T10:07:22Z",
+  "generated_at_ist": "2026-12-22 15:37:22 IST",
   "timezone": "Asia/Kolkata (+05:30)",
-  "default_publish_time_ist": "19:30",
-  "horizon_end_ist": "2027-02-28T19:30:00+05:30",
+  "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
+  "horizon_end_ist": "2027-01-25T19:30:00+05:30",
   "summary": {
     "total_episodes": 71,
     "published": 2,
     "queued_to_zapier": 4,
     "scheduled_youtube": 3,
-    "ready": 11,
-    "planned": 51,
+    "ready": 17,
+    "planned": 45,
     "released_on_github": 9,
     "heygen_hero_count": 3,
-    "ready_runway_end_ist": "2027-01-08T19:30:00+05:30",
+    "ready_runway_end_ist": "2027-01-03T07:30:00+05:30",
     "next_upcoming": {
       "id": "ep02",
       "slug": "ep02-do-rupaye-ki-chalk",
@@ -26,9 +26,9 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     },
     "next_heygen_reset": {
       "reset_date": "2026-12-31",
-      "target_ep": "ep12-papa-ki-purani-cycle",
-      "publish_date": "2027-01-01",
-      "note": "New Year Special (English HeyGen Hero swap)"
+      "target_ep": "ep25-late-night-cab-driver",
+      "publish_date": "2027-01-03",
+      "note": "Post-Reset Hero Story upgrade (HeyGen English voice swap)"
     }
   },
   "automations": [
@@ -53,8 +53,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     },
     {
       "id": "daily-producer",
-      "name": "Daily Auto-Producer (5-Day Buffer)",
-      "cadence": "09:00 UTC (14:30 IST) daily",
+      "name": "12-Hour Auto-Producer (8-Slot Buffer)",
+      "cadence": "00:00 & 12:00 UTC (05:30 & 17:30 IST) every 12h",
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/auto-produce-episodes.yml",
       "last_run": {
@@ -72,8 +72,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     },
     {
       "id": "daily-release",
-      "name": "Daily Build, QA & Release Publisher",
-      "cadence": "12:00 UTC (17:30 IST) daily",
+      "name": "12-Hour Build, QA & Release Publisher",
+      "cadence": "00:30 & 12:30 UTC (06:00 & 18:00 IST) every 12h",
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/shorts-factory.yml",
       "last_run": {
@@ -92,11 +92,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     {
       "id": "zapier-scheduler",
       "name": "YouTube Shorts Scheduler",
-      "cadence": "On GitHub Release -> waits to 19:30 IST",
+      "cadence": "On GitHub Release -> schedules 07:30 / 19:30 IST (12h)",
       "layer": "Zapier (@divy_kakadiya_official)",
       "url": "https://zapier.com/workflow/01a28f36-b6ab-78b6-b827-1723669df6cc",
       "mode": "youtube_only",
-      "last_synced_utc": "2026-12-22T01:10:00Z"
+      "last_synced_utc": "2026-12-22T10:00:00Z"
     },
     {
       "id": "antigravity-weekly",
@@ -114,7 +114,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     "channel": "@divy_kakadiya_official",
     "mode": "youtube_only",
     "instagram_status": "prewired_pending_business_page_link",
-    "last_synced_utc": "2026-12-22T01:10:00Z",
+    "last_synced_utc": "2026-12-22T10:00:00Z",
     "runs": [
       {
         "run_id": "run_8334782f",
@@ -124,12 +124,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "status": "finished",
         "execution_status": "scheduled_youtube",
         "step_waiting": "scheduled_on_youtube",
-        "resume_at_utc": "2026-12-28T14:00:00Z",
-        "resume_at_ist": "2026-12-28T19:30:00+05:30",
+        "resume_at_utc": "2026-12-24T14:00:00Z",
+        "resume_at_ist": "2026-12-24T19:30:00+05:30",
         "created_at_utc": "2026-12-22T01:08:57Z",
         "error": null,
-        "published_at_utc": "2026-12-28T14:00:00Z",
-        "published_at_ist": "2026-12-28T19:30:00+05:30",
+        "warning": "Collision in YouTube Studio (Dec 24 19:30 overlaps ep05) -> queued for reschedule to 2026-12-25 07:30 IST",
+        "published_at_utc": "2026-12-24T14:00:00Z",
+        "published_at_ist": "2026-12-24T19:30:00+05:30",
         "youtube_url": "https://www.youtube.com/watch?v=3GO-PxSC_lk"
       },
       {
@@ -140,12 +141,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "status": "finished",
         "execution_status": "scheduled_youtube",
         "step_waiting": "scheduled_on_youtube",
-        "resume_at_utc": "2026-12-27T14:00:00Z",
-        "resume_at_ist": "2026-12-27T19:30:00+05:30",
+        "resume_at_utc": "2026-12-23T14:00:00Z",
+        "resume_at_ist": "2026-12-23T19:30:00+05:30",
         "created_at_utc": "2026-12-22T01:08:37Z",
         "error": null,
-        "published_at_utc": "2026-12-27T14:00:00Z",
-        "published_at_ist": "2026-12-27T19:30:00+05:30",
+        "warning": "Collision in YouTube Studio (Dec 23 19:30 overlaps ep03) -> queued for reschedule to 2026-12-24 07:30 IST",
+        "published_at_utc": "2026-12-23T14:00:00Z",
+        "published_at_ist": "2026-12-23T19:30:00+05:30",
         "youtube_url": "https://www.youtube.com/watch?v=UtXMgTR2ctc"
       },
       {
@@ -156,12 +158,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "status": "finished",
         "execution_status": "scheduled_youtube",
         "step_waiting": "scheduled_on_youtube",
-        "resume_at_utc": "2026-12-26T14:00:00Z",
-        "resume_at_ist": "2026-12-26T19:30:00+05:30",
+        "resume_at_utc": "2026-12-22T14:00:00Z",
+        "resume_at_ist": "2026-12-22T19:30:00+05:30",
         "created_at_utc": "2026-12-22T01:08:17Z",
         "error": null,
-        "published_at_utc": "2026-12-26T14:00:00Z",
-        "published_at_ist": "2026-12-26T19:30:00+05:30",
+        "warning": "URGENT TODAY collision (Dec 22 19:30 overlaps ep02) -> queued for reschedule to 2026-12-23 07:30 IST",
+        "published_at_utc": "2026-12-22T14:00:00Z",
+        "published_at_ist": "2026-12-22T19:30:00+05:30",
         "youtube_url": "https://www.youtube.com/watch?v=uGtT6VHQSU0"
       },
       {
@@ -769,6 +772,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "0e8d34a028bc2df22c974125c674d2b0cbed478b",
+      "short_sha": "0e8d34a",
+      "date_iso": "2026-12-22T04:31:08Z",
+      "date_ist": "2026-12-22 10:01:08 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0e8d34a028bc2df22c974125c674d2b0cbed478b"
+    },
+    {
       "sha": "1f66a026f57a95f0efd70dba154a81944aa53bf7",
       "short_sha": "1f66a02",
       "date_iso": "2026-12-22T06:40:43+05:30",
@@ -983,15 +995,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "DonGamer9107",
       "subject": "feat(english): convert ep01-ep42 & pipeline defaults to natural English + update dashboard [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/37a6264f7a4b8530ce4a242997a74a697abfacdb"
-    },
-    {
-      "sha": "4b16c54048ae84cf241e55637135bc7431c167e2",
-      "short_sha": "4b16c54",
-      "date_iso": "2026-12-20T14:50:45+05:30",
-      "date_ist": "2026-12-20 14:50:45 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(dashboard): add hourly-updated Broadcast Control Room & GitHub sync [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/4b16c54048ae84cf241e55637135bc7431c167e2"
     }
   ],
   "updates_feed": [
@@ -1050,6 +1053,14 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "feat(ci): build and release next 3 days (ep03, ep05, ep07) [release-3]",
       "detail": "fd14c40 · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/fd14c409fa1f275c4514c85ca732aa3ba299eec6"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T04:31:08Z",
+      "timestamp_ist": "2026-12-22 10:01:08 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "0e8d34a · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0e8d34a028bc2df22c974125c674d2b0cbed478b"
     },
     {
       "kind": "commit",
@@ -1156,14 +1167,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/a27aea46beacc44319f77e112d4b58f891722a16"
     },
     {
-      "kind": "commit",
-      "timestamp": "2026-12-21T20:43:11Z",
-      "timestamp_ist": "2026-12-22 02:13:11 IST",
-      "title": "chore(schedule): mark ep02-do-rupaye-ki-chalk queued_to_zapier [skip ci]",
-      "detail": "063ecc2 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/063ecc24db43f2b4e710d47d43825ff5e71197e6"
-    },
-    {
       "kind": "release",
       "timestamp": "2026-12-21T20:43:10Z",
       "timestamp_ist": "2026-12-22 02:13:10 IST",
@@ -1192,19 +1195,24 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     "heygen_windows": [
       {
         "reset_date": "2026-12-31",
-        "target_ep": "ep12-papa-ki-purani-cycle",
-        "publish_date": "2027-01-01",
-        "note": "New Year Special (English HeyGen Hero swap)"
+        "target_ep": "ep25-late-night-cab-driver",
+        "publish_date": "2027-01-03",
+        "note": "Post-Reset Hero Story upgrade (HeyGen English voice swap)"
       },
       {
         "reset_date": "2027-01-31",
-        "target_ep": "ep43-feb-opener-morning-express",
-        "publish_date": "2027-02-01",
-        "note": "Season 2 Day 1 HeyGen Hero upgrade"
+        "target_ep": "ep71-season3-opener",
+        "publish_date": "2027-01-26",
+        "note": "Season 3 Kickoff Hero upgrade (monthly credit refresh)"
       }
     ],
     "instagram_status": "prewired_pending_business_page_link",
-    "season2_start": "2027-02-01",
+    "season2_start": "2027-01-12",
+    "cadence_hours": 12,
+    "best_slots_ist": [
+      "07:30 IST (02:00 UTC — US Evening Peak + PH/IN Morning)",
+      "19:30 IST (14:00 UTC — IN Prime Evening Wave + US/EU Morning)"
+    ],
     "season2_pillars": [
       "Mon: Emotional Story Twist",
       "Tue: Verified Everyday Science",
@@ -1439,6 +1447,84 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       }
     },
     {
+      "id": "ep04",
+      "slug": "ep04-chaiwale-ki-laal-diary",
+      "title": "The Tea Seller's Red Pocket Notebook",
+      "yt_title": "What Did the Street Vendor Hide Inside His Little Red Notebook? #shorts",
+      "status": "scheduled_youtube",
+      "publish_at_ist": "2026-12-23T07:30:00+05:30",
+      "publish_at_utc": "2026-12-23T02:00:00Z",
+      "pillar": "story",
+      "heygen_hero": false,
+      "voice_provider": "edge-tts-andrew",
+      "duration_s": 28.27,
+      "side_quest": {
+        "goal": [
+          "comment",
+          "subscribe"
+        ],
+        "hook": "Guess trap before flip + Coffee emoji comment & Subscribe bridge to 1963 rocket"
+      },
+      "facts": "",
+      "visual_mode": "custom-scene",
+      "script_preview": "Outside the train station, Sam kept a worn red diary, writing one customer's name and one dollar every night.\n[pause]\nNeighbors whispered he was tracking secret IOUs, since every single line logged just a dollar tab.\n[pause]\nThen one evening his red notebook opened on the counter, and not a single debt sat inside.\n[pause]\nHe wrote thank you beside every person who left an extra tip, buying school notebooks with every saved coin.\n[pause]\nBe honest—did you suspect him too at first? Leave a coffee cup in the comments and hit subscribe.",
+      "artifacts": {
+        "html": true,
+        "voice": true,
+        "srt": true,
+        "csv": false
+      },
+      "release": {
+        "tag": "short-ep04-ep04-chaiwale-ki-laal-diary",
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep04-ep04-chaiwale-ki-laal-diary",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep04-ep04-chaiwale-ki-laal-diary/ep04-chaiwale-ki-laal-diary.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep04-ep04-chaiwale-ki-laal-diary/ep04-chaiwale-ki-laal-diary_contact_sheet.jpg",
+        "published_at_ist": "2026-12-22 06:35:50 IST"
+      },
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep04-chaiwale-ki-laal-diary.mp4",
+        "bytes": 2242319,
+        "duration_s": 28.27,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.11",
+          "tp_dbtp": "-1.86",
+          "lra": "3.20"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 97.93,
+          "luma_min": 45.61,
+          "luma_max": 216.64,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep04-chaiwale-ki-laal-diary_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "zapier": {
+        "run_id": "run_c02345b5",
+        "episode_id": "ep04",
+        "slug": "ep04-chaiwale-ki-laal-diary",
+        "release_tag": "short-ep04-ep04-chaiwale-ki-laal-diary",
+        "status": "finished",
+        "execution_status": "scheduled_youtube",
+        "step_waiting": "scheduled_on_youtube",
+        "resume_at_utc": "2026-12-22T14:00:00Z",
+        "resume_at_ist": "2026-12-22T19:30:00+05:30",
+        "created_at_utc": "2026-12-22T01:08:17Z",
+        "error": null,
+        "warning": "URGENT TODAY collision (Dec 22 19:30 overlaps ep02) -> queued for reschedule to 2026-12-23 07:30 IST",
+        "published_at_utc": "2026-12-22T14:00:00Z",
+        "published_at_ist": "2026-12-22T19:30:00+05:30",
+        "youtube_url": "https://www.youtube.com/watch?v=uGtT6VHQSU0"
+      }
+    },
+    {
       "id": "ep03",
       "slug": "ep03-khali-school-bag",
       "title": "The Empty School Backpack",
@@ -1514,6 +1600,85 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       }
     },
     {
+      "id": "ep06",
+      "slug": "ep06-thumba-cycle-rocket",
+      "title": "1963: The First Rocket Carried on a Bicycle",
+      "yt_title": "In 1963, Rocket Parts Were Carried on Bicycles & Built Inside a Church! #shorts",
+      "status": "scheduled_youtube",
+      "publish_at_ist": "2026-12-24T07:30:00+05:30",
+      "publish_at_utc": "2026-12-24T02:00:00Z",
+      "pillar": "science",
+      "heygen_hero": false,
+      "voice_provider": "edge-tts-andrew",
+      "duration_s": 34.61,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment",
+          "subscribe"
+        ],
+        "hook": "True/False disbelief hook + launch cheer tap & Subscribe bridge to Blue Eraser"
+      },
+      "facts": "",
+      "visual_mode": "custom-scene",
+      "script_preview": "Back in nineteen sixty three, rocket parts for a national space launch traveled by bicycle to a church—sounds fake, right?\n[pause]\nYet that tiny coastal fishing village had zero cranes or labs, so Vikram Sarabhai and Abdul Kalam turned a church into workspace.\n[pause]\nSitting right near Earth's magnetic equator made the site precious, so engineers wheeled Nike-Apache rocket sections on bicycles.\n[pause]\nOn November twenty first at six twenty five PM, that exact rocket roared skyward into upper space!\n[pause]\nYou do not need giant facilities to start something historic! Hit like and subscribe for tomorrow's blue eraser truth.",
+      "artifacts": {
+        "html": true,
+        "voice": true,
+        "srt": true,
+        "csv": false
+      },
+      "release": {
+        "tag": "short-ep06-ep06-thumba-cycle-rocket",
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep06-ep06-thumba-cycle-rocket",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep06-ep06-thumba-cycle-rocket/ep06-thumba-cycle-rocket.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep06-ep06-thumba-cycle-rocket/ep06-thumba-cycle-rocket_contact_sheet.jpg",
+        "published_at_ist": "2026-12-22 06:37:12 IST"
+      },
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep06-thumba-cycle-rocket.mp4",
+        "bytes": 2551952,
+        "duration_s": 34.61,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.07",
+          "tp_dbtp": "-1.76",
+          "lra": "3.20"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 59.85,
+          "luma_min": 26.52,
+          "luma_max": 122.52,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep06-thumba-cycle-rocket_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "zapier": {
+        "run_id": "run_23694d61",
+        "episode_id": "ep06",
+        "slug": "ep06-thumba-cycle-rocket",
+        "release_tag": "short-ep06-ep06-thumba-cycle-rocket",
+        "status": "finished",
+        "execution_status": "scheduled_youtube",
+        "step_waiting": "scheduled_on_youtube",
+        "resume_at_utc": "2026-12-23T14:00:00Z",
+        "resume_at_ist": "2026-12-23T19:30:00+05:30",
+        "created_at_utc": "2026-12-22T01:08:37Z",
+        "error": null,
+        "warning": "Collision in YouTube Studio (Dec 23 19:30 overlaps ep03) -> queued for reschedule to 2026-12-24 07:30 IST",
+        "published_at_utc": "2026-12-23T14:00:00Z",
+        "published_at_ist": "2026-12-23T19:30:00+05:30",
+        "youtube_url": "https://www.youtube.com/watch?v=UtXMgTR2ctc"
+      }
+    },
+    {
       "id": "ep05",
       "slug": "ep05-airplane-window-hole",
       "title": "The Tiny Bleed Hole Mystery in Every Airplane Window",
@@ -1585,6 +1750,84 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "resume_at_ist": "2026-12-24T19:30:00+05:30",
         "created_at_utc": "2026-12-22T00:35:56.323Z",
         "error": null
+      }
+    },
+    {
+      "id": "ep08",
+      "slug": "ep08-blue-eraser-myth",
+      "title": "The Blue Eraser Lie: Why It Tore Every School Notebook",
+      "yt_title": "The Blue Part of Your Eraser Was NEVER Meant for Pen Ink! #shorts",
+      "status": "scheduled_youtube",
+      "publish_at_ist": "2026-12-25T07:30:00+05:30",
+      "publish_at_utc": "2026-12-25T02:00:00Z",
+      "pillar": "science",
+      "heygen_hero": false,
+      "voice_provider": "edge-tts-andrew",
+      "duration_s": 29.84,
+      "side_quest": {
+        "goal": [
+          "like",
+          "comment"
+        ],
+        "hook": "Childhood torn-page confession + myth-busted Like ask & pages-torn comment"
+      },
+      "facts": "",
+      "visual_mode": "custom-scene",
+      "script_preview": "Ninety percent of kids believed the blue half of an eraser removed pen ink—did you tear your notebook too?\n[pause]\nThink about it: pink rubber gently lifts graphite marks, so why did the blue half rip straight through paper?\n[pause]\nReal science shows zero ink magic—manufacturers packed fine abrasive pumice grit right inside the blue rubber.\n[pause]\nIt was engineered strictly to sand ink off heavy art board or thick typewriter sheets, never thin school notebooks.\n[pause]\nChildhood myth officially shattered! Hit like if that surprised you and comment how many pages you tore.",
+      "artifacts": {
+        "html": true,
+        "voice": true,
+        "srt": true,
+        "csv": false
+      },
+      "release": {
+        "tag": "short-ep08-ep08-blue-eraser-myth",
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep08-ep08-blue-eraser-myth",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep08-ep08-blue-eraser-myth/ep08-blue-eraser-myth.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep08-ep08-blue-eraser-myth/ep08-blue-eraser-myth_contact_sheet.jpg",
+        "published_at_ist": "2026-12-22 06:38:29 IST"
+      },
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep08-blue-eraser-myth.mp4",
+        "bytes": 2460024,
+        "duration_s": 29.84,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.13",
+          "tp_dbtp": "-1.93",
+          "lra": "2.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 54.42,
+          "luma_min": 44.09,
+          "luma_max": 65.38,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep08-blue-eraser-myth_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "zapier": {
+        "run_id": "run_8334782f",
+        "episode_id": "ep08",
+        "slug": "ep08-blue-eraser-myth",
+        "release_tag": "short-ep08-ep08-blue-eraser-myth",
+        "status": "finished",
+        "execution_status": "scheduled_youtube",
+        "step_waiting": "scheduled_on_youtube",
+        "resume_at_utc": "2026-12-24T14:00:00Z",
+        "resume_at_ist": "2026-12-24T19:30:00+05:30",
+        "created_at_utc": "2026-12-22T01:08:57Z",
+        "error": null,
+        "warning": "Collision in YouTube Studio (Dec 24 19:30 overlaps ep05) -> queued for reschedule to 2026-12-25 07:30 IST",
+        "published_at_utc": "2026-12-24T14:00:00Z",
+        "published_at_ist": "2026-12-24T19:30:00+05:30",
+        "youtube_url": "https://www.youtube.com/watch?v=3GO-PxSC_lk"
       }
     },
     {
@@ -1663,245 +1906,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       }
     },
     {
-      "id": "ep04",
-      "slug": "ep04-chaiwale-ki-laal-diary",
-      "title": "The Tea Seller's Red Pocket Notebook",
-      "yt_title": "What Did the Street Vendor Hide Inside His Little Red Notebook? #shorts",
-      "status": "scheduled_youtube",
-      "publish_at_ist": "2026-12-26T19:30:00+05:30",
-      "publish_at_utc": "2026-12-26T14:00:00Z",
-      "pillar": "story",
-      "heygen_hero": false,
-      "voice_provider": "edge-tts-andrew",
-      "duration_s": 28.27,
-      "side_quest": {
-        "goal": [
-          "comment",
-          "subscribe"
-        ],
-        "hook": "Guess trap before flip + Coffee emoji comment & Subscribe bridge to 1963 rocket"
-      },
-      "facts": "",
-      "visual_mode": "custom-scene",
-      "script_preview": "Outside the train station, Sam kept a worn red diary, writing one customer's name and one dollar every night.\n[pause]\nNeighbors whispered he was tracking secret IOUs, since every single line logged just a dollar tab.\n[pause]\nThen one evening his red notebook opened on the counter, and not a single debt sat inside.\n[pause]\nHe wrote thank you beside every person who left an extra tip, buying school notebooks with every saved coin.\n[pause]\nBe honest—did you suspect him too at first? Leave a coffee cup in the comments and hit subscribe.",
-      "artifacts": {
-        "html": true,
-        "voice": true,
-        "srt": true,
-        "csv": false
-      },
-      "release": {
-        "tag": "short-ep04-ep04-chaiwale-ki-laal-diary",
-        "published": true,
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep04-ep04-chaiwale-ki-laal-diary",
-        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep04-ep04-chaiwale-ki-laal-diary/ep04-chaiwale-ki-laal-diary.mp4",
-        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep04-ep04-chaiwale-ki-laal-diary/ep04-chaiwale-ki-laal-diary_contact_sheet.jpg",
-        "published_at_ist": "2026-12-22 06:35:50 IST"
-      },
-      "qa": {
-        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep04-chaiwale-ki-laal-diary.mp4",
-        "bytes": 2242319,
-        "duration_s": 28.27,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.11",
-          "tp_dbtp": "-1.86",
-          "lra": "3.20"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 97.93,
-          "luma_min": 45.61,
-          "luma_max": 216.64,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep04-chaiwale-ki-laal-diary_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
-      "zapier": {
-        "run_id": "run_c02345b5",
-        "episode_id": "ep04",
-        "slug": "ep04-chaiwale-ki-laal-diary",
-        "release_tag": "short-ep04-ep04-chaiwale-ki-laal-diary",
-        "status": "finished",
-        "execution_status": "scheduled_youtube",
-        "step_waiting": "scheduled_on_youtube",
-        "resume_at_utc": "2026-12-26T14:00:00Z",
-        "resume_at_ist": "2026-12-26T19:30:00+05:30",
-        "created_at_utc": "2026-12-22T01:08:17Z",
-        "error": null,
-        "published_at_utc": "2026-12-26T14:00:00Z",
-        "published_at_ist": "2026-12-26T19:30:00+05:30",
-        "youtube_url": "https://www.youtube.com/watch?v=uGtT6VHQSU0"
-      }
-    },
-    {
-      "id": "ep06",
-      "slug": "ep06-thumba-cycle-rocket",
-      "title": "1963: The First Rocket Carried on a Bicycle",
-      "yt_title": "In 1963, Rocket Parts Were Carried on Bicycles & Built Inside a Church! #shorts",
-      "status": "scheduled_youtube",
-      "publish_at_ist": "2026-12-27T19:30:00+05:30",
-      "publish_at_utc": "2026-12-27T14:00:00Z",
-      "pillar": "science",
-      "heygen_hero": false,
-      "voice_provider": "edge-tts-andrew",
-      "duration_s": 34.61,
-      "side_quest": {
-        "goal": [
-          "like",
-          "comment",
-          "subscribe"
-        ],
-        "hook": "True/False disbelief hook + launch cheer tap & Subscribe bridge to Blue Eraser"
-      },
-      "facts": "",
-      "visual_mode": "custom-scene",
-      "script_preview": "Back in nineteen sixty three, rocket parts for a national space launch traveled by bicycle to a church—sounds fake, right?\n[pause]\nYet that tiny coastal fishing village had zero cranes or labs, so Vikram Sarabhai and Abdul Kalam turned a church into workspace.\n[pause]\nSitting right near Earth's magnetic equator made the site precious, so engineers wheeled Nike-Apache rocket sections on bicycles.\n[pause]\nOn November twenty first at six twenty five PM, that exact rocket roared skyward into upper space!\n[pause]\nYou do not need giant facilities to start something historic! Hit like and subscribe for tomorrow's blue eraser truth.",
-      "artifacts": {
-        "html": true,
-        "voice": true,
-        "srt": true,
-        "csv": false
-      },
-      "release": {
-        "tag": "short-ep06-ep06-thumba-cycle-rocket",
-        "published": true,
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep06-ep06-thumba-cycle-rocket",
-        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep06-ep06-thumba-cycle-rocket/ep06-thumba-cycle-rocket.mp4",
-        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep06-ep06-thumba-cycle-rocket/ep06-thumba-cycle-rocket_contact_sheet.jpg",
-        "published_at_ist": "2026-12-22 06:37:12 IST"
-      },
-      "qa": {
-        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep06-thumba-cycle-rocket.mp4",
-        "bytes": 2551952,
-        "duration_s": 34.61,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.07",
-          "tp_dbtp": "-1.76",
-          "lra": "3.20"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 59.85,
-          "luma_min": 26.52,
-          "luma_max": 122.52,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep06-thumba-cycle-rocket_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
-      "zapier": {
-        "run_id": "run_23694d61",
-        "episode_id": "ep06",
-        "slug": "ep06-thumba-cycle-rocket",
-        "release_tag": "short-ep06-ep06-thumba-cycle-rocket",
-        "status": "finished",
-        "execution_status": "scheduled_youtube",
-        "step_waiting": "scheduled_on_youtube",
-        "resume_at_utc": "2026-12-27T14:00:00Z",
-        "resume_at_ist": "2026-12-27T19:30:00+05:30",
-        "created_at_utc": "2026-12-22T01:08:37Z",
-        "error": null,
-        "published_at_utc": "2026-12-27T14:00:00Z",
-        "published_at_ist": "2026-12-27T19:30:00+05:30",
-        "youtube_url": "https://www.youtube.com/watch?v=UtXMgTR2ctc"
-      }
-    },
-    {
-      "id": "ep08",
-      "slug": "ep08-blue-eraser-myth",
-      "title": "The Blue Eraser Lie: Why It Tore Every School Notebook",
-      "yt_title": "The Blue Part of Your Eraser Was NEVER Meant for Pen Ink! #shorts",
-      "status": "scheduled_youtube",
-      "publish_at_ist": "2026-12-28T19:30:00+05:30",
-      "publish_at_utc": "2026-12-28T14:00:00Z",
-      "pillar": "science",
-      "heygen_hero": false,
-      "voice_provider": "edge-tts-andrew",
-      "duration_s": 29.84,
-      "side_quest": {
-        "goal": [
-          "like",
-          "comment"
-        ],
-        "hook": "Childhood torn-page confession + myth-busted Like ask & pages-torn comment"
-      },
-      "facts": "",
-      "visual_mode": "custom-scene",
-      "script_preview": "Ninety percent of kids believed the blue half of an eraser removed pen ink—did you tear your notebook too?\n[pause]\nThink about it: pink rubber gently lifts graphite marks, so why did the blue half rip straight through paper?\n[pause]\nReal science shows zero ink magic—manufacturers packed fine abrasive pumice grit right inside the blue rubber.\n[pause]\nIt was engineered strictly to sand ink off heavy art board or thick typewriter sheets, never thin school notebooks.\n[pause]\nChildhood myth officially shattered! Hit like if that surprised you and comment how many pages you tore.",
-      "artifacts": {
-        "html": true,
-        "voice": true,
-        "srt": true,
-        "csv": false
-      },
-      "release": {
-        "tag": "short-ep08-ep08-blue-eraser-myth",
-        "published": true,
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep08-ep08-blue-eraser-myth",
-        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep08-ep08-blue-eraser-myth/ep08-blue-eraser-myth.mp4",
-        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep08-ep08-blue-eraser-myth/ep08-blue-eraser-myth_contact_sheet.jpg",
-        "published_at_ist": "2026-12-22 06:38:29 IST"
-      },
-      "qa": {
-        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep08-blue-eraser-myth.mp4",
-        "bytes": 2460024,
-        "duration_s": 29.84,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.13",
-          "tp_dbtp": "-1.93",
-          "lra": "2.80"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 54.42,
-          "luma_min": 44.09,
-          "luma_max": 65.38,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep08-blue-eraser-myth_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
-      "zapier": {
-        "run_id": "run_8334782f",
-        "episode_id": "ep08",
-        "slug": "ep08-blue-eraser-myth",
-        "release_tag": "short-ep08-ep08-blue-eraser-myth",
-        "status": "finished",
-        "execution_status": "scheduled_youtube",
-        "step_waiting": "scheduled_on_youtube",
-        "resume_at_utc": "2026-12-28T14:00:00Z",
-        "resume_at_ist": "2026-12-28T19:30:00+05:30",
-        "created_at_utc": "2026-12-22T01:08:57Z",
-        "error": null,
-        "published_at_utc": "2026-12-28T14:00:00Z",
-        "published_at_ist": "2026-12-28T19:30:00+05:30",
-        "youtube_url": "https://www.youtube.com/watch?v=3GO-PxSC_lk"
-      }
-    },
-    {
       "id": "ep09",
       "slug": "ep09-mona-lisa-theft-1911",
       "title": "How One 1911 Thief Made the Mona Lisa World Famous",
       "yt_title": "Before This 1911 Heist, Hardly Anyone Knew the Mona Lisa! #shorts",
       "status": "ready",
-      "publish_at_ist": "2026-12-29T19:30:00+05:30",
-      "publish_at_utc": "2026-12-29T14:00:00Z",
+      "publish_at_ist": "2026-12-26T07:30:00+05:30",
+      "publish_at_utc": "2026-12-26T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
       "voice_provider": "edge-tts-andrew",
@@ -1930,7 +1941,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911.mp4",
+        "bytes": 1695460,
+        "duration_s": 32.62,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-13.96",
+          "tp_dbtp": "-1.97",
+          "lra": "1.40"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 45.78,
+          "luma_min": 35.72,
+          "luma_max": 60.39,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1939,8 +1973,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "15 Minutes a Day = 91+ Hours Gone Every Year (Real CSV Proof)",
       "yt_title": "15 Minutes of Scrolling a Day = 91+ Lost Hours a Year! (Real CSV Math) #shorts",
       "status": "ready",
-      "publish_at_ist": "2026-12-30T19:30:00+05:30",
-      "publish_at_utc": "2026-12-30T14:00:00Z",
+      "publish_at_ist": "2026-12-26T19:30:00+05:30",
+      "publish_at_utc": "2026-12-26T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
       "voice_provider": "edge-tts-andrew",
@@ -1969,7 +2003,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak.mp4",
+        "bytes": 1880380,
+        "duration_s": 35.26,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.06",
+          "tp_dbtp": "-1.98",
+          "lra": "2.00"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 43.62,
+          "luma_min": 40.79,
+          "luma_max": 47.41,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1978,12 +2035,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Do Phone Batteries Swell Up Like Pillows? (Safety Science)",
       "yt_title": "Why Your Phone Battery Swells Like a Balloon! | Lithium-Ion Safety #shorts",
       "status": "ready",
-      "publish_at_ist": "2026-12-31T19:30:00+05:30",
-      "publish_at_utc": "2026-12-31T14:00:00Z",
+      "publish_at_ist": "2026-12-27T07:30:00+05:30",
+      "publish_at_utc": "2026-12-27T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
       "voice_provider": "edge-tts-andrew",
-      "duration_s": 28.79,
+      "duration_s": 29.88,
       "side_quest": {
         "goal": [
           "like",
@@ -1996,7 +2053,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "facts": "Verified: Overcharge and heat degrade the SEI protective layer, causing liquid electrolyte decomposition and outgassing (CO2, CO, methane) trapped inside the sealed pouch cell.",
       "visual_mode": "battery_swell",
-      "script_preview": "Before the year ends, know this rule: pressing down on a swollen phone battery is a dangerous mistake.\n[pause]\nOvercharging and extreme heat slowly break down the protective SEI barrier inside the lithium cell.\n[pause]\nOnce that barrier fails, liquid electrolyte decomposes into trapped gases like carbon dioxide and methane.\n[pause]\nBecause the outer pouch stays sealed tight, trapped gas inflates your phone like a pressurized pillow.\n[pause]\nNever poke or charge a swollen cell. Hit like to warn others and subscribe for tomorrow’s New Year film.",
+      "script_preview": "Before plugging your phone in overnight, know this rule: pressing down on a swollen battery is a dangerous mistake.\n[pause]\nOvercharging and extreme heat slowly break down the protective SEI barrier inside the lithium cell.\n[pause]\nOnce that barrier fails, liquid electrolyte decomposes into trapped gases like carbon dioxide and methane.\n[pause]\nBecause the outer pouch stays sealed tight, trapped gas inflates your phone like a pressurized pillow.\n[pause]\nNever poke or charge a swollen cell. Hit like to warn others and subscribe for Dad's bicycle story next!",
       "artifacts": {
         "html": true,
         "voice": true,
@@ -2011,21 +2068,44 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep11-phone-battery-swell.mp4",
+        "bytes": 2008221,
+        "duration_s": 29.867,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.11",
+          "tp_dbtp": "-1.96",
+          "lra": "2.60"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 42.32,
+          "luma_min": 39.43,
+          "luma_max": 44.52,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep11-phone-battery-swell_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
       "id": "ep12",
       "slug": "ep12-papa-ki-purani-cycle",
-      "title": "New Year Special: Dad's Rusty Old Bicycle vs The Brand-New Car",
-      "yt_title": "Why Dad Washes His Rusty Bicycle on New Year's Morning | Story #shorts",
+      "title": "Special Story: Dad's Rusty Old Bicycle vs The Brand-New Car",
+      "yt_title": "Why Dad Washes His Rusty Old Bicycle Every Morning | Story #shorts",
       "status": "ready",
-      "publish_at_ist": "2027-01-01T19:30:00+05:30",
-      "publish_at_utc": "2027-01-01T14:00:00Z",
+      "publish_at_ist": "2026-12-27T19:30:00+05:30",
+      "publish_at_utc": "2026-12-27T14:00:00Z",
       "pillar": "story",
       "heygen_hero": true,
       "voice_provider": "edge-tts-andrew",
-      "duration_s": 29.9,
+      "duration_s": 30.3,
       "side_quest": {
         "goal": [
           "like",
@@ -2034,12 +2114,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         ],
         "mid_tag": "MIND TEST",
         "mid": "WHY WASH A RUSTY BIKE WHEN A CAR SITS OUTSIDE?",
-        "end_tag": "NEW YEAR QUEST",
-        "end": "LIKE FOR PARENTS · SUB FOR TOMORROW’S HOURGLASS MYSTERY!"
+        "end_tag": "FATHER STORY",
+        "end": "LIKE FOR PARENTS · SUB FOR HOURGLASS MYSTERY NEXT!"
       },
-      "facts": "Season 1 New Year Hero Film: Gratitude over status—remembering every mile that funded education when the shiny milestone arrives.",
+      "facts": "Hero Feature Film: Gratitude over status—remembering every mile that funded education when the shiny milestone arrives.",
       "visual_mode": "moral_cycle",
-      "script_preview": "Everyone stared on New Year's morning as Dad washed his twenty-year-old bicycle instead of his brand-new car.\n[pause]\nHis son laughed and asked why anyone would scrub chipped paint while a shiny sedan sat unlocked nearby.\n[pause]\nDad wiped the handlebars gently and recalled pedaling twelve rainy miles every dawn before buses ever reached their lane.\n[pause]\nThat creaking steel frame paid every tuition bill that eventually put the shiny car keys in his hand.\n[pause]\nNever outgrow what carried you uphill first. Like for hardworking parents and subscribe for Hourglass Physics next!",
+      "script_preview": "Everyone stared early one freezing morning as Dad washed his twenty-year-old bicycle instead of his brand-new car.\n[pause]\nHis son laughed and asked why anyone would scrub chipped paint while a shiny sedan sat unlocked nearby.\n[pause]\nDad wiped the handlebars gently and recalled pedaling twelve rainy miles every dawn before buses ever reached their lane.\n[pause]\nThat creaking steel frame paid every tuition bill that eventually put the shiny car keys in his hand.\n[pause]\nNever outgrow what carried you uphill first. Like for hardworking parents and subscribe for Hourglass Physics next!",
       "artifacts": {
         "html": true,
         "voice": true,
@@ -2054,7 +2134,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep12-papa-ki-purani-cycle.mp4",
+        "bytes": 2998356,
+        "duration_s": 30.3,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.08",
+          "tp_dbtp": "-1.99",
+          "lra": "2.50"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 47.94,
+          "luma_min": 45.09,
+          "luma_max": 50.88,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep12-papa-ki-purani-cycle_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -2063,8 +2166,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Hourglass Sand Never Slows Down While Water Does",
       "yt_title": "Why Hourglass Sand Flows at a Constant Speed! (Janssen Effect) #shorts",
       "status": "ready",
-      "publish_at_ist": "2027-01-02T19:30:00+05:30",
-      "publish_at_utc": "2027-01-02T14:00:00Z",
+      "publish_at_ist": "2026-12-28T07:30:00+05:30",
+      "publish_at_utc": "2026-12-28T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
       "voice_provider": "edge-tts-andrew",
@@ -2106,8 +2209,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Did You Just Yawn Reading That Word? Brain Mirror Science!",
       "yt_title": "Why Seeing Someone Yawn Forces Your Brain to Copy It! #shorts",
       "status": "ready",
-      "publish_at_ist": "2027-01-03T19:30:00+05:30",
-      "publish_at_utc": "2027-01-03T14:00:00Z",
+      "publish_at_ist": "2026-12-28T19:30:00+05:30",
+      "publish_at_utc": "2026-12-28T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
       "voice_provider": "edge-tts-andrew",
@@ -2148,8 +2251,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Airplane Meals Taste Bland at 35,000 Feet (Except One Drink!)",
       "yt_title": "Why Airplane Food Tastes Bland at 35,000 Feet — Except Tomato Juice! #shorts",
       "status": "ready",
-      "publish_at_ist": "2027-01-04T19:30:00+05:30",
-      "publish_at_utc": "2027-01-04T14:00:00Z",
+      "publish_at_ist": "2026-12-29T07:30:00+05:30",
+      "publish_at_utc": "2026-12-29T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
       "voice_provider": "edge-tts-andrew",
@@ -2190,8 +2293,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Only the Red Ghost Actually Chases You in Pac-Man!",
       "yt_title": "Only RED Chases You! The Genius AI Secret of All 4 Pac-Man Ghosts #shorts",
       "status": "ready",
-      "publish_at_ist": "2027-01-05T19:30:00+05:30",
-      "publish_at_utc": "2027-01-05T14:00:00Z",
+      "publish_at_ist": "2026-12-29T19:30:00+05:30",
+      "publish_at_utc": "2026-12-29T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
       "voice_provider": "edge-tts-andrew",
@@ -2233,8 +2336,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "The Half Lunchbox Kid Who Bought Every Student Hot Meals",
       "yt_title": "The Kid Who Never Opened His Lunchbox — What Happened 12 Years Later | Story #shorts",
       "status": "ready",
-      "publish_at_ist": "2027-01-06T19:30:00+05:30",
-      "publish_at_utc": "2027-01-06T14:00:00Z",
+      "publish_at_ist": "2026-12-30T07:30:00+05:30",
+      "publish_at_utc": "2026-12-30T02:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
       "voice_provider": "edge-tts-andrew",
@@ -2275,8 +2378,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why 5 GHz Wi-Fi Dies Behind One Wall While 2.4 GHz Reaches",
       "yt_title": "2.4 GHz vs 5 GHz Wi-Fi: Why Brick Walls Kill Fast Signal! #shorts",
       "status": "ready",
-      "publish_at_ist": "2027-01-07T19:30:00+05:30",
-      "publish_at_utc": "2027-01-07T14:00:00Z",
+      "publish_at_ist": "2026-12-30T19:30:00+05:30",
+      "publish_at_utc": "2026-12-30T14:00:00Z",
       "pillar": "mind_game",
       "heygen_hero": false,
       "voice_provider": "edge-tts-andrew",
@@ -2317,8 +2420,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Giant Industrial Pipes NEVER Go Straight (U-Loop Engineering)",
       "yt_title": "Why Factory & Pipeline Tubes Have Giant U-Bends Instead of Going Straight! #shorts",
       "status": "ready",
-      "publish_at_ist": "2027-01-08T19:30:00+05:30",
-      "publish_at_utc": "2027-01-08T14:00:00Z",
+      "publish_at_ist": "2026-12-31T07:30:00+05:30",
+      "publish_at_utc": "2026-12-31T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
       "voice_provider": "edge-tts-andrew",
@@ -2358,13 +2461,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep20-identical-twins-fingerprints",
       "title": "Identical Twins Share 100% DNA — So Why Not Fingerprints?",
       "yt_title": "Identical Twins Have 100% Exact DNA — Why Never Identical Fingerprints? #shorts",
-      "status": "planned",
-      "publish_at_ist": "2027-01-09T19:30:00+05:30",
-      "publish_at_utc": "2027-01-09T14:00:00Z",
+      "status": "ready",
+      "publish_at_ist": "2026-12-31T19:30:00+05:30",
+      "publish_at_utc": "2026-12-31T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
-      "duration_s": null,
+      "voice_provider": "edge-tts-andrew",
+      "duration_s": 31.93,
       "side_quest": {
         "goal": [
           "like",
@@ -2377,11 +2480,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "facts": "Verified: Monozygotic twins share DNA, yet fingerprints form at ~13–19 weeks gestation shaped by micro-variations in amniotic fluid flow, blood pressure, and umbilical contact against fetal volar pads.",
       "visual_mode": "twin_fingerprint",
-      "script_preview": "Identical TWINS share 100% DNA—yet ZERO MATCHING FINGERPRINTS! | Genes draw general PATTERNS—never millimeter-exact LINES! | Weeks 13–19 in the WOMB shape unique ridges via FLUID FORCE! | Every tiny tilt stamps patterns NEVER REPEATED IN HISTORY! | Even CLONES differ! DOUBLE-TAP & TAG a TWIN or LOOKALIKE!",
+      "script_preview": "Even when identical twins share one hundred percent of their DNA code, not one fingerprint matches cleanly.\n[pause]\nYour DNA supplies general skin instructions, not a strict millimeter blueprint for every looping fingertip ridge.\n[pause]\nBetween thirteen and nineteen weeks in the womb, tiny pressure ripples push against delicate fetal finger pads.\n[pause]\nTiny shifts in cord touch, amniotic fluid current, and hand position permanently stamp one-of-a-kind friction swirls.\n[pause]\nNot even clones could match prints! Double-tap for biology and tag your twin or closest lookalike below.",
       "artifacts": {
-        "html": false,
-        "voice": false,
-        "srt": false,
+        "html": true,
+        "voice": true,
+        "srt": true,
         "csv": false
       },
       "release": {
@@ -2400,13 +2503,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep21-uk-halftime-tea-surge",
       "title": "Why Britain Needs Hidden Mountain Hydro Dams for TV Halftimes!",
       "yt_title": "TV Pickup: What Happens to the UK's Power Grid at Halftime! #shorts",
-      "status": "planned",
-      "publish_at_ist": "2027-01-10T19:30:00+05:30",
-      "publish_at_utc": "2027-01-10T14:00:00Z",
+      "status": "ready",
+      "publish_at_ist": "2027-01-01T07:30:00+05:30",
+      "publish_at_utc": "2027-01-01T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
-      "duration_s": null,
+      "voice_provider": "edge-tts-andrew",
+      "duration_s": 33.89,
       "side_quest": {
         "goal": [
           "like",
@@ -2419,11 +2522,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "facts": "Verified: UK \"TV Pickup\" sees sudden grid spikes when millions boil 2.5–3 kW electric kettles simultaneously at commercial/halftime breaks; the 1990 World Cup semifinal hit a ~2,800 MW surge, cushioned by fast pumped-storage plants like Dinorwig spinning up in <16 seconds.",
       "visual_mode": "uk_halftime_grid",
-      "script_preview": "Halftime whistles in BRITAIN trigger a sudden NATIONAL GRID ALERT! | MILLIONS flip 3 kW ELECTRIC KETTLES on at the EXACT SECOND! | 1990 World Cup halftime hit a massive 2,800 MEGAWATT SPIKE! | Wales’s mountain HYDRO DAM floods turbines in UNDER 16 SECONDS! | A MOUNTAIN DAM just for HOT TEA! SUB for WATER COMPUTER next!",
+      "script_preview": "When the referee blows halftime during a major football match in Britain, national power operators brace immediately.\n[pause]\nMillions jump off the couch simultaneously to flip on three-kilowatt electric kettles—called a TV pickup.\n[pause]\nDuring the nineteen-ninety World Cup semifinal, demand surged two thousand eight hundred megawatts within minutes!\n[pause]\nTo prevent rolling blackouts, engineers unlock Wales’s Dinorwig hollow mountain dam, blasting hydro turbines in under sixteen seconds!\n[pause]\nAll that mountain engineering just so everyone gets tea before the second half! Subscribe for a real 1949 water computer.",
       "artifacts": {
-        "html": false,
-        "voice": false,
-        "srt": false,
+        "html": true,
+        "voice": true,
+        "srt": true,
         "csv": false
       },
       "release": {
@@ -2442,13 +2545,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep22-aryabhata-zero-binary",
       "title": "How One Missing Digit Built Every Phone & AI Model Today",
       "yt_title": "How Zero Unlocked Place Value & Binary Computing Centuries Ago #shorts",
-      "status": "planned",
-      "publish_at_ist": "2027-01-11T19:30:00+05:30",
-      "publish_at_utc": "2027-01-11T14:00:00Z",
+      "status": "ready",
+      "publish_at_ist": "2027-01-01T19:30:00+05:30",
+      "publish_at_utc": "2027-01-01T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
-      "duration_s": null,
+      "voice_provider": "edge-tts-andrew",
+      "duration_s": 33.05,
       "side_quest": {
         "goal": [
           "like",
@@ -2461,11 +2564,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "facts": "Verified: Aryabhata’s 499 CE place-value framework and Brahmagupta’s 628 CE zero rules unlocked compact positional math—centuries later echoed in binary 0/1 logic gates.",
       "visual_mode": "zero_scroll",
-      "script_preview": "Try coding ONE APP without ANY SYMBOL FOR ZERO anywhere! | Roman NUMERALS lacked zero, turning math into GIANT PUZZLES! | ARYABHATA’S 499 CE columns + BRAHMAGUPTA’S zero unlocked POSITIONAL MATH! | Every chip transistor flickers OFF and ON using ZERO and ONE! | From INK SCROLL to SILICON! LIKE & catch WATER COMPUTER next!",
+      "script_preview": "Imagine programming an entire computer screen without ever owning a symbol for nothing inside any number column.\n[pause]\nOld Roman numerals had no zero placeholder, turning simple multi-digit multiplication into slow chalkboard headaches.\n[pause]\nIn four ninety-nine CE Aryabhata organized place-value columns, and Brahmagupta wrote formal arithmetic rules in six twenty-eight.\n[pause]\nThose positional placeholders gave math the compactness leading to zero-and-one logic gates inside your device right now.\n[pause]\nOne quiet math idea quietly runs the internet. Tap like and wait till tomorrow’s water-powered computer!",
       "artifacts": {
-        "html": false,
-        "voice": false,
-        "srt": false,
+        "html": true,
+        "voice": true,
+        "srt": true,
         "csv": false
       },
       "release": {
@@ -2484,13 +2587,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep23-1949-water-computer",
       "title": "In 1949 an Engineer Simulated a Whole Economy Using Water Tanks!",
       "yt_title": "MONIAC: The 1949 Computer Made of Plastic Water Tanks That Predicted Economics! #shorts",
-      "status": "planned",
-      "publish_at_ist": "2027-01-12T19:30:00+05:30",
-      "publish_at_utc": "2027-01-12T14:00:00Z",
+      "status": "ready",
+      "publish_at_ist": "2027-01-02T07:30:00+05:30",
+      "publish_at_utc": "2027-01-02T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
-      "duration_s": null,
+      "voice_provider": "edge-tts-andrew",
+      "duration_s": 33.86,
       "side_quest": {
         "goal": [
           "like",
@@ -2503,11 +2606,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "facts": "Verified: Built in 1949 by economist/engineer Bill Phillips at the LSE for ~£400, MONIAC used colored water flows, sluice gates, tanks, and floats to solve macroeconomic differential equations accurately (~2% error).",
       "visual_mode": "water_computer",
-      "script_preview": "Zero CHIPS—a 1949 engineer ran an ECONOMY on COLORED WATER! | Built in 1949 at LSE for ~£400: meet the MONIAC hydraulic computer! | Pumped WATER tracked TAXES, EXPORTS, and SAVINGS simultaneously! | Mechanical FLOATS solved differential equations within ~2% ACCURACY! | Real LIQUID ASSETS! LIKE & SUB to OUTRUN THE NIGHT tomorrow!",
+      "script_preview": "Before microchips even existed, one engineer simulated an entire country’s economy using garden hoses and water tanks.\n[pause]\nWait until you see MONIAC, hand-built in nineteen forty-nine at the London School of Economics for roughly four hundred pounds.\n[pause]\nAs dyed water flowed down tubes, valves modeled tax hikes while upper tanks mirrored spending, savings, and imports.\n[pause]\nFloating pointers plotted full macroeconomic curves within roughly two percent accuracy without a single line of software.\n[pause]\nTalk about a liquid economy literally overflowing! Subscribe to outrun the setting sun tomorrow in a jet.",
       "artifacts": {
-        "html": false,
-        "voice": false,
-        "srt": false,
+        "html": true,
+        "voice": true,
+        "srt": true,
         "csv": false
       },
       "release": {
@@ -2526,13 +2629,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep24-why-sky-blue-not-violet",
       "title": "Wait—If Violet Scatters More Than Blue, Why Isn’t the Sky Purple?",
       "yt_title": "Why the Sky Isn’t Violet (Even Though Violet Scatters Way More!) #shorts",
-      "status": "planned",
-      "publish_at_ist": "2027-01-13T19:30:00+05:30",
-      "publish_at_utc": "2027-01-13T14:00:00Z",
+      "status": "ready",
+      "publish_at_ist": "2027-01-02T19:30:00+05:30",
+      "publish_at_utc": "2027-01-02T14:00:00Z",
       "pillar": "mind_game",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
-      "duration_s": null,
+      "voice_provider": "edge-tts-andrew",
+      "duration_s": 31.86,
       "side_quest": {
         "goal": [
           "like",
@@ -2545,11 +2648,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "facts": "Verified: Rayleigh scattering varies as 1/λ^4 so violet (~400nm) scatters stronger than blue (~450nm), yet solar irradiance emits less violet and human S/M/L cones respond strongly to sky light as desaturated blue + white.",
       "visual_mode": "sky_scatter",
-      "script_preview": "Textbooks skip THIS: VIOLET actually scatters MORE than BLUE! | Short VIOLET light scatters ~10x STRONGER than red sunbeams! | So why NO PURPLE SKY?! Check the SUN and your OWN CONES! | Sunlight carries less VIOLET, and EYE CONES trigger strong BLUE + WHITE! | Your EYES tint the sky BLUE! DOUBLE-TAP & COMMENT below!",
+      "script_preview": "Every science quiz repeats that blue scatters most in daylight—except physics actually says violet scatters way harder!\n[pause]\nShort violet waves bounce almost ten times more strongly off nitrogen air molecules than long red rays.\n[pause]\nSo why doesn’t our noon sky glow bright purple instead of crisp blue? Look straight inside your retina.\n[pause]\nOur Sun beams out far less violet initially, and human photoreceptor cones trigger brightly in sky blue mixed with green-red white.\n[pause]\nYou literally wear custom optical filters from birth! Double-tap and comment violet or blue below.",
       "artifacts": {
-        "html": false,
-        "voice": false,
-        "srt": false,
+        "html": true,
+        "voice": true,
+        "srt": true,
         "csv": false
       },
       "release": {
@@ -2568,13 +2671,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep25-late-night-cab-driver",
       "title": "Why the Midnight Cab Driver Turned His Meter Off for 45 Minutes",
       "yt_title": "He Kept His Passenger Waiting 45 Mins With Meter Off — Then She Saw Why | Story #shorts",
-      "status": "planned",
-      "publish_at_ist": "2027-01-14T19:30:00+05:30",
-      "publish_at_utc": "2027-01-14T14:00:00Z",
+      "status": "ready",
+      "publish_at_ist": "2027-01-03T07:30:00+05:30",
+      "publish_at_utc": "2027-01-03T02:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
-      "duration_s": null,
+      "voice_provider": "edge-tts-andrew",
+      "duration_s": 31.62,
       "side_quest": {
         "goal": [
           "like",
@@ -2587,11 +2690,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "facts": "Season 1 Story: Quiet everyday integrity in late-night city transit when vulnerability calls for empathy first.",
       "visual_mode": "moral_auto",
-      "script_preview": "At 11:30 PM outside the ER, her CAB halted 45 MINS—with METER OFF! | Annoyed at first, she stepped closer and saw an EMPTY WALKER. | He had escorted an 82-YR-OLD VET all the way to CHECK-IN! | He switched his METER OFF so nobody paid for his KINDNESS! | Goodness runs LATE SHIFTS quietly! HIT LIKE & COMMENT RESPECT!",
+      "script_preview": "When Elena’s midnight cab sat parked outside a hospital lobby for forty-five minutes, she nearly cancelled the ride.\n[pause]\nInstead of honking or leaving her stranded, she checked the front passenger seat—and noticed an empty walker.\n[pause]\nHer previous passenger was an eighty-two-year-old veteran with no family nearby, struggling to find his clinic registration desk.\n[pause]\nThe driver flipped his fare meter completely off so nobody paid a cent while he gently waited until nurses arrived.\n[pause]\nNever judge an untold delay too quickly. Hit like for every quiet hero working night shifts around us.",
       "artifacts": {
-        "html": false,
-        "voice": false,
-        "srt": false,
+        "html": true,
+        "voice": true,
+        "srt": true,
         "csv": false
       },
       "release": {
@@ -2611,11 +2714,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Can a Normal Passenger Jet Outrun Sunset Forever? (Exact Latitude Math)",
       "yt_title": "Can an Airplane Outrun Sunset? Yes—At 60° Latitude! (Earth Speed Math) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-15T19:30:00+05:30",
-      "publish_at_utc": "2027-01-15T14:00:00Z",
+      "publish_at_ist": "2027-01-03T19:30:00+05:30",
+      "publish_at_utc": "2027-01-03T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -2653,11 +2756,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "How a Tiny Steel Nail Sinks While a 50,000-Ton Ship Floats",
       "yt_title": "Steel Nail Sinks vs 50,000-Ton Steel Ship Floats — Archimedes Explained! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-16T19:30:00+05:30",
-      "publish_at_utc": "2027-01-16T14:00:00Z",
+      "publish_at_ist": "2027-01-04T07:30:00+05:30",
+      "publish_at_utc": "2027-01-04T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -2695,11 +2798,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Every Banana Curves Upward Instead of Hanging Straight",
       "yt_title": "Why Bananas Grow Upside-Down Toward the Sun (Negative Geotropism) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-17T19:30:00+05:30",
-      "publish_at_utc": "2027-01-17T14:00:00Z",
+      "publish_at_ist": "2027-01-04T19:30:00+05:30",
+      "publish_at_utc": "2027-01-04T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -2737,11 +2840,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Dropping a Magnet Through Copper Looks Like Fake Zero Gravity!",
       "yt_title": "Lenz's Law Slow-Mo: Why Copper Brakes a Falling Magnet Without Touching It! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-18T19:30:00+05:30",
-      "publish_at_utc": "2027-01-18T14:00:00Z",
+      "publish_at_ist": "2027-01-05T07:30:00+05:30",
+      "publish_at_utc": "2027-01-05T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -2779,11 +2882,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "The Tiny Chemical Gas Weapon Hidden Inside Every Onion",
       "yt_title": "Why Cutting One Onion Turns Your Eyes Into Fountains! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-19T19:30:00+05:30",
-      "publish_at_utc": "2027-01-19T14:00:00Z",
+      "publish_at_ist": "2027-01-05T19:30:00+05:30",
+      "publish_at_utc": "2027-01-05T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -2821,11 +2924,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "What Was Stitched Inside a $5 Secondhand Winter Coat Lining",
       "yt_title": "He Paid $5 for an Old Jacket — What Was Sewn Inside Changed Everything | Story #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-20T19:30:00+05:30",
-      "publish_at_utc": "2027-01-20T14:00:00Z",
+      "publish_at_ist": "2027-01-06T07:30:00+05:30",
+      "publish_at_utc": "2027-01-06T02:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -2863,11 +2966,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why the World Never Flashes Black When Your Eyelids Shut",
       "yt_title": "Your Lids Never Meet in Darkness: How Your Brain Edits Out Every Blink! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-21T19:30:00+05:30",
-      "publish_at_utc": "2027-01-21T14:00:00Z",
+      "publish_at_ist": "2027-01-06T19:30:00+05:30",
+      "publish_at_utc": "2027-01-06T14:00:00Z",
       "pillar": "mind_game",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -2905,11 +3008,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Ancient 3,000-Year-Old Tomb Honey Is Still Perfectly Safe to Eat",
       "yt_title": "Why Natural Honey Never Spoils Even After 3,000 Years! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-22T19:30:00+05:30",
-      "publish_at_utc": "2027-01-22T14:00:00Z",
+      "publish_at_ist": "2027-01-07T07:30:00+05:30",
+      "publish_at_utc": "2027-01-07T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -2947,11 +3050,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "The Genius Life-Saving Geometry Reason Street Manhole Covers Are Round",
       "yt_title": "Why Square Street Covers Fall Down the Hole (Constant-Width Geometry) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-23T19:30:00+05:30",
-      "publish_at_utc": "2027-01-23T14:00:00Z",
+      "publish_at_ist": "2027-01-07T19:30:00+05:30",
+      "publish_at_utc": "2027-01-07T14:00:00Z",
       "pillar": "mind_game",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -2989,11 +3092,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "How a Falling Cat Rotates Midair Without Violating Physics!",
       "yt_title": "How Cats Twist 180° Midair With Nothing to Push Against! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-24T19:30:00+05:30",
-      "publish_at_utc": "2027-01-24T14:00:00Z",
+      "publish_at_ist": "2027-01-08T07:30:00+05:30",
+      "publish_at_utc": "2027-01-08T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3031,11 +3134,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Wait—Mirrors Don’t Flip Left & Right! Here’s What Actually Flips!",
       "yt_title": "Mirrors NEVER Flip Left & Right — They Flip Front & Back (Z-Axis)! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-25T19:30:00+05:30",
-      "publish_at_utc": "2027-01-25T14:00:00Z",
+      "publish_at_ist": "2027-01-08T19:30:00+05:30",
+      "publish_at_utc": "2027-01-08T14:00:00Z",
       "pillar": "mind_game",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3073,11 +3176,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "How to Spot Real Planets in the Night Sky in 3 Seconds!",
       "yt_title": "Why Stars Twinkle While Planets Shine Steady (3-Second Night Sky Trick) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-26T19:30:00+05:30",
-      "publish_at_utc": "2027-01-26T14:00:00Z",
+      "publish_at_ist": "2027-01-09T07:30:00+05:30",
+      "publish_at_utc": "2027-01-09T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3116,11 +3219,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "$5 a Day vs 10-Year Compounding (3,650-Row Real CSV Proof!)",
       "yt_title": "$5/Day for 10 Years: Cash Jar vs 12% Compound (Real 3,650-Row CSV!) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-27T19:30:00+05:30",
-      "publish_at_utc": "2027-01-27T14:00:00Z",
+      "publish_at_ist": "2027-01-09T19:30:00+05:30",
+      "publish_at_utc": "2027-01-09T14:00:00Z",
       "pillar": "csv_math",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3158,11 +3261,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Inside Every Popcorn Kernel Is a 135 PSI Steam Bomb!",
       "yt_title": "Why Popcorn Explodes Inside-Out at 180°C (While Sweet Corn Burns) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-28T19:30:00+05:30",
-      "publish_at_utc": "2027-01-28T14:00:00Z",
+      "publish_at_ist": "2027-01-10T07:30:00+05:30",
+      "publish_at_utc": "2027-01-10T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3200,11 +3303,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why the Eiffel Tower Grows 6 Inches Taller Every July!",
       "yt_title": "Why the Eiffel Tower Shrinks in Winter & Grows 15 cm in Summer! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-29T19:30:00+05:30",
-      "publish_at_utc": "2027-01-29T14:00:00Z",
+      "publish_at_ist": "2027-01-10T19:30:00+05:30",
+      "publish_at_utc": "2027-01-10T14:00:00Z",
       "pillar": "mind_game",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3242,11 +3345,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Mosquito Bites Don’t Hurt Until Long After She Flies Away",
       "yt_title": "Why You Never Feel a Mosquito Bite Until Hours Later! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-30T19:30:00+05:30",
-      "publish_at_utc": "2027-01-30T14:00:00Z",
+      "publish_at_ist": "2027-01-11T07:30:00+05:30",
+      "publish_at_utc": "2027-01-11T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3281,14 +3384,14 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     {
       "id": "ep42",
       "slug": "ep42-jan-finale-blank-cheque",
-      "title": "Jan Finale: Grandma’s Blank Checkbook & What Moves Into Feb Season 2",
-      "yt_title": "Grandma's Blank Checkbook Twist + Feb Season 2 Unlocked! | Finale #shorts",
+      "title": "Mid-Series Milestone: Grandma's Blank Checkbook & What Moves Into Wave 2",
+      "yt_title": "Grandma's Blank Checkbook Twist + Wave 2 Unlocked! | Story #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-01-31T19:30:00+05:30",
-      "publish_at_utc": "2027-01-31T14:00:00Z",
+      "publish_at_ist": "2027-01-11T19:30:00+05:30",
+      "publish_at_utc": "2027-01-11T14:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3297,12 +3400,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         ],
         "mid_tag": "SEASON 2 READY",
         "mid": "BRIDGE TEETH, 320X240 GRAPHICS OR SNOWBALL EARTH NEXT?",
-        "end_tag": "SUB FOR FEB 1",
-        "end": "COMMENT YOUR TOP TOPIC · SUB NOW FOR SEASON 2 TOMORROW!"
+        "end_tag": "WAVE 2 VOTE!",
+        "end": "COMMENT YOUR TOP TOPIC · SUB NOW FOR WAVE 2 NEXT!"
       },
-      "facts": "Season 1 Finale: Bridging 32 January episodes into 28 all-new February 2027 Season 2 engineering, outlier, and story films.",
+      "facts": "Wave 1 Finale: Bridging 43 Wave 1 episodes into 28 all-new Wave 2 engineering, outlier, and story films.",
       "visual_mode": "moral_finale",
-      "script_preview": "JANUARY FINALE: Maya found GRANDMA’S signed BLANK CHECK waiting! | Grandma’s margin note read: WRITE YOUR BIGGEST LESSON, NOT CASH! | Thirty-one tiny daily lessons quietly turned into lasting COURAGE! | She saved the check—and launched 28 BRAND-NEW FEBRUARY EPISODES! | SEASON 2 drops TOMORROW! COMMENT next pick & SUBSCRIBE NOW!",
+      "script_preview": "MID-SERIES FINALE: Maya found GRANDMA’S signed BLANK CHECK waiting! | Grandma’s margin note read: WRITE YOUR BIGGEST LESSON, NOT CASH! | Weekly tiny lessons quietly turned into lasting COURAGE! | She saved the check—and launched 28 BRAND-NEW WAVE 2 EPISODES! | WAVE 2 drops NEXT! COMMENT next pick & SUBSCRIBE NOW!",
       "artifacts": {
         "html": false,
         "voice": false,
@@ -3323,11 +3426,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     {
       "id": "ep43",
       "slug": "ep43-feb-opener-morning-express",
-      "title": "Feb Season 2 Hero: The Last Empty Seat on the 7 AM Commuter Train",
-      "yt_title": "Why He Stood 40 Minutes By an Empty Train Seat | Season 2 Hero Story #shorts",
+      "title": "Wave 2 Hero: The Last Empty Seat on the 7 AM Commuter Train",
+      "yt_title": "Why He Stood 40 Minutes By an Empty Train Seat | Hero Story #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-01T19:30:00+05:30",
-      "publish_at_utc": "2027-02-01T14:00:00Z",
+      "publish_at_ist": "2027-01-12T07:30:00+05:30",
+      "publish_at_utc": "2027-01-12T02:00:00Z",
       "pillar": "story",
       "heygen_hero": true,
       "voice_provider": "heygen-swap-target",
@@ -3340,12 +3443,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         ],
         "mid_tag": "MORNING CHECK",
         "mid": "WOULD YOU TAKE THE LAST SEAT OR CHECK WHO STOOD FIRST?",
-        "end_tag": "SEASON 2 HERO",
+        "end_tag": "WAVE 2 HERO",
         "end": "LIKE FOR QUIET EMPATHY · SUB FOR BRIDGE TEETH TOMORROW!"
       },
       "facts": "Season 2 Opening Hero Film: Quiet decency and observant empathy during morning rush hour.",
       "visual_mode": "moral_bench",
-      "script_preview": "FEBRUARY OPENER: one last EMPTY SEAT left on the 7 AM train! | Exhausted after night shifts, Ethan reached for it—then FROZE. | Just two rows back, a NURSE on CRUTCHES hid a bandaged ankle. | He insisted she sit—holding the rail comfortably for 40 MINUTES. | SEASON 2 BEGINS! LIKE & SUB for WHY BRIDGES HAVE TEETH tomorrow!",
+      "script_preview": "WAVE TWO OPENER: one last EMPTY SEAT left on the 7 AM train! | Exhausted after night shifts, Ethan reached for it—then FROZE. | Just two rows back, a NURSE on CRUTCHES hid a bandaged ankle. | He insisted she sit—holding the rail comfortably for 40 MINUTES. | WAVE 2 BEGINS! LIKE & SUB for WHY BRIDGES HAVE TEETH next!",
       "artifacts": {
         "html": false,
         "voice": false,
@@ -3369,11 +3472,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Giant Bridges Have Interlocking Steel Teeth Across the Road!",
       "yt_title": "Why Bridges Have Metal Finger Joints (Without These, Highways Snap!) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-02T19:30:00+05:30",
-      "publish_at_utc": "2027-02-02T14:00:00Z",
+      "publish_at_ist": "2027-01-12T19:30:00+05:30",
+      "publish_at_utc": "2027-01-12T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3411,11 +3514,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Nintendo 64 Games Look Blurrier Than PlayStation (Only 4 KB Secret!)",
       "yt_title": "Why N64 Looks So Blurry (320x240 + 4 KB Cache + 3-Point Filter) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-03T19:30:00+05:30",
-      "publish_at_utc": "2027-02-03T14:00:00Z",
+      "publish_at_ist": "2027-01-13T07:30:00+05:30",
+      "publish_at_utc": "2027-01-13T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3453,11 +3556,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "The Broken Umbrella That Walked Three Strangers Home Safely",
       "yt_title": "The Torn Bus-Stop Umbrella & Three Quiet Miles | Story #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-04T19:30:00+05:30",
-      "publish_at_utc": "2027-02-04T14:00:00Z",
+      "publish_at_ist": "2027-01-13T19:30:00+05:30",
+      "publish_at_utc": "2027-01-13T14:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3495,11 +3598,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "How Tiny Ancient Ocean Life Almost Froze Earth Solid!",
       "yt_title": "Plant Apocalypse: How Oxygen Caused the Longest Ice Age on Earth! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-05T19:30:00+05:30",
-      "publish_at_utc": "2027-02-05T14:00:00Z",
+      "publish_at_ist": "2027-01-14T07:30:00+05:30",
+      "publish_at_utc": "2027-01-14T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3537,11 +3640,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "How a 750-Year-Old Carved Stone Wheel Still Tells Exact Time Today!",
       "yt_title": "Konark Sun Temple Wheel: A 1250 CE Stone Clock Accurate Today! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-06T19:30:00+05:30",
-      "publish_at_utc": "2027-02-06T14:00:00Z",
+      "publish_at_ist": "2027-01-14T19:30:00+05:30",
+      "publish_at_utc": "2027-01-14T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3579,11 +3682,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Airliner Tires Take 200 PSI Nitrogen — Plus Self-Deflating Plugs!",
       "yt_title": "Why Airplane Tires Don’t Blow Up Landing at 170 MPH (200 PSI + Nitrogen) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-07T19:30:00+05:30",
-      "publish_at_utc": "2027-02-07T14:00:00Z",
+      "publish_at_ist": "2027-01-15T07:30:00+05:30",
+      "publish_at_utc": "2027-01-15T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3621,11 +3724,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Grandma’s Hand-Copied Cookbook Had Two Totally Different Handwritings",
       "yt_title": "What She Found Written in the Margins of an Old Cookbook | Story #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-08T19:30:00+05:30",
-      "publish_at_utc": "2027-02-08T14:00:00Z",
+      "publish_at_ist": "2027-01-15T19:30:00+05:30",
+      "publish_at_utc": "2027-01-15T14:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3663,11 +3766,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "The Exact Enzyme Rust Turning Cut Apples Brown — And How Lemon Stops It",
       "yt_title": "Why Apples Turn Brown When Cut — And Why Lemon Juice Stops It! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-09T19:30:00+05:30",
-      "publish_at_utc": "2027-02-09T14:00:00Z",
+      "publish_at_ist": "2027-01-16T07:30:00+05:30",
+      "publish_at_utc": "2027-01-16T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3705,11 +3808,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Count Seconds After Lightning—Why Every 5 Seconds = 1 Mile!",
       "yt_title": "How to Measure Any Lightning Bolt’s Exact Distance With 5-Second Math! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-10T19:30:00+05:30",
-      "publish_at_utc": "2027-02-10T14:00:00Z",
+      "publish_at_ist": "2027-01-16T19:30:00+05:30",
+      "publish_at_utc": "2027-01-16T14:00:00Z",
       "pillar": "mind_game",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3747,11 +3850,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Chili Peppers Aren’t Actually Hot—They Trick Your 43°C Pain Sensor!",
       "yt_title": "Why Chili Feels Like Literal Fire (Capsaicin Hacks Your TRPV1 Nerve!) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-11T19:30:00+05:30",
-      "publish_at_utc": "2027-02-11T14:00:00Z",
+      "publish_at_ist": "2027-01-17T07:30:00+05:30",
+      "publish_at_utc": "2027-01-17T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3789,11 +3892,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why 400-Year-Old Cathedral Windows Are Thick at the Bottom (Not Liquid!)",
       "yt_title": "Is Glass Actually a Slow Liquid? Why Old Windows Are Thick at the Base! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-12T19:30:00+05:30",
-      "publish_at_utc": "2027-02-12T14:00:00Z",
+      "publish_at_ist": "2027-01-17T19:30:00+05:30",
+      "publish_at_utc": "2027-01-17T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3831,11 +3934,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Landing Near the Moon’s South Pole for Less Than One Blockbuster ($75M)",
       "yt_title": "How ISRO Landed on the Moon’s South Pole for Just $75 Million! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-13T19:30:00+05:30",
-      "publish_at_utc": "2027-02-13T14:00:00Z",
+      "publish_at_ist": "2027-01-18T07:30:00+05:30",
+      "publish_at_utc": "2027-01-18T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3873,11 +3976,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "10 Pages a Day = How Many Books in 1 Year? (365-Row Real CSV Proof!)",
       "yt_title": "10 Pages Every Morning for 365 Days (Verified Real CSV File!) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-14T19:30:00+05:30",
-      "publish_at_utc": "2027-02-14T14:00:00Z",
+      "publish_at_ist": "2027-01-18T19:30:00+05:30",
+      "publish_at_utc": "2027-01-18T14:00:00Z",
       "pillar": "csv_math",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3915,11 +4018,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Sound Travels 4.3x Faster Underwater — And Breaks Your Direction Sense!",
       "yt_title": "Why Whale Clicks Travel 4.3x Faster Underwater (1,480 m/s Physics!) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-15T19:30:00+05:30",
-      "publish_at_utc": "2027-02-15T14:00:00Z",
+      "publish_at_ist": "2027-01-19T07:30:00+05:30",
+      "publish_at_utc": "2027-01-19T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3957,11 +4060,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Phone Screens Survive Flat Drops — Yet Shatter on One Tiny Corner",
       "yt_title": "Why Screens Survive Flat Belly-Flops But Spiderweb on One Corner! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-16T19:30:00+05:30",
-      "publish_at_utc": "2027-02-16T14:00:00Z",
+      "publish_at_ist": "2027-01-19T19:30:00+05:30",
+      "publish_at_utc": "2027-01-19T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -3999,11 +4102,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Food Waves Stay Trapped Inside Microwave Glass With Huge Holes!",
       "yt_title": "How 2mm Door Mesh Traps Microwaves While Letting Visible Light Out! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-17T19:30:00+05:30",
-      "publish_at_utc": "2027-02-17T14:00:00Z",
+      "publish_at_ist": "2027-01-20T07:30:00+05:30",
+      "publish_at_utc": "2027-01-20T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4041,11 +4144,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why an Overnight Bus Kept Two Dusty Quarters Taped to the Dashboard",
       "yt_title": "Why Every Driver Refused Spending Two Quarters Taped Inside This Bus | Story #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-18T19:30:00+05:30",
-      "publish_at_utc": "2027-02-18T14:00:00Z",
+      "publish_at_ist": "2027-01-20T19:30:00+05:30",
+      "publish_at_utc": "2027-01-20T14:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4083,11 +4186,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Not Bones Grinding! What Actually Pops When You Crack Your Knuckles",
       "yt_title": "What Really Happens Inside Your Fingers When You Crack Your Knuckles! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-19T19:30:00+05:30",
-      "publish_at_utc": "2027-02-19T14:00:00Z",
+      "publish_at_ist": "2027-01-21T07:30:00+05:30",
+      "publish_at_utc": "2027-01-21T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4125,11 +4228,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Whole Oranges Float Like Boats — Until You Peel Them!",
       "yt_title": "Unpeeled Orange Floats vs Peeled Orange Sinks Immediately! (Why?) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-20T19:30:00+05:30",
-      "publish_at_utc": "2027-02-20T14:00:00Z",
+      "publish_at_ist": "2027-01-21T19:30:00+05:30",
+      "publish_at_utc": "2027-01-21T14:00:00Z",
       "pillar": "mind_game",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4167,11 +4270,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why the Neighborhood Baker Flipped His Porch Lamp Before 4 AM Daily",
       "yt_title": "He Kept His 4 AM Porch Lamp Lit 20 Years Even Closed — Why | Story #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-21T19:30:00+05:30",
-      "publish_at_utc": "2027-02-21T14:00:00Z",
+      "publish_at_ist": "2027-01-22T07:30:00+05:30",
+      "publish_at_utc": "2027-01-22T02:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4209,11 +4312,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Train Wheels Have NO Steering Wheel—So How Do Curves Never Derail?",
       "yt_title": "How Coned Train Wheels Automatically Steer Round Sharp Curves! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-22T19:30:00+05:30",
-      "publish_at_utc": "2027-02-22T14:00:00Z",
+      "publish_at_ist": "2027-01-22T19:30:00+05:30",
+      "publish_at_utc": "2027-01-22T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4251,11 +4354,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Salt Isn’t Warm—So How Does Sprinkling Salt Melt Frozen Roads Below Zero?",
       "yt_title": "How Cold Table Salt Forces Ice to Melt Below Zero! (Freezing Depression) #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-23T19:30:00+05:30",
-      "publish_at_utc": "2027-02-23T14:00:00Z",
+      "publish_at_ist": "2027-01-23T07:30:00+05:30",
+      "publish_at_utc": "2027-01-23T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4293,11 +4396,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why Every Plane’s “Black Box” Is Painted Neon Blaze Orange!",
       "yt_title": "Why Airplane Black Boxes Are Neon Orange — And Survive 1,100°C Fires! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-24T19:30:00+05:30",
-      "publish_at_utc": "2027-02-24T14:00:00Z",
+      "publish_at_ist": "2027-01-23T19:30:00+05:30",
+      "publish_at_utc": "2027-01-23T14:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4335,11 +4438,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Why the Locked-Out Stranger Left Two Extra Groceries Under the Porch Pot",
       "yt_title": "He Left a Spare Key Under His Porch Pot — What Came Back Moved Him | Story #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-25T19:30:00+05:30",
-      "publish_at_utc": "2027-02-25T14:00:00Z",
+      "publish_at_ist": "2027-01-24T07:30:00+05:30",
+      "publish_at_utc": "2027-01-24T02:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4377,11 +4480,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "The 12-Year Unmailed Letter Tucked Inside a Returned Paperback",
       "yt_title": "He Lent a Book 12 Years Ago — When It Returned, This Note Fell Out | Story #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-26T19:30:00+05:30",
-      "publish_at_utc": "2027-02-26T14:00:00Z",
+      "publish_at_ist": "2027-01-24T19:30:00+05:30",
+      "publish_at_utc": "2027-01-24T14:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4419,11 +4522,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "There Is 0% Lead in Pencils — And Scotch Tape Turned One Into a Nobel Prize!",
       "yt_title": "0% Lead Inside Pencils — How Scotch Tape & Graphite Won the 2010 Nobel! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-27T19:30:00+05:30",
-      "publish_at_utc": "2027-02-27T14:00:00Z",
+      "publish_at_ist": "2027-01-25T07:30:00+05:30",
+      "publish_at_utc": "2027-01-25T02:00:00Z",
       "pillar": "science",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4458,14 +4561,14 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     {
       "id": "ep70",
       "slug": "ep70-feb-finale-invisible-1pct",
-      "title": "Feb Season 2 Finale: Why 1% Daily Barely Shows Today — Until Day 60!",
-      "yt_title": "Season 2 Finale: Why 60 Quiet Days Completely Rewire Everything! #shorts",
+      "title": "71-Episode Finale: Why 1% Daily Barely Shows at First — Until Wave 2!",
+      "yt_title": "71-Film Finale: Why 1% Quietly Rewires Everything Over Time! #shorts",
       "status": "planned",
-      "publish_at_ist": "2027-02-28T19:30:00+05:30",
-      "publish_at_utc": "2027-02-28T14:00:00Z",
+      "publish_at_ist": "2027-01-25T19:30:00+05:30",
+      "publish_at_utc": "2027-01-25T14:00:00Z",
       "pillar": "story",
       "heygen_hero": false,
-      "voice_provider": "edge-tts-madhur",
+      "voice_provider": "edge-tts-andrew",
       "duration_s": null,
       "side_quest": {
         "goal": [
@@ -4473,13 +4576,13 @@ window.__SHORTS_DASHBOARD_DATA__ = {
           "subscribe"
         ],
         "mid_tag": "SEASON 3 VOTE!",
-        "mid": "MORE WILD GAMING AI, ANCIENT TECH, OR REAL CSV LABS IN MARCH?",
+        "mid": "MORE WILD GAMING AI, ANCIENT TECH, OR REAL CSV LABS NEXT?",
         "end_tag": "JOIN SEASON 3",
-        "end": "COMMENT YOUR MARCH PICK · SUBSCRIBE FOR EP71 MAR 1!"
+        "end": "COMMENT YOUR PICK · SUBSCRIBE FOR EP71 NEXT!"
       },
-      "facts": "Season 2 Finale: Celebrating 71 published/ready episodes across Season 1 & Season 2 (`ep00`–`ep70`) and crowdsourcing Season 3 March 2027 topics.",
+      "facts": "Season Finale: Celebrating 71 published/ready episodes (`ep00`–`ep70`) on a 12-hour schedule and crowdsourcing Season 3 topics.",
       "visual_mode": "moral_feb_finale",
-      "script_preview": "DAY 71 SEASON 2 FINALE: why do 60 quiet steps feel INVISIBLE first?! | Ice barely budges till ZERO—then MELTS ALL AT ONCE cleanly! | Together we explored PIPES, PAC-MAN AI, NOBEL TAPE & HUMANITY! | Every quiet day quietly stacked ONE BRICK nobody could knock over! | MARCH SEASON 3 starts next! COMMENT your TOPIC & SUBSCRIBE!",
+      "script_preview": "71-FILM FINALE: why do quiet steps feel INVISIBLE first?! | Ice barely budges till ZERO—then MELTS ALL AT ONCE cleanly! | Together we explored PIPES, PAC-MAN AI, NOBEL TAPE & HUMANITY! | Every quiet slot stacked ONE BRICK nobody could knock over! | SEASON 3 starts next! COMMENT your TOPIC & SUBSCRIBE!",
       "artifacts": {
         "html": false,
         "voice": false,
@@ -4498,5 +4601,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "zapier": null
     }
   ],
-  "github_fetch_warnings": []
+  "github_fetch_warnings": [
+    "releases: HTTP Error 403: rate limit exceeded",
+    "actions/runs: HTTP Error 403: rate limit exceeded"
+  ]
 };

@@ -7,8 +7,8 @@ on:
       - "episodes/**"
       - ".github/workflows/shorts-factory.yml"
   schedule:
-    # 12:00 UTC = 17:30 IST daily queue runner (builds next ready unreleased episode)
-    - cron: "0 12 * * *"
+    # 00:30 UTC (06:00 IST) & 12:30 UTC (18:00 IST) — builds & schedules 90m before 07:30 & 19:30 IST slots
+    - cron: "30 0,12 * * *"
   workflow_dispatch:
     inputs:
       episode_slug:
@@ -158,7 +158,7 @@ jobs:
               target_status = 'scheduled_youtube' if direct_release else 'queued_to_zapier'
               changed = False
               for item in sched.get('queue', []):
-                  if item.get('slug') in released_slugs and item.get('status') == 'ready':
+                  if item.get('slug') in released_slugs and item.get('status') in ('ready', 'queued_to_zapier'):
                       item['status'] = target_status
                       changed = True
               if changed:

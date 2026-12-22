@@ -1,0 +1,486 @@
+{
+  "duration": 30.241,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "When",
+      "start_time": 0.1,
+      "end_time": 0.293
+    },
+    {
+      "text": "Elena’s",
+      "start_time": 0.305,
+      "end_time": 0.668
+    },
+    {
+      "text": "midnight",
+      "start_time": 0.68,
+      "end_time": 1.089
+    },
+    {
+      "text": "cab",
+      "start_time": 1.1,
+      "end_time": 1.384
+    },
+    {
+      "text": "sat",
+      "start_time": 1.395,
+      "end_time": 1.645
+    },
+    {
+      "text": "parked",
+      "start_time": 1.657,
+      "end_time": 1.998
+    },
+    {
+      "text": "outside",
+      "start_time": 2.009,
+      "end_time": 2.373
+    },
+    {
+      "text": "a",
+      "start_time": 2.384,
+      "end_time": 2.444
+    },
+    {
+      "text": "hospital",
+      "start_time": 2.441,
+      "end_time": 2.941
+    },
+    {
+      "text": "lobby",
+      "start_time": 2.952,
+      "end_time": 3.236
+    },
+    {
+      "text": "for",
+      "start_time": 3.248,
+      "end_time": 3.373
+    },
+    {
+      "text": "forty-five",
+      "start_time": 3.384,
+      "end_time": 3.952
+    },
+    {
+      "text": "minutes",
+      "start_time": 3.964,
+      "end_time": 4.339
+    },
+    {
+      "text": "she",
+      "start_time": 4.566,
+      "end_time": 4.68
+    },
+    {
+      "text": "nearly",
+      "start_time": 4.691,
+      "end_time": 4.986
+    },
+    {
+      "text": "cancelled",
+      "start_time": 4.998,
+      "end_time": 5.395
+    },
+    {
+      "text": "the",
+      "start_time": 5.407,
+      "end_time": 5.486
+    },
+    {
+      "text": "ride",
+      "start_time": 5.498,
+      "end_time": 5.861
+    },
+    {
+      "text": "pause",
+      "start_time": 6.011,
+      "end_time": 6.011
+    },
+    {
+      "text": "Instead",
+      "start_time": 6.411,
+      "end_time": 6.82
+    },
+    {
+      "text": "of",
+      "start_time": 6.831,
+      "end_time": 6.891
+    },
+    {
+      "text": "honking",
+      "start_time": 6.9,
+      "end_time": 7.366
+    },
+    {
+      "text": "or",
+      "start_time": 7.388,
+      "end_time": 7.502
+    },
+    {
+      "text": "leaving",
+      "start_time": 7.513,
+      "end_time": 7.775
+    },
+    {
+      "text": "her",
+      "start_time": 7.786,
+      "end_time": 7.888
+    },
+    {
+      "text": "stranded",
+      "start_time": 7.9,
+      "end_time": 8.422
+    },
+    {
+      "text": "she",
+      "start_time": 8.706,
+      "end_time": 8.809
+    },
+    {
+      "text": "checked",
+      "start_time": 8.82,
+      "end_time": 9.047
+    },
+    {
+      "text": "the",
+      "start_time": 9.059,
+      "end_time": 9.138
+    },
+    {
+      "text": "front",
+      "start_time": 9.15,
+      "end_time": 9.422
+    },
+    {
+      "text": "passenger",
+      "start_time": 9.434,
+      "end_time": 9.911
+    },
+    {
+      "text": "seat",
+      "start_time": 9.922,
+      "end_time": 10.241
+    },
+    {
+      "text": "and",
+      "start_time": 10.593,
+      "end_time": 10.684
+    },
+    {
+      "text": "noticed",
+      "start_time": 10.695,
+      "end_time": 11.025
+    },
+    {
+      "text": "an",
+      "start_time": 11.036,
+      "end_time": 11.116
+    },
+    {
+      "text": "empty",
+      "start_time": 11.127,
+      "end_time": 11.32
+    },
+    {
+      "text": "walker",
+      "start_time": 11.331,
+      "end_time": 11.718
+    },
+    {
+      "text": "pause",
+      "start_time": 11.868,
+      "end_time": 11.868
+    },
+    {
+      "text": "Her",
+      "start_time": 12.268,
+      "end_time": 12.438
+    },
+    {
+      "text": "previous",
+      "start_time": 12.45,
+      "end_time": 12.859
+    },
+    {
+      "text": "passenger",
+      "start_time": 12.87,
+      "end_time": 13.438
+    },
+    {
+      "text": "was",
+      "start_time": 13.45,
+      "end_time": 13.586
+    },
+    {
+      "text": "an",
+      "start_time": 13.598,
+      "end_time": 13.711
+    },
+    {
+      "text": "eighty-two-year-old",
+      "start_time": 13.768,
+      "end_time": 14.507
+    },
+    {
+      "text": "veteran",
+      "start_time": 14.518,
+      "end_time": 14.882
+    },
+    {
+      "text": "with",
+      "start_time": 14.893,
+      "end_time": 15.041
+    },
+    {
+      "text": "no",
+      "start_time": 15.052,
+      "end_time": 15.291
+    },
+    {
+      "text": "family",
+      "start_time": 15.302,
+      "end_time": 15.723
+    },
+    {
+      "text": "nearby",
+      "start_time": 15.734,
+      "end_time": 16.188
+    },
+    {
+      "text": "struggling",
+      "start_time": 16.541,
+      "end_time": 16.927
+    },
+    {
+      "text": "to",
+      "start_time": 16.938,
+      "end_time": 16.998
+    },
+    {
+      "text": "find",
+      "start_time": 17.007,
+      "end_time": 17.325
+    },
+    {
+      "text": "his",
+      "start_time": 17.336,
+      "end_time": 17.45
+    },
+    {
+      "text": "clinic",
+      "start_time": 17.461,
+      "end_time": 17.757
+    },
+    {
+      "text": "registration",
+      "start_time": 17.768,
+      "end_time": 18.359
+    },
+    {
+      "text": "desk",
+      "start_time": 18.37,
+      "end_time": 18.757
+    },
+    {
+      "text": "pause",
+      "start_time": 18.907,
+      "end_time": 18.907
+    },
+    {
+      "text": "The",
+      "start_time": 19.307,
+      "end_time": 19.443
+    },
+    {
+      "text": "driver",
+      "start_time": 19.455,
+      "end_time": 19.818
+    },
+    {
+      "text": "flipped",
+      "start_time": 19.83,
+      "end_time": 20.08
+    },
+    {
+      "text": "his",
+      "start_time": 20.091,
+      "end_time": 20.205
+    },
+    {
+      "text": "fare",
+      "start_time": 20.216,
+      "end_time": 20.432
+    },
+    {
+      "text": "meter",
+      "start_time": 20.443,
+      "end_time": 20.739
+    },
+    {
+      "text": "completely",
+      "start_time": 20.75,
+      "end_time": 21.262
+    },
+    {
+      "text": "off",
+      "start_time": 21.273,
+      "end_time": 21.534
+    },
+    {
+      "text": "so",
+      "start_time": 21.568,
+      "end_time": 21.682
+    },
+    {
+      "text": "nobody",
+      "start_time": 21.693,
+      "end_time": 22.046
+    },
+    {
+      "text": "paid",
+      "start_time": 22.057,
+      "end_time": 22.262
+    },
+    {
+      "text": "a",
+      "start_time": 22.273,
+      "end_time": 22.333
+    },
+    {
+      "text": "cent",
+      "start_time": 22.318,
+      "end_time": 22.659
+    },
+    {
+      "text": "while",
+      "start_time": 22.682,
+      "end_time": 22.818
+    },
+    {
+      "text": "he",
+      "start_time": 22.83,
+      "end_time": 22.909
+    },
+    {
+      "text": "gently",
+      "start_time": 22.921,
+      "end_time": 23.25
+    },
+    {
+      "text": "waited",
+      "start_time": 23.262,
+      "end_time": 23.602
+    },
+    {
+      "text": "until",
+      "start_time": 23.625,
+      "end_time": 23.875
+    },
+    {
+      "text": "nurses",
+      "start_time": 23.887,
+      "end_time": 24.182
+    },
+    {
+      "text": "arrived",
+      "start_time": 24.193,
+      "end_time": 24.659
+    },
+    {
+      "text": "pause",
+      "start_time": 24.809,
+      "end_time": 24.809
+    },
+    {
+      "text": "Never",
+      "start_time": 25.209,
+      "end_time": 25.504
+    },
+    {
+      "text": "judge",
+      "start_time": 25.516,
+      "end_time": 25.743
+    },
+    {
+      "text": "an",
+      "start_time": 25.754,
+      "end_time": 25.823
+    },
+    {
+      "text": "untold",
+      "start_time": 25.834,
+      "end_time": 26.186
+    },
+    {
+      "text": "delay",
+      "start_time": 26.198,
+      "end_time": 26.436
+    },
+    {
+      "text": "too",
+      "start_time": 26.448,
+      "end_time": 26.675
+    },
+    {
+      "text": "quickly",
+      "start_time": 26.686,
+      "end_time": 27.107
+    },
+    {
+      "text": "Hit",
+      "start_time": 27.432,
+      "end_time": 27.602
+    },
+    {
+      "text": "like",
+      "start_time": 27.614,
+      "end_time": 27.739
+    },
+    {
+      "text": "for",
+      "start_time": 27.75,
+      "end_time": 27.886
+    },
+    {
+      "text": "every",
+      "start_time": 27.898,
+      "end_time": 28.068
+    },
+    {
+      "text": "quiet",
+      "start_time": 28.079,
+      "end_time": 28.409
+    },
+    {
+      "text": "hero",
+      "start_time": 28.42,
+      "end_time": 28.739
+    },
+    {
+      "text": "working",
+      "start_time": 28.75,
+      "end_time": 29.057
+    },
+    {
+      "text": "night",
+      "start_time": 29.068,
+      "end_time": 29.216
+    },
+    {
+      "text": "shifts",
+      "start_time": 29.227,
+      "end_time": 29.5
+    },
+    {
+      "text": "around",
+      "start_time": 29.511,
+      "end_time": 29.795
+    },
+    {
+      "text": "us",
+      "start_time": 29.807,
+      "end_time": 30.091
+    }
+  ]
+}

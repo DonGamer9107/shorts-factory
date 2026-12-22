@@ -1,0 +1,471 @@
+{
+  "duration": 30.475,
+  "model": "edge-tts:en-US-AndrewNeural",
+  "original_words": [
+    {
+      "text": "Every",
+      "start_time": 0.1,
+      "end_time": 0.384
+    },
+    {
+      "text": "science",
+      "start_time": 0.395,
+      "end_time": 0.805
+    },
+    {
+      "text": "quiz",
+      "start_time": 0.816,
+      "end_time": 1.043
+    },
+    {
+      "text": "repeats",
+      "start_time": 1.055,
+      "end_time": 1.452
+    },
+    {
+      "text": "that",
+      "start_time": 1.464,
+      "end_time": 1.611
+    },
+    {
+      "text": "blue",
+      "start_time": 1.623,
+      "end_time": 1.827
+    },
+    {
+      "text": "scatters",
+      "start_time": 1.839,
+      "end_time": 2.305
+    },
+    {
+      "text": "most",
+      "start_time": 2.316,
+      "end_time": 2.611
+    },
+    {
+      "text": "in",
+      "start_time": 2.623,
+      "end_time": 2.702
+    },
+    {
+      "text": "daylight",
+      "start_time": 2.714,
+      "end_time": 3.168
+    },
+    {
+      "text": "except",
+      "start_time": 3.498,
+      "end_time": 3.782
+    },
+    {
+      "text": "physics",
+      "start_time": 3.793,
+      "end_time": 4.145
+    },
+    {
+      "text": "actually",
+      "start_time": 4.168,
+      "end_time": 4.623
+    },
+    {
+      "text": "says",
+      "start_time": 4.634,
+      "end_time": 4.907
+    },
+    {
+      "text": "violet",
+      "start_time": 4.918,
+      "end_time": 5.316
+    },
+    {
+      "text": "scatters",
+      "start_time": 5.327,
+      "end_time": 5.736
+    },
+    {
+      "text": "way",
+      "start_time": 5.748,
+      "end_time": 5.861
+    },
+    {
+      "text": "harder",
+      "start_time": 5.873,
+      "end_time": 6.27
+    },
+    {
+      "text": "pause",
+      "start_time": 6.42,
+      "end_time": 6.42
+    },
+    {
+      "text": "Short",
+      "start_time": 6.82,
+      "end_time": 7.161
+    },
+    {
+      "text": "violet",
+      "start_time": 7.172,
+      "end_time": 7.525
+    },
+    {
+      "text": "waves",
+      "start_time": 7.536,
+      "end_time": 7.775
+    },
+    {
+      "text": "bounce",
+      "start_time": 7.786,
+      "end_time": 8.047
+    },
+    {
+      "text": "almost",
+      "start_time": 8.059,
+      "end_time": 8.411
+    },
+    {
+      "text": "ten",
+      "start_time": 8.422,
+      "end_time": 8.627
+    },
+    {
+      "text": "times",
+      "start_time": 8.638,
+      "end_time": 8.956
+    },
+    {
+      "text": "more",
+      "start_time": 8.968,
+      "end_time": 9.15
+    },
+    {
+      "text": "strongly",
+      "start_time": 9.161,
+      "end_time": 9.638
+    },
+    {
+      "text": "off",
+      "start_time": 9.65,
+      "end_time": 9.865
+    },
+    {
+      "text": "nitrogen",
+      "start_time": 9.877,
+      "end_time": 10.331
+    },
+    {
+      "text": "air",
+      "start_time": 10.343,
+      "end_time": 10.49
+    },
+    {
+      "text": "molecules",
+      "start_time": 10.502,
+      "end_time": 11.025
+    },
+    {
+      "text": "than",
+      "start_time": 11.036,
+      "end_time": 11.195
+    },
+    {
+      "text": "long",
+      "start_time": 11.206,
+      "end_time": 11.502
+    },
+    {
+      "text": "red",
+      "start_time": 11.513,
+      "end_time": 11.74
+    },
+    {
+      "text": "rays",
+      "start_time": 11.752,
+      "end_time": 12.15
+    },
+    {
+      "text": "pause",
+      "start_time": 12.3,
+      "end_time": 12.3
+    },
+    {
+      "text": "So",
+      "start_time": 12.7,
+      "end_time": 12.916
+    },
+    {
+      "text": "why",
+      "start_time": 12.927,
+      "end_time": 13.052
+    },
+    {
+      "text": "doesn’t",
+      "start_time": 13.064,
+      "end_time": 13.314
+    },
+    {
+      "text": "our",
+      "start_time": 13.325,
+      "end_time": 13.416
+    },
+    {
+      "text": "noon",
+      "start_time": 13.427,
+      "end_time": 13.643
+    },
+    {
+      "text": "sky",
+      "start_time": 13.655,
+      "end_time": 13.916
+    },
+    {
+      "text": "glow",
+      "start_time": 13.927,
+      "end_time": 14.177
+    },
+    {
+      "text": "bright",
+      "start_time": 14.189,
+      "end_time": 14.45
+    },
+    {
+      "text": "purple",
+      "start_time": 14.461,
+      "end_time": 14.802
+    },
+    {
+      "text": "instead",
+      "start_time": 14.814,
+      "end_time": 15.098
+    },
+    {
+      "text": "of",
+      "start_time": 15.109,
+      "end_time": 15.189
+    },
+    {
+      "text": "crisp",
+      "start_time": 15.2,
+      "end_time": 15.45
+    },
+    {
+      "text": "blue",
+      "start_time": 15.461,
+      "end_time": 15.723
+    },
+    {
+      "text": "Look",
+      "start_time": 16.048,
+      "end_time": 16.286
+    },
+    {
+      "text": "straight",
+      "start_time": 16.298,
+      "end_time": 16.605
+    },
+    {
+      "text": "inside",
+      "start_time": 16.616,
+      "end_time": 16.968
+    },
+    {
+      "text": "your",
+      "start_time": 16.98,
+      "end_time": 17.07
+    },
+    {
+      "text": "retina",
+      "start_time": 17.082,
+      "end_time": 17.434
+    },
+    {
+      "text": "pause",
+      "start_time": 17.584,
+      "end_time": 17.584
+    },
+    {
+      "text": "Our",
+      "start_time": 17.984,
+      "end_time": 18.177
+    },
+    {
+      "text": "Sun",
+      "start_time": 18.189,
+      "end_time": 18.439
+    },
+    {
+      "text": "beams",
+      "start_time": 18.45,
+      "end_time": 18.723
+    },
+    {
+      "text": "out",
+      "start_time": 18.734,
+      "end_time": 18.882
+    },
+    {
+      "text": "far",
+      "start_time": 18.893,
+      "end_time": 19.211
+    },
+    {
+      "text": "less",
+      "start_time": 19.223,
+      "end_time": 19.416
+    },
+    {
+      "text": "violet",
+      "start_time": 19.427,
+      "end_time": 19.802
+    },
+    {
+      "text": "initially",
+      "start_time": 19.814,
+      "end_time": 20.302
+    },
+    {
+      "text": "and",
+      "start_time": 20.529,
+      "end_time": 20.632
+    },
+    {
+      "text": "human",
+      "start_time": 20.643,
+      "end_time": 20.939
+    },
+    {
+      "text": "photoreceptor",
+      "start_time": 20.95,
+      "end_time": 21.666
+    },
+    {
+      "text": "cones",
+      "start_time": 21.677,
+      "end_time": 21.984
+    },
+    {
+      "text": "trigger",
+      "start_time": 21.995,
+      "end_time": 22.348
+    },
+    {
+      "text": "brightly",
+      "start_time": 22.404,
+      "end_time": 22.791
+    },
+    {
+      "text": "in",
+      "start_time": 22.802,
+      "end_time": 22.882
+    },
+    {
+      "text": "sky",
+      "start_time": 22.893,
+      "end_time": 23.211
+    },
+    {
+      "text": "blue",
+      "start_time": 23.223,
+      "end_time": 23.461
+    },
+    {
+      "text": "mixed",
+      "start_time": 23.473,
+      "end_time": 23.745
+    },
+    {
+      "text": "with",
+      "start_time": 23.757,
+      "end_time": 23.848
+    },
+    {
+      "text": "green-red",
+      "start_time": 23.859,
+      "end_time": 24.37
+    },
+    {
+      "text": "white",
+      "start_time": 24.382,
+      "end_time": 24.711
+    },
+    {
+      "text": "pause",
+      "start_time": 24.861,
+      "end_time": 24.861
+    },
+    {
+      "text": "You",
+      "start_time": 25.261,
+      "end_time": 25.431
+    },
+    {
+      "text": "literally",
+      "start_time": 25.443,
+      "end_time": 25.806
+    },
+    {
+      "text": "wear",
+      "start_time": 25.818,
+      "end_time": 26.0
+    },
+    {
+      "text": "custom",
+      "start_time": 26.011,
+      "end_time": 26.363
+    },
+    {
+      "text": "optical",
+      "start_time": 26.386,
+      "end_time": 26.75
+    },
+    {
+      "text": "filters",
+      "start_time": 26.761,
+      "end_time": 27.17
+    },
+    {
+      "text": "from",
+      "start_time": 27.181,
+      "end_time": 27.318
+    },
+    {
+      "text": "birth",
+      "start_time": 27.329,
+      "end_time": 27.704
+    },
+    {
+      "text": "Double-tap",
+      "start_time": 28.029,
+      "end_time": 28.575
+    },
+    {
+      "text": "and",
+      "start_time": 28.643,
+      "end_time": 28.756
+    },
+    {
+      "text": "comment",
+      "start_time": 28.768,
+      "end_time": 29.143
+    },
+    {
+      "text": "violet",
+      "start_time": 29.154,
+      "end_time": 29.575
+    },
+    {
+      "text": "or",
+      "start_time": 29.677,
+      "end_time": 29.791
+    },
+    {
+      "text": "blue",
+      "start_time": 29.802,
+      "end_time": 29.984
+    },
+    {
+      "text": "below",
+      "start_time": 29.995,
+      "end_time": 30.325
+    }
+  ]
+}
