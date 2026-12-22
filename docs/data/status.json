@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-22T10:07:22Z",
-  "generated_at_ist": "2026-12-22 15:37:22 IST",
+  "generated_at_utc": "2026-12-22T10:08:10Z",
+  "generated_at_ist": "2026-12-22 15:38:10 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T19:30:00+05:30",
@@ -39,16 +39,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 50972655674,
+        "id": 51030107753,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
-        "event": "schedule",
-        "created_at": "2026-12-22T04:30:56Z",
-        "created_at_ist": "2026-12-22 10:00:56 IST",
-        "updated_at_ist": "2026-12-22 10:01:03 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50972655674"
+        "event": "push",
+        "created_at": "2026-12-22T10:07:52Z",
+        "created_at_ist": "2026-12-22 15:37:52 IST",
+        "updated_at_ist": "2026-12-22 15:38:01 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107753"
       }
     },
     {
@@ -77,16 +77,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/shorts-factory.yml",
       "last_run": {
-        "id": 50941029619,
+        "id": 51030107790,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
-        "status": "completed",
-        "conclusion": "success",
+        "status": "in_progress",
+        "conclusion": null,
         "event": "push",
-        "created_at": "2026-12-22T01:03:53Z",
-        "created_at_ist": "2026-12-22 06:33:53 IST",
-        "updated_at_ist": "2026-12-22 06:38:35 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50941029619"
+        "created_at": "2026-12-22T10:07:52Z",
+        "created_at_ist": "2026-12-22 15:37:52 IST",
+        "updated_at_ist": "2026-12-22 15:37:58 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107790"
       }
     },
     {
@@ -255,15 +255,39 @@
   },
   "workflows": [
     {
-      "id": 50972655674,
+      "id": 51030107790,
+      "name": "Build & Release Short for Zapier",
+      "file": "shorts-factory.yml",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "push",
+      "created_at": "2026-12-22T10:07:52Z",
+      "created_at_ist": "2026-12-22 15:37:52 IST",
+      "updated_at_ist": "2026-12-22 15:37:58 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107790"
+    },
+    {
+      "id": 51030107753,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
+      "event": "push",
+      "created_at": "2026-12-22T10:07:52Z",
+      "created_at_ist": "2026-12-22 15:37:52 IST",
+      "updated_at_ist": "2026-12-22 15:38:01 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107753"
+    },
+    {
+      "id": 50972655674,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
       "event": "schedule",
       "created_at": "2026-12-22T04:30:56Z",
       "created_at_ist": "2026-12-22 10:00:56 IST",
-      "updated_at_ist": "2026-12-22 10:01:03 IST",
+      "updated_at_ist": "2026-12-22 10:01:12 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50972655674"
     },
     {
@@ -409,30 +433,6 @@
       "created_at_ist": "2026-12-21 23:03:33 IST",
       "updated_at_ist": "2026-12-21 23:03:49 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50859106650"
-    },
-    {
-      "id": 50755804645,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-21T07:58:46Z",
-      "created_at_ist": "2026-12-21 13:28:46 IST",
-      "updated_at_ist": "2026-12-21 13:29:04 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50755804645"
-    },
-    {
-      "id": 50708987211,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-21T01:40:08Z",
-      "created_at_ist": "2026-12-21 07:10:08 IST",
-      "updated_at_ist": "2026-12-21 07:10:22 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50708987211"
     }
   ],
   "releases": [
@@ -772,6 +772,15 @@
   ],
   "commits": [
     {
+      "sha": "dd8c103ecf153a31ae1e64b2568e52c2e1ea303c",
+      "short_sha": "dd8c103",
+      "date_iso": "2026-12-22T15:37:29+05:30",
+      "date_ist": "2026-12-22 15:37:29 IST",
+      "author": "DonGamer9107",
+      "subject": "feat(cadence): 12h dual-peak schedule (07:30/19:30 IST), ep09-ep25 ready, stage next 4 [direct-release-4]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/dd8c103ecf153a31ae1e64b2568e52c2e1ea303c"
+    },
+    {
       "sha": "0e8d34a028bc2df22c974125c674d2b0cbed478b",
       "short_sha": "0e8d34a",
       "date_iso": "2026-12-22T04:31:08Z",
@@ -986,18 +995,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/cb1b560a5daa048d4ffefae9b42de0057bbc23cc"
-    },
-    {
-      "sha": "37a6264f7a4b8530ce4a242997a74a697abfacdb",
-      "short_sha": "37a6264",
-      "date_iso": "2026-12-20T20:20:17+05:30",
-      "date_ist": "2026-12-20 20:20:17 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(english): convert ep01-ep42 & pipeline defaults to natural English + update dashboard [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/37a6264f7a4b8530ce4a242997a74a697abfacdb"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T15:37:29+05:30",
+      "timestamp_ist": "2026-12-22 15:37:29 IST",
+      "title": "feat(cadence): 12h dual-peak schedule (07:30/19:30 IST), ep09-ep25 ready, stage next 4 [direct-release-4]",
+      "detail": "dd8c103 · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/dd8c103ecf153a31ae1e64b2568e52c2e1ea303c"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-22T06:40:43+05:30",
@@ -1157,14 +1165,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "c3630e0 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/c3630e0a6e40023320c5120e4b286579332b168f"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-21T23:51:38Z",
-      "timestamp_ist": "2026-12-22 05:21:38 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "a27aea4 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a27aea46beacc44319f77e112d4b58f891722a16"
     },
     {
       "kind": "release",
@@ -1941,30 +1941,7 @@
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911.mp4",
-        "bytes": 1695460,
-        "duration_s": 32.62,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-13.96",
-          "tp_dbtp": "-1.97",
-          "lra": "1.40"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 45.78,
-          "luma_min": 35.72,
-          "luma_max": 60.39,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -2003,30 +1980,7 @@
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak.mp4",
-        "bytes": 1880380,
-        "duration_s": 35.26,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.06",
-          "tp_dbtp": "-1.98",
-          "lra": "2.00"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 43.62,
-          "luma_min": 40.79,
-          "luma_max": 47.41,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -2068,30 +2022,7 @@
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep11-phone-battery-swell.mp4",
-        "bytes": 2008221,
-        "duration_s": 29.867,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.11",
-          "tp_dbtp": "-1.96",
-          "lra": "2.60"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 42.32,
-          "luma_min": 39.43,
-          "luma_max": 44.52,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep11-phone-battery-swell_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -2134,30 +2065,7 @@
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep12-papa-ki-purani-cycle.mp4",
-        "bytes": 2998356,
-        "duration_s": 30.3,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.08",
-          "tp_dbtp": "-1.99",
-          "lra": "2.50"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 47.94,
-          "luma_min": 45.09,
-          "luma_max": 50.88,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep12-papa-ki-purani-cycle_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -4601,8 +4509,5 @@
       "zapier": null
     }
   ],
-  "github_fetch_warnings": [
-    "releases: HTTP Error 403: rate limit exceeded",
-    "actions/runs: HTTP Error 403: rate limit exceeded"
-  ]
+  "github_fetch_warnings": []
 }
