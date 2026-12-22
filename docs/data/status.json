@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-22T19:42:21Z",
-  "generated_at_ist": "2026-12-23 01:12:21 IST",
+  "generated_at_utc": "2026-12-22T23:59:27Z",
+  "generated_at_ist": "2026-12-23 05:29:27 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -39,16 +39,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51152136960,
+        "id": 51203277721,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-22T19:42:07Z",
-        "created_at_ist": "2026-12-23 01:12:07 IST",
-        "updated_at_ist": "2026-12-23 01:12:14 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51152136960"
+        "created_at": "2026-12-22T23:59:15Z",
+        "created_at_ist": "2026-12-23 05:29:15 IST",
+        "updated_at_ist": "2026-12-23 05:29:21 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51203277721"
       }
     },
     {
@@ -257,15 +257,27 @@
   },
   "workflows": [
     {
-      "id": 51152136960,
+      "id": 51203277721,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-22T23:59:15Z",
+      "created_at_ist": "2026-12-23 05:29:15 IST",
+      "updated_at_ist": "2026-12-23 05:29:21 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51203277721"
+    },
+    {
+      "id": 51152136960,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-22T19:42:07Z",
       "created_at_ist": "2026-12-23 01:12:07 IST",
-      "updated_at_ist": "2026-12-23 01:12:14 IST",
+      "updated_at_ist": "2026-12-23 01:12:27 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51152136960"
     },
     {
@@ -423,18 +435,6 @@
       "created_at_ist": "2026-12-22 05:58:48 IST",
       "updated_at_ist": "2026-12-22 05:59:04 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50935360540"
-    },
-    {
-      "id": 50935360518,
-      "name": "Build & Release Short for Zapier",
-      "file": "shorts-factory.yml",
-      "status": "completed",
-      "conclusion": "failure",
-      "event": "push",
-      "created_at": "2026-12-22T00:28:48Z",
-      "created_at_ist": "2026-12-22 05:58:48 IST",
-      "updated_at_ist": "2026-12-22 06:05:17 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50935360518"
     }
   ],
   "releases": [
@@ -959,6 +959,15 @@
   ],
   "commits": [
     {
+      "sha": "7a29ddad4f5b90ca4a122dcf50a71c14b737e7c8",
+      "short_sha": "7a29dda",
+      "date_iso": "2026-12-22T19:42:23Z",
+      "date_ist": "2026-12-23 01:12:23 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/7a29ddad4f5b90ca4a122dcf50a71c14b737e7c8"
+    },
+    {
       "sha": "8df02eb70633e0226251f2a28b2aba4cdd51f4bf",
       "short_sha": "8df02eb",
       "date_iso": "2026-12-22T19:32:00Z",
@@ -1173,15 +1182,6 @@
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/08098de6946909447f181b341a77d523bf7fb897"
-    },
-    {
-      "sha": "5fe1d8e4aea1f2f4f1b5bebbb3e65b9d6d2de446",
-      "short_sha": "5fe1d8e",
-      "date_iso": "2026-12-21T15:32:06+05:30",
-      "date_ist": "2026-12-21 15:32:06 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(slate+hooks): upgrade Frame-0 hooks and replan ep11-ep70 outlier slate through Feb 2027 [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/5fe1d8e4aea1f2f4f1b5bebbb3e65b9d6d2de446"
     }
   ],
   "updates_feed": [
@@ -1192,6 +1192,14 @@
       "title": "chore(schedule): align 12h slots after Dec 22 live drops, preserve cached releases [skip ci]",
       "detail": "4b0447d · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/4b0447dd741ceaae47850563c7433752a61b6568"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T19:42:23Z",
+      "timestamp_ist": "2026-12-23 01:12:23 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "7a29dda · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/7a29ddad4f5b90ca4a122dcf50a71c14b737e7c8"
     },
     {
       "kind": "commit",
@@ -1360,14 +1368,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "cecfa0a · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/cecfa0a214a625a828a2a3911bddd723429bf961"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T00:48:30Z",
-      "timestamp_ist": "2026-12-22 06:18:30 IST",
-      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "detail": "85a8736 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/85a87367ad29172447838d35e0a6cef917547052"
     },
     {
       "kind": "release",
