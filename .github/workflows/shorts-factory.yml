@@ -159,6 +159,7 @@ jobs:
           PY
 
       - name: Upload Build Proof Artifacts
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: shorts-batch-build

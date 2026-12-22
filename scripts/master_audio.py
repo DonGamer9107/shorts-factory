@@ -13,6 +13,7 @@ import math
 import pathlib
 import random
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -286,9 +287,9 @@ def main():
 
         pre_wav = tmp / 'premix.wav'
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', *inputs, '-filter_complex', ';'.join(fc), '-map', '[out]', '-ar', str(SR), '-ac', '2', str(pre_wav)], check=True)
-        stats = run_loudnorm_stats(pre_wav, tp='-1.35')
+        stats = run_loudnorm_stats(pre_wav, tp='-2.0')
         ln2 = (
-            f"loudnorm=I=-14.0:TP=-1.35:LRA=5.5:linear=true:"
+            f"loudnorm=I=-14.0:TP=-2.0:LRA=5.5:linear=true:"
             f"measured_I={stats['input_i']}:measured_TP={stats['input_tp']}:"
             f"measured_LRA={stats['input_lra']}:measured_thresh={stats['input_thresh']}:offset={stats['target_offset']}"
         )
@@ -298,12 +299,28 @@ def main():
 
         if args.mux_video:
             mux_out = pathlib.Path(args.mux_out or 'final_short.mp4')
-            subprocess.run([
-                'ffmpeg', '-y', '-loglevel', 'error', '-i', args.mux_video, '-i', str(out_wav),
-                '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
-                '-ar', str(SR), '-ac', '2', '-movflags', '+faststart', '-shortest', str(mux_out),
-            ], check=True)
-            post = run_loudnorm_stats(mux_out, tp='-1.0')
+            def mux_once(wav_src):
+                subprocess.run([
+                    'ffmpeg', '-y', '-loglevel', 'error', '-i', args.mux_video, '-i', str(wav_src),
+                    '-map', '0:v:0', '-map', '1:a:0', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k',
+                    '-ar', str(SR), '-ac', '2', '-movflags', '+faststart', '-shortest', str(mux_out),
+                ], check=True)
+                return run_loudnorm_stats(mux_out, tp='-1.0')
+
+            post = mux_once(out_wav)
+            try:
+                post_tp = float(post['input_tp'])
+            except (TypeError, ValueError):
+                post_tp = -1.5
+            if post_tp > -1.05:
+                trim_db = round(-1.30 - post_tp, 2)
+                trimmed_wav = tmp / 'master_trimmed.wav'
+                subprocess.run([
+                    'ffmpeg', '-y', '-loglevel', 'error', '-i', str(out_wav),
+                    '-af', f'volume={trim_db}dB', '-ar', str(SR), '-ac', '2', str(trimmed_wav),
+                ], check=True)
+                shutil.copy2(trimmed_wav, out_wav)
+                post = mux_once(out_wav)
             print(f"Muxed MP4 -> {mux_out} | Post-AAC LUFS={post['input_i']} TP={post['input_tp']} LRA={post['input_lra']}")
 
 
