@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-22T00:28:20Z",
-  "generated_at_ist": "2026-12-22 05:58:20 IST",
+  "generated_at_utc": "2026-12-22T00:29:00Z",
+  "generated_at_ist": "2026-12-22 05:59:00 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "19:30",
   "horizon_end_ist": "2027-02-28T19:30:00+05:30",
@@ -38,16 +38,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 50929249303,
+        "id": 50935360540,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
-        "status": "completed",
-        "conclusion": "success",
-        "event": "schedule",
-        "created_at": "2026-12-21T23:51:26Z",
-        "created_at_ist": "2026-12-22 05:21:26 IST",
-        "updated_at_ist": "2026-12-22 05:21:42 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50929249303"
+        "status": "in_progress",
+        "conclusion": null,
+        "event": "push",
+        "created_at": "2026-12-22T00:28:48Z",
+        "created_at_ist": "2026-12-22 05:58:48 IST",
+        "updated_at_ist": "2026-12-22 05:58:57 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50935360540"
       }
     },
     {
@@ -76,16 +76,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/shorts-factory.yml",
       "last_run": {
-        "id": 50894042559,
+        "id": 50935360518,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
-        "status": "completed",
-        "conclusion": "success",
-        "event": "schedule",
-        "created_at": "2026-12-21T20:39:46Z",
-        "created_at_ist": "2026-12-22 02:09:46 IST",
-        "updated_at_ist": "2026-12-22 02:13:15 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50894042559"
+        "status": "in_progress",
+        "conclusion": null,
+        "event": "push",
+        "created_at": "2026-12-22T00:28:48Z",
+        "created_at_ist": "2026-12-22 05:58:48 IST",
+        "updated_at_ist": "2026-12-22 05:58:56 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50935360518"
       }
     },
     {
@@ -163,6 +163,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     ]
   },
   "workflows": [
+    {
+      "id": 50935360540,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "push",
+      "created_at": "2026-12-22T00:28:48Z",
+      "created_at_ist": "2026-12-22 05:58:48 IST",
+      "updated_at_ist": "2026-12-22 05:58:57 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50935360540"
+    },
+    {
+      "id": 50935360518,
+      "name": "Build & Release Short for Zapier",
+      "file": "shorts-factory.yml",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "push",
+      "created_at": "2026-12-22T00:28:48Z",
+      "created_at_ist": "2026-12-22 05:58:48 IST",
+      "updated_at_ist": "2026-12-22 05:58:56 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50935360518"
+    },
     {
       "id": 50929249303,
       "name": "Hourly Dashboard Updater",
@@ -411,6 +435,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "fd14c409fa1f275c4514c85ca732aa3ba299eec6",
+      "short_sha": "fd14c40",
+      "date_iso": "2026-12-22T05:58:39+05:30",
+      "date_ist": "2026-12-22 05:58:39 IST",
+      "author": "DonGamer9107",
+      "subject": "feat(ci): build and release next 3 days (ep03, ep05, ep07) [release-3]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/fd14c409fa1f275c4514c85ca732aa3ba299eec6"
+    },
+    {
       "sha": "a27aea46beacc44319f77e112d4b58f891722a16",
       "short_sha": "a27aea4",
       "date_iso": "2026-12-21T23:51:38Z",
@@ -612,6 +645,14 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "updates_feed": [
     {
       "kind": "commit",
+      "timestamp": "2026-12-22T05:58:39+05:30",
+      "timestamp_ist": "2026-12-22 05:58:39 IST",
+      "title": "feat(ci): build and release next 3 days (ep03, ep05, ep07) [release-3]",
+      "detail": "fd14c40 · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/fd14c409fa1f275c4514c85ca732aa3ba299eec6"
+    },
+    {
+      "kind": "commit",
       "timestamp": "2026-12-21T23:51:38Z",
       "timestamp_ist": "2026-12-22 05:21:38 IST",
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
@@ -737,14 +778,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "feat(slate): build and verify Ep04, Ep06, Ep08, Ep09, Ep10 + update Ep02 with Ask and Mind-Game quests [skip ci]",
       "detail": "3784921 · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/3784921f74d00a824d2ddf3290e5dd8bcc7859c2"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-20T11:02:32+05:30",
-      "timestamp_ist": "2026-12-20 11:02:32 IST",
-      "title": "feat(quests): weave connected Like/Comment/Sub quests into Ep01, Ep03, Ep05, Ep07 and remove standalone SQ01 [skip ci]",
-      "detail": "cb8aa10 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/cb8aa108393e0a193ccca818d284b0c29339da79"
     },
     {
       "kind": "release",
@@ -1042,30 +1075,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep03-khali-school-bag.mp4",
-        "bytes": 2526164,
-        "duration_s": 36.8,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.04",
-          "tp_dbtp": "-1.35",
-          "lra": "3.20"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 118.35,
-          "luma_min": 53.31,
-          "luma_max": 211.21,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep03-khali-school-bag_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1104,30 +1114,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep05-airplane-window-hole.mp4",
-        "bytes": 2624099,
-        "duration_s": 36.6,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.04",
-          "tp_dbtp": "-1.34",
-          "lra": "2.90"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 49.15,
-          "luma_min": 30.33,
-          "luma_max": 66.72,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep05-airplane-window-hole_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1167,30 +1154,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep07-mangalyaan-450-crore.mp4",
-        "bytes": 3133813,
-        "duration_s": 37.8,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.05",
-          "tp_dbtp": "-1.35",
-          "lra": "3.10"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 47.19,
-          "luma_min": 31.13,
-          "luma_max": 79.88,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep07-mangalyaan-450-crore_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1229,30 +1193,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep04-chaiwale-ki-laal-diary.mp4",
-        "bytes": 3119993,
-        "duration_s": 38.4,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.06",
-          "tp_dbtp": "-1.35",
-          "lra": "2.30"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 98.32,
-          "luma_min": 45.19,
-          "luma_max": 216.84,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep04-chaiwale-ki-laal-diary_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1292,30 +1233,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep06-thumba-cycle-rocket.mp4",
-        "bytes": 3215318,
-        "duration_s": 42.2,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.04",
-          "tp_dbtp": "-1.33",
-          "lra": "2.90"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 57.33,
-          "luma_min": 29.95,
-          "luma_max": 122.53,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep06-thumba-cycle-rocket_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1354,30 +1272,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep08-blue-eraser-myth.mp4",
-        "bytes": 3527432,
-        "duration_s": 41.4,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.02",
-          "tp_dbtp": "-1.34",
-          "lra": "3.70"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 55.79,
-          "luma_min": 45.24,
-          "luma_max": 66.21,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep08-blue-eraser-myth_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1416,30 +1311,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911.mp4",
-        "bytes": 2384238,
-        "duration_s": 43.2,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.05",
-          "tp_dbtp": "-1.35",
-          "lra": "3.30"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 45.13,
-          "luma_min": 37.94,
-          "luma_max": 57.79,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1478,30 +1350,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak.mp4",
-        "bytes": 2327082,
-        "duration_s": 40.8,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.09",
-          "tp_dbtp": "-1.35",
-          "lra": "3.60"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 43.76,
-          "luma_min": 38.07,
-          "luma_max": 46.89,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
