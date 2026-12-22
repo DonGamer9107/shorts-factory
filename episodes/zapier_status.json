@@ -6,8 +6,21 @@
   "channel": "@divy_kakadiya_official",
   "mode": "youtube_only",
   "instagram_status": "prewired_pending_business_page_link",
-  "last_synced_utc": "2026-12-22T00:36:00Z",
+  "last_synced_utc": "2026-12-22T00:52:00Z",
   "runs": [
+    {
+      "run_id": "01a29b3a-0a79-7835-a43e-2e094e346f5a",
+      "episode_id": "ep07",
+      "slug": "ep07-mangalyaan-450-crore",
+      "release_tag": "short-ep07-ep07-mangalyaan-450-crore",
+      "status": "started",
+      "execution_status": "waiting",
+      "step_waiting": "wait-until-ist-slot",
+      "resume_at_utc": "2026-12-25T14:00:00Z",
+      "resume_at_ist": "2026-12-25T19:30:00+05:30",
+      "created_at_utc": "2026-12-22T00:50:02.092Z",
+      "error": null
+    },
     {
       "run_id": "01a29b2d-22a9-7255-9e7f-8081e52fa782",
       "episode_id": "ep05",
@@ -18,7 +31,7 @@
       "step_waiting": "wait-until-ist-slot",
       "resume_at_utc": "2026-12-24T14:00:00Z",
       "resume_at_ist": "2026-12-24T19:30:00+05:30",
-      "created_at_utc": "2026-12-22T00:34:06Z",
+      "created_at_utc": "2026-12-22T00:35:56.323Z",
       "error": null
     },
     {
@@ -31,7 +44,7 @@
       "step_waiting": "wait-until-ist-slot",
       "resume_at_utc": "2026-12-23T14:00:00Z",
       "resume_at_ist": "2026-12-23T19:30:00+05:30",
-      "created_at_utc": "2026-12-22T00:33:07Z",
+      "created_at_utc": "2026-12-22T00:33:49.310Z",
       "error": null
     },
     {
@@ -44,7 +57,7 @@
       "step_waiting": "wait-until-ist-slot",
       "resume_at_utc": "2026-12-22T14:00:00Z",
       "resume_at_ist": "2026-12-22T19:30:00+05:30",
-      "created_at_utc": "2026-12-21T20:43:10Z",
+      "created_at_utc": "2026-12-21T20:44:28.910Z",
       "error": null
     },
     {
@@ -57,7 +70,7 @@
       "step_waiting": "completed",
       "resume_at_utc": "2026-12-21T13:59:59.691Z",
       "resume_at_ist": "2026-12-21T19:29:59+05:30",
-      "created_at_utc": "2026-12-20T16:41:48.792Z",
+      "created_at_utc": "2026-12-20T16:41:48.159Z",
       "error": null,
       "published_at_utc": "2026-12-21T14:00:07Z",
       "published_at_ist": "2026-12-21T19:30:07+05:30",

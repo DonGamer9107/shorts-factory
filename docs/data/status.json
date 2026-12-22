@@ -2,18 +2,18 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-22T00:46:35Z",
-  "generated_at_ist": "2026-12-22 06:16:35 IST",
+  "generated_at_utc": "2026-12-22T00:51:27Z",
+  "generated_at_ist": "2026-12-22 06:21:27 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "19:30",
   "horizon_end_ist": "2027-02-28T19:30:00+05:30",
   "summary": {
     "total_episodes": 71,
     "published": 2,
-    "queued_to_zapier": 3,
-    "ready": 15,
+    "queued_to_zapier": 4,
+    "ready": 14,
     "planned": 51,
-    "released_on_github": 5,
+    "released_on_github": 6,
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-08T19:30:00+05:30",
     "next_upcoming": {
@@ -41,12 +41,12 @@
         "id": 50938209517,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "event": "push",
         "created_at": "2026-12-22T00:46:04Z",
         "created_at_ist": "2026-12-22 06:16:04 IST",
-        "updated_at_ist": "2026-12-22 06:16:27 IST",
+        "updated_at_ist": "2026-12-22 06:16:42 IST",
         "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50938209517"
       }
     },
@@ -79,12 +79,12 @@
         "id": 50938209686,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "event": "push",
         "created_at": "2026-12-22T00:46:04Z",
         "created_at_ist": "2026-12-22 06:16:04 IST",
-        "updated_at_ist": "2026-12-22 06:16:20 IST",
+        "updated_at_ist": "2026-12-22 06:18:36 IST",
         "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50938209686"
       }
     },
@@ -95,7 +95,7 @@
       "layer": "Zapier (@divy_kakadiya_official)",
       "url": "https://zapier.com/workflow/01a28f36-b6ab-78b6-b827-1723669df6cc",
       "mode": "youtube_only",
-      "last_synced_utc": "2026-12-22T00:36:00Z"
+      "last_synced_utc": "2026-12-22T00:52:00Z"
     },
     {
       "id": "antigravity-weekly",
@@ -113,8 +113,21 @@
     "channel": "@divy_kakadiya_official",
     "mode": "youtube_only",
     "instagram_status": "prewired_pending_business_page_link",
-    "last_synced_utc": "2026-12-22T00:36:00Z",
+    "last_synced_utc": "2026-12-22T00:52:00Z",
     "runs": [
+      {
+        "run_id": "01a29b3a-0a79-7835-a43e-2e094e346f5a",
+        "episode_id": "ep07",
+        "slug": "ep07-mangalyaan-450-crore",
+        "release_tag": "short-ep07-ep07-mangalyaan-450-crore",
+        "status": "started",
+        "execution_status": "waiting",
+        "step_waiting": "wait-until-ist-slot",
+        "resume_at_utc": "2026-12-25T14:00:00Z",
+        "resume_at_ist": "2026-12-25T19:30:00+05:30",
+        "created_at_utc": "2026-12-22T00:50:02.092Z",
+        "error": null
+      },
       {
         "run_id": "01a29b2d-22a9-7255-9e7f-8081e52fa782",
         "episode_id": "ep05",
@@ -125,7 +138,7 @@
         "step_waiting": "wait-until-ist-slot",
         "resume_at_utc": "2026-12-24T14:00:00Z",
         "resume_at_ist": "2026-12-24T19:30:00+05:30",
-        "created_at_utc": "2026-12-22T00:34:06Z",
+        "created_at_utc": "2026-12-22T00:35:56.323Z",
         "error": null
       },
       {
@@ -138,7 +151,7 @@
         "step_waiting": "wait-until-ist-slot",
         "resume_at_utc": "2026-12-23T14:00:00Z",
         "resume_at_ist": "2026-12-23T19:30:00+05:30",
-        "created_at_utc": "2026-12-22T00:33:07Z",
+        "created_at_utc": "2026-12-22T00:33:49.310Z",
         "error": null
       },
       {
@@ -151,7 +164,7 @@
         "step_waiting": "wait-until-ist-slot",
         "resume_at_utc": "2026-12-22T14:00:00Z",
         "resume_at_ist": "2026-12-22T19:30:00+05:30",
-        "created_at_utc": "2026-12-21T20:43:10Z",
+        "created_at_utc": "2026-12-21T20:44:28.910Z",
         "error": null
       },
       {
@@ -164,7 +177,7 @@
         "step_waiting": "completed",
         "resume_at_utc": "2026-12-21T13:59:59.691Z",
         "resume_at_ist": "2026-12-21T19:29:59+05:30",
-        "created_at_utc": "2026-12-20T16:41:48.792Z",
+        "created_at_utc": "2026-12-20T16:41:48.159Z",
         "error": null,
         "published_at_utc": "2026-12-21T14:00:07Z",
         "published_at_ist": "2026-12-21T19:30:07+05:30",
@@ -193,24 +206,24 @@
       "id": 50938209686,
       "name": "Build & Release Short for Zapier",
       "file": "shorts-factory.yml",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "event": "push",
       "created_at": "2026-12-22T00:46:04Z",
       "created_at_ist": "2026-12-22 06:16:04 IST",
-      "updated_at_ist": "2026-12-22 06:16:20 IST",
+      "updated_at_ist": "2026-12-22 06:18:36 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50938209686"
     },
     {
       "id": 50938209517,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "event": "push",
       "created_at": "2026-12-22T00:46:04Z",
       "created_at_ist": "2026-12-22 06:16:04 IST",
-      "updated_at_ist": "2026-12-22 06:16:27 IST",
+      "updated_at_ist": "2026-12-22 06:16:42 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50938209517"
     },
     {
@@ -371,6 +384,43 @@
     }
   ],
   "releases": [
+    {
+      "tag": "short-ep07-ep07-mangalyaan-450-crore",
+      "name": "Mars Mission Cheaper Than a Hollywood Space Movie ($74M vs $100M)",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep07-ep07-mangalyaan-450-crore",
+      "published_at": "2026-12-22T00:48:28Z",
+      "published_at_ist": "2026-12-22 06:18:28 IST",
+      "episode_id": "ep07",
+      "slug": "ep07-mangalyaan-450-crore",
+      "publish_at_ist": "2026-12-25T19:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep07-mangalyaan-450-crore.mp4",
+        "bytes": 2417286,
+        "duration_s": 30.9,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.12",
+          "tp_dbtp": "-1.88",
+          "lra": "1.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 49.87,
+          "luma_min": 32.03,
+          "luma_max": 80.09,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep07-mangalyaan-450-crore_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep07-ep07-mangalyaan-450-crore/ep07-mangalyaan-450-crore.mp4",
+      "mp4_bytes": 2417286,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep07-ep07-mangalyaan-450-crore/ep07-mangalyaan-450-crore_contact_sheet.jpg"
+    },
     {
       "tag": "short-ep05-ep05-airplane-window-hole",
       "name": "The Tiny Bleed Hole Mystery in Every Airplane Window",
@@ -558,6 +608,24 @@
     }
   ],
   "commits": [
+    {
+      "sha": "85a87367ad29172447838d35e0a6cef917547052",
+      "short_sha": "85a8736",
+      "date_iso": "2026-12-22T00:48:30Z",
+      "date_ist": "2026-12-22 06:18:30 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/85a87367ad29172447838d35e0a6cef917547052"
+    },
+    {
+      "sha": "2fa2e8c9133f330eed99485b1f7d8dc4bc388cf7",
+      "short_sha": "2fa2e8c",
+      "date_iso": "2026-12-22T00:46:36Z",
+      "date_ist": "2026-12-22 06:16:36 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/2fa2e8c9133f330eed99485b1f7d8dc4bc388cf7"
+    },
     {
       "sha": "e92c8f4f40c8d33d1398a09fab7ed36d9b5c6e74",
       "short_sha": "e92c8f4",
@@ -764,24 +832,6 @@
       "author": "DonGamer9107",
       "subject": "feat(ci): trigger YouTube scheduler automatically via GitHub New Release (zero secrets)",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/b812bd331f573fa208f40661cb9f28366c1b33f9"
-    },
-    {
-      "sha": "f3bb6548bfb8e5b29d458f8f9c0e86419e96f435",
-      "short_sha": "f3bb654",
-      "date_iso": "2026-12-20T09:50:12+05:30",
-      "date_ist": "2026-12-20 09:50:12 IST",
-      "author": "DonGamer9107",
-      "subject": "chore(zapier): finalize YouTube-only live workflow spec and GitHub setup docs",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/f3bb6548bfb8e5b29d458f8f9c0e86419e96f435"
-    },
-    {
-      "sha": "ccc44e2f032c258c7a9c380eb41b3069b7ae5920",
-      "short_sha": "ccc44e2",
-      "date_iso": "2026-12-20T09:46:49+05:30",
-      "date_ist": "2026-12-20 09:46:49 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(slate): add free neural TTS pipeline + Ep03, Ep05, Ep07 verified Shorts",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/ccc44e2f032c258c7a9c380eb41b3069b7ae5920"
     }
   ],
   "updates_feed": [
@@ -808,6 +858,30 @@
       "title": "feat(ci): build and release next 3 days (ep03, ep05, ep07) [release-3]",
       "detail": "fd14c40 · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/fd14c409fa1f275c4514c85ca732aa3ba299eec6"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T00:48:30Z",
+      "timestamp_ist": "2026-12-22 06:18:30 IST",
+      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "detail": "85a8736 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/85a87367ad29172447838d35e0a6cef917547052"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-22T00:48:28Z",
+      "timestamp_ist": "2026-12-22 06:18:28 IST",
+      "title": "Release short-ep07-ep07-mangalyaan-450-crore published",
+      "detail": "30.9s · LUFS -14.12 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep07-ep07-mangalyaan-450-crore"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T00:46:36Z",
+      "timestamp_ist": "2026-12-22 06:16:36 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "2fa2e8c · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/2fa2e8c9133f330eed99485b1f7d8dc4bc388cf7"
     },
     {
       "kind": "commit",
@@ -914,28 +988,12 @@
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/cf4e62f4457d69df1e6f2a55b8cd01ec2d68007c"
     },
     {
-      "kind": "commit",
-      "timestamp": "2026-12-20T16:40:00Z",
-      "timestamp_ist": "2026-12-20 22:10:00 IST",
-      "title": "chore(schedule): mark ep01-tuta-hua-watch queued_to_zapier [skip ci]",
-      "detail": "1e1321d · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1e1321dd7b5884c8ad25a85108b74c64539a0cda"
-    },
-    {
       "kind": "release",
       "timestamp": "2026-12-20T16:39:59Z",
       "timestamp_ist": "2026-12-20 22:09:59 IST",
       "title": "Release short-ep01-ep01-tuta-hua-watch published",
       "detail": "29.82s · LUFS -14.03 · Glare 0",
       "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep01-ep01-tuta-hua-watch"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-20T15:28:16Z",
-      "timestamp_ist": "2026-12-20 20:58:16 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "cb1b560 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/cb1b560a5daa048d4ffefae9b42de0057bbc23cc"
     },
     {
       "kind": "release",
@@ -1115,7 +1173,7 @@
         "step_waiting": "completed",
         "resume_at_utc": "2026-12-21T13:59:59.691Z",
         "resume_at_ist": "2026-12-21T19:29:59+05:30",
-        "created_at_utc": "2026-12-20T16:41:48.792Z",
+        "created_at_utc": "2026-12-20T16:41:48.159Z",
         "error": null,
         "published_at_utc": "2026-12-21T14:00:07Z",
         "published_at_ist": "2026-12-21T19:30:07+05:30",
@@ -1192,7 +1250,7 @@
         "step_waiting": "wait-until-ist-slot",
         "resume_at_utc": "2026-12-22T14:00:00Z",
         "resume_at_ist": "2026-12-22T19:30:00+05:30",
-        "created_at_utc": "2026-12-21T20:43:10Z",
+        "created_at_utc": "2026-12-21T20:44:28.910Z",
         "error": null
       }
     },
@@ -1267,7 +1325,7 @@
         "step_waiting": "wait-until-ist-slot",
         "resume_at_utc": "2026-12-23T14:00:00Z",
         "resume_at_ist": "2026-12-23T19:30:00+05:30",
-        "created_at_utc": "2026-12-22T00:33:07Z",
+        "created_at_utc": "2026-12-22T00:33:49.310Z",
         "error": null
       }
     },
@@ -1341,7 +1399,7 @@
         "step_waiting": "wait-until-ist-slot",
         "resume_at_utc": "2026-12-24T14:00:00Z",
         "resume_at_ist": "2026-12-24T19:30:00+05:30",
-        "created_at_utc": "2026-12-22T00:34:06Z",
+        "created_at_utc": "2026-12-22T00:35:56.323Z",
         "error": null
       }
     },
@@ -1350,7 +1408,7 @@
       "slug": "ep07-mangalyaan-450-crore",
       "title": "Mars Mission Cheaper Than a Hollywood Space Movie ($74M vs $100M)",
       "yt_title": "How Reaching Real Mars Cost Less Than Filming Gravity ($74M vs $100M)! #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-25T19:30:00+05:30",
       "publish_at_utc": "2026-12-25T14:00:00Z",
       "pillar": "story",
@@ -1376,14 +1434,49 @@
       },
       "release": {
         "tag": "short-ep07-ep07-mangalyaan-450-crore",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep07-ep07-mangalyaan-450-crore",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep07-ep07-mangalyaan-450-crore/ep07-mangalyaan-450-crore.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep07-ep07-mangalyaan-450-crore/ep07-mangalyaan-450-crore_contact_sheet.jpg",
+        "published_at_ist": "2026-12-22 06:18:28 IST"
       },
-      "qa": null,
-      "zapier": null
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep07-mangalyaan-450-crore.mp4",
+        "bytes": 2417286,
+        "duration_s": 30.9,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.12",
+          "tp_dbtp": "-1.88",
+          "lra": "1.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 49.87,
+          "luma_min": 32.03,
+          "luma_max": 80.09,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep07-mangalyaan-450-crore_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "zapier": {
+        "run_id": "01a29b3a-0a79-7835-a43e-2e094e346f5a",
+        "episode_id": "ep07",
+        "slug": "ep07-mangalyaan-450-crore",
+        "release_tag": "short-ep07-ep07-mangalyaan-450-crore",
+        "status": "started",
+        "execution_status": "waiting",
+        "step_waiting": "wait-until-ist-slot",
+        "resume_at_utc": "2026-12-25T14:00:00Z",
+        "resume_at_ist": "2026-12-25T19:30:00+05:30",
+        "created_at_utc": "2026-12-22T00:50:02.092Z",
+        "error": null
+      }
     },
     {
       "id": "ep04",
@@ -1421,7 +1514,30 @@
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep04-chaiwale-ki-laal-diary.mp4",
+        "bytes": 3119993,
+        "duration_s": 38.4,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.06",
+          "tp_dbtp": "-1.35",
+          "lra": "2.30"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 98.32,
+          "luma_min": 45.19,
+          "luma_max": 216.84,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep04-chaiwale-ki-laal-diary_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1461,7 +1577,30 @@
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep06-thumba-cycle-rocket.mp4",
+        "bytes": 3215318,
+        "duration_s": 42.2,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.04",
+          "tp_dbtp": "-1.33",
+          "lra": "2.90"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 57.33,
+          "luma_min": 29.95,
+          "luma_max": 122.53,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep06-thumba-cycle-rocket_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1500,7 +1639,30 @@
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep08-blue-eraser-myth.mp4",
+        "bytes": 3527432,
+        "duration_s": 41.4,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.02",
+          "tp_dbtp": "-1.34",
+          "lra": "3.70"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 55.79,
+          "luma_min": 45.24,
+          "luma_max": 66.21,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep08-blue-eraser-myth_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1539,7 +1701,30 @@
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911.mp4",
+        "bytes": 2384238,
+        "duration_s": 43.2,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.05",
+          "tp_dbtp": "-1.35",
+          "lra": "3.30"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 45.13,
+          "luma_min": 37.94,
+          "luma_max": 57.79,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1578,7 +1763,30 @@
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak.mp4",
+        "bytes": 2327082,
+        "duration_s": 40.8,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.09",
+          "tp_dbtp": "-1.35",
+          "lra": "3.60"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 43.76,
+          "luma_min": 38.07,
+          "luma_max": 46.89,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
