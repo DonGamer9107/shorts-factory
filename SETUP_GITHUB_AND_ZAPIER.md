@@ -10,11 +10,11 @@ Everything runs hands-free in the cloud with **zero manual GitHub Secrets or lap
 
 * **GitHub Repository:** `https://github.com/DonGamer9107/shorts-factory`
 * **Live Zapier Workflow (`YouTube Shorts Scheduler`):** `https://zapier.com/workflow/01a28f36-b6ab-78b6-b827-1723669df6cc`
-* **Active Horizon:** `71` Shorts on an unbroken 12-hour global dual-peak cadence (`07:30 IST` US Evening/PH/IN Morning + `19:30 IST` IN Prime Evening/US Morning, ending `2027-01-25 19:30 IST`):
-  * `ep00`–`ep01` (`2026-12-20`, `2026-12-21 19:30 IST`): **Published live** on YouTube (`RfZdbFLAuSk`, `kWof0qEGaRU`).
-  * `ep02`–`ep08` (`2026-12-22 19:30 IST` → `2026-12-25 19:30 IST`): Interleaved across Zapier (`ep02`, `ep03`, `ep05`, `ep07` at `19:30 IST`) and YouTube Studio Scheduled (`ep04`, `ep06`, `ep08` at `07:30 IST` mornings).
-  * `ep09`–`ep25` (`2026-12-26 07:30 IST` → `2027-01-03 07:30 IST`): **Materialized, TTS-synthesized (`en-US-AndrewNeural`), and Playwright-verified `ready`**.
-  * `ep26`–`ep70` (`2027-01-03 19:30 IST` → `2027-01-25 19:30 IST`): Planned remaining 45 English episodes across Wave 1 & Wave 2.
+* **Active Horizon:** `71` Shorts on an unbroken 12-hour global dual-peak cadence (`07:30 IST` US Evening/PH/IN Morning + `19:30 IST` IN Prime Evening/US Morning, ending `2027-01-25 07:30 IST`):
+  * `ep00`, `ep01`, `ep02`, `ep04` (`2026-12-20` – `2026-12-22 19:30 IST`): **Published live** on YouTube (`RfZdbFLAuSk`, `kWof0qEGaRU`, `t-dU6ruKsEc`, `uGtT6VHQSU0`).
+  * `ep06`, `ep03`, `ep08`, `ep05`, `ep09`, `ep07` (`2026-12-23 07:30 IST` → `2026-12-25 19:30 IST`): Interleaved across YouTube Studio Scheduled (`ep06`, `ep08` mornings), Zapier (`ep03`, `ep05`, `ep07` evenings), and GitHub Release MP4 (`ep09` `Dec 25 07:30 IST`).
+  * `ep10`–`ep25` (`2026-12-26 07:30 IST` → `2027-01-02 19:30 IST`): **Materialized, TTS-synthesized (`en-US-AndrewNeural`), and Playwright-verified (`ep10`–`ep12` MP4s already released on GitHub)**.
+  * `ep26`–`ep70` (`2027-01-03 07:30 IST` → `2027-01-25 07:30 IST`): Planned remaining 45 English episodes across Wave 1 & Wave 2.
 * **Future Expansion (`Season 3 Jan 26+`, HeyGen Hero Upgrades & Instagram Reels):** See [ROADMAP_OTHER_PLANS.md](ROADMAP_OTHER_PLANS.md).
 
 ## Adding Instagram Reels Later

@@ -28,9 +28,9 @@ Guided directly by **`Divy Kakadiya` live YouTube Studio Analytics**:
 * **`07:30 IST` (`02:00 UTC`):** Catches **US prime evening (`21:00 EST` / `18:00 PST`)**, **Philippines `10:00 AM`**, and **India morning commute**.
 * **`19:30 IST` (`14:00 UTC`):** Hits the verified **India prime evening wave** + **US East morning (`09:00 EST`)** + **UK/EU afternoon (`14:00 GMT`)**.
 * **Frame-0 Poster Badges (`46px` impact headline on `shot === 0`):** Every episode (`ep02`–`ep70`) opens Frame 0 with an immediate 2–4 word high-contrast mystery hook layered cleanly with a split Red-X vs Teal-Check diagram and Beat-0 curiosity question.
-* **Scheduled 12h Outlier + Science Slate (`ep11`–`ep70`, `2026-12-27` → `2027-01-25` — 60 Episodes):**
-  * **Wave 1 (`ep11`–`ep42`, `2026-12-27`–`2027-01-11`):** Swollen Battery (`ep11`), Dad’s Old Bike (`ep12`), Hourglass Sand Janssen Effect (`ep13`), Pac-Man 4-Ghost AI (`ep16`), Factory Pipe U-Loops (`ep19`), UK Halftime `2.8 GW` Surge (`ep21`), `1949` MONIAC Water Computer (`ep23`), `$5/day` 3,650-Row CSV (`ep38`), Popcorn `135 PSI` (`ep39`).
-  * **Wave 2 (`ep43`–`ep70`, `2027-01-12`–`2027-01-25`, 28 Episodes):** Bridge Metal Finger Teeth (`ep44`), N64 `320x240` `4 KB` 3-Point Blur (`ep45`), Huronian Snowball Earth (`ep47`), Konark `1250 CE` Sun Wheel (`ep48`), Aircraft `200 PSI` Nitrogen Tires (`ep49`), `10 Pages/Day` `365-Row` CSV Proof (`ep56`), Underwater Sound `4.3x` Speed (`ep57`), Coned Train Wheel Self-Steering (`ep64`), and Scotch-Tape Graphene 2010 Nobel (`ep69`).
+* **Scheduled 12h Outlier + Science Slate (`ep11`–`ep70`, `2026-12-26` → `2027-01-25` — 60 Episodes):**
+  * **Wave 1 (`ep11`–`ep42`, `2026-12-26`–`2027-01-11`):** Swollen Battery (`ep11`), Dad’s Old Bike (`ep12`), Hourglass Sand Janssen Effect (`ep13`), Pac-Man 4-Ghost AI (`ep16`), Factory Pipe U-Loops (`ep19`), UK Halftime `2.8 GW` Surge (`ep21`), `1949` MONIAC Water Computer (`ep23`), `$5/day` 3,650-Row CSV (`ep38`), Popcorn `135 PSI` (`ep39`).
+  * **Wave 2 (`ep43`–`ep70`, `2027-01-11`–`2027-01-25`, 28 Episodes):** Bridge Metal Finger Teeth (`ep44`), N64 `320x240` `4 KB` 3-Point Blur (`ep45`), Huronian Snowball Earth (`ep47`), Konark `1250 CE` Sun Wheel (`ep48`), Aircraft `200 PSI` Nitrogen Tires (`ep49`), `10 Pages/Day` `365-Row` CSV Proof (`ep56`), Underwater Sound `4.3x` Speed (`ep57`), Coned Train Wheel Self-Steering (`ep64`), and Scotch-Tape Graphene 2010 Nobel (`ep69`).
 
 ---
 

@@ -6,7 +6,7 @@
   "channel": "@divy_kakadiya_official",
   "mode": "youtube_only",
   "instagram_status": "prewired_pending_business_page_link",
-  "last_synced_utc": "2026-12-22T10:00:00Z",
+  "last_synced_utc": "2026-12-22T16:32:00Z",
   "runs": [
     {
       "run_id": "run_8334782f",
@@ -20,7 +20,7 @@
       "resume_at_ist": "2026-12-24T19:30:00+05:30",
       "created_at_utc": "2026-12-22T01:08:57Z",
       "error": null,
-      "warning": "Collision in YouTube Studio (Dec 24 19:30 overlaps ep05) -> queued for reschedule to 2026-12-25 07:30 IST",
+      "warning": "Collision in YouTube Studio (Dec 24 19:30 overlaps ep05) -> queued to reschedule to 2026-12-24 07:30 IST",
       "published_at_utc": "2026-12-24T14:00:00Z",
       "published_at_ist": "2026-12-24T19:30:00+05:30",
       "youtube_url": "https://www.youtube.com/watch?v=3GO-PxSC_lk"
@@ -37,7 +37,7 @@
       "resume_at_ist": "2026-12-23T19:30:00+05:30",
       "created_at_utc": "2026-12-22T01:08:37Z",
       "error": null,
-      "warning": "Collision in YouTube Studio (Dec 23 19:30 overlaps ep03) -> queued for reschedule to 2026-12-24 07:30 IST",
+      "warning": "Collision in YouTube Studio (Dec 23 19:30 overlaps ep03) -> queued to reschedule to 2026-12-23 07:30 IST",
       "published_at_utc": "2026-12-23T14:00:00Z",
       "published_at_ist": "2026-12-23T19:30:00+05:30",
       "youtube_url": "https://www.youtube.com/watch?v=UtXMgTR2ctc"
@@ -48,15 +48,14 @@
       "slug": "ep04-chaiwale-ki-laal-diary",
       "release_tag": "short-ep04-ep04-chaiwale-ki-laal-diary",
       "status": "finished",
-      "execution_status": "scheduled_youtube",
-      "step_waiting": "scheduled_on_youtube",
+      "execution_status": "uploaded",
+      "step_waiting": "completed",
       "resume_at_utc": "2026-12-22T14:00:00Z",
       "resume_at_ist": "2026-12-22T19:30:00+05:30",
       "created_at_utc": "2026-12-22T01:08:17Z",
       "error": null,
-      "warning": "URGENT TODAY collision (Dec 22 19:30 overlaps ep02) -> queued for reschedule to 2026-12-23 07:30 IST",
-      "published_at_utc": "2026-12-22T14:00:00Z",
-      "published_at_ist": "2026-12-22T19:30:00+05:30",
+      "published_at_utc": "2026-12-22T14:00:04Z",
+      "published_at_ist": "2026-12-22T19:30:04+05:30",
       "youtube_url": "https://www.youtube.com/watch?v=uGtT6VHQSU0"
     },
     {
@@ -103,13 +102,16 @@
       "episode_id": "ep02",
       "slug": "ep02-do-rupaye-ki-chalk",
       "release_tag": "short-ep02-ep02-do-rupaye-ki-chalk",
-      "status": "started",
-      "execution_status": "waiting",
-      "step_waiting": "wait-until-ist-slot",
+      "status": "finished",
+      "execution_status": "uploaded",
+      "step_waiting": "completed",
       "resume_at_utc": "2026-12-22T14:00:00Z",
       "resume_at_ist": "2026-12-22T19:30:00+05:30",
       "created_at_utc": "2026-12-21T20:44:28.910Z",
-      "error": null
+      "error": null,
+      "published_at_utc": "2026-12-22T14:00:32Z",
+      "published_at_ist": "2026-12-22T19:30:32+05:30",
+      "youtube_url": "https://www.youtube.com/watch?v=t-dU6ruKsEc"
     },
     {
       "run_id": "01a29454-b0fe-7ef1-8a90-6e52f5cb1ff4",
