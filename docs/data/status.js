@@ -2,15 +2,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-21T23:51:37Z",
-  "generated_at_ist": "2026-12-22 05:21:37 IST",
+  "generated_at_utc": "2026-12-22T00:28:20Z",
+  "generated_at_ist": "2026-12-22 05:58:20 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "19:30",
   "horizon_end_ist": "2027-02-28T19:30:00+05:30",
   "summary": {
     "total_episodes": 71,
-    "published": 1,
-    "queued_to_zapier": 2,
+    "published": 2,
+    "queued_to_zapier": 1,
     "ready": 17,
     "planned": 51,
     "released_on_github": 3,
@@ -41,12 +41,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "id": 50929249303,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "event": "schedule",
         "created_at": "2026-12-21T23:51:26Z",
         "created_at_ist": "2026-12-22 05:21:26 IST",
-        "updated_at_ist": "2026-12-22 05:21:34 IST",
+        "updated_at_ist": "2026-12-22 05:21:42 IST",
         "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50929249303"
       }
     },
@@ -95,7 +95,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "Zapier (@divy_kakadiya_official)",
       "url": "https://zapier.com/workflow/01a28f36-b6ab-78b6-b827-1723669df6cc",
       "mode": "youtube_only",
-      "last_synced_utc": "2026-12-20T14:30:00Z"
+      "last_synced_utc": "2026-12-22T00:25:00Z"
     },
     {
       "id": "antigravity-weekly",
@@ -113,8 +113,37 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     "channel": "@divy_kakadiya_official",
     "mode": "youtube_only",
     "instagram_status": "prewired_pending_business_page_link",
-    "last_synced_utc": "2026-12-20T14:30:00Z",
+    "last_synced_utc": "2026-12-22T00:25:00Z",
     "runs": [
+      {
+        "run_id": "01a29a59-3abf-7e4f-8d8d-ba0098ae1368",
+        "episode_id": "ep02",
+        "slug": "ep02-do-rupaye-ki-chalk",
+        "release_tag": "short-ep02-ep02-do-rupaye-ki-chalk",
+        "status": "started",
+        "execution_status": "waiting",
+        "step_waiting": "wait-until-ist-slot",
+        "resume_at_utc": "2026-12-22T14:00:00Z",
+        "resume_at_ist": "2026-12-22T19:30:00+05:30",
+        "created_at_utc": "2026-12-21T20:43:10Z",
+        "error": null
+      },
+      {
+        "run_id": "01a29454-b0fe-7ef1-8a90-6e52f5cb1ff4",
+        "episode_id": "ep01",
+        "slug": "ep01-tuta-hua-watch",
+        "release_tag": "short-ep01-ep01-tuta-hua-watch",
+        "status": "finished",
+        "execution_status": "uploaded",
+        "step_waiting": "completed",
+        "resume_at_utc": "2026-12-21T13:59:59.691Z",
+        "resume_at_ist": "2026-12-21T19:29:59+05:30",
+        "created_at_utc": "2026-12-20T16:41:48.792Z",
+        "error": null,
+        "published_at_utc": "2026-12-21T14:00:07Z",
+        "published_at_ist": "2026-12-21T19:30:07+05:30",
+        "youtube_url": "https://www.youtube.com/watch?v=kWof0qEGaRU"
+      },
       {
         "run_id": "01a291be-a710-7d8e-a321-6f9b18ec0414",
         "episode_id": "ep00",
@@ -138,12 +167,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "id": 50929249303,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "event": "schedule",
       "created_at": "2026-12-21T23:51:26Z",
       "created_at_ist": "2026-12-22 05:21:26 IST",
-      "updated_at_ist": "2026-12-22 05:21:34 IST",
+      "updated_at_ist": "2026-12-22 05:21:42 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50929249303"
     },
     {
@@ -382,6 +411,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "a27aea46beacc44319f77e112d4b58f891722a16",
+      "short_sha": "a27aea4",
+      "date_iso": "2026-12-21T23:51:38Z",
+      "date_ist": "2026-12-22 05:21:38 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a27aea46beacc44319f77e112d4b58f891722a16"
+    },
+    {
       "sha": "063ecc24db43f2b4e710d47d43825ff5e71197e6",
       "short_sha": "063ecc2",
       "date_iso": "2026-12-21T20:43:11Z",
@@ -574,6 +612,14 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "updates_feed": [
     {
       "kind": "commit",
+      "timestamp": "2026-12-21T23:51:38Z",
+      "timestamp_ist": "2026-12-22 05:21:38 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "a27aea4 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a27aea46beacc44319f77e112d4b58f891722a16"
+    },
+    {
+      "kind": "commit",
       "timestamp": "2026-12-21T20:43:11Z",
       "timestamp_ist": "2026-12-22 02:13:11 IST",
       "title": "chore(schedule): mark ep02-do-rupaye-ki-chalk queued_to_zapier [skip ci]",
@@ -701,14 +747,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/cb8aa108393e0a193ccca818d284b0c29339da79"
     },
     {
-      "kind": "commit",
-      "timestamp": "2026-12-20T10:24:41+05:30",
-      "timestamp_ist": "2026-12-20 10:24:41 IST",
-      "title": "feat(beta): add Side Quests registry and SQ01 Tap-the-Circle Boss game Short [skip ci]",
-      "detail": "c24a783 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/c24a7834aa1c9ef35cdbe19f71d35e76094b59a2"
-    },
-    {
       "kind": "release",
       "timestamp": "2026-12-20T04:38:21Z",
       "timestamp_ist": "2026-12-20 10:08:21 IST",
@@ -821,7 +859,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep01-tuta-hua-watch",
       "title": "Broken Watch, Full Heart",
       "yt_title": "Why the Guard's Watch Stayed Stuck at 10:10 Every Day | Story #shorts",
-      "status": "queued_to_zapier",
+      "status": "published",
       "publish_at_ist": "2026-12-21T19:30:00+05:30",
       "publish_at_utc": "2026-12-21T14:00:00Z",
       "pillar": "story",
@@ -876,7 +914,22 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "failures": [],
         "passed": true
       },
-      "zapier": null
+      "zapier": {
+        "run_id": "01a29454-b0fe-7ef1-8a90-6e52f5cb1ff4",
+        "episode_id": "ep01",
+        "slug": "ep01-tuta-hua-watch",
+        "release_tag": "short-ep01-ep01-tuta-hua-watch",
+        "status": "finished",
+        "execution_status": "uploaded",
+        "step_waiting": "completed",
+        "resume_at_utc": "2026-12-21T13:59:59.691Z",
+        "resume_at_ist": "2026-12-21T19:29:59+05:30",
+        "created_at_utc": "2026-12-20T16:41:48.792Z",
+        "error": null,
+        "published_at_utc": "2026-12-21T14:00:07Z",
+        "published_at_ist": "2026-12-21T19:30:07+05:30",
+        "youtube_url": "https://www.youtube.com/watch?v=kWof0qEGaRU"
+      }
     },
     {
       "id": "ep02",
@@ -938,7 +991,19 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "failures": [],
         "passed": true
       },
-      "zapier": null
+      "zapier": {
+        "run_id": "01a29a59-3abf-7e4f-8d8d-ba0098ae1368",
+        "episode_id": "ep02",
+        "slug": "ep02-do-rupaye-ki-chalk",
+        "release_tag": "short-ep02-ep02-do-rupaye-ki-chalk",
+        "status": "started",
+        "execution_status": "waiting",
+        "step_waiting": "wait-until-ist-slot",
+        "resume_at_utc": "2026-12-22T14:00:00Z",
+        "resume_at_ist": "2026-12-22T19:30:00+05:30",
+        "created_at_utc": "2026-12-21T20:43:10Z",
+        "error": null
+      }
     },
     {
       "id": "ep03",
@@ -977,7 +1042,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep03-khali-school-bag.mp4",
+        "bytes": 2526164,
+        "duration_s": 36.8,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.04",
+          "tp_dbtp": "-1.35",
+          "lra": "3.20"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 118.35,
+          "luma_min": 53.31,
+          "luma_max": 211.21,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep03-khali-school-bag_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1016,7 +1104,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep05-airplane-window-hole.mp4",
+        "bytes": 2624099,
+        "duration_s": 36.6,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.04",
+          "tp_dbtp": "-1.34",
+          "lra": "2.90"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 49.15,
+          "luma_min": 30.33,
+          "luma_max": 66.72,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep05-airplane-window-hole_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1056,7 +1167,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep07-mangalyaan-450-crore.mp4",
+        "bytes": 3133813,
+        "duration_s": 37.8,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.05",
+          "tp_dbtp": "-1.35",
+          "lra": "3.10"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 47.19,
+          "luma_min": 31.13,
+          "luma_max": 79.88,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep07-mangalyaan-450-crore_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1095,7 +1229,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep04-chaiwale-ki-laal-diary.mp4",
+        "bytes": 3119993,
+        "duration_s": 38.4,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.06",
+          "tp_dbtp": "-1.35",
+          "lra": "2.30"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 98.32,
+          "luma_min": 45.19,
+          "luma_max": 216.84,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep04-chaiwale-ki-laal-diary_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1135,7 +1292,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep06-thumba-cycle-rocket.mp4",
+        "bytes": 3215318,
+        "duration_s": 42.2,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.04",
+          "tp_dbtp": "-1.33",
+          "lra": "2.90"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 57.33,
+          "luma_min": 29.95,
+          "luma_max": 122.53,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep06-thumba-cycle-rocket_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1174,7 +1354,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep08-blue-eraser-myth.mp4",
+        "bytes": 3527432,
+        "duration_s": 41.4,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.02",
+          "tp_dbtp": "-1.34",
+          "lra": "3.70"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 55.79,
+          "luma_min": 45.24,
+          "luma_max": 66.21,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep08-blue-eraser-myth_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1213,7 +1416,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911.mp4",
+        "bytes": 2384238,
+        "duration_s": 43.2,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.05",
+          "tp_dbtp": "-1.35",
+          "lra": "3.30"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 45.13,
+          "luma_min": 37.94,
+          "luma_max": 57.79,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1252,7 +1478,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": null,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak.mp4",
+        "bytes": 2327082,
+        "duration_s": 40.8,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.09",
+          "tp_dbtp": "-1.35",
+          "lra": "3.60"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 43.76,
+          "luma_min": 38.07,
+          "luma_max": 46.89,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {

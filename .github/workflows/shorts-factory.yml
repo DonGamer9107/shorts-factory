@@ -12,9 +12,13 @@ on:
   workflow_dispatch:
     inputs:
       episode_slug:
-        description: "Episode folder name (e.g. ep01-tuta-hua-watch) or 'next' for next ready item in schedule.json"
+        description: "Episode folder name (e.g. ep03-khali-school-bag) or 'next' for next ready item in schedule.json"
         required: true
         default: "next"
+      count:
+        description: "How many consecutive next-ready episodes to build & release (1-5, only used when episode_slug == 'next')"
+        required: false
+        default: "1"
       publish_now:
         description: "Ignore schedule.json future timestamp and ask Zapier to post immediately"
         type: boolean
@@ -58,100 +62,115 @@ jobs:
           npm ci
           npx playwright install --with-deps chromium
 
-      - name: Collect Existing Release Tags
-        id: releases
+      - name: Build, Master (-14 LUFS), Verify & Release Batch
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          TAGS=$(gh release list --limit 500 --json tagName -q '[.[].tagName] | join(",")' || echo "")
-          echo "existing=$TAGS" >> "$GITHUB_OUTPUT"
-
-      - name: Build, Master (-14 LUFS) & Verify Short
-        run: |
-          EP="${{ github.event.inputs.episode_slug || 'next' }}"
-          EXTRA=""
-          if [ "${{ github.event.inputs.publish_now }}" = "true" ]; then
-            EXTRA="$EXTRA --publish-now"
-          fi
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
-            EXTRA="$EXTRA --dry-run"
-          fi
-          if [ "$EP" = "next" ]; then
-            python scripts/generate_episode.py --maintain-buffer 1 --skip-tags "${{ steps.releases.outputs.existing }}"
-            python scripts/build_episode.py --next-ready --skip-tags "${{ steps.releases.outputs.existing }}" $EXTRA
-          else
-            python scripts/build_episode.py --episode "$EP" $EXTRA
-          fi
-
-      - name: Prepare Release Metadata & Direct Asset URL
-        id: meta
-        env:
           REPO: ${{ github.repository }}
+          EVENT_NAME: ${{ github.event_name }}
+          HEAD_MSG: ${{ github.event.head_commit.message }}
+          INPUT_EP: ${{ github.event.inputs.episode_slug }}
+          INPUT_COUNT: ${{ github.event.inputs.count }}
+          INPUT_PUBLISH_NOW: ${{ github.event.inputs.publish_now }}
+          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: |
           python - <<'PY'
-          import json, os, pathlib
-          p = json.loads(pathlib.Path('dist/publish_payload.json').read_text(encoding='utf-8'))
-          tag = p['release_tag']
-          fn = p['video_filename']
-          p['video_url'] = f"https://github.com/{os.environ['REPO']}/releases/download/{tag}/{fn}"
-          pathlib.Path('dist/publish_payload.json').write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding='utf-8')
-          body = (
-              f"## {p['title']}\n\n"
-              f"- **Episode:** `{p['episode_id']}` (`{p['slug']}`)\n"
-              f"- **Scheduled IST:** `{p['publish_at_ist']}`\n"
-              f"- **QA:** `passed={p['qa']['passed']}`, `{p['qa']['resolution']} @ {p['qa']['fps']}fps`, `{p['qa']['duration_s']}s`, `LUFS={p['qa']['loudness']['lufs']}`\n\n"
-              "<!-- SHORTS_PAYLOAD_START -->\n"
-              + json.dumps(p, ensure_ascii=False, indent=2)
-              + "\n<!-- SHORTS_PAYLOAD_END -->\n"
-          )
-          pathlib.Path('dist/release_body.md').write_text(body, encoding='utf-8')
-          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
-              f.write(f"tag={tag}\n")
-              f.write(f"slug={p['slug']}\n")
-              f.write(f"title={p['title']}\n")
-              f.write(f"video_file=dist/{fn}\n")
-              f.write(f"sheet_file=dist/{p['slug']}_contact_sheet.jpg\n")
+          import json, os, pathlib, re, subprocess, time
+
+          def run(cmd, check=True, capture=False):
+              print('+', ' '.join(cmd), flush=True)
+              return subprocess.run(cmd, check=check, text=True, capture_output=capture)
+
+          ep = os.environ.get('INPUT_EP') or 'next'
+          publish_now = os.environ.get('INPUT_PUBLISH_NOW') == 'true'
+          dry_run = os.environ.get('INPUT_DRY_RUN') == 'true'
+          count = 1
+          if ep == 'next':
+              if os.environ.get('EVENT_NAME') == 'workflow_dispatch':
+                  try:
+                      count = max(1, min(5, int(os.environ.get('INPUT_COUNT') or '1')))
+                  except ValueError:
+                      count = 1
+              elif os.environ.get('EVENT_NAME') == 'push':
+                  m = re.search(r'\[release-(\d+)\]', os.environ.get('HEAD_MSG') or '')
+                  if m:
+                      count = max(1, min(5, int(m.group(1))))
+
+          extra = []
+          if publish_now:
+              extra.append('--publish-now')
+          if dry_run:
+              extra.append('--dry-run')
+
+          released_slugs = []
+          seen_tags = set()
+          for i in range(count):
+              tags_res = run(['gh', 'release', 'list', '--limit', '500', '--json', 'tagName', '-q', '[.[].tagName] | join(",")'], check=False, capture=True)
+              if tags_res.returncode == 0 and tags_res.stdout:
+                  seen_tags.update(t.strip() for t in tags_res.stdout.split(',') if t.strip())
+              existing = ','.join(sorted(seen_tags))
+              if ep == 'next':
+                  run(['python', 'scripts/generate_episode.py', '--maintain-buffer', '1', '--skip-tags', existing])
+                  run(['python', 'scripts/build_episode.py', '--next-ready', '--skip-tags', existing, *extra])
+              else:
+                  run(['python', 'scripts/build_episode.py', '--episode', ep, *extra])
+
+              payload_p = pathlib.Path('dist/publish_payload.json')
+              p = json.loads(payload_p.read_text(encoding='utf-8'))
+              tag = p['release_tag']
+              seen_tags.add(tag)
+              fn = p['video_filename']
+              slug = p['slug']
+              p['video_url'] = f"https://github.com/{os.environ['REPO']}/releases/download/{tag}/{fn}"
+              payload_p.write_text(json.dumps(p, ensure_ascii=False, indent=2), encoding='utf-8')
+              body = (
+                  f"## {p['title']}\n\n"
+                  f"- **Episode:** `{p['episode_id']}` (`{slug}`)\n"
+                  f"- **Scheduled IST:** `{p['publish_at_ist']}`\n"
+                  f"- **QA:** `passed={p['qa']['passed']}`, `{p['qa']['resolution']} @ {p['qa']['fps']}fps`, `{p['qa']['duration_s']}s`, `LUFS={p['qa']['loudness']['lufs']}`\n\n"
+                  "<!-- SHORTS_PAYLOAD_START -->\n"
+                  + json.dumps(p, ensure_ascii=False, indent=2)
+                  + "\n<!-- SHORTS_PAYLOAD_END -->\n"
+              )
+              body_p = pathlib.Path('dist/release_body.md')
+              body_p.write_text(body, encoding='utf-8')
+
+              if not dry_run:
+                  run([
+                      'gh', 'release', 'create', tag,
+                      f'dist/{fn}',
+                      f'dist/{slug}_contact_sheet.jpg',
+                      '--title', p['title'],
+                      '--notes-file', str(body_p),
+                  ])
+                  released_slugs.append(slug)
+                  if i + 1 < count:
+                      time.sleep(2)
+
+          if released_slugs:
+              sp = pathlib.Path('episodes/schedule.json')
+              sched = json.loads(sp.read_text(encoding='utf-8'))
+              changed = False
+              for item in sched.get('queue', []):
+                  if item.get('slug') in released_slugs and item.get('status') == 'ready':
+                      item['status'] = 'queued_to_zapier'
+                      changed = True
+              if changed:
+                  sp.write_text(json.dumps(sched, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
           PY
 
       - name: Upload Build Proof Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ steps.meta.outputs.slug }}-build
+          name: shorts-batch-build
           path: |
             dist/*.mp4
             dist/*.jpg
             dist/*.json
 
-      - name: Publish MP4 & Metadata to GitHub Release (Triggers Zapier Automatically)
-        if: ${{ github.event.inputs.dry_run != true }}
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: ${{ steps.meta.outputs.tag }}
-          name: "${{ steps.meta.outputs.title }}"
-          body_path: dist/release_body.md
-          files: |
-            ${{ steps.meta.outputs.video_file }}
-            ${{ steps.meta.outputs.sheet_file }}
-          draft: false
-          prerelease: false
-
-      - name: Mark Dispatched in schedule.json
+      - name: Commit Dispatched Status in schedule.json
         if: ${{ github.event.inputs.dry_run != true }}
         run: |
-          python - <<'PY'
-          import json, pathlib
-          p = pathlib.Path('episodes/schedule.json')
-          sched = json.loads(p.read_text(encoding='utf-8'))
-          slug = "${{ steps.meta.outputs.slug }}"
-          changed = False
-          for item in sched.get('queue', []):
-              if item.get('slug') == slug and item.get('status') == 'ready':
-                  item['status'] = 'queued_to_zapier'
-                  changed = True
-          if changed:
-              p.write_text(json.dumps(sched, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-          PY
           git config user.name "shorts-factory-bot"
           git config user.email "shorts-factory-bot@users.noreply.github.com"
           git add episodes/
-          git diff --cached --quiet || (git commit -m "chore(schedule): mark ${{ steps.meta.outputs.slug }} queued_to_zapier [skip ci]" && git pull --rebase origin main && git push) || echo "::warning::Could not push schedule.json update; release tag check still prevents duplicates."
+          git diff --cached --quiet || (git commit -m "chore(schedule): mark released episodes queued_to_zapier [skip ci]" && git pull --rebase origin main && git push) || echo "::warning::Could not push schedule.json update; release tag check still prevents duplicates."
