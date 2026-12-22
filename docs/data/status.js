@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-22T00:51:27Z",
-  "generated_at_ist": "2026-12-22 06:21:27 IST",
+  "generated_at_utc": "2026-12-22T01:04:13Z",
+  "generated_at_ist": "2026-12-22 06:34:13 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "19:30",
   "horizon_end_ist": "2027-02-28T19:30:00+05:30",
@@ -38,16 +38,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 50938209517,
+        "id": 50941029554,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
-        "status": "completed",
-        "conclusion": "success",
+        "status": "in_progress",
+        "conclusion": null,
         "event": "push",
-        "created_at": "2026-12-22T00:46:04Z",
-        "created_at_ist": "2026-12-22 06:16:04 IST",
-        "updated_at_ist": "2026-12-22 06:16:42 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50938209517"
+        "created_at": "2026-12-22T01:03:53Z",
+        "created_at_ist": "2026-12-22 06:33:53 IST",
+        "updated_at_ist": "2026-12-22 06:34:07 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50941029554"
       }
     },
     {
@@ -76,16 +76,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/shorts-factory.yml",
       "last_run": {
-        "id": 50938209686,
+        "id": 50941029619,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
-        "status": "completed",
-        "conclusion": "success",
+        "status": "in_progress",
+        "conclusion": null,
         "event": "push",
-        "created_at": "2026-12-22T00:46:04Z",
-        "created_at_ist": "2026-12-22 06:16:04 IST",
-        "updated_at_ist": "2026-12-22 06:18:36 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50938209686"
+        "created_at": "2026-12-22T01:03:53Z",
+        "created_at_ist": "2026-12-22 06:33:53 IST",
+        "updated_at_ist": "2026-12-22 06:34:00 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50941029619"
       }
     },
     {
@@ -202,6 +202,30 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     ]
   },
   "workflows": [
+    {
+      "id": 50941029619,
+      "name": "Build & Release Short for Zapier",
+      "file": "shorts-factory.yml",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "push",
+      "created_at": "2026-12-22T01:03:53Z",
+      "created_at_ist": "2026-12-22 06:33:53 IST",
+      "updated_at_ist": "2026-12-22 06:34:00 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50941029619"
+    },
+    {
+      "id": 50941029554,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "push",
+      "created_at": "2026-12-22T01:03:53Z",
+      "created_at_ist": "2026-12-22 06:33:53 IST",
+      "updated_at_ist": "2026-12-22 06:34:07 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50941029554"
+    },
     {
       "id": 50938209686,
       "name": "Build & Release Short for Zapier",
@@ -357,30 +381,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "created_at_ist": "2026-12-21 04:25:25 IST",
       "updated_at_ist": "2026-12-21 04:25:40 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50691413747"
-    },
-    {
-      "id": 50670927869,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-20T19:40:07Z",
-      "created_at_ist": "2026-12-21 01:10:07 IST",
-      "updated_at_ist": "2026-12-21 01:10:26 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50670927869"
-    },
-    {
-      "id": 50651346845,
-      "name": "Build & Release Short for Zapier",
-      "file": "shorts-factory.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-20T16:37:17Z",
-      "created_at_ist": "2026-12-20 22:07:17 IST",
-      "updated_at_ist": "2026-12-20 22:10:04 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50651346845"
     }
   ],
   "releases": [
@@ -609,6 +609,24 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "d5ad9461dc1c09d62872771332fa187e078e97f6",
+      "short_sha": "d5ad946",
+      "date_iso": "2026-12-22T06:33:44+05:30",
+      "date_ist": "2026-12-22 06:33:44 IST",
+      "author": "DonGamer9107",
+      "subject": "feat(ci): stage ep04, ep06, ep08 assets for immediate YouTube upload [direct-release-3]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d5ad9461dc1c09d62872771332fa187e078e97f6"
+    },
+    {
+      "sha": "1e964739bb485d3008e6487898f24ab3b07d93ca",
+      "short_sha": "1e96473",
+      "date_iso": "2026-12-22T06:21:34+05:30",
+      "date_ist": "2026-12-22 06:21:34 IST",
+      "author": "DonGamer9107",
+      "subject": "chore(dashboard): sync live Zapier queue (ep02-ep07) [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1e964739bb485d3008e6487898f24ab3b07d93ca"
+    },
+    {
       "sha": "85a87367ad29172447838d35e0a6cef917547052",
       "short_sha": "85a8736",
       "date_iso": "2026-12-22T00:48:30Z",
@@ -814,27 +832,25 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "DonGamer9107",
       "subject": "feat(beta): add Side Quests registry and SQ01 Tap-the-Circle Boss game Short [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/c24a7834aa1c9ef35cdbe19f71d35e76094b59a2"
-    },
-    {
-      "sha": "6b38b87592c50926fc27883fb70b3402e9db34c1",
-      "short_sha": "6b38b87",
-      "date_iso": "2026-12-20T04:38:22Z",
-      "date_ist": "2026-12-20 10:08:22 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(schedule): mark ep00-kabir-hidden-truth queued_to_zapier [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/6b38b87592c50926fc27883fb70b3402e9db34c1"
-    },
-    {
-      "sha": "b812bd331f573fa208f40661cb9f28366c1b33f9",
-      "short_sha": "b812bd3",
-      "date_iso": "2026-12-20T10:02:00+05:30",
-      "date_ist": "2026-12-20 10:02:00 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(ci): trigger YouTube scheduler automatically via GitHub New Release (zero secrets)",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/b812bd331f573fa208f40661cb9f28366c1b33f9"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T06:33:44+05:30",
+      "timestamp_ist": "2026-12-22 06:33:44 IST",
+      "title": "feat(ci): stage ep04, ep06, ep08 assets for immediate YouTube upload [direct-release-3]",
+      "detail": "d5ad946 · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d5ad9461dc1c09d62872771332fa187e078e97f6"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T06:21:34+05:30",
+      "timestamp_ist": "2026-12-22 06:21:34 IST",
+      "title": "chore(dashboard): sync live Zapier queue (ep02-ep07) [skip ci]",
+      "detail": "1e96473 · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1e964739bb485d3008e6487898f24ab3b07d93ca"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-22T06:15:55+05:30",
@@ -970,22 +986,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "65ced90 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/65ced90ae523dc5f2a0b37a286ea2ec629c5a544"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-20T22:55:36Z",
-      "timestamp_ist": "2026-12-21 04:25:36 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "ca55165 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/ca551653369e83de6f7305dc58d4bc7261080ae8"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-20T19:40:21Z",
-      "timestamp_ist": "2026-12-21 01:10:21 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "cf4e62f · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/cf4e62f4457d69df1e6f2a55b8cd01ec2d68007c"
     },
     {
       "kind": "release",
@@ -1514,30 +1514,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep04-chaiwale-ki-laal-diary.mp4",
-        "bytes": 3119993,
-        "duration_s": 38.4,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.06",
-          "tp_dbtp": "-1.35",
-          "lra": "2.30"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 98.32,
-          "luma_min": 45.19,
-          "luma_max": 216.84,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep04-chaiwale-ki-laal-diary_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1577,30 +1554,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep06-thumba-cycle-rocket.mp4",
-        "bytes": 3215318,
-        "duration_s": 42.2,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.04",
-          "tp_dbtp": "-1.33",
-          "lra": "2.90"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 57.33,
-          "luma_min": 29.95,
-          "luma_max": 122.53,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep06-thumba-cycle-rocket_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1639,30 +1593,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep08-blue-eraser-myth.mp4",
-        "bytes": 3527432,
-        "duration_s": 41.4,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.02",
-          "tp_dbtp": "-1.34",
-          "lra": "3.70"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 55.79,
-          "luma_min": 45.24,
-          "luma_max": 66.21,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep08-blue-eraser-myth_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1701,30 +1632,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911.mp4",
-        "bytes": 2384238,
-        "duration_s": 43.2,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.05",
-          "tp_dbtp": "-1.35",
-          "lra": "3.30"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 45.13,
-          "luma_min": 37.94,
-          "luma_max": 57.79,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep09-mona-lisa-theft-1911_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
@@ -1763,30 +1671,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "sheet_url": null,
         "published_at_ist": null
       },
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak.mp4",
-        "bytes": 2327082,
-        "duration_s": 40.8,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.09",
-          "tp_dbtp": "-1.35",
-          "lra": "3.60"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 43.76,
-          "luma_min": 38.07,
-          "luma_max": 46.89,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\ep10-real-csv-15min-leak_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      },
+      "qa": null,
       "zapier": null
     },
     {
