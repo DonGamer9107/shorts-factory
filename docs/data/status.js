@@ -2,19 +2,19 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-22T16:33:07Z",
-  "generated_at_ist": "2026-12-22 22:03:07 IST",
+  "generated_at_utc": "2026-12-22T19:42:21Z",
+  "generated_at_ist": "2026-12-23 01:12:21 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
   "summary": {
     "total_episodes": 71,
     "published": 4,
-    "queued_to_zapier": 3,
+    "queued_to_zapier": 8,
     "scheduled_youtube": 2,
-    "ready": 17,
+    "ready": 12,
     "planned": 45,
-    "released_on_github": 13,
+    "released_on_github": 14,
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
@@ -39,16 +39,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51054433892,
+        "id": 51152136960,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
-        "status": "completed",
-        "conclusion": "success",
+        "status": "in_progress",
+        "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-22T12:12:57Z",
-        "created_at_ist": "2026-12-22 17:42:57 IST",
-        "updated_at_ist": "2026-12-22 17:43:34 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51054433892"
+        "created_at": "2026-12-22T19:42:07Z",
+        "created_at_ist": "2026-12-23 01:12:07 IST",
+        "updated_at_ist": "2026-12-23 01:12:14 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51152136960"
       }
     },
     {
@@ -58,16 +58,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/auto-produce-episodes.yml",
       "last_run": {
-        "id": 50869345724,
+        "id": 51142794054,
         "name": "Auto-Produce Next Shorts Buffer",
         "file": "auto-produce-episodes.yml",
         "status": "completed",
         "conclusion": "success",
         "event": "schedule",
-        "created_at": "2026-12-21T18:27:37Z",
-        "created_at_ist": "2026-12-21 23:57:37 IST",
-        "updated_at_ist": "2026-12-21 23:58:15 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50869345724"
+        "created_at": "2026-12-22T18:58:50Z",
+        "created_at_ist": "2026-12-23 00:28:50 IST",
+        "updated_at_ist": "2026-12-23 00:29:36 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51142794054"
       }
     },
     {
@@ -77,16 +77,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/shorts-factory.yml",
       "last_run": {
-        "id": 51030107790,
+        "id": 51149616019,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
         "status": "completed",
         "conclusion": "success",
-        "event": "push",
-        "created_at": "2026-12-22T10:07:52Z",
-        "created_at_ist": "2026-12-22 15:37:52 IST",
-        "updated_at_ist": "2026-12-22 15:42:42 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107790"
+        "event": "schedule",
+        "created_at": "2026-12-22T19:30:17Z",
+        "created_at_ist": "2026-12-23 01:00:17 IST",
+        "updated_at_ist": "2026-12-23 01:02:04 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51149616019"
       }
     },
     {
@@ -257,6 +257,42 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
+      "id": 51152136960,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "schedule",
+      "created_at": "2026-12-22T19:42:07Z",
+      "created_at_ist": "2026-12-23 01:12:07 IST",
+      "updated_at_ist": "2026-12-23 01:12:14 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51152136960"
+    },
+    {
+      "id": 51149616019,
+      "name": "Build & Release Short for Zapier",
+      "file": "shorts-factory.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-22T19:30:17Z",
+      "created_at_ist": "2026-12-23 01:00:17 IST",
+      "updated_at_ist": "2026-12-23 01:02:04 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51149616019"
+    },
+    {
+      "id": 51142794054,
+      "name": "Auto-Produce Next Shorts Buffer",
+      "file": "auto-produce-episodes.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-22T18:58:50Z",
+      "created_at_ist": "2026-12-23 00:28:50 IST",
+      "updated_at_ist": "2026-12-23 00:29:36 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51142794054"
+    },
+    {
       "id": 51054433892,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
@@ -399,45 +435,46 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "created_at_ist": "2026-12-22 05:58:48 IST",
       "updated_at_ist": "2026-12-22 06:05:17 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50935360518"
-    },
-    {
-      "id": 50929249303,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-21T23:51:26Z",
-      "created_at_ist": "2026-12-22 05:21:26 IST",
-      "updated_at_ist": "2026-12-22 05:21:42 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50929249303"
-    },
-    {
-      "id": 50894042559,
-      "name": "Build & Release Short for Zapier",
-      "file": "shorts-factory.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-21T20:39:46Z",
-      "created_at_ist": "2026-12-22 02:09:46 IST",
-      "updated_at_ist": "2026-12-22 02:13:15 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50894042559"
-    },
-    {
-      "id": 50869345724,
-      "name": "Auto-Produce Next Shorts Buffer",
-      "file": "auto-produce-episodes.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-21T18:27:37Z",
-      "created_at_ist": "2026-12-21 23:57:37 IST",
-      "updated_at_ist": "2026-12-21 23:58:15 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50869345724"
     }
   ],
   "releases": [
+    {
+      "tag": "short-ep13-ep13-hourglass-never-slows",
+      "name": "Why Hourglass Sand Never Slows Down While Water Does",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep13-ep13-hourglass-never-slows",
+      "published_at": "2026-12-22T19:31:59Z",
+      "published_at_ist": "2026-12-23 01:01:59 IST",
+      "episode_id": "ep13",
+      "slug": "ep13-hourglass-never-slows",
+      "publish_at_ist": "2026-12-27T19:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep13-hourglass-never-slows.mp4",
+        "bytes": 1659031,
+        "duration_s": 29.76,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.15",
+          "tp_dbtp": "-1.87",
+          "lra": "2.50"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 43.76,
+          "luma_min": 40.39,
+          "luma_max": 46.39,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep13-hourglass-never-slows_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep13-ep13-hourglass-never-slows/ep13-hourglass-never-slows.mp4",
+      "mp4_bytes": 1659031,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep13-ep13-hourglass-never-slows/ep13-hourglass-never-slows_contact_sheet.jpg"
+    },
     {
       "tag": "short-ep12-ep12-papa-ki-purani-cycle",
       "name": "Special Story: Dad's Rusty Old Bicycle vs The Brand-New Car",
@@ -922,6 +959,33 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "8df02eb70633e0226251f2a28b2aba4cdd51f4bf",
+      "short_sha": "8df02eb",
+      "date_iso": "2026-12-22T19:32:00Z",
+      "date_ist": "2026-12-23 01:02:00 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/8df02eb70633e0226251f2a28b2aba4cdd51f4bf"
+    },
+    {
+      "sha": "a5d0c9e76c014e57acd768282b1d34359e5383e2",
+      "short_sha": "a5d0c9e",
+      "date_iso": "2026-12-22T18:59:30Z",
+      "date_ist": "2026-12-23 00:29:30 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(episodes): auto-produce verified Shorts buffer [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a5d0c9e76c014e57acd768282b1d34359e5383e2"
+    },
+    {
+      "sha": "4b0447dd741ceaae47850563c7433752a61b6568",
+      "short_sha": "4b0447d",
+      "date_iso": "2026-12-22T22:03:15+05:30",
+      "date_ist": "2026-12-22 22:03:15 IST",
+      "author": "DonGamer9107",
+      "subject": "chore(schedule): align 12h slots after Dec 22 live drops, preserve cached releases [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/4b0447dd741ceaae47850563c7433752a61b6568"
+    },
+    {
       "sha": "bfa7f522f496d1c98ad1efb73ab7ea1a075d3740",
       "short_sha": "bfa7f52",
       "date_iso": "2026-12-22T12:13:28Z",
@@ -1118,36 +1182,41 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "DonGamer9107",
       "subject": "feat(slate+hooks): upgrade Frame-0 hooks and replan ep11-ep70 outlier slate through Feb 2027 [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/5fe1d8e4aea1f2f4f1b5bebbb3e65b9d6d2de446"
-    },
-    {
-      "sha": "cf70e53e19d29b2b592f467eeab68ef1f9dc4510",
-      "short_sha": "cf70e53",
-      "date_iso": "2026-12-21T07:58:59Z",
-      "date_ist": "2026-12-21 13:28:59 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/cf70e53e19d29b2b592f467eeab68ef1f9dc4510"
-    },
-    {
-      "sha": "65ced90ae523dc5f2a0b37a286ea2ec629c5a544",
-      "short_sha": "65ced90",
-      "date_iso": "2026-12-21T01:40:18Z",
-      "date_ist": "2026-12-21 07:10:18 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/65ced90ae523dc5f2a0b37a286ea2ec629c5a544"
-    },
-    {
-      "sha": "ca551653369e83de6f7305dc58d4bc7261080ae8",
-      "short_sha": "ca55165",
-      "date_iso": "2026-12-20T22:55:36Z",
-      "date_ist": "2026-12-21 04:25:36 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/ca551653369e83de6f7305dc58d4bc7261080ae8"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T22:03:15+05:30",
+      "timestamp_ist": "2026-12-22 22:03:15 IST",
+      "title": "chore(schedule): align 12h slots after Dec 22 live drops, preserve cached releases [skip ci]",
+      "detail": "4b0447d · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/4b0447dd741ceaae47850563c7433752a61b6568"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T19:32:00Z",
+      "timestamp_ist": "2026-12-23 01:02:00 IST",
+      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "detail": "8df02eb · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/8df02eb70633e0226251f2a28b2aba4cdd51f4bf"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-22T19:31:59Z",
+      "timestamp_ist": "2026-12-23 01:01:59 IST",
+      "title": "Release short-ep13-ep13-hourglass-never-slows published",
+      "detail": "29.76s · LUFS -14.15 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep13-ep13-hourglass-never-slows"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T18:59:30Z",
+      "timestamp_ist": "2026-12-23 00:29:30 IST",
+      "title": "chore(episodes): auto-produce verified Shorts buffer [skip ci]",
+      "detail": "a5d0c9e · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a5d0c9e76c014e57acd768282b1d34359e5383e2"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-22T15:37:29+05:30",
@@ -1246,14 +1315,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     },
     {
       "kind": "commit",
-      "timestamp": "2026-12-22T06:15:55+05:30",
-      "timestamp_ist": "2026-12-22 06:15:55 IST",
-      "title": "fix(audio): enforce -2.0 dBTP headroom and post-AAC true-peak guard",
-      "detail": "e92c8f4 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/e92c8f4f40c8d33d1398a09fab7ed36d9b5c6e74"
-    },
-    {
-      "kind": "commit",
       "timestamp": "2026-12-22T04:31:08Z",
       "timestamp_ist": "2026-12-22 10:01:08 IST",
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
@@ -1317,36 +1378,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep07-ep07-mangalyaan-450-crore"
     },
     {
-      "kind": "commit",
-      "timestamp": "2026-12-22T00:46:36Z",
-      "timestamp_ist": "2026-12-22 06:16:36 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "2fa2e8c · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/2fa2e8c9133f330eed99485b1f7d8dc4bc388cf7"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T00:38:21Z",
-      "timestamp_ist": "2026-12-22 06:08:21 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "0390fdb · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0390fdb42ef19f4188ffb95c8bb30f7e9eaa4407"
-    },
-    {
       "kind": "release",
       "timestamp": "2026-12-22T00:34:06Z",
       "timestamp_ist": "2026-12-22 06:04:06 IST",
       "title": "Release short-ep05-ep05-airplane-window-hole published",
       "detail": "30.68s · LUFS -14.15 · Glare 0",
       "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep05-ep05-airplane-window-hole"
-    },
-    {
-      "kind": "release",
-      "timestamp": "2026-12-22T00:33:07Z",
-      "timestamp_ist": "2026-12-22 06:03:07 IST",
-      "title": "Release short-ep03-ep03-khali-school-bag published",
-      "detail": "27.66s · LUFS -14.14 · Glare 0",
-      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep03-ep03-khali-school-bag"
     }
   ],
   "roadmap": {
@@ -1995,7 +2032,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep09-mona-lisa-theft-1911",
       "title": "How One 1911 Thief Made the Mona Lisa World Famous",
       "yt_title": "Before This 1911 Heist, Hardly Anyone Knew the Mona Lisa! #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-25T07:30:00+05:30",
       "publish_at_utc": "2026-12-25T02:00:00Z",
       "pillar": "science",
@@ -2132,7 +2169,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep10-real-csv-15min-leak",
       "title": "15 Minutes a Day = 91+ Hours Gone Every Year (Real CSV Proof)",
       "yt_title": "15 Minutes of Scrolling a Day = 91+ Lost Hours a Year! (Real CSV Math) #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-26T07:30:00+05:30",
       "publish_at_utc": "2026-12-26T02:00:00Z",
       "pillar": "science",
@@ -2194,7 +2231,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep11-phone-battery-swell",
       "title": "Why Do Phone Batteries Swell Up Like Pillows? (Safety Science)",
       "yt_title": "Why Your Phone Battery Swells Like a Balloon! | Lithium-Ion Safety #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-26T19:30:00+05:30",
       "publish_at_utc": "2026-12-26T14:00:00Z",
       "pillar": "science",
@@ -2259,7 +2296,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep12-papa-ki-purani-cycle",
       "title": "Special Story: Dad's Rusty Old Bicycle vs The Brand-New Car",
       "yt_title": "Why Dad Washes His Rusty Old Bicycle Every Morning | Story #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-27T07:30:00+05:30",
       "publish_at_utc": "2026-12-27T02:00:00Z",
       "pillar": "story",
@@ -2325,7 +2362,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep13-hourglass-never-slows",
       "title": "Why Hourglass Sand Never Slows Down While Water Does",
       "yt_title": "Why Hourglass Sand Flows at a Constant Speed! (Janssen Effect) #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-27T19:30:00+05:30",
       "publish_at_utc": "2026-12-27T14:00:00Z",
       "pillar": "science",
@@ -2354,13 +2391,36 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "release": {
         "tag": "short-ep13-ep13-hourglass-never-slows",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep13-ep13-hourglass-never-slows",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep13-ep13-hourglass-never-slows/ep13-hourglass-never-slows.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep13-ep13-hourglass-never-slows/ep13-hourglass-never-slows_contact_sheet.jpg",
+        "published_at_ist": "2026-12-23 01:01:59 IST"
       },
-      "qa": null,
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep13-hourglass-never-slows.mp4",
+        "bytes": 1659031,
+        "duration_s": 29.76,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.15",
+          "tp_dbtp": "-1.87",
+          "lra": "2.50"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 43.76,
+          "luma_min": 40.39,
+          "luma_max": 46.39,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep13-hourglass-never-slows_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
