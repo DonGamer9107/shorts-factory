@@ -448,6 +448,7 @@
         if (ep.release && ep.release.published && ep.status === 'queued_to_zapier') {
           return '<span class="badge queued">&#9679; Queued / Released</span>';
         }
+        if (ep.status === 'scheduled_youtube') return '<span class="badge queued">&#9679; Scheduled (YT)</span>';
         if (ep.status === 'queued_to_zapier') return '<span class="badge queued">&#9679; Queued</span>';
         if (ep.status === 'ready') return '<span class="badge ready">&#9675; Ready</span>';
         return '<span class="badge planned">&#9643; Planned</span>';
@@ -749,7 +750,7 @@
             if (!ep) {
               calHtml += `<div class="cal-cell empty"><div class="cal-day"><span>${day}</span></div></div>`;
             } else {
-              const dotColor = ep.status === 'queued_to_zapier' ? 'var(--status-live)' : (ep.status === 'ready' ? 'var(--status-queue)' : 'var(--status-plan)');
+              const dotColor = (ep.status === 'queued_to_zapier' || ep.status === 'scheduled_youtube' || ep.status === 'published') ? 'var(--status-live)' : (ep.status === 'ready' ? 'var(--status-queue)' : 'var(--status-plan)');
               calHtml += `
                 <div class="cal-cell" data-slug="${esc(ep.slug)}">
                   <div class="cal-day"><span>${day}</span><span style="width:8px;height:8px;border-radius:50%;background:${dotColor};display:inline-block;"></span></div>

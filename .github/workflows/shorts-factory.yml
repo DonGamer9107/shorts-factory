@@ -83,6 +83,7 @@ jobs:
           ep = os.environ.get('INPUT_EP') or 'next'
           publish_now = os.environ.get('INPUT_PUBLISH_NOW') == 'true'
           dry_run = os.environ.get('INPUT_DRY_RUN') == 'true'
+          direct_release = False
           count = 1
           if ep == 'next':
               if os.environ.get('EVENT_NAME') == 'workflow_dispatch':
@@ -91,14 +92,19 @@ jobs:
                   except ValueError:
                       count = 1
               elif os.environ.get('EVENT_NAME') == 'push':
-                  m = re.search(r'\[release-(\d+)\]', os.environ.get('HEAD_MSG') or '')
-                  if m:
-                      count = max(1, min(5, int(m.group(1))))
+                  head_msg = os.environ.get('HEAD_MSG') or ''
+                  m_dir = re.search(r'\[direct-release-(\d+)\]', head_msg)
+                  m_rel = re.search(r'\[release-(\d+)\]', head_msg)
+                  if m_dir:
+                      count = max(1, min(5, int(m_dir.group(1))))
+                      direct_release = True
+                  elif m_rel:
+                      count = max(1, min(5, int(m_rel.group(1))))
 
           extra = []
           if publish_now:
               extra.append('--publish-now')
-          if dry_run:
+          if dry_run or direct_release:
               extra.append('--dry-run')
 
           released_slugs = []
@@ -134,7 +140,7 @@ jobs:
               body_p = pathlib.Path('dist/release_body.md')
               body_p.write_text(body, encoding='utf-8')
 
-              if not dry_run:
+              if not dry_run or direct_release:
                   run([
                       'gh', 'release', 'create', tag,
                       f'dist/{fn}',
@@ -149,10 +155,11 @@ jobs:
           if released_slugs:
               sp = pathlib.Path('episodes/schedule.json')
               sched = json.loads(sp.read_text(encoding='utf-8'))
+              target_status = 'scheduled_youtube' if direct_release else 'queued_to_zapier'
               changed = False
               for item in sched.get('queue', []):
                   if item.get('slug') in released_slugs and item.get('status') == 'ready':
-                      item['status'] = 'queued_to_zapier'
+                      item['status'] = target_status
                       changed = True
               if changed:
                   sp.write_text(json.dumps(sched, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
