@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-22T10:08:10Z",
-  "generated_at_ist": "2026-12-22 15:38:10 IST",
+  "generated_at_utc": "2026-12-22T12:13:27Z",
+  "generated_at_ist": "2026-12-22 17:43:27 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T19:30:00+05:30",
@@ -11,10 +11,10 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     "total_episodes": 71,
     "published": 2,
     "queued_to_zapier": 4,
-    "scheduled_youtube": 3,
-    "ready": 17,
+    "scheduled_youtube": 7,
+    "ready": 13,
     "planned": 45,
-    "released_on_github": 9,
+    "released_on_github": 13,
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-03T07:30:00+05:30",
     "next_upcoming": {
@@ -39,16 +39,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51030107753,
+        "id": 51054433892,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
-        "event": "push",
-        "created_at": "2026-12-22T10:07:52Z",
-        "created_at_ist": "2026-12-22 15:37:52 IST",
-        "updated_at_ist": "2026-12-22 15:38:01 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107753"
+        "event": "schedule",
+        "created_at": "2026-12-22T12:12:57Z",
+        "created_at_ist": "2026-12-22 17:42:57 IST",
+        "updated_at_ist": "2026-12-22 17:43:16 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51054433892"
       }
     },
     {
@@ -80,12 +80,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "id": 51030107790,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "event": "push",
         "created_at": "2026-12-22T10:07:52Z",
         "created_at_ist": "2026-12-22 15:37:52 IST",
-        "updated_at_ist": "2026-12-22 15:37:58 IST",
+        "updated_at_ist": "2026-12-22 15:42:42 IST",
         "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107790"
       }
     },
@@ -255,27 +255,39 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
+      "id": 51054433892,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "schedule",
+      "created_at": "2026-12-22T12:12:57Z",
+      "created_at_ist": "2026-12-22 17:42:57 IST",
+      "updated_at_ist": "2026-12-22 17:43:16 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51054433892"
+    },
+    {
       "id": 51030107790,
       "name": "Build & Release Short for Zapier",
       "file": "shorts-factory.yml",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "event": "push",
       "created_at": "2026-12-22T10:07:52Z",
       "created_at_ist": "2026-12-22 15:37:52 IST",
-      "updated_at_ist": "2026-12-22 15:37:58 IST",
+      "updated_at_ist": "2026-12-22 15:42:42 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107790"
     },
     {
       "id": 51030107753,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "event": "push",
       "created_at": "2026-12-22T10:07:52Z",
       "created_at_ist": "2026-12-22 15:37:52 IST",
-      "updated_at_ist": "2026-12-22 15:38:01 IST",
+      "updated_at_ist": "2026-12-22 15:38:16 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107753"
     },
     {
@@ -421,21 +433,157 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "created_at_ist": "2026-12-21 23:57:37 IST",
       "updated_at_ist": "2026-12-21 23:58:15 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50869345724"
-    },
-    {
-      "id": 50859106650,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-21T17:33:33Z",
-      "created_at_ist": "2026-12-21 23:03:33 IST",
-      "updated_at_ist": "2026-12-21 23:03:49 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50859106650"
     }
   ],
   "releases": [
+    {
+      "tag": "short-ep12-ep12-papa-ki-purani-cycle",
+      "name": "Special Story: Dad's Rusty Old Bicycle vs The Brand-New Car",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep12-ep12-papa-ki-purani-cycle",
+      "published_at": "2026-12-22T10:12:35Z",
+      "published_at_ist": "2026-12-22 15:42:35 IST",
+      "episode_id": "ep12",
+      "slug": "ep12-papa-ki-purani-cycle",
+      "publish_at_ist": "2026-12-27T19:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep12-papa-ki-purani-cycle.mp4",
+        "bytes": 2986834,
+        "duration_s": 30.3,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.10",
+          "tp_dbtp": "-1.78",
+          "lra": "2.50"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 47.58,
+          "luma_min": 44.65,
+          "luma_max": 50.58,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep12-papa-ki-purani-cycle_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep12-ep12-papa-ki-purani-cycle/ep12-papa-ki-purani-cycle.mp4",
+      "mp4_bytes": 2986834,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep12-ep12-papa-ki-purani-cycle/ep12-papa-ki-purani-cycle_contact_sheet.jpg"
+    },
+    {
+      "tag": "short-ep11-ep11-phone-battery-swell",
+      "name": "Why Do Phone Batteries Swell Up Like Pillows? (Safety Science)",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep11-ep11-phone-battery-swell",
+      "published_at": "2026-12-22T10:11:49Z",
+      "published_at_ist": "2026-12-22 15:41:49 IST",
+      "episode_id": "ep11",
+      "slug": "ep11-phone-battery-swell",
+      "publish_at_ist": "2026-12-27T07:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep11-phone-battery-swell.mp4",
+        "bytes": 1977292,
+        "duration_s": 29.867,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.13",
+          "tp_dbtp": "-1.73",
+          "lra": "2.60"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 41.79,
+          "luma_min": 38.97,
+          "luma_max": 43.96,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep11-phone-battery-swell_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep11-ep11-phone-battery-swell/ep11-phone-battery-swell.mp4",
+      "mp4_bytes": 1977292,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep11-ep11-phone-battery-swell/ep11-phone-battery-swell_contact_sheet.jpg"
+    },
+    {
+      "tag": "short-ep10-ep10-real-csv-15min-leak",
+      "name": "15 Minutes a Day = 91+ Hours Gone Every Year (Real CSV Proof)",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep10-ep10-real-csv-15min-leak",
+      "published_at": "2026-12-22T10:11:06Z",
+      "published_at_ist": "2026-12-22 15:41:06 IST",
+      "episode_id": "ep10",
+      "slug": "ep10-real-csv-15min-leak",
+      "publish_at_ist": "2026-12-26T19:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep10-real-csv-15min-leak.mp4",
+        "bytes": 1946627,
+        "duration_s": 35.26,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.08",
+          "tp_dbtp": "-1.87",
+          "lra": "2.00"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 42.94,
+          "luma_min": 39.91,
+          "luma_max": 46.73,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep10-real-csv-15min-leak_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep10-ep10-real-csv-15min-leak/ep10-real-csv-15min-leak.mp4",
+      "mp4_bytes": 1946627,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep10-ep10-real-csv-15min-leak/ep10-real-csv-15min-leak_contact_sheet.jpg"
+    },
+    {
+      "tag": "short-ep09-ep09-mona-lisa-theft-1911",
+      "name": "How One 1911 Thief Made the Mona Lisa World Famous",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep09-ep09-mona-lisa-theft-1911",
+      "published_at": "2026-12-22T10:10:16Z",
+      "published_at_ist": "2026-12-22 15:40:16 IST",
+      "episode_id": "ep09",
+      "slug": "ep09-mona-lisa-theft-1911",
+      "publish_at_ist": "2026-12-26T07:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep09-mona-lisa-theft-1911.mp4",
+        "bytes": 1682126,
+        "duration_s": 32.62,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-13.98",
+          "tp_dbtp": "-1.89",
+          "lra": "1.40"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 45.24,
+          "luma_min": 35.2,
+          "luma_max": 60.19,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep09-mona-lisa-theft-1911_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep09-ep09-mona-lisa-theft-1911/ep09-mona-lisa-theft-1911.mp4",
+      "mp4_bytes": 1682126,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep09-ep09-mona-lisa-theft-1911/ep09-mona-lisa-theft-1911_contact_sheet.jpg"
+    },
     {
       "tag": "short-ep08-ep08-blue-eraser-myth",
       "name": "The Blue Eraser Lie: Why It Tore Every School Notebook",
@@ -772,6 +920,24 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "bd9af8b9acc662555530ba48451a8767b5239c5f",
+      "short_sha": "bd9af8b",
+      "date_iso": "2026-12-22T10:12:37Z",
+      "date_ist": "2026-12-22 15:42:37 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/bd9af8b9acc662555530ba48451a8767b5239c5f"
+    },
+    {
+      "sha": "882d114731bd91e517660d897c44915f36973e14",
+      "short_sha": "882d114",
+      "date_iso": "2026-12-22T10:08:11Z",
+      "date_ist": "2026-12-22 15:38:11 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/882d114731bd91e517660d897c44915f36973e14"
+    },
+    {
       "sha": "dd8c103ecf153a31ae1e64b2568e52c2e1ea303c",
       "short_sha": "dd8c103",
       "date_iso": "2026-12-22T15:37:29+05:30",
@@ -977,24 +1143,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/cf4e62f4457d69df1e6f2a55b8cd01ec2d68007c"
-    },
-    {
-      "sha": "1e1321dd7b5884c8ad25a85108b74c64539a0cda",
-      "short_sha": "1e1321d",
-      "date_iso": "2026-12-20T16:40:00Z",
-      "date_ist": "2026-12-20 22:10:00 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(schedule): mark ep01-tuta-hua-watch queued_to_zapier [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1e1321dd7b5884c8ad25a85108b74c64539a0cda"
-    },
-    {
-      "sha": "cb1b560a5daa048d4ffefae9b42de0057bbc23cc",
-      "short_sha": "cb1b560",
-      "date_iso": "2026-12-20T15:28:16Z",
-      "date_ist": "2026-12-20 20:58:16 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/cb1b560a5daa048d4ffefae9b42de0057bbc23cc"
     }
   ],
   "updates_feed": [
@@ -1005,6 +1153,54 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "feat(cadence): 12h dual-peak schedule (07:30/19:30 IST), ep09-ep25 ready, stage next 4 [direct-release-4]",
       "detail": "dd8c103 · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/dd8c103ecf153a31ae1e64b2568e52c2e1ea303c"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T10:12:37Z",
+      "timestamp_ist": "2026-12-22 15:42:37 IST",
+      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "detail": "bd9af8b · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/bd9af8b9acc662555530ba48451a8767b5239c5f"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-22T10:12:35Z",
+      "timestamp_ist": "2026-12-22 15:42:35 IST",
+      "title": "Release short-ep12-ep12-papa-ki-purani-cycle published",
+      "detail": "30.3s · LUFS -14.10 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep12-ep12-papa-ki-purani-cycle"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-22T10:11:49Z",
+      "timestamp_ist": "2026-12-22 15:41:49 IST",
+      "title": "Release short-ep11-ep11-phone-battery-swell published",
+      "detail": "29.867s · LUFS -14.13 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep11-ep11-phone-battery-swell"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-22T10:11:06Z",
+      "timestamp_ist": "2026-12-22 15:41:06 IST",
+      "title": "Release short-ep10-ep10-real-csv-15min-leak published",
+      "detail": "35.26s · LUFS -14.08 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep10-ep10-real-csv-15min-leak"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-22T10:10:16Z",
+      "timestamp_ist": "2026-12-22 15:40:16 IST",
+      "title": "Release short-ep09-ep09-mona-lisa-theft-1911 published",
+      "detail": "32.62s · LUFS -13.98 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep09-ep09-mona-lisa-theft-1911"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T10:08:11Z",
+      "timestamp_ist": "2026-12-22 15:38:11 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "882d114 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/882d114731bd91e517660d897c44915f36973e14"
     },
     {
       "kind": "commit",
@@ -1053,14 +1249,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "chore(release): record ep03 & ep05 queued_to_zapier and trigger ep07",
       "detail": "3a7218b · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/3a7218bd2bd63d5f5757a58bef81cb581e6bc56a"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T05:58:39+05:30",
-      "timestamp_ist": "2026-12-22 05:58:39 IST",
-      "title": "feat(ci): build and release next 3 days (ep03, ep05, ep07) [release-3]",
-      "detail": "fd14c40 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/fd14c409fa1f275c4514c85ca732aa3ba299eec6"
     },
     {
       "kind": "commit",
@@ -1157,38 +1345,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Release short-ep03-ep03-khali-school-bag published",
       "detail": "27.66s · LUFS -14.14 · Glare 0",
       "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep03-ep03-khali-school-bag"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T00:29:01Z",
-      "timestamp_ist": "2026-12-22 05:59:01 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "c3630e0 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/c3630e0a6e40023320c5120e4b286579332b168f"
-    },
-    {
-      "kind": "release",
-      "timestamp": "2026-12-21T20:43:10Z",
-      "timestamp_ist": "2026-12-22 02:13:10 IST",
-      "title": "Release short-ep02-ep02-do-rupaye-ki-chalk published",
-      "detail": "30.2s · LUFS -14.12 · Glare 0",
-      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep02-ep02-do-rupaye-ki-chalk"
-    },
-    {
-      "kind": "release",
-      "timestamp": "2026-12-20T16:39:59Z",
-      "timestamp_ist": "2026-12-20 22:09:59 IST",
-      "title": "Release short-ep01-ep01-tuta-hua-watch published",
-      "detail": "29.82s · LUFS -14.03 · Glare 0",
-      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep01-ep01-tuta-hua-watch"
-    },
-    {
-      "kind": "release",
-      "timestamp": "2026-12-20T04:38:21Z",
-      "timestamp_ist": "2026-12-20 10:08:21 IST",
-      "title": "Release short-ep00-ep00-kabir-hidden-truth published",
-      "detail": "32.0s · LUFS -14.23 · Glare 0",
-      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep00-ep00-kabir-hidden-truth"
     }
   ],
   "roadmap": {
@@ -1910,7 +2066,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep09-mona-lisa-theft-1911",
       "title": "How One 1911 Thief Made the Mona Lisa World Famous",
       "yt_title": "Before This 1911 Heist, Hardly Anyone Knew the Mona Lisa! #shorts",
-      "status": "ready",
+      "status": "scheduled_youtube",
       "publish_at_ist": "2026-12-26T07:30:00+05:30",
       "publish_at_utc": "2026-12-26T02:00:00Z",
       "pillar": "science",
@@ -1935,13 +2091,36 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "release": {
         "tag": "short-ep09-ep09-mona-lisa-theft-1911",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep09-ep09-mona-lisa-theft-1911",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep09-ep09-mona-lisa-theft-1911/ep09-mona-lisa-theft-1911.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep09-ep09-mona-lisa-theft-1911/ep09-mona-lisa-theft-1911_contact_sheet.jpg",
+        "published_at_ist": "2026-12-22 15:40:16 IST"
       },
-      "qa": null,
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep09-mona-lisa-theft-1911.mp4",
+        "bytes": 1682126,
+        "duration_s": 32.62,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-13.98",
+          "tp_dbtp": "-1.89",
+          "lra": "1.40"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 45.24,
+          "luma_min": 35.2,
+          "luma_max": 60.19,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep09-mona-lisa-theft-1911_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1949,7 +2128,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep10-real-csv-15min-leak",
       "title": "15 Minutes a Day = 91+ Hours Gone Every Year (Real CSV Proof)",
       "yt_title": "15 Minutes of Scrolling a Day = 91+ Lost Hours a Year! (Real CSV Math) #shorts",
-      "status": "ready",
+      "status": "scheduled_youtube",
       "publish_at_ist": "2026-12-26T19:30:00+05:30",
       "publish_at_utc": "2026-12-26T14:00:00Z",
       "pillar": "science",
@@ -1974,13 +2153,36 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "release": {
         "tag": "short-ep10-ep10-real-csv-15min-leak",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep10-ep10-real-csv-15min-leak",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep10-ep10-real-csv-15min-leak/ep10-real-csv-15min-leak.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep10-ep10-real-csv-15min-leak/ep10-real-csv-15min-leak_contact_sheet.jpg",
+        "published_at_ist": "2026-12-22 15:41:06 IST"
       },
-      "qa": null,
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep10-real-csv-15min-leak.mp4",
+        "bytes": 1946627,
+        "duration_s": 35.26,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.08",
+          "tp_dbtp": "-1.87",
+          "lra": "2.00"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 42.94,
+          "luma_min": 39.91,
+          "luma_max": 46.73,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep10-real-csv-15min-leak_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -1988,7 +2190,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep11-phone-battery-swell",
       "title": "Why Do Phone Batteries Swell Up Like Pillows? (Safety Science)",
       "yt_title": "Why Your Phone Battery Swells Like a Balloon! | Lithium-Ion Safety #shorts",
-      "status": "ready",
+      "status": "scheduled_youtube",
       "publish_at_ist": "2026-12-27T07:30:00+05:30",
       "publish_at_utc": "2026-12-27T02:00:00Z",
       "pillar": "science",
@@ -2016,13 +2218,36 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "release": {
         "tag": "short-ep11-ep11-phone-battery-swell",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep11-ep11-phone-battery-swell",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep11-ep11-phone-battery-swell/ep11-phone-battery-swell.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep11-ep11-phone-battery-swell/ep11-phone-battery-swell_contact_sheet.jpg",
+        "published_at_ist": "2026-12-22 15:41:49 IST"
       },
-      "qa": null,
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep11-phone-battery-swell.mp4",
+        "bytes": 1977292,
+        "duration_s": 29.867,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.13",
+          "tp_dbtp": "-1.73",
+          "lra": "2.60"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 41.79,
+          "luma_min": 38.97,
+          "luma_max": 43.96,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep11-phone-battery-swell_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
@@ -2030,7 +2255,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep12-papa-ki-purani-cycle",
       "title": "Special Story: Dad's Rusty Old Bicycle vs The Brand-New Car",
       "yt_title": "Why Dad Washes His Rusty Old Bicycle Every Morning | Story #shorts",
-      "status": "ready",
+      "status": "scheduled_youtube",
       "publish_at_ist": "2026-12-27T19:30:00+05:30",
       "publish_at_utc": "2026-12-27T14:00:00Z",
       "pillar": "story",
@@ -2059,13 +2284,36 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "release": {
         "tag": "short-ep12-ep12-papa-ki-purani-cycle",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep12-ep12-papa-ki-purani-cycle",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep12-ep12-papa-ki-purani-cycle/ep12-papa-ki-purani-cycle.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep12-ep12-papa-ki-purani-cycle/ep12-papa-ki-purani-cycle_contact_sheet.jpg",
+        "published_at_ist": "2026-12-22 15:42:35 IST"
       },
-      "qa": null,
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep12-papa-ki-purani-cycle.mp4",
+        "bytes": 2986834,
+        "duration_s": 30.3,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.10",
+          "tp_dbtp": "-1.78",
+          "lra": "2.50"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 47.58,
+          "luma_min": 44.65,
+          "luma_max": 50.58,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep12-papa-ki-purani-cycle_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
