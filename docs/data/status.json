@@ -2,16 +2,16 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-22T01:09:46Z",
-  "generated_at_ist": "2026-12-22 06:39:46 IST",
+  "generated_at_utc": "2026-12-22T01:10:35Z",
+  "generated_at_ist": "2026-12-22 06:40:35 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "19:30",
   "horizon_end_ist": "2027-02-28T19:30:00+05:30",
   "summary": {
     "total_episodes": 71,
     "published": 2,
-    "queued_to_zapier": 6,
-    "scheduled_youtube": 1,
+    "queued_to_zapier": 4,
+    "scheduled_youtube": 3,
     "ready": 11,
     "planned": 51,
     "released_on_github": 9,
@@ -769,6 +769,15 @@
   ],
   "commits": [
     {
+      "sha": "e7ba26850c898a4f0bd10bb9fdb3202c69485d03",
+      "short_sha": "e7ba268",
+      "date_iso": "2026-12-22T06:39:55+05:30",
+      "date_ist": "2026-12-22 06:39:55 IST",
+      "author": "DonGamer9107",
+      "subject": "chore(dashboard): record ep04, ep06, ep08 YouTube scheduled uploads [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/e7ba26850c898a4f0bd10bb9fdb3202c69485d03"
+    },
+    {
       "sha": "2ac12bd01016b5ad7917c8342a4caea55dc46167",
       "short_sha": "2ac12bd",
       "date_iso": "2026-12-22T01:08:31Z",
@@ -983,18 +992,17 @@
       "author": "DonGamer9107",
       "subject": "feat(month1): plan Dec 31-Jan 31 slate (ep11-ep42), verify ep11-ep15 buffer & auto-producer CI [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/c9f227d45443af219dc7d16152b396f84ce581b1"
-    },
-    {
-      "sha": "3784921f74d00a824d2ddf3290e5dd8bcc7859c2",
-      "short_sha": "3784921",
-      "date_iso": "2026-12-20T11:53:40+05:30",
-      "date_ist": "2026-12-20 11:53:40 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(slate): build and verify Ep04, Ep06, Ep08, Ep09, Ep10 + update Ep02 with Ask and Mind-Game quests [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/3784921f74d00a824d2ddf3290e5dd8bcc7859c2"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T06:39:55+05:30",
+      "timestamp_ist": "2026-12-22 06:39:55 IST",
+      "title": "chore(dashboard): record ep04, ep06, ep08 YouTube scheduled uploads [skip ci]",
+      "detail": "e7ba268 · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/e7ba26850c898a4f0bd10bb9fdb3202c69485d03"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-22T06:33:44+05:30",
@@ -1162,14 +1170,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "08098de · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/08098de6946909447f181b341a77d523bf7fb897"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-21T15:32:06+05:30",
-      "timestamp_ist": "2026-12-21 15:32:06 IST",
-      "title": "feat(slate+hooks): upgrade Frame-0 hooks and replan ep11-ep70 outlier slate through Feb 2027 [skip ci]",
-      "detail": "5fe1d8e · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/5fe1d8e4aea1f2f4f1b5bebbb3e65b9d6d2de446"
     },
     {
       "kind": "release",
@@ -1667,7 +1667,7 @@
       "slug": "ep04-chaiwale-ki-laal-diary",
       "title": "The Tea Seller's Red Pocket Notebook",
       "yt_title": "What Did the Street Vendor Hide Inside His Little Red Notebook? #shorts",
-      "status": "queued_to_zapier",
+      "status": "scheduled_youtube",
       "publish_at_ist": "2026-12-26T19:30:00+05:30",
       "publish_at_utc": "2026-12-26T14:00:00Z",
       "pillar": "story",
@@ -1744,7 +1744,7 @@
       "slug": "ep06-thumba-cycle-rocket",
       "title": "1963: The First Rocket Carried on a Bicycle",
       "yt_title": "In 1963, Rocket Parts Were Carried on Bicycles & Built Inside a Church! #shorts",
-      "status": "queued_to_zapier",
+      "status": "scheduled_youtube",
       "publish_at_ist": "2026-12-27T19:30:00+05:30",
       "publish_at_utc": "2026-12-27T14:00:00Z",
       "pillar": "science",
