@@ -6,8 +6,34 @@
   "channel": "@divy_kakadiya_official",
   "mode": "youtube_only",
   "instagram_status": "prewired_pending_business_page_link",
-  "last_synced_utc": "2026-12-22T00:25:00Z",
+  "last_synced_utc": "2026-12-22T00:36:00Z",
   "runs": [
+    {
+      "run_id": "01a29b2d-22a9-7255-9e7f-8081e52fa782",
+      "episode_id": "ep05",
+      "slug": "ep05-airplane-window-hole",
+      "release_tag": "short-ep05-ep05-airplane-window-hole",
+      "status": "started",
+      "execution_status": "waiting",
+      "step_waiting": "wait-until-ist-slot",
+      "resume_at_utc": "2026-12-24T14:00:00Z",
+      "resume_at_ist": "2026-12-24T19:30:00+05:30",
+      "created_at_utc": "2026-12-22T00:34:06Z",
+      "error": null
+    },
+    {
+      "run_id": "01a29b2b-3269-74d4-99fa-6808b26a8953",
+      "episode_id": "ep03",
+      "slug": "ep03-khali-school-bag",
+      "release_tag": "short-ep03-ep03-khali-school-bag",
+      "status": "started",
+      "execution_status": "waiting",
+      "step_waiting": "wait-until-ist-slot",
+      "resume_at_utc": "2026-12-23T14:00:00Z",
+      "resume_at_ist": "2026-12-23T19:30:00+05:30",
+      "created_at_utc": "2026-12-22T00:33:07Z",
+      "error": null
+    },
     {
       "run_id": "01a29a59-3abf-7e4f-8d8d-ba0098ae1368",
       "episode_id": "ep02",
