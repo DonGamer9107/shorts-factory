@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-23T11:54:03Z",
-  "generated_at_ist": "2026-12-23 17:24:03 IST",
+  "generated_at_utc": "2026-12-23T18:17:57Z",
+  "generated_at_ist": "2026-12-23 23:47:57 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -18,11 +18,11 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep03",
-      "slug": "ep03-khali-school-bag",
-      "title": "The Empty School Backpack",
-      "publish_at_ist": "2026-12-23T19:30:00+05:30",
-      "status": "queued_to_zapier"
+      "id": "ep08",
+      "slug": "ep08-blue-eraser-myth",
+      "title": "The Blue Eraser Lie: Why It Tore Every School Notebook",
+      "publish_at_ist": "2026-12-24T07:30:00+05:30",
+      "status": "scheduled_youtube"
     },
     "next_heygen_reset": {
       "reset_date": "2026-12-31",
@@ -39,16 +39,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51325713901,
+        "id": 51404734030,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-23T11:53:48Z",
-        "created_at_ist": "2026-12-23 17:23:48 IST",
-        "updated_at_ist": "2026-12-23 17:23:56 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51325713901"
+        "created_at": "2026-12-23T18:17:41Z",
+        "created_at_ist": "2026-12-23 23:47:41 IST",
+        "updated_at_ist": "2026-12-23 23:47:49 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51404734030"
       }
     },
     {
@@ -257,15 +257,27 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
-      "id": 51325713901,
+      "id": 51404734030,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-23T18:17:41Z",
+      "created_at_ist": "2026-12-23 23:47:41 IST",
+      "updated_at_ist": "2026-12-23 23:47:49 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51404734030"
+    },
+    {
+      "id": 51325713901,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-23T11:53:48Z",
       "created_at_ist": "2026-12-23 17:23:48 IST",
-      "updated_at_ist": "2026-12-23 17:23:56 IST",
+      "updated_at_ist": "2026-12-23 17:24:11 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51325713901"
     },
     {
@@ -423,18 +435,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "created_at_ist": "2026-12-22 06:33:53 IST",
       "updated_at_ist": "2026-12-22 06:34:18 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50941029554"
-    },
-    {
-      "id": 50938209686,
-      "name": "Build & Release Short for Zapier",
-      "file": "shorts-factory.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-22T00:46:04Z",
-      "created_at_ist": "2026-12-22 06:16:04 IST",
-      "updated_at_ist": "2026-12-22 06:18:36 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50938209686"
     }
   ],
   "releases": [
@@ -996,6 +996,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "955372c1e58c26c730447f41876cf2a3089a4c13",
+      "short_sha": "955372c",
+      "date_iso": "2026-12-23T11:54:05Z",
+      "date_ist": "2026-12-23 17:24:05 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/955372c1e58c26c730447f41876cf2a3089a4c13"
+    },
+    {
       "sha": "51b15924820c3b04993dd3126df05a67dafa2a45",
       "short_sha": "51b1592",
       "date_iso": "2026-12-23T06:22:29Z",
@@ -1210,18 +1219,17 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/c3630e0a6e40023320c5120e4b286579332b168f"
-    },
-    {
-      "sha": "fd14c409fa1f275c4514c85ca732aa3ba299eec6",
-      "short_sha": "fd14c40",
-      "date_iso": "2026-12-22T05:58:39+05:30",
-      "date_ist": "2026-12-22 05:58:39 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(ci): build and release next 3 days (ep03, ep05, ep07) [release-3]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/fd14c409fa1f275c4514c85ca732aa3ba299eec6"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-23T11:54:05Z",
+      "timestamp_ist": "2026-12-23 17:24:05 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "955372c · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/955372c1e58c26c730447f41876cf2a3089a4c13"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-23T06:22:29Z",
@@ -1381,14 +1389,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "0e8d34a · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/0e8d34a028bc2df22c974125c674d2b0cbed478b"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T01:08:31Z",
-      "timestamp_ist": "2026-12-22 06:38:31 IST",
-      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "detail": "2ac12bd · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/2ac12bd01016b5ad7917c8342a4caea55dc46167"
     },
     {
       "kind": "release",
