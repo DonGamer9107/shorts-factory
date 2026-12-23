@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-22T23:59:27Z",
-  "generated_at_ist": "2026-12-23 05:29:27 IST",
+  "generated_at_utc": "2026-12-23T04:51:41Z",
+  "generated_at_ist": "2026-12-23 10:21:41 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -18,11 +18,11 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep06",
-      "slug": "ep06-thumba-cycle-rocket",
-      "title": "1963: The First Rocket Carried on a Bicycle",
-      "publish_at_ist": "2026-12-23T07:30:00+05:30",
-      "status": "scheduled_youtube"
+      "id": "ep03",
+      "slug": "ep03-khali-school-bag",
+      "title": "The Empty School Backpack",
+      "publish_at_ist": "2026-12-23T19:30:00+05:30",
+      "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
       "reset_date": "2026-12-31",
@@ -39,16 +39,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51203277721,
+        "id": 51250719227,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-22T23:59:15Z",
-        "created_at_ist": "2026-12-23 05:29:15 IST",
-        "updated_at_ist": "2026-12-23 05:29:21 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51203277721"
+        "created_at": "2026-12-23T04:51:25Z",
+        "created_at_ist": "2026-12-23 10:21:25 IST",
+        "updated_at_ist": "2026-12-23 10:21:33 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51250719227"
       }
     },
     {
@@ -257,15 +257,27 @@
   },
   "workflows": [
     {
-      "id": 51203277721,
+      "id": 51250719227,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-23T04:51:25Z",
+      "created_at_ist": "2026-12-23 10:21:25 IST",
+      "updated_at_ist": "2026-12-23 10:21:33 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51250719227"
+    },
+    {
+      "id": 51203277721,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-22T23:59:15Z",
       "created_at_ist": "2026-12-23 05:29:15 IST",
-      "updated_at_ist": "2026-12-23 05:29:21 IST",
+      "updated_at_ist": "2026-12-23 05:29:36 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51203277721"
     },
     {
@@ -423,18 +435,6 @@
       "created_at_ist": "2026-12-22 06:07:53 IST",
       "updated_at_ist": "2026-12-22 06:08:26 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50936881210"
-    },
-    {
-      "id": 50935360540,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-22T00:28:48Z",
-      "created_at_ist": "2026-12-22 05:58:48 IST",
-      "updated_at_ist": "2026-12-22 05:59:04 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50935360540"
     }
   ],
   "releases": [
@@ -959,6 +959,15 @@
   ],
   "commits": [
     {
+      "sha": "18faead510afd82d9d2cd9dc24206ea2bb1a3487",
+      "short_sha": "18faead",
+      "date_iso": "2026-12-22T23:59:28Z",
+      "date_ist": "2026-12-23 05:29:28 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/18faead510afd82d9d2cd9dc24206ea2bb1a3487"
+    },
+    {
       "sha": "7a29ddad4f5b90ca4a122dcf50a71c14b737e7c8",
       "short_sha": "7a29dda",
       "date_iso": "2026-12-22T19:42:23Z",
@@ -1173,18 +1182,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(schedule): mark ep02-do-rupaye-ki-chalk queued_to_zapier [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/063ecc24db43f2b4e710d47d43825ff5e71197e6"
-    },
-    {
-      "sha": "08098de6946909447f181b341a77d523bf7fb897",
-      "short_sha": "08098de",
-      "date_iso": "2026-12-21T17:33:45Z",
-      "date_ist": "2026-12-21 23:03:45 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/08098de6946909447f181b341a77d523bf7fb897"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-22T23:59:28Z",
+      "timestamp_ist": "2026-12-23 05:29:28 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "18faead · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/18faead510afd82d9d2cd9dc24206ea2bb1a3487"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-22T22:03:15+05:30",
@@ -1312,14 +1320,6 @@
       "title": "feat(ci): stage ep04, ep06, ep08 assets for immediate YouTube upload [direct-release-3]",
       "detail": "d5ad946 · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/d5ad9461dc1c09d62872771332fa187e078e97f6"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T06:21:34+05:30",
-      "timestamp_ist": "2026-12-22 06:21:34 IST",
-      "title": "chore(dashboard): sync live Zapier queue (ep02-ep07) [skip ci]",
-      "detail": "1e96473 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1e964739bb485d3008e6487898f24ab3b07d93ca"
     },
     {
       "kind": "commit",
