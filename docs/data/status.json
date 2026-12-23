@@ -2,19 +2,19 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-23T18:17:57Z",
-  "generated_at_ist": "2026-12-23 23:47:57 IST",
+  "generated_at_utc": "2026-12-23T23:35:06Z",
+  "generated_at_ist": "2026-12-24 05:05:06 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
   "summary": {
     "total_episodes": 71,
     "published": 4,
-    "queued_to_zapier": 9,
+    "queued_to_zapier": 10,
     "scheduled_youtube": 2,
-    "ready": 11,
+    "ready": 10,
     "planned": 45,
-    "released_on_github": 15,
+    "released_on_github": 16,
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
@@ -39,16 +39,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51404734030,
+        "id": 51464722807,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-23T18:17:41Z",
-        "created_at_ist": "2026-12-23 23:47:41 IST",
-        "updated_at_ist": "2026-12-23 23:47:49 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51404734030"
+        "created_at": "2026-12-23T23:34:52Z",
+        "created_at_ist": "2026-12-24 05:04:52 IST",
+        "updated_at_ist": "2026-12-24 05:04:59 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51464722807"
       }
     },
     {
@@ -58,16 +58,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/auto-produce-episodes.yml",
       "last_run": {
-        "id": 51256690180,
+        "id": 51411555387,
         "name": "Auto-Produce Next Shorts Buffer",
         "file": "auto-produce-episodes.yml",
         "status": "completed",
         "conclusion": "success",
         "event": "schedule",
-        "created_at": "2026-12-23T05:29:43Z",
-        "created_at_ist": "2026-12-23 10:59:43 IST",
-        "updated_at_ist": "2026-12-23 11:01:11 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51256690180"
+        "created_at": "2026-12-23T18:51:16Z",
+        "created_at_ist": "2026-12-24 00:21:16 IST",
+        "updated_at_ist": "2026-12-24 00:22:07 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51411555387"
       }
     },
     {
@@ -77,16 +77,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/shorts-factory.yml",
       "last_run": {
-        "id": 51264855152,
+        "id": 51415763038,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
         "status": "completed",
         "conclusion": "success",
         "event": "schedule",
-        "created_at": "2026-12-23T06:20:50Z",
-        "created_at_ist": "2026-12-23 11:50:50 IST",
-        "updated_at_ist": "2026-12-23 11:52:35 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51264855152"
+        "created_at": "2026-12-23T19:12:07Z",
+        "created_at_ist": "2026-12-24 00:42:07 IST",
+        "updated_at_ist": "2026-12-24 00:44:26 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51415763038"
       }
     },
     {
@@ -257,15 +257,51 @@
   },
   "workflows": [
     {
-      "id": 51404734030,
+      "id": 51464722807,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-23T23:34:52Z",
+      "created_at_ist": "2026-12-24 05:04:52 IST",
+      "updated_at_ist": "2026-12-24 05:04:59 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51464722807"
+    },
+    {
+      "id": 51415763038,
+      "name": "Build & Release Short for Zapier",
+      "file": "shorts-factory.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-23T19:12:07Z",
+      "created_at_ist": "2026-12-24 00:42:07 IST",
+      "updated_at_ist": "2026-12-24 00:44:26 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51415763038"
+    },
+    {
+      "id": 51411555387,
+      "name": "Auto-Produce Next Shorts Buffer",
+      "file": "auto-produce-episodes.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-23T18:51:16Z",
+      "created_at_ist": "2026-12-24 00:21:16 IST",
+      "updated_at_ist": "2026-12-24 00:22:07 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51411555387"
+    },
+    {
+      "id": 51404734030,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-23T18:17:41Z",
       "created_at_ist": "2026-12-23 23:47:41 IST",
-      "updated_at_ist": "2026-12-23 23:47:49 IST",
+      "updated_at_ist": "2026-12-23 23:48:03 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51404734030"
     },
     {
@@ -399,45 +435,46 @@
       "created_at_ist": "2026-12-22 15:37:52 IST",
       "updated_at_ist": "2026-12-22 15:38:16 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107753"
-    },
-    {
-      "id": 50972655674,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-22T04:30:56Z",
-      "created_at_ist": "2026-12-22 10:00:56 IST",
-      "updated_at_ist": "2026-12-22 10:01:12 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50972655674"
-    },
-    {
-      "id": 50941029619,
-      "name": "Build & Release Short for Zapier",
-      "file": "shorts-factory.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-22T01:03:53Z",
-      "created_at_ist": "2026-12-22 06:33:53 IST",
-      "updated_at_ist": "2026-12-22 06:38:35 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50941029619"
-    },
-    {
-      "id": 50941029554,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-22T01:03:53Z",
-      "created_at_ist": "2026-12-22 06:33:53 IST",
-      "updated_at_ist": "2026-12-22 06:34:18 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50941029554"
     }
   ],
   "releases": [
+    {
+      "tag": "short-ep15-ep15-airplane-food-taste-myth",
+      "name": "Why Airplane Meals Taste Bland at 35,000 Feet (Except One Drink!)",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep15-ep15-airplane-food-taste-myth",
+      "published_at": "2026-12-23T19:14:17Z",
+      "published_at_ist": "2026-12-24 00:44:17 IST",
+      "episode_id": "ep15",
+      "slug": "ep15-airplane-food-taste-myth",
+      "publish_at_ist": "2026-12-28T19:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep15-airplane-food-taste-myth.mp4",
+        "bytes": 1594997,
+        "duration_s": 31.233,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.13",
+          "tp_dbtp": "-1.93",
+          "lra": "3.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 53.03,
+          "luma_min": 51.22,
+          "luma_max": 55.41,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep15-airplane-food-taste-myth_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep15-ep15-airplane-food-taste-myth/ep15-airplane-food-taste-myth.mp4",
+      "mp4_bytes": 1594997,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep15-ep15-airplane-food-taste-myth/ep15-airplane-food-taste-myth_contact_sheet.jpg"
+    },
     {
       "tag": "short-ep14-ep14-why-yawning-is-contagious",
       "name": "Did You Just Yawn Reading That Word? Brain Mirror Science!",
@@ -996,6 +1033,24 @@
   ],
   "commits": [
     {
+      "sha": "9840fff9da734b379d9e6dbbe643fe5c8858faf7",
+      "short_sha": "9840fff",
+      "date_iso": "2026-12-23T19:14:19Z",
+      "date_ist": "2026-12-24 00:44:19 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/9840fff9da734b379d9e6dbbe643fe5c8858faf7"
+    },
+    {
+      "sha": "38ca4c5c772bf0640c821c66b8b7784fe1ccd721",
+      "short_sha": "38ca4c5",
+      "date_iso": "2026-12-23T18:17:58Z",
+      "date_ist": "2026-12-23 23:47:58 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/38ca4c5c772bf0640c821c66b8b7784fe1ccd721"
+    },
+    {
       "sha": "955372c1e58c26c730447f41876cf2a3089a4c13",
       "short_sha": "955372c",
       "date_iso": "2026-12-23T11:54:05Z",
@@ -1201,27 +1256,33 @@
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/0390fdb42ef19f4188ffb95c8bb30f7e9eaa4407"
-    },
-    {
-      "sha": "3a7218bd2bd63d5f5757a58bef81cb581e6bc56a",
-      "short_sha": "3a7218b",
-      "date_iso": "2026-12-22T06:07:45+05:30",
-      "date_ist": "2026-12-22 06:07:45 IST",
-      "author": "DonGamer9107",
-      "subject": "chore(release): record ep03 & ep05 queued_to_zapier and trigger ep07",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/3a7218bd2bd63d5f5757a58bef81cb581e6bc56a"
-    },
-    {
-      "sha": "c3630e0a6e40023320c5120e4b286579332b168f",
-      "short_sha": "c3630e0",
-      "date_iso": "2026-12-22T00:29:01Z",
-      "date_ist": "2026-12-22 05:59:01 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/c3630e0a6e40023320c5120e4b286579332b168f"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-23T19:14:19Z",
+      "timestamp_ist": "2026-12-24 00:44:19 IST",
+      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "detail": "9840fff · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/9840fff9da734b379d9e6dbbe643fe5c8858faf7"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-23T19:14:17Z",
+      "timestamp_ist": "2026-12-24 00:44:17 IST",
+      "title": "Release short-ep15-ep15-airplane-food-taste-myth published",
+      "detail": "31.233s · LUFS -14.13 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep15-ep15-airplane-food-taste-myth"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-23T18:17:58Z",
+      "timestamp_ist": "2026-12-23 23:47:58 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "38ca4c5 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/38ca4c5c772bf0640c821c66b8b7784fe1ccd721"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-23T11:54:05Z",
@@ -1368,22 +1429,6 @@
     },
     {
       "kind": "commit",
-      "timestamp": "2026-12-22T06:40:43+05:30",
-      "timestamp_ist": "2026-12-22 06:40:43 IST",
-      "title": "chore(schedule): align ep04, ep06, ep08 status=scheduled_youtube [skip ci]",
-      "detail": "1f66a02 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1f66a026f57a95f0efd70dba154a81944aa53bf7"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T06:39:55+05:30",
-      "timestamp_ist": "2026-12-22 06:39:55 IST",
-      "title": "chore(dashboard): record ep04, ep06, ep08 YouTube scheduled uploads [skip ci]",
-      "detail": "e7ba268 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/e7ba26850c898a4f0bd10bb9fdb3202c69485d03"
-    },
-    {
-      "kind": "commit",
       "timestamp": "2026-12-22T04:31:08Z",
       "timestamp_ist": "2026-12-22 10:01:08 IST",
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
@@ -1413,14 +1458,6 @@
       "title": "Release short-ep07-ep07-mangalyaan-450-crore published",
       "detail": "30.9s · LUFS -14.12 · Glare 0",
       "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep07-ep07-mangalyaan-450-crore"
-    },
-    {
-      "kind": "release",
-      "timestamp": "2026-12-22T00:34:06Z",
-      "timestamp_ist": "2026-12-22 06:04:06 IST",
-      "title": "Release short-ep05-ep05-airplane-window-hole published",
-      "detail": "30.68s · LUFS -14.15 · Glare 0",
-      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep05-ep05-airplane-window-hole"
     }
   ],
   "roadmap": {
@@ -2530,7 +2567,7 @@
       "slug": "ep15-airplane-food-taste-myth",
       "title": "Why Airplane Meals Taste Bland at 35,000 Feet (Except One Drink!)",
       "yt_title": "Why Airplane Food Tastes Bland at 35,000 Feet — Except Tomato Juice! #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-28T19:30:00+05:30",
       "publish_at_utc": "2026-12-28T14:00:00Z",
       "pillar": "science",
@@ -2558,13 +2595,36 @@
       },
       "release": {
         "tag": "short-ep15-ep15-airplane-food-taste-myth",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep15-ep15-airplane-food-taste-myth",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep15-ep15-airplane-food-taste-myth/ep15-airplane-food-taste-myth.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep15-ep15-airplane-food-taste-myth/ep15-airplane-food-taste-myth_contact_sheet.jpg",
+        "published_at_ist": "2026-12-24 00:44:17 IST"
       },
-      "qa": null,
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep15-airplane-food-taste-myth.mp4",
+        "bytes": 1594997,
+        "duration_s": 31.233,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.13",
+          "tp_dbtp": "-1.93",
+          "lra": "3.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 53.03,
+          "luma_min": 51.22,
+          "luma_max": 55.41,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep15-airplane-food-taste-myth_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
