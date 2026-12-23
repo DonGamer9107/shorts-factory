@@ -282,7 +282,7 @@
       "id": "ep15",
       "slug": "ep15-airplane-food-taste-myth",
       "title": "Why Airplane Meals Taste Bland at 35,000 Feet (Except One Drink!)",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-28T19:30:00+05:30",
       "publish_at_utc": "2026-12-28T14:00:00Z",
       "engine": "auto-producer-v1",
