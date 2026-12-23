@@ -2,19 +2,19 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-23T04:51:41Z",
-  "generated_at_ist": "2026-12-23 10:21:41 IST",
+  "generated_at_utc": "2026-12-23T11:54:03Z",
+  "generated_at_ist": "2026-12-23 17:24:03 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
   "summary": {
     "total_episodes": 71,
     "published": 4,
-    "queued_to_zapier": 8,
+    "queued_to_zapier": 9,
     "scheduled_youtube": 2,
-    "ready": 12,
+    "ready": 11,
     "planned": 45,
-    "released_on_github": 14,
+    "released_on_github": 15,
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
@@ -39,16 +39,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51250719227,
+        "id": 51325713901,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-23T04:51:25Z",
-        "created_at_ist": "2026-12-23 10:21:25 IST",
-        "updated_at_ist": "2026-12-23 10:21:33 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51250719227"
+        "created_at": "2026-12-23T11:53:48Z",
+        "created_at_ist": "2026-12-23 17:23:48 IST",
+        "updated_at_ist": "2026-12-23 17:23:56 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51325713901"
       }
     },
     {
@@ -58,16 +58,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/auto-produce-episodes.yml",
       "last_run": {
-        "id": 51142794054,
+        "id": 51256690180,
         "name": "Auto-Produce Next Shorts Buffer",
         "file": "auto-produce-episodes.yml",
         "status": "completed",
         "conclusion": "success",
         "event": "schedule",
-        "created_at": "2026-12-22T18:58:50Z",
-        "created_at_ist": "2026-12-23 00:28:50 IST",
-        "updated_at_ist": "2026-12-23 00:29:36 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51142794054"
+        "created_at": "2026-12-23T05:29:43Z",
+        "created_at_ist": "2026-12-23 10:59:43 IST",
+        "updated_at_ist": "2026-12-23 11:01:11 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51256690180"
       }
     },
     {
@@ -77,16 +77,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/shorts-factory.yml",
       "last_run": {
-        "id": 51149616019,
+        "id": 51264855152,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
         "status": "completed",
         "conclusion": "success",
         "event": "schedule",
-        "created_at": "2026-12-22T19:30:17Z",
-        "created_at_ist": "2026-12-23 01:00:17 IST",
-        "updated_at_ist": "2026-12-23 01:02:04 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51149616019"
+        "created_at": "2026-12-23T06:20:50Z",
+        "created_at_ist": "2026-12-23 11:50:50 IST",
+        "updated_at_ist": "2026-12-23 11:52:35 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51264855152"
       }
     },
     {
@@ -257,15 +257,51 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
-      "id": 51250719227,
+      "id": 51325713901,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-23T11:53:48Z",
+      "created_at_ist": "2026-12-23 17:23:48 IST",
+      "updated_at_ist": "2026-12-23 17:23:56 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51325713901"
+    },
+    {
+      "id": 51264855152,
+      "name": "Build & Release Short for Zapier",
+      "file": "shorts-factory.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-23T06:20:50Z",
+      "created_at_ist": "2026-12-23 11:50:50 IST",
+      "updated_at_ist": "2026-12-23 11:52:35 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51264855152"
+    },
+    {
+      "id": 51256690180,
+      "name": "Auto-Produce Next Shorts Buffer",
+      "file": "auto-produce-episodes.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-23T05:29:43Z",
+      "created_at_ist": "2026-12-23 10:59:43 IST",
+      "updated_at_ist": "2026-12-23 11:01:11 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51256690180"
+    },
+    {
+      "id": 51250719227,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-23T04:51:25Z",
       "created_at_ist": "2026-12-23 10:21:25 IST",
-      "updated_at_ist": "2026-12-23 10:21:33 IST",
+      "updated_at_ist": "2026-12-23 10:21:46 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51250719227"
     },
     {
@@ -399,45 +435,46 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "created_at_ist": "2026-12-22 06:16:04 IST",
       "updated_at_ist": "2026-12-22 06:18:36 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50938209686"
-    },
-    {
-      "id": 50938209517,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-22T00:46:04Z",
-      "created_at_ist": "2026-12-22 06:16:04 IST",
-      "updated_at_ist": "2026-12-22 06:16:42 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50938209517"
-    },
-    {
-      "id": 50936881262,
-      "name": "Build & Release Short for Zapier",
-      "file": "shorts-factory.yml",
-      "status": "completed",
-      "conclusion": "failure",
-      "event": "push",
-      "created_at": "2026-12-22T00:37:53Z",
-      "created_at_ist": "2026-12-22 06:07:53 IST",
-      "updated_at_ist": "2026-12-22 06:10:12 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50936881262"
-    },
-    {
-      "id": 50936881210,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-22T00:37:53Z",
-      "created_at_ist": "2026-12-22 06:07:53 IST",
-      "updated_at_ist": "2026-12-22 06:08:26 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/50936881210"
     }
   ],
   "releases": [
+    {
+      "tag": "short-ep14-ep14-why-yawning-is-contagious",
+      "name": "Did You Just Yawn Reading That Word? Brain Mirror Science!",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep14-ep14-why-yawning-is-contagious",
+      "published_at": "2026-12-23T06:22:28Z",
+      "published_at_ist": "2026-12-23 11:52:28 IST",
+      "episode_id": "ep14",
+      "slug": "ep14-why-yawning-is-contagious",
+      "publish_at_ist": "2026-12-28T07:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep14-why-yawning-is-contagious.mp4",
+        "bytes": 2571447,
+        "duration_s": 28.467,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.07",
+          "tp_dbtp": "-1.89",
+          "lra": "2.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 42.96,
+          "luma_min": 36.93,
+          "luma_max": 46.54,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep14-why-yawning-is-contagious_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep14-ep14-why-yawning-is-contagious/ep14-why-yawning-is-contagious.mp4",
+      "mp4_bytes": 2571447,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep14-ep14-why-yawning-is-contagious/ep14-why-yawning-is-contagious_contact_sheet.jpg"
+    },
     {
       "tag": "short-ep13-ep13-hourglass-never-slows",
       "name": "Why Hourglass Sand Never Slows Down While Water Does",
@@ -959,6 +996,24 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "51b15924820c3b04993dd3126df05a67dafa2a45",
+      "short_sha": "51b1592",
+      "date_iso": "2026-12-23T06:22:29Z",
+      "date_ist": "2026-12-23 11:52:29 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/51b15924820c3b04993dd3126df05a67dafa2a45"
+    },
+    {
+      "sha": "ce366407c48e9a75d812493472a8765ae57b7bd2",
+      "short_sha": "ce36640",
+      "date_iso": "2026-12-23T04:51:42Z",
+      "date_ist": "2026-12-23 10:21:42 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/ce366407c48e9a75d812493472a8765ae57b7bd2"
+    },
+    {
       "sha": "18faead510afd82d9d2cd9dc24206ea2bb1a3487",
       "short_sha": "18faead",
       "date_iso": "2026-12-22T23:59:28Z",
@@ -1164,27 +1219,33 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "DonGamer9107",
       "subject": "feat(ci): build and release next 3 days (ep03, ep05, ep07) [release-3]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/fd14c409fa1f275c4514c85ca732aa3ba299eec6"
-    },
-    {
-      "sha": "a27aea46beacc44319f77e112d4b58f891722a16",
-      "short_sha": "a27aea4",
-      "date_iso": "2026-12-21T23:51:38Z",
-      "date_ist": "2026-12-22 05:21:38 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a27aea46beacc44319f77e112d4b58f891722a16"
-    },
-    {
-      "sha": "063ecc24db43f2b4e710d47d43825ff5e71197e6",
-      "short_sha": "063ecc2",
-      "date_iso": "2026-12-21T20:43:11Z",
-      "date_ist": "2026-12-22 02:13:11 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(schedule): mark ep02-do-rupaye-ki-chalk queued_to_zapier [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/063ecc24db43f2b4e710d47d43825ff5e71197e6"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-23T06:22:29Z",
+      "timestamp_ist": "2026-12-23 11:52:29 IST",
+      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "detail": "51b1592 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/51b15924820c3b04993dd3126df05a67dafa2a45"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-23T06:22:28Z",
+      "timestamp_ist": "2026-12-23 11:52:28 IST",
+      "title": "Release short-ep14-ep14-why-yawning-is-contagious published",
+      "detail": "28.467s · LUFS -14.07 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep14-ep14-why-yawning-is-contagious"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-23T04:51:42Z",
+      "timestamp_ist": "2026-12-23 10:21:42 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "ce36640 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/ce366407c48e9a75d812493472a8765ae57b7bd2"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-22T23:59:28Z",
@@ -1315,14 +1376,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     },
     {
       "kind": "commit",
-      "timestamp": "2026-12-22T06:33:44+05:30",
-      "timestamp_ist": "2026-12-22 06:33:44 IST",
-      "title": "feat(ci): stage ep04, ep06, ep08 assets for immediate YouTube upload [direct-release-3]",
-      "detail": "d5ad946 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d5ad9461dc1c09d62872771332fa187e078e97f6"
-    },
-    {
-      "kind": "commit",
       "timestamp": "2026-12-22T04:31:08Z",
       "timestamp_ist": "2026-12-22 10:01:08 IST",
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
@@ -1352,22 +1405,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Release short-ep06-ep06-thumba-cycle-rocket published",
       "detail": "34.61s · LUFS -14.07 · Glare 0",
       "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep06-ep06-thumba-cycle-rocket"
-    },
-    {
-      "kind": "release",
-      "timestamp": "2026-12-22T01:05:50Z",
-      "timestamp_ist": "2026-12-22 06:35:50 IST",
-      "title": "Release short-ep04-ep04-chaiwale-ki-laal-diary published",
-      "detail": "28.27s · LUFS -14.11 · Glare 0",
-      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep04-ep04-chaiwale-ki-laal-diary"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T01:04:14Z",
-      "timestamp_ist": "2026-12-22 06:34:14 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "cecfa0a · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/cecfa0a214a625a828a2a3911bddd723429bf961"
     },
     {
       "kind": "release",
@@ -2428,7 +2465,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "slug": "ep14-why-yawning-is-contagious",
       "title": "Did You Just Yawn Reading That Word? Brain Mirror Science!",
       "yt_title": "Why Seeing Someone Yawn Forces Your Brain to Copy It! #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-28T07:30:00+05:30",
       "publish_at_utc": "2026-12-28T02:00:00Z",
       "pillar": "science",
@@ -2456,13 +2493,36 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       },
       "release": {
         "tag": "short-ep14-ep14-why-yawning-is-contagious",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep14-ep14-why-yawning-is-contagious",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep14-ep14-why-yawning-is-contagious/ep14-why-yawning-is-contagious.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep14-ep14-why-yawning-is-contagious/ep14-why-yawning-is-contagious_contact_sheet.jpg",
+        "published_at_ist": "2026-12-23 11:52:28 IST"
       },
-      "qa": null,
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep14-why-yawning-is-contagious.mp4",
+        "bytes": 2571447,
+        "duration_s": 28.467,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.07",
+          "tp_dbtp": "-1.89",
+          "lra": "2.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 42.96,
+          "luma_min": 36.93,
+          "luma_max": 46.54,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep14-why-yawning-is-contagious_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {
