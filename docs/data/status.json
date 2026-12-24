@@ -2,19 +2,19 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-24T03:49:53Z",
-  "generated_at_ist": "2026-12-24 09:19:53 IST",
+  "generated_at_utc": "2026-12-24T10:19:40Z",
+  "generated_at_ist": "2026-12-24 15:49:40 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
   "summary": {
     "total_episodes": 71,
     "published": 4,
-    "queued_to_zapier": 10,
+    "queued_to_zapier": 11,
     "scheduled_youtube": 2,
-    "ready": 10,
+    "ready": 9,
     "planned": 45,
-    "released_on_github": 16,
+    "released_on_github": 17,
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
@@ -42,51 +42,51 @@
         "id": 51503735350,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "event": "schedule",
         "created_at": "2026-12-24T03:49:39Z",
         "created_at_ist": "2026-12-24 09:19:39 IST",
-        "updated_at_ist": "2026-12-24 09:19:47 IST",
+        "updated_at_ist": "2026-12-24 09:20:00 IST",
         "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51503735350"
       }
     },
     {
       "id": "daily-producer",
       "name": "12-Hour Auto-Producer (8-Slot Buffer)",
-      "cadence": "00:00 & 12:00 UTC (05:30 & 17:30 IST) every 12h",
+      "cadence": "PAUSED — V1 flat-2D cron disabled ahead of V2 3D pivot",
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/auto-produce-episodes.yml",
       "last_run": {
-        "id": 51411555387,
+        "id": 51518758278,
         "name": "Auto-Produce Next Shorts Buffer",
         "file": "auto-produce-episodes.yml",
         "status": "completed",
         "conclusion": "success",
         "event": "schedule",
-        "created_at": "2026-12-23T18:51:16Z",
-        "created_at_ist": "2026-12-24 00:21:16 IST",
-        "updated_at_ist": "2026-12-24 00:22:07 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51411555387"
+        "created_at": "2026-12-24T05:33:57Z",
+        "created_at_ist": "2026-12-24 11:03:57 IST",
+        "updated_at_ist": "2026-12-24 11:05:15 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51518758278"
       }
     },
     {
       "id": "daily-release",
       "name": "12-Hour Build, QA & Release Publisher",
-      "cadence": "00:30 & 12:30 UTC (06:00 & 18:00 IST) every 12h",
+      "cadence": "PAUSED — V1 flat-2D cron disabled ahead of V2 3D pivot",
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/shorts-factory.yml",
       "last_run": {
-        "id": 51415763038,
+        "id": 51527123123,
         "name": "Build & Release Short for Zapier",
         "file": "shorts-factory.yml",
         "status": "completed",
         "conclusion": "success",
         "event": "schedule",
-        "created_at": "2026-12-23T19:12:07Z",
-        "created_at_ist": "2026-12-24 00:42:07 IST",
-        "updated_at_ist": "2026-12-24 00:44:26 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51415763038"
+        "created_at": "2026-12-24T06:30:15Z",
+        "created_at_ist": "2026-12-24 12:00:15 IST",
+        "updated_at_ist": "2026-12-24 12:02:31 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51527123123"
       }
     },
     {
@@ -257,15 +257,39 @@
   },
   "workflows": [
     {
+      "id": 51527123123,
+      "name": "Build & Release Short for Zapier",
+      "file": "shorts-factory.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-24T06:30:15Z",
+      "created_at_ist": "2026-12-24 12:00:15 IST",
+      "updated_at_ist": "2026-12-24 12:02:31 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51527123123"
+    },
+    {
+      "id": 51518758278,
+      "name": "Auto-Produce Next Shorts Buffer",
+      "file": "auto-produce-episodes.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "created_at": "2026-12-24T05:33:57Z",
+      "created_at_ist": "2026-12-24 11:03:57 IST",
+      "updated_at_ist": "2026-12-24 11:05:15 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51518758278"
+    },
+    {
       "id": 51503735350,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "event": "schedule",
       "created_at": "2026-12-24T03:49:39Z",
       "created_at_ist": "2026-12-24 09:19:39 IST",
-      "updated_at_ist": "2026-12-24 09:19:47 IST",
+      "updated_at_ist": "2026-12-24 09:20:00 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51503735350"
     },
     {
@@ -411,33 +435,46 @@
       "created_at_ist": "2026-12-23 00:28:50 IST",
       "updated_at_ist": "2026-12-23 00:29:36 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51142794054"
-    },
-    {
-      "id": 51054433892,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-22T12:12:57Z",
-      "created_at_ist": "2026-12-22 17:42:57 IST",
-      "updated_at_ist": "2026-12-22 17:43:34 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51054433892"
-    },
-    {
-      "id": 51030107790,
-      "name": "Build & Release Short for Zapier",
-      "file": "shorts-factory.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-22T10:07:52Z",
-      "created_at_ist": "2026-12-22 15:37:52 IST",
-      "updated_at_ist": "2026-12-22 15:42:42 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107790"
     }
   ],
   "releases": [
+    {
+      "tag": "short-ep16-ep16-pacman-only-red-chases",
+      "name": "Why Only the Red Ghost Actually Chases You in Pac-Man!",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep16-ep16-pacman-only-red-chases",
+      "published_at": "2026-12-24T06:32:25Z",
+      "published_at_ist": "2026-12-24 12:02:25 IST",
+      "episode_id": "ep16",
+      "slug": "ep16-pacman-only-red-chases",
+      "publish_at_ist": "2026-12-29T07:30:00+05:30",
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep16-pacman-only-red-chases.mp4",
+        "bytes": 2423719,
+        "duration_s": 29.733,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.23",
+          "tp_dbtp": "-1.86",
+          "lra": "3.00"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 39.23,
+          "luma_min": 35.67,
+          "luma_max": 41.19,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep16-pacman-only-red-chases_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
+      "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep16-ep16-pacman-only-red-chases/ep16-pacman-only-red-chases.mp4",
+      "mp4_bytes": 2423719,
+      "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep16-ep16-pacman-only-red-chases/ep16-pacman-only-red-chases_contact_sheet.jpg"
+    },
     {
       "tag": "short-ep15-ep15-airplane-food-taste-myth",
       "name": "Why Airplane Meals Taste Bland at 35,000 Feet (Except One Drink!)",
@@ -1033,6 +1070,33 @@
   ],
   "commits": [
     {
+      "sha": "d6c806f2235bb0d20359d75768f0776007b3e321",
+      "short_sha": "d6c806f",
+      "date_iso": "2026-12-24T15:29:15+05:30",
+      "date_ist": "2026-12-24 15:29:15 IST",
+      "author": "DonGamer9107",
+      "subject": "chore: pause V1 2D crons ahead of V2 3D simulation pivot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d6c806f2235bb0d20359d75768f0776007b3e321"
+    },
+    {
+      "sha": "3ffc7fd976d79073f8bfd332c637d3cf037aa5c5",
+      "short_sha": "3ffc7fd",
+      "date_iso": "2026-12-24T06:32:27Z",
+      "date_ist": "2026-12-24 12:02:27 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/3ffc7fd976d79073f8bfd332c637d3cf037aa5c5"
+    },
+    {
+      "sha": "35fc8cef26540857d25a6d37c552590af253443a",
+      "short_sha": "35fc8ce",
+      "date_iso": "2026-12-24T03:49:55Z",
+      "date_ist": "2026-12-24 09:19:55 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/35fc8cef26540857d25a6d37c552590af253443a"
+    },
+    {
       "sha": "335796424f7d0babe9a8275fc66e7ce7afcc47b9",
       "short_sha": "3357964",
       "date_iso": "2026-12-23T23:35:07Z",
@@ -1229,36 +1293,41 @@
       "author": "DonGamer9107",
       "subject": "chore(dashboard): sync live Zapier queue (ep02-ep07) [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/1e964739bb485d3008e6487898f24ab3b07d93ca"
-    },
-    {
-      "sha": "85a87367ad29172447838d35e0a6cef917547052",
-      "short_sha": "85a8736",
-      "date_iso": "2026-12-22T00:48:30Z",
-      "date_ist": "2026-12-22 06:18:30 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/85a87367ad29172447838d35e0a6cef917547052"
-    },
-    {
-      "sha": "2fa2e8c9133f330eed99485b1f7d8dc4bc388cf7",
-      "short_sha": "2fa2e8c",
-      "date_iso": "2026-12-22T00:46:36Z",
-      "date_ist": "2026-12-22 06:16:36 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/2fa2e8c9133f330eed99485b1f7d8dc4bc388cf7"
-    },
-    {
-      "sha": "e92c8f4f40c8d33d1398a09fab7ed36d9b5c6e74",
-      "short_sha": "e92c8f4",
-      "date_iso": "2026-12-22T06:15:55+05:30",
-      "date_ist": "2026-12-22 06:15:55 IST",
-      "author": "DonGamer9107",
-      "subject": "fix(audio): enforce -2.0 dBTP headroom and post-AAC true-peak guard",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/e92c8f4f40c8d33d1398a09fab7ed36d9b5c6e74"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-24T15:29:15+05:30",
+      "timestamp_ist": "2026-12-24 15:29:15 IST",
+      "title": "chore: pause V1 2D crons ahead of V2 3D simulation pivot [skip ci]",
+      "detail": "d6c806f · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d6c806f2235bb0d20359d75768f0776007b3e321"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-24T06:32:27Z",
+      "timestamp_ist": "2026-12-24 12:02:27 IST",
+      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
+      "detail": "3ffc7fd · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/3ffc7fd976d79073f8bfd332c637d3cf037aa5c5"
+    },
+    {
+      "kind": "release",
+      "timestamp": "2026-12-24T06:32:25Z",
+      "timestamp_ist": "2026-12-24 12:02:25 IST",
+      "title": "Release short-ep16-ep16-pacman-only-red-chases published",
+      "detail": "29.733s · LUFS -14.23 · Glare 0",
+      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep16-ep16-pacman-only-red-chases"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-24T03:49:55Z",
+      "timestamp_ist": "2026-12-24 09:19:55 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "35fc8ce · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/35fc8cef26540857d25a6d37c552590af253443a"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-23T23:35:07Z",
@@ -1373,27 +1442,11 @@
     },
     {
       "kind": "commit",
-      "timestamp": "2026-12-22T15:37:29+05:30",
-      "timestamp_ist": "2026-12-22 15:37:29 IST",
-      "title": "feat(cadence): 12h dual-peak schedule (07:30/19:30 IST), ep09-ep25 ready, stage next 4 [direct-release-4]",
-      "detail": "dd8c103 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/dd8c103ecf153a31ae1e64b2568e52c2e1ea303c"
-    },
-    {
-      "kind": "commit",
       "timestamp": "2026-12-22T12:13:28Z",
       "timestamp_ist": "2026-12-22 17:43:28 IST",
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "bfa7f52 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/bfa7f522f496d1c98ad1efb73ab7ea1a075d3740"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T10:12:37Z",
-      "timestamp_ist": "2026-12-22 15:42:37 IST",
-      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "detail": "bd9af8b · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/bd9af8b9acc662555530ba48451a8767b5239c5f"
     },
     {
       "kind": "release",
@@ -1428,28 +1481,12 @@
       "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep09-ep09-mona-lisa-theft-1911"
     },
     {
-      "kind": "commit",
-      "timestamp": "2026-12-22T10:08:11Z",
-      "timestamp_ist": "2026-12-22 15:38:11 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "882d114 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/882d114731bd91e517660d897c44915f36973e14"
-    },
-    {
       "kind": "release",
       "timestamp": "2026-12-22T01:08:29Z",
       "timestamp_ist": "2026-12-22 06:38:29 IST",
       "title": "Release short-ep08-ep08-blue-eraser-myth published",
       "detail": "29.84s · LUFS -14.13 · Glare 0",
       "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep08-ep08-blue-eraser-myth"
-    },
-    {
-      "kind": "release",
-      "timestamp": "2026-12-22T01:07:12Z",
-      "timestamp_ist": "2026-12-22 06:37:12 IST",
-      "title": "Release short-ep06-ep06-thumba-cycle-rocket published",
-      "detail": "34.61s · LUFS -14.07 · Glare 0",
-      "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep06-ep06-thumba-cycle-rocket"
     },
     {
       "kind": "release",
@@ -2632,7 +2669,7 @@
       "slug": "ep16-pacman-only-red-chases",
       "title": "Why Only the Red Ghost Actually Chases You in Pac-Man!",
       "yt_title": "Only RED Chases You! The Genius AI Secret of All 4 Pac-Man Ghosts #shorts",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-29T07:30:00+05:30",
       "publish_at_utc": "2026-12-29T02:00:00Z",
       "pillar": "science",
@@ -2661,13 +2698,36 @@
       },
       "release": {
         "tag": "short-ep16-ep16-pacman-only-red-chases",
-        "published": false,
-        "html_url": null,
-        "mp4_url": null,
-        "sheet_url": null,
-        "published_at_ist": null
+        "published": true,
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep16-ep16-pacman-only-red-chases",
+        "mp4_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep16-ep16-pacman-only-red-chases/ep16-pacman-only-red-chases.mp4",
+        "sheet_url": "https://github.com/DonGamer9107/shorts-factory/releases/download/short-ep16-ep16-pacman-only-red-chases/ep16-pacman-only-red-chases_contact_sheet.jpg",
+        "published_at_ist": "2026-12-24 12:02:25 IST"
       },
-      "qa": null,
+      "qa": {
+        "file": "/home/runner/work/shorts-factory/shorts-factory/dist/ep16-pacman-only-red-chases.mp4",
+        "bytes": 2423719,
+        "duration_s": 29.733,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.23",
+          "tp_dbtp": "-1.86",
+          "lra": "3.00"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 39.23,
+          "luma_min": 35.67,
+          "luma_max": 41.19,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "/home/runner/work/shorts-factory/shorts-factory/dist/ep16-pacman-only-red-chases_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      },
       "zapier": null
     },
     {

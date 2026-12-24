@@ -1,0 +1,926 @@
+{
+  "text": "Your eyes fail this three-track gravity bet before two seconds. Wait, which sphere wins. Gate drops. The shortest straight line drags on a shallow slope. Cyan plunges steep ear, trades height for pure speed, and rockets ahead. Now watch this. Release gold halfway down and check the finished laser. Zero point zero zero second time. A cycloid beats straight and ties itself. Which rail fooled your gut first, red, cyan, or violet?",
+  "wordCount": 73,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 4.561,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "fail",
+          "start": 0.38,
+          "end": 0.61,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 0.62,
+          "end": 0.85,
+          "beat": "hook"
+        },
+        {
+          "text": "three",
+          "start": 0.86,
+          "end": 1.01,
+          "beat": "hook"
+        },
+        {
+          "text": "track",
+          "start": 1.02,
+          "end": 1.65,
+          "beat": "hook"
+        },
+        {
+          "text": "gravity",
+          "start": 1.66,
+          "end": 2.05,
+          "beat": "hook"
+        },
+        {
+          "text": "bet",
+          "start": 2.06,
+          "end": 2.37,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.38,
+          "end": 2.61,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.62,
+          "end": 2.77,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 2.78,
+          "end": 3.17,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.18,
+          "end": 3.57,
+          "beat": "hook"
+        },
+        {
+          "text": "which",
+          "start": 3.58,
+          "end": 3.81,
+          "beat": "hook"
+        },
+        {
+          "text": "sphere",
+          "start": 3.82,
+          "end": 4.13,
+          "beat": "hook"
+        },
+        {
+          "text": "wins?",
+          "start": 4.14,
+          "end": 4.58,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "start": 4.656,
+      "end": 7.874,
+      "words": [
+        {
+          "text": "Gate",
+          "start": 4.816,
+          "end": 5.016,
+          "beat": "launch"
+        },
+        {
+          "text": "drops.",
+          "start": 5.056,
+          "end": 5.416,
+          "beat": "launch"
+        },
+        {
+          "text": "The",
+          "start": 5.456,
+          "end": 5.526,
+          "beat": "launch"
+        },
+        {
+          "text": "shortest",
+          "start": 5.536,
+          "end": 5.976,
+          "beat": "launch"
+        },
+        {
+          "text": "straight",
+          "start": 6.016,
+          "end": 6.216,
+          "beat": "launch"
+        },
+        {
+          "text": "line",
+          "start": 6.256,
+          "end": 6.536,
+          "beat": "launch"
+        },
+        {
+          "text": "drags",
+          "start": 6.576,
+          "end": 6.936,
+          "beat": "launch"
+        },
+        {
+          "text": "on",
+          "start": 6.976,
+          "end": 7.116,
+          "beat": "launch"
+        },
+        {
+          "text": "a",
+          "start": 7.136,
+          "end": 7.206,
+          "beat": "launch"
+        },
+        {
+          "text": "shallow",
+          "start": 7.216,
+          "end": 7.446,
+          "beat": "launch"
+        },
+        {
+          "text": "slope.",
+          "start": 7.456,
+          "end": 7.816,
+          "beat": "launch"
+        }
+      ]
+    },
+    {
+      "id": "plunge",
+      "start": 7.964,
+      "end": 11.809,
+      "words": [
+        {
+          "text": "Cyan",
+          "start": 7.964,
+          "end": 8.164,
+          "beat": "plunge"
+        },
+        {
+          "text": "plunges",
+          "start": 8.444,
+          "end": 8.754,
+          "beat": "plunge"
+        },
+        {
+          "text": "steep",
+          "start": 8.764,
+          "end": 9.044,
+          "beat": "plunge"
+        },
+        {
+          "text": "early,",
+          "start": 9.084,
+          "end": 9.444,
+          "beat": "plunge"
+        },
+        {
+          "text": "trades",
+          "start": 9.484,
+          "end": 9.764,
+          "beat": "plunge"
+        },
+        {
+          "text": "height",
+          "start": 9.804,
+          "end": 10.164,
+          "beat": "plunge"
+        },
+        {
+          "text": "for",
+          "start": 10.204,
+          "end": 10.274,
+          "beat": "plunge"
+        },
+        {
+          "text": "pure",
+          "start": 10.284,
+          "end": 10.514,
+          "beat": "plunge"
+        },
+        {
+          "text": "speed,",
+          "start": 10.524,
+          "end": 10.914,
+          "beat": "plunge"
+        },
+        {
+          "text": "and",
+          "start": 10.924,
+          "end": 11.064,
+          "beat": "plunge"
+        },
+        {
+          "text": "rockets",
+          "start": 11.084,
+          "end": 11.444,
+          "beat": "plunge"
+        },
+        {
+          "text": "ahead.",
+          "start": 11.484,
+          "end": 11.844,
+          "beat": "plunge"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "start": 11.919,
+      "end": 15.496,
+      "words": [
+        {
+          "text": "Now",
+          "start": 11.919,
+          "end": 12.199,
+          "beat": "twist"
+        },
+        {
+          "text": "watch",
+          "start": 12.239,
+          "end": 12.439,
+          "beat": "twist"
+        },
+        {
+          "text": "this.",
+          "start": 12.479,
+          "end": 12.759,
+          "beat": "twist"
+        },
+        {
+          "text": "Release",
+          "start": 12.799,
+          "end": 13.159,
+          "beat": "twist"
+        },
+        {
+          "text": "gold",
+          "start": 13.199,
+          "end": 13.479,
+          "beat": "twist"
+        },
+        {
+          "text": "halfway",
+          "start": 13.599,
+          "end": 13.959,
+          "beat": "twist"
+        },
+        {
+          "text": "down,",
+          "start": 13.999,
+          "end": 14.139,
+          "beat": "twist"
+        },
+        {
+          "text": "and",
+          "start": 14.239,
+          "end": 14.379,
+          "beat": "twist"
+        },
+        {
+          "text": "check",
+          "start": 14.399,
+          "end": 14.599,
+          "beat": "twist"
+        },
+        {
+          "text": "the",
+          "start": 14.639,
+          "end": 14.709,
+          "beat": "twist"
+        },
+        {
+          "text": "finish",
+          "start": 14.719,
+          "end": 15.029,
+          "beat": "twist"
+        },
+        {
+          "text": "laser.",
+          "start": 15.039,
+          "end": 15.479,
+          "beat": "twist"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 15.586,
+      "end": 19.962,
+      "words": [
+        {
+          "text": "Zero",
+          "start": 15.826,
+          "end": 16.026,
+          "beat": "payoff"
+        },
+        {
+          "text": "point",
+          "start": 16.066,
+          "end": 16.206,
+          "beat": "payoff"
+        },
+        {
+          "text": "zero",
+          "start": 16.386,
+          "end": 16.586,
+          "beat": "payoff"
+        },
+        {
+          "text": "zero",
+          "start": 16.706,
+          "end": 16.986,
+          "beat": "payoff"
+        },
+        {
+          "text": "second",
+          "start": 17.026,
+          "end": 17.226,
+          "beat": "payoff"
+        },
+        {
+          "text": "tie.",
+          "start": 17.346,
+          "end": 17.706,
+          "beat": "payoff"
+        },
+        {
+          "text": "A",
+          "start": 17.746,
+          "end": 17.816,
+          "beat": "payoff"
+        },
+        {
+          "text": "cycloid",
+          "start": 17.826,
+          "end": 18.426,
+          "beat": "payoff"
+        },
+        {
+          "text": "beats",
+          "start": 18.466,
+          "end": 18.746,
+          "beat": "payoff"
+        },
+        {
+          "text": "straight",
+          "start": 18.866,
+          "end": 19.066,
+          "beat": "payoff"
+        },
+        {
+          "text": "and",
+          "start": 19.106,
+          "end": 19.176,
+          "beat": "payoff"
+        },
+        {
+          "text": "ties",
+          "start": 19.186,
+          "end": 19.326,
+          "beat": "payoff"
+        },
+        {
+          "text": "itself.",
+          "start": 19.506,
+          "end": 19.866,
+          "beat": "payoff"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 20.057,
+      "end": 23.136,
+      "words": [
+        {
+          "text": "Which",
+          "start": 20.057,
+          "end": 20.257,
+          "beat": "loop"
+        },
+        {
+          "text": "rail",
+          "start": 20.297,
+          "end": 20.497,
+          "beat": "loop"
+        },
+        {
+          "text": "fooled",
+          "start": 20.617,
+          "end": 20.927,
+          "beat": "loop"
+        },
+        {
+          "text": "your",
+          "start": 20.937,
+          "end": 21.007,
+          "beat": "loop"
+        },
+        {
+          "text": "gut",
+          "start": 21.017,
+          "end": 21.157,
+          "beat": "loop"
+        },
+        {
+          "text": "first,",
+          "start": 21.257,
+          "end": 21.617,
+          "beat": "loop"
+        },
+        {
+          "text": "red,",
+          "start": 21.657,
+          "end": 21.967,
+          "beat": "loop"
+        },
+        {
+          "text": "cyan,",
+          "start": 21.977,
+          "end": 22.607,
+          "beat": "loop"
+        },
+        {
+          "text": "or",
+          "start": 22.617,
+          "end": 22.687,
+          "beat": "loop"
+        },
+        {
+          "text": "violet?",
+          "start": 22.697,
+          "end": 23.137,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "fail",
+      "start": 0.38,
+      "end": 0.61,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 0.62,
+      "end": 0.85,
+      "beat": "hook"
+    },
+    {
+      "text": "three",
+      "start": 0.86,
+      "end": 1.01,
+      "beat": "hook"
+    },
+    {
+      "text": "track",
+      "start": 1.02,
+      "end": 1.65,
+      "beat": "hook"
+    },
+    {
+      "text": "gravity",
+      "start": 1.66,
+      "end": 2.05,
+      "beat": "hook"
+    },
+    {
+      "text": "bet",
+      "start": 2.06,
+      "end": 2.37,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.38,
+      "end": 2.61,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.62,
+      "end": 2.77,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 2.78,
+      "end": 3.17,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.18,
+      "end": 3.57,
+      "beat": "hook"
+    },
+    {
+      "text": "which",
+      "start": 3.58,
+      "end": 3.81,
+      "beat": "hook"
+    },
+    {
+      "text": "sphere",
+      "start": 3.82,
+      "end": 4.13,
+      "beat": "hook"
+    },
+    {
+      "text": "wins?",
+      "start": 4.14,
+      "end": 4.58,
+      "beat": "hook"
+    },
+    {
+      "text": "Gate",
+      "start": 4.816,
+      "end": 5.016,
+      "beat": "launch"
+    },
+    {
+      "text": "drops.",
+      "start": 5.056,
+      "end": 5.416,
+      "beat": "launch"
+    },
+    {
+      "text": "The",
+      "start": 5.456,
+      "end": 5.526,
+      "beat": "launch"
+    },
+    {
+      "text": "shortest",
+      "start": 5.536,
+      "end": 5.976,
+      "beat": "launch"
+    },
+    {
+      "text": "straight",
+      "start": 6.016,
+      "end": 6.216,
+      "beat": "launch"
+    },
+    {
+      "text": "line",
+      "start": 6.256,
+      "end": 6.536,
+      "beat": "launch"
+    },
+    {
+      "text": "drags",
+      "start": 6.576,
+      "end": 6.936,
+      "beat": "launch"
+    },
+    {
+      "text": "on",
+      "start": 6.976,
+      "end": 7.116,
+      "beat": "launch"
+    },
+    {
+      "text": "a",
+      "start": 7.136,
+      "end": 7.206,
+      "beat": "launch"
+    },
+    {
+      "text": "shallow",
+      "start": 7.216,
+      "end": 7.446,
+      "beat": "launch"
+    },
+    {
+      "text": "slope.",
+      "start": 7.456,
+      "end": 7.816,
+      "beat": "launch"
+    },
+    {
+      "text": "Cyan",
+      "start": 7.964,
+      "end": 8.164,
+      "beat": "plunge"
+    },
+    {
+      "text": "plunges",
+      "start": 8.444,
+      "end": 8.754,
+      "beat": "plunge"
+    },
+    {
+      "text": "steep",
+      "start": 8.764,
+      "end": 9.044,
+      "beat": "plunge"
+    },
+    {
+      "text": "early,",
+      "start": 9.084,
+      "end": 9.444,
+      "beat": "plunge"
+    },
+    {
+      "text": "trades",
+      "start": 9.484,
+      "end": 9.764,
+      "beat": "plunge"
+    },
+    {
+      "text": "height",
+      "start": 9.804,
+      "end": 10.164,
+      "beat": "plunge"
+    },
+    {
+      "text": "for",
+      "start": 10.204,
+      "end": 10.274,
+      "beat": "plunge"
+    },
+    {
+      "text": "pure",
+      "start": 10.284,
+      "end": 10.514,
+      "beat": "plunge"
+    },
+    {
+      "text": "speed,",
+      "start": 10.524,
+      "end": 10.914,
+      "beat": "plunge"
+    },
+    {
+      "text": "and",
+      "start": 10.924,
+      "end": 11.064,
+      "beat": "plunge"
+    },
+    {
+      "text": "rockets",
+      "start": 11.084,
+      "end": 11.444,
+      "beat": "plunge"
+    },
+    {
+      "text": "ahead.",
+      "start": 11.484,
+      "end": 11.844,
+      "beat": "plunge"
+    },
+    {
+      "text": "Now",
+      "start": 11.919,
+      "end": 12.199,
+      "beat": "twist"
+    },
+    {
+      "text": "watch",
+      "start": 12.239,
+      "end": 12.439,
+      "beat": "twist"
+    },
+    {
+      "text": "this.",
+      "start": 12.479,
+      "end": 12.759,
+      "beat": "twist"
+    },
+    {
+      "text": "Release",
+      "start": 12.799,
+      "end": 13.159,
+      "beat": "twist"
+    },
+    {
+      "text": "gold",
+      "start": 13.199,
+      "end": 13.479,
+      "beat": "twist"
+    },
+    {
+      "text": "halfway",
+      "start": 13.599,
+      "end": 13.959,
+      "beat": "twist"
+    },
+    {
+      "text": "down,",
+      "start": 13.999,
+      "end": 14.139,
+      "beat": "twist"
+    },
+    {
+      "text": "and",
+      "start": 14.239,
+      "end": 14.379,
+      "beat": "twist"
+    },
+    {
+      "text": "check",
+      "start": 14.399,
+      "end": 14.599,
+      "beat": "twist"
+    },
+    {
+      "text": "the",
+      "start": 14.639,
+      "end": 14.709,
+      "beat": "twist"
+    },
+    {
+      "text": "finish",
+      "start": 14.719,
+      "end": 15.029,
+      "beat": "twist"
+    },
+    {
+      "text": "laser.",
+      "start": 15.039,
+      "end": 15.479,
+      "beat": "twist"
+    },
+    {
+      "text": "Zero",
+      "start": 15.826,
+      "end": 16.026,
+      "beat": "payoff"
+    },
+    {
+      "text": "point",
+      "start": 16.066,
+      "end": 16.206,
+      "beat": "payoff"
+    },
+    {
+      "text": "zero",
+      "start": 16.386,
+      "end": 16.586,
+      "beat": "payoff"
+    },
+    {
+      "text": "zero",
+      "start": 16.706,
+      "end": 16.986,
+      "beat": "payoff"
+    },
+    {
+      "text": "second",
+      "start": 17.026,
+      "end": 17.226,
+      "beat": "payoff"
+    },
+    {
+      "text": "tie.",
+      "start": 17.346,
+      "end": 17.706,
+      "beat": "payoff"
+    },
+    {
+      "text": "A",
+      "start": 17.746,
+      "end": 17.816,
+      "beat": "payoff"
+    },
+    {
+      "text": "cycloid",
+      "start": 17.826,
+      "end": 18.426,
+      "beat": "payoff"
+    },
+    {
+      "text": "beats",
+      "start": 18.466,
+      "end": 18.746,
+      "beat": "payoff"
+    },
+    {
+      "text": "straight",
+      "start": 18.866,
+      "end": 19.066,
+      "beat": "payoff"
+    },
+    {
+      "text": "and",
+      "start": 19.106,
+      "end": 19.176,
+      "beat": "payoff"
+    },
+    {
+      "text": "ties",
+      "start": 19.186,
+      "end": 19.326,
+      "beat": "payoff"
+    },
+    {
+      "text": "itself.",
+      "start": 19.506,
+      "end": 19.866,
+      "beat": "payoff"
+    },
+    {
+      "text": "Which",
+      "start": 20.057,
+      "end": 20.257,
+      "beat": "loop"
+    },
+    {
+      "text": "rail",
+      "start": 20.297,
+      "end": 20.497,
+      "beat": "loop"
+    },
+    {
+      "text": "fooled",
+      "start": 20.617,
+      "end": 20.927,
+      "beat": "loop"
+    },
+    {
+      "text": "your",
+      "start": 20.937,
+      "end": 21.007,
+      "beat": "loop"
+    },
+    {
+      "text": "gut",
+      "start": 21.017,
+      "end": 21.157,
+      "beat": "loop"
+    },
+    {
+      "text": "first,",
+      "start": 21.257,
+      "end": 21.617,
+      "beat": "loop"
+    },
+    {
+      "text": "red,",
+      "start": 21.657,
+      "end": 21.967,
+      "beat": "loop"
+    },
+    {
+      "text": "cyan,",
+      "start": 21.977,
+      "end": 22.607,
+      "beat": "loop"
+    },
+    {
+      "text": "or",
+      "start": 22.617,
+      "end": 22.687,
+      "beat": "loop"
+    },
+    {
+      "text": "violet?",
+      "start": 22.697,
+      "end": 23.137,
+      "beat": "loop"
+    }
+  ]
+}

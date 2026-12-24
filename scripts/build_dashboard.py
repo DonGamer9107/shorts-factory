@@ -349,7 +349,7 @@ def build_snapshot(fetch_github=True):
             {
                 'id': 'daily-producer',
                 'name': '12-Hour Auto-Producer (8-Slot Buffer)',
-                'cadence': '00:00 & 12:00 UTC (05:30 & 17:30 IST) every 12h',
+                'cadence': 'PAUSED — V1 flat-2D cron disabled ahead of V2 3D pivot',
                 'layer': 'GitHub Actions (Cloud)',
                 'workflow_file': '.github/workflows/auto-produce-episodes.yml',
                 'last_run': wf_map.get('auto-produce-episodes.yml'),
@@ -357,7 +357,7 @@ def build_snapshot(fetch_github=True):
             {
                 'id': 'daily-release',
                 'name': '12-Hour Build, QA & Release Publisher',
-                'cadence': '00:30 & 12:30 UTC (06:00 & 18:00 IST) every 12h',
+                'cadence': 'PAUSED — V1 flat-2D cron disabled ahead of V2 3D pivot',
                 'layer': 'GitHub Actions (Cloud)',
                 'workflow_file': '.github/workflows/shorts-factory.yml',
                 'last_run': wf_map.get('shorts-factory.yml'),

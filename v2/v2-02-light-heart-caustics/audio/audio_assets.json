@@ -1,0 +1,16 @@
+{
+  "vo_wav": "v2\\v2-02-light-heart-caustics\\audio\\vo_raw.wav",
+  "words_json": "v2\\v2-02-light-heart-caustics\\audio\\words_aligned.json",
+  "beats_json": "v2\\v2-02-light-heart-caustics\\audio\\beats_manifest.json",
+  "bgm1": "v2\\v2-02-light-heart-caustics\\audio\\bgm_pulse.wav",
+  "bgm2": "v2\\v2-02-light-heart-caustics\\audio\\bgm_reveal.wav",
+  "sfx": {
+    "gate_latch": "v2\\v2-02-light-heart-caustics\\audio\\sfx\\sfx_gate_latch.wav",
+    "whoosh": "v2\\v2-02-light-heart-caustics\\audio\\sfx\\sfx_whoosh.wav",
+    "glass_ping": "v2\\v2-02-light-heart-caustics\\audio\\sfx\\sfx_glass_ping.wav",
+    "impact_lock": "v2\\v2-02-light-heart-caustics\\audio\\sfx\\sfx_impact_lock.wav"
+  },
+  "vo_end": 24.121,
+  "recommended_dur": 24.97,
+  "recommended_switch": 11.99
+}

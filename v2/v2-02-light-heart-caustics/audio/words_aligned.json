@@ -1,0 +1,1082 @@
+{
+  "text": "Your eyes expect pure chaos. Wait, why do 200 straight laser bounces lock into a bright heart in two seconds? Fire one beam inside brushed steel. Angle in locks to angle out. Now sweep the beam to 24 chords and 200 straight lines. Every chord doubles its turn angle, piling golden light onto one razor sharp dust. Every morning your ceramic coffee mug focuses overhead light into this exact lowing curve. Filt your mug under a lamp tomorrow. Did you notice the cuss?",
+  "wordCount": 86,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.635,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "expect",
+          "start": 0.38,
+          "end": 0.69,
+          "beat": "hook"
+        },
+        {
+          "text": "pure",
+          "start": 0.7,
+          "end": 1.01,
+          "beat": "hook"
+        },
+        {
+          "text": "chaos.",
+          "start": 1.02,
+          "end": 1.25,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 1.26,
+          "end": 1.73,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 1.74,
+          "end": 1.97,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 1.98,
+          "end": 2.21,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.22,
+          "end": 2.37,
+          "beat": "hook"
+        },
+        {
+          "text": "hundred",
+          "start": 2.38,
+          "end": 2.77,
+          "beat": "hook"
+        },
+        {
+          "text": "straight",
+          "start": 2.78,
+          "end": 3.01,
+          "beat": "hook"
+        },
+        {
+          "text": "laser",
+          "start": 3.02,
+          "end": 3.41,
+          "beat": "hook"
+        },
+        {
+          "text": "bounces",
+          "start": 3.42,
+          "end": 3.89,
+          "beat": "hook"
+        },
+        {
+          "text": "lock",
+          "start": 3.9,
+          "end": 4.21,
+          "beat": "hook"
+        },
+        {
+          "text": "into",
+          "start": 4.22,
+          "end": 4.37,
+          "beat": "hook"
+        },
+        {
+          "text": "a",
+          "start": 4.38,
+          "end": 4.45,
+          "beat": "hook"
+        },
+        {
+          "text": "bright",
+          "start": 4.46,
+          "end": 4.69,
+          "beat": "hook"
+        },
+        {
+          "text": "heart",
+          "start": 4.7,
+          "end": 5.01,
+          "beat": "hook"
+        },
+        {
+          "text": "in",
+          "start": 5.02,
+          "end": 5.09,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 5.1,
+          "end": 5.25,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds?",
+          "start": 5.26,
+          "end": 5.62,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "one_ray",
+      "start": 5.73,
+      "end": 9.202,
+      "words": [
+        {
+          "text": "Fire",
+          "start": 5.73,
+          "end": 5.93,
+          "beat": "one_ray"
+        },
+        {
+          "text": "one",
+          "start": 6.13,
+          "end": 6.27,
+          "beat": "one_ray"
+        },
+        {
+          "text": "beam",
+          "start": 6.29,
+          "end": 6.49,
+          "beat": "one_ray"
+        },
+        {
+          "text": "inside",
+          "start": 6.61,
+          "end": 6.81,
+          "beat": "one_ray"
+        },
+        {
+          "text": "brushed",
+          "start": 6.85,
+          "end": 7.29,
+          "beat": "one_ray"
+        },
+        {
+          "text": "steel.",
+          "start": 7.33,
+          "end": 7.69,
+          "beat": "one_ray"
+        },
+        {
+          "text": "Angle",
+          "start": 7.73,
+          "end": 8.01,
+          "beat": "one_ray"
+        },
+        {
+          "text": "in",
+          "start": 8.05,
+          "end": 8.19,
+          "beat": "one_ray"
+        },
+        {
+          "text": "locks",
+          "start": 8.21,
+          "end": 8.49,
+          "beat": "one_ray"
+        },
+        {
+          "text": "to",
+          "start": 8.61,
+          "end": 8.68,
+          "beat": "one_ray"
+        },
+        {
+          "text": "angle",
+          "start": 8.69,
+          "end": 8.92,
+          "beat": "one_ray"
+        },
+        {
+          "text": "out.",
+          "start": 8.93,
+          "end": 9.21,
+          "beat": "one_ray"
+        }
+      ]
+    },
+    {
+      "id": "accelerate",
+      "start": 9.292,
+      "end": 12.455,
+      "words": [
+        {
+          "text": "Now",
+          "start": 9.292,
+          "end": 9.342,
+          "beat": "accelerate"
+        },
+        {
+          "text": "sweep",
+          "start": 9.292,
+          "end": 9.522,
+          "beat": "accelerate"
+        },
+        {
+          "text": "the",
+          "start": 9.532,
+          "end": 9.842,
+          "beat": "accelerate"
+        },
+        {
+          "text": "beam",
+          "start": 9.852,
+          "end": 9.922,
+          "beat": "accelerate"
+        },
+        {
+          "text": "to",
+          "start": 9.932,
+          "end": 10.162,
+          "beat": "accelerate"
+        },
+        {
+          "text": "twenty",
+          "start": 10.172,
+          "end": 10.322,
+          "beat": "accelerate"
+        },
+        {
+          "text": "four",
+          "start": 10.332,
+          "end": 10.382,
+          "beat": "accelerate"
+        },
+        {
+          "text": "chords,",
+          "start": 10.332,
+          "end": 10.722,
+          "beat": "accelerate"
+        },
+        {
+          "text": "then",
+          "start": 10.732,
+          "end": 11.202,
+          "beat": "accelerate"
+        },
+        {
+          "text": "two",
+          "start": 11.212,
+          "end": 11.362,
+          "beat": "accelerate"
+        },
+        {
+          "text": "hundred",
+          "start": 11.372,
+          "end": 11.762,
+          "beat": "accelerate"
+        },
+        {
+          "text": "straight",
+          "start": 11.772,
+          "end": 12.082,
+          "beat": "accelerate"
+        },
+        {
+          "text": "lines.",
+          "start": 12.092,
+          "end": 12.452,
+          "beat": "accelerate"
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "start": 12.565,
+      "end": 16.782,
+      "words": [
+        {
+          "text": "Every",
+          "start": 12.565,
+          "end": 12.795,
+          "beat": "reveal"
+        },
+        {
+          "text": "chord",
+          "start": 12.805,
+          "end": 13.085,
+          "beat": "reveal"
+        },
+        {
+          "text": "doubles",
+          "start": 13.125,
+          "end": 13.485,
+          "beat": "reveal"
+        },
+        {
+          "text": "its",
+          "start": 13.525,
+          "end": 13.665,
+          "beat": "reveal"
+        },
+        {
+          "text": "turn",
+          "start": 13.685,
+          "end": 13.885,
+          "beat": "reveal"
+        },
+        {
+          "text": "angle,",
+          "start": 13.925,
+          "end": 14.285,
+          "beat": "reveal"
+        },
+        {
+          "text": "piling",
+          "start": 14.325,
+          "end": 14.765,
+          "beat": "reveal"
+        },
+        {
+          "text": "golden",
+          "start": 14.805,
+          "end": 15.035,
+          "beat": "reveal"
+        },
+        {
+          "text": "light",
+          "start": 15.045,
+          "end": 15.325,
+          "beat": "reveal"
+        },
+        {
+          "text": "onto",
+          "start": 15.365,
+          "end": 15.515,
+          "beat": "reveal"
+        },
+        {
+          "text": "one",
+          "start": 15.525,
+          "end": 15.665,
+          "beat": "reveal"
+        },
+        {
+          "text": "razor",
+          "start": 15.685,
+          "end": 16.045,
+          "beat": "reveal"
+        },
+        {
+          "text": "sharp",
+          "start": 16.085,
+          "end": 16.365,
+          "beat": "reveal"
+        },
+        {
+          "text": "cusp.",
+          "start": 16.485,
+          "end": 16.765,
+          "beat": "reveal"
+        }
+      ]
+    },
+    {
+      "id": "real_world",
+      "start": 16.877,
+      "end": 21.386,
+      "words": [
+        {
+          "text": "Every",
+          "start": 16.877,
+          "end": 17.107,
+          "beat": "real_world"
+        },
+        {
+          "text": "morning,",
+          "start": 17.117,
+          "end": 17.317,
+          "beat": "real_world"
+        },
+        {
+          "text": "your",
+          "start": 17.357,
+          "end": 17.497,
+          "beat": "real_world"
+        },
+        {
+          "text": "ceramic",
+          "start": 17.517,
+          "end": 18.037,
+          "beat": "real_world"
+        },
+        {
+          "text": "coffee",
+          "start": 18.077,
+          "end": 18.387,
+          "beat": "real_world"
+        },
+        {
+          "text": "mug",
+          "start": 18.397,
+          "end": 18.677,
+          "beat": "real_world"
+        },
+        {
+          "text": "focuses",
+          "start": 18.797,
+          "end": 19.157,
+          "beat": "real_world"
+        },
+        {
+          "text": "overhead",
+          "start": 19.277,
+          "end": 19.637,
+          "beat": "real_world"
+        },
+        {
+          "text": "light",
+          "start": 19.677,
+          "end": 19.957,
+          "beat": "real_world"
+        },
+        {
+          "text": "into",
+          "start": 19.997,
+          "end": 20.137,
+          "beat": "real_world"
+        },
+        {
+          "text": "this",
+          "start": 20.157,
+          "end": 20.297,
+          "beat": "real_world"
+        },
+        {
+          "text": "exact",
+          "start": 20.317,
+          "end": 20.597,
+          "beat": "real_world"
+        },
+        {
+          "text": "glowing",
+          "start": 20.637,
+          "end": 21.077,
+          "beat": "real_world"
+        },
+        {
+          "text": "curve.",
+          "start": 21.117,
+          "end": 21.397,
+          "beat": "real_world"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 21.481,
+      "end": 24.121,
+      "words": [
+        {
+          "text": "Tilt",
+          "start": 21.561,
+          "end": 21.791,
+          "beat": "loop"
+        },
+        {
+          "text": "your",
+          "start": 21.801,
+          "end": 21.941,
+          "beat": "loop"
+        },
+        {
+          "text": "mug",
+          "start": 21.961,
+          "end": 22.161,
+          "beat": "loop"
+        },
+        {
+          "text": "under",
+          "start": 22.201,
+          "end": 22.341,
+          "beat": "loop"
+        },
+        {
+          "text": "a",
+          "start": 22.361,
+          "end": 22.431,
+          "beat": "loop"
+        },
+        {
+          "text": "lamp",
+          "start": 22.441,
+          "end": 22.641,
+          "beat": "loop"
+        },
+        {
+          "text": "tomorrow.",
+          "start": 22.681,
+          "end": 23.121,
+          "beat": "loop"
+        },
+        {
+          "text": "Did",
+          "start": 23.161,
+          "end": 23.311,
+          "beat": "loop"
+        },
+        {
+          "text": "you",
+          "start": 23.321,
+          "end": 23.391,
+          "beat": "loop"
+        },
+        {
+          "text": "notice",
+          "start": 23.401,
+          "end": 23.551,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 23.561,
+          "end": 23.631,
+          "beat": "loop"
+        },
+        {
+          "text": "cusp?",
+          "start": 23.641,
+          "end": 24.081,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "expect",
+      "start": 0.38,
+      "end": 0.69,
+      "beat": "hook"
+    },
+    {
+      "text": "pure",
+      "start": 0.7,
+      "end": 1.01,
+      "beat": "hook"
+    },
+    {
+      "text": "chaos.",
+      "start": 1.02,
+      "end": 1.25,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 1.26,
+      "end": 1.73,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 1.74,
+      "end": 1.97,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 1.98,
+      "end": 2.21,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.22,
+      "end": 2.37,
+      "beat": "hook"
+    },
+    {
+      "text": "hundred",
+      "start": 2.38,
+      "end": 2.77,
+      "beat": "hook"
+    },
+    {
+      "text": "straight",
+      "start": 2.78,
+      "end": 3.01,
+      "beat": "hook"
+    },
+    {
+      "text": "laser",
+      "start": 3.02,
+      "end": 3.41,
+      "beat": "hook"
+    },
+    {
+      "text": "bounces",
+      "start": 3.42,
+      "end": 3.89,
+      "beat": "hook"
+    },
+    {
+      "text": "lock",
+      "start": 3.9,
+      "end": 4.21,
+      "beat": "hook"
+    },
+    {
+      "text": "into",
+      "start": 4.22,
+      "end": 4.37,
+      "beat": "hook"
+    },
+    {
+      "text": "a",
+      "start": 4.38,
+      "end": 4.45,
+      "beat": "hook"
+    },
+    {
+      "text": "bright",
+      "start": 4.46,
+      "end": 4.69,
+      "beat": "hook"
+    },
+    {
+      "text": "heart",
+      "start": 4.7,
+      "end": 5.01,
+      "beat": "hook"
+    },
+    {
+      "text": "in",
+      "start": 5.02,
+      "end": 5.09,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 5.1,
+      "end": 5.25,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds?",
+      "start": 5.26,
+      "end": 5.62,
+      "beat": "hook"
+    },
+    {
+      "text": "Fire",
+      "start": 5.73,
+      "end": 5.93,
+      "beat": "one_ray"
+    },
+    {
+      "text": "one",
+      "start": 6.13,
+      "end": 6.27,
+      "beat": "one_ray"
+    },
+    {
+      "text": "beam",
+      "start": 6.29,
+      "end": 6.49,
+      "beat": "one_ray"
+    },
+    {
+      "text": "inside",
+      "start": 6.61,
+      "end": 6.81,
+      "beat": "one_ray"
+    },
+    {
+      "text": "brushed",
+      "start": 6.85,
+      "end": 7.29,
+      "beat": "one_ray"
+    },
+    {
+      "text": "steel.",
+      "start": 7.33,
+      "end": 7.69,
+      "beat": "one_ray"
+    },
+    {
+      "text": "Angle",
+      "start": 7.73,
+      "end": 8.01,
+      "beat": "one_ray"
+    },
+    {
+      "text": "in",
+      "start": 8.05,
+      "end": 8.19,
+      "beat": "one_ray"
+    },
+    {
+      "text": "locks",
+      "start": 8.21,
+      "end": 8.49,
+      "beat": "one_ray"
+    },
+    {
+      "text": "to",
+      "start": 8.61,
+      "end": 8.68,
+      "beat": "one_ray"
+    },
+    {
+      "text": "angle",
+      "start": 8.69,
+      "end": 8.92,
+      "beat": "one_ray"
+    },
+    {
+      "text": "out.",
+      "start": 8.93,
+      "end": 9.21,
+      "beat": "one_ray"
+    },
+    {
+      "text": "Now",
+      "start": 9.292,
+      "end": 9.342,
+      "beat": "accelerate"
+    },
+    {
+      "text": "sweep",
+      "start": 9.292,
+      "end": 9.522,
+      "beat": "accelerate"
+    },
+    {
+      "text": "the",
+      "start": 9.532,
+      "end": 9.842,
+      "beat": "accelerate"
+    },
+    {
+      "text": "beam",
+      "start": 9.852,
+      "end": 9.922,
+      "beat": "accelerate"
+    },
+    {
+      "text": "to",
+      "start": 9.932,
+      "end": 10.162,
+      "beat": "accelerate"
+    },
+    {
+      "text": "twenty",
+      "start": 10.172,
+      "end": 10.322,
+      "beat": "accelerate"
+    },
+    {
+      "text": "four",
+      "start": 10.332,
+      "end": 10.382,
+      "beat": "accelerate"
+    },
+    {
+      "text": "chords,",
+      "start": 10.332,
+      "end": 10.722,
+      "beat": "accelerate"
+    },
+    {
+      "text": "then",
+      "start": 10.732,
+      "end": 11.202,
+      "beat": "accelerate"
+    },
+    {
+      "text": "two",
+      "start": 11.212,
+      "end": 11.362,
+      "beat": "accelerate"
+    },
+    {
+      "text": "hundred",
+      "start": 11.372,
+      "end": 11.762,
+      "beat": "accelerate"
+    },
+    {
+      "text": "straight",
+      "start": 11.772,
+      "end": 12.082,
+      "beat": "accelerate"
+    },
+    {
+      "text": "lines.",
+      "start": 12.092,
+      "end": 12.452,
+      "beat": "accelerate"
+    },
+    {
+      "text": "Every",
+      "start": 12.565,
+      "end": 12.795,
+      "beat": "reveal"
+    },
+    {
+      "text": "chord",
+      "start": 12.805,
+      "end": 13.085,
+      "beat": "reveal"
+    },
+    {
+      "text": "doubles",
+      "start": 13.125,
+      "end": 13.485,
+      "beat": "reveal"
+    },
+    {
+      "text": "its",
+      "start": 13.525,
+      "end": 13.665,
+      "beat": "reveal"
+    },
+    {
+      "text": "turn",
+      "start": 13.685,
+      "end": 13.885,
+      "beat": "reveal"
+    },
+    {
+      "text": "angle,",
+      "start": 13.925,
+      "end": 14.285,
+      "beat": "reveal"
+    },
+    {
+      "text": "piling",
+      "start": 14.325,
+      "end": 14.765,
+      "beat": "reveal"
+    },
+    {
+      "text": "golden",
+      "start": 14.805,
+      "end": 15.035,
+      "beat": "reveal"
+    },
+    {
+      "text": "light",
+      "start": 15.045,
+      "end": 15.325,
+      "beat": "reveal"
+    },
+    {
+      "text": "onto",
+      "start": 15.365,
+      "end": 15.515,
+      "beat": "reveal"
+    },
+    {
+      "text": "one",
+      "start": 15.525,
+      "end": 15.665,
+      "beat": "reveal"
+    },
+    {
+      "text": "razor",
+      "start": 15.685,
+      "end": 16.045,
+      "beat": "reveal"
+    },
+    {
+      "text": "sharp",
+      "start": 16.085,
+      "end": 16.365,
+      "beat": "reveal"
+    },
+    {
+      "text": "cusp.",
+      "start": 16.485,
+      "end": 16.765,
+      "beat": "reveal"
+    },
+    {
+      "text": "Every",
+      "start": 16.877,
+      "end": 17.107,
+      "beat": "real_world"
+    },
+    {
+      "text": "morning,",
+      "start": 17.117,
+      "end": 17.317,
+      "beat": "real_world"
+    },
+    {
+      "text": "your",
+      "start": 17.357,
+      "end": 17.497,
+      "beat": "real_world"
+    },
+    {
+      "text": "ceramic",
+      "start": 17.517,
+      "end": 18.037,
+      "beat": "real_world"
+    },
+    {
+      "text": "coffee",
+      "start": 18.077,
+      "end": 18.387,
+      "beat": "real_world"
+    },
+    {
+      "text": "mug",
+      "start": 18.397,
+      "end": 18.677,
+      "beat": "real_world"
+    },
+    {
+      "text": "focuses",
+      "start": 18.797,
+      "end": 19.157,
+      "beat": "real_world"
+    },
+    {
+      "text": "overhead",
+      "start": 19.277,
+      "end": 19.637,
+      "beat": "real_world"
+    },
+    {
+      "text": "light",
+      "start": 19.677,
+      "end": 19.957,
+      "beat": "real_world"
+    },
+    {
+      "text": "into",
+      "start": 19.997,
+      "end": 20.137,
+      "beat": "real_world"
+    },
+    {
+      "text": "this",
+      "start": 20.157,
+      "end": 20.297,
+      "beat": "real_world"
+    },
+    {
+      "text": "exact",
+      "start": 20.317,
+      "end": 20.597,
+      "beat": "real_world"
+    },
+    {
+      "text": "glowing",
+      "start": 20.637,
+      "end": 21.077,
+      "beat": "real_world"
+    },
+    {
+      "text": "curve.",
+      "start": 21.117,
+      "end": 21.397,
+      "beat": "real_world"
+    },
+    {
+      "text": "Tilt",
+      "start": 21.561,
+      "end": 21.791,
+      "beat": "loop"
+    },
+    {
+      "text": "your",
+      "start": 21.801,
+      "end": 21.941,
+      "beat": "loop"
+    },
+    {
+      "text": "mug",
+      "start": 21.961,
+      "end": 22.161,
+      "beat": "loop"
+    },
+    {
+      "text": "under",
+      "start": 22.201,
+      "end": 22.341,
+      "beat": "loop"
+    },
+    {
+      "text": "a",
+      "start": 22.361,
+      "end": 22.431,
+      "beat": "loop"
+    },
+    {
+      "text": "lamp",
+      "start": 22.441,
+      "end": 22.641,
+      "beat": "loop"
+    },
+    {
+      "text": "tomorrow.",
+      "start": 22.681,
+      "end": 23.121,
+      "beat": "loop"
+    },
+    {
+      "text": "Did",
+      "start": 23.161,
+      "end": 23.311,
+      "beat": "loop"
+    },
+    {
+      "text": "you",
+      "start": 23.321,
+      "end": 23.391,
+      "beat": "loop"
+    },
+    {
+      "text": "notice",
+      "start": 23.401,
+      "end": 23.551,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 23.561,
+      "end": 23.631,
+      "beat": "loop"
+    },
+    {
+      "text": "cusp?",
+      "start": 23.641,
+      "end": 24.081,
+      "beat": "loop"
+    }
+  ]
+}

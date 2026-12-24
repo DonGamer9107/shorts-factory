@@ -1,0 +1,46 @@
+{
+  "slug": "v2-02-light-heart-caustics",
+  "title": "Why 200 Laser Bounces CURVE! #shorts",
+  "thumb": "1 BEAM = WHAT?",
+  "voice": "am_onyx",
+  "speed": 1.13,
+  "bpm": 130,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes expect pure chaos—wait, why do 200 straight laser bounces lock into a bright cup heart in 2 seconds?",
+      "spoken": "Your eyes expect pure chaos. Wait, why do two hundred straight laser bounces lock into a bright heart in two seconds?",
+      "gap_ms": 95
+    },
+    {
+      "id": "one_ray",
+      "text": "Fire 1 beam inside brushed steel. Angle in locks to angle out.",
+      "spoken": "Fire one beam inside brushed steel. Angle in locks to angle out.",
+      "gap_ms": 90
+    },
+    {
+      "id": "accelerate",
+      "text": "Now sweep the beam to 24 chords, then 200 straight lines.",
+      "spoken": "Now sweep the beam to twenty four chords, then two hundred straight lines.",
+      "gap_ms": 110
+    },
+    {
+      "id": "reveal",
+      "text": "Every chord doubles its turn angle, piling golden light onto one razor-sharp cusp.",
+      "spoken": "Every chord doubles its turn angle, piling golden light onto one razor sharp cusp.",
+      "gap_ms": 95
+    },
+    {
+      "id": "real_world",
+      "text": "Every morning, your ceramic coffee mug focuses overhead light into this exact glowing math curve.",
+      "spoken": "Every morning, your ceramic coffee mug focuses overhead light into this exact glowing curve.",
+      "gap_ms": 95
+    },
+    {
+      "id": "loop",
+      "text": "Tilt your mug under a lamp tomorrow—did you notice the cusp?",
+      "spoken": "Tilt your mug under a lamp tomorrow. Did you notice the cusp?",
+      "gap_ms": 120
+    }
+  ]
+}

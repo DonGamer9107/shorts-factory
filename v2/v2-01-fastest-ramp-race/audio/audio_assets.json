@@ -1,0 +1,16 @@
+{
+  "vo_wav": "v2\\v2-01-fastest-ramp-race\\audio\\vo_raw.wav",
+  "words_json": "v2\\v2-01-fastest-ramp-race\\audio\\words_aligned.json",
+  "beats_json": "v2\\v2-01-fastest-ramp-race\\audio\\beats_manifest.json",
+  "bgm1": "v2\\v2-01-fastest-ramp-race\\audio\\bgm_pulse.wav",
+  "bgm2": "v2\\v2-01-fastest-ramp-race\\audio\\bgm_reveal.wav",
+  "sfx": {
+    "gate_latch": "v2\\v2-01-fastest-ramp-race\\audio\\sfx\\sfx_gate_latch.wav",
+    "whoosh": "v2\\v2-01-fastest-ramp-race\\audio\\sfx\\sfx_whoosh.wav",
+    "glass_ping": "v2\\v2-01-fastest-ramp-race\\audio\\sfx\\sfx_glass_ping.wav",
+    "impact_lock": "v2\\v2-01-fastest-ramp-race\\audio\\sfx\\sfx_impact_lock.wav"
+  },
+  "vo_end": 23.136,
+  "recommended_dur": 23.99,
+  "recommended_switch": 11.52
+}

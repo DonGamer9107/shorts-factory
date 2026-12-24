@@ -7,3 +7,6 @@ __pycache__/
 Thumbs.db
 tmp_*
 *.tmp
+v2/*/audio/*.wav
+v2/*/audio/**/*.wav
+v2/*/story.html

@@ -1,0 +1,61 @@
+{
+  "voice": "am_michael",
+  "speed": 1.13,
+  "totalVoDur": 23.256,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes fail this 3-track gravity bet before 2 seconds\u2014wait, which sphere wins?",
+      "spoken": "Your eyes fail this three track gravity bet before two seconds. Wait, which sphere wins?",
+      "wav": "v2\\v2-01-fastest-ramp-race\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 4.561,
+      "dur": 4.421
+    },
+    {
+      "id": "launch",
+      "text": "Gate drops. Shortest straight line drags on shallow slope.",
+      "spoken": "Gate drops. The shortest straight line drags on a shallow slope.",
+      "wav": "v2\\v2-01-fastest-ramp-race\\audio\\clips\\beat_01.wav",
+      "start": 4.656,
+      "end": 7.874,
+      "dur": 3.218
+    },
+    {
+      "id": "plunge",
+      "text": "Cyan drops steep early, trades height for pure velocity, and rockets ahead.",
+      "spoken": "Cyan plunges steep early, trades height for pure speed, and rockets ahead.",
+      "wav": "v2\\v2-01-fastest-ramp-race\\audio\\clips\\beat_02.wav",
+      "start": 7.964,
+      "end": 11.809,
+      "dur": 3.845
+    },
+    {
+      "id": "twist",
+      "text": "Now watch this: release gold halfway down, and check the finish laser.",
+      "spoken": "Now watch this. Release gold halfway down, and check the finish laser.",
+      "wav": "v2\\v2-01-fastest-ramp-race\\audio\\clips\\beat_03.wav",
+      "start": 11.919,
+      "end": 15.496,
+      "dur": 3.577
+    },
+    {
+      "id": "payoff",
+      "text": "Zero point zero zero second tie. A cycloid beats straight and ties itself.",
+      "spoken": "Zero point zero zero second tie. A cycloid beats straight and ties itself.",
+      "wav": "v2\\v2-01-fastest-ramp-race\\audio\\clips\\beat_04.wav",
+      "start": 15.586,
+      "end": 19.962,
+      "dur": 4.375
+    },
+    {
+      "id": "loop",
+      "text": "Which rail fooled your gut first\u2014red, cyan, or violet?",
+      "spoken": "Which rail fooled your gut first, red, cyan, or violet?",
+      "wav": "v2\\v2-01-fastest-ramp-race\\audio\\clips\\beat_05.wav",
+      "start": 20.057,
+      "end": 23.136,
+      "dur": 3.079
+    }
+  ]
+}

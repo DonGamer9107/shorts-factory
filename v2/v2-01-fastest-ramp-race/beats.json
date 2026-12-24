@@ -1,0 +1,46 @@
+{
+  "slug": "v2-01-fastest-ramp-race",
+  "title": "Why the 3D Shortest Path LOSES! #shorts",
+  "thumb": "CURVE vs STRAIGHT",
+  "voice": "am_michael",
+  "speed": 1.13,
+  "bpm": 134,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes fail this 3-track gravity bet before 2 seconds—wait, which sphere wins?",
+      "spoken": "Your eyes fail this three track gravity bet before two seconds. Wait, which sphere wins?",
+      "gap_ms": 95
+    },
+    {
+      "id": "launch",
+      "text": "Gate drops. Shortest straight line drags on shallow slope.",
+      "spoken": "Gate drops. The shortest straight line drags on a shallow slope.",
+      "gap_ms": 90
+    },
+    {
+      "id": "plunge",
+      "text": "Cyan drops steep early, trades height for pure velocity, and rockets ahead.",
+      "spoken": "Cyan plunges steep early, trades height for pure speed, and rockets ahead.",
+      "gap_ms": 110
+    },
+    {
+      "id": "twist",
+      "text": "Now watch this: release gold halfway down, and check the finish laser.",
+      "spoken": "Now watch this. Release gold halfway down, and check the finish laser.",
+      "gap_ms": 90
+    },
+    {
+      "id": "payoff",
+      "text": "Zero point zero zero second tie. A cycloid beats straight and ties itself.",
+      "spoken": "Zero point zero zero second tie. A cycloid beats straight and ties itself.",
+      "gap_ms": 95
+    },
+    {
+      "id": "loop",
+      "text": "Which rail fooled your gut first—red, cyan, or violet?",
+      "spoken": "Which rail fooled your gut first, red, cyan, or violet?",
+      "gap_ms": 120
+    }
+  ]
+}
