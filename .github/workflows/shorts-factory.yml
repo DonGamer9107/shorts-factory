@@ -6,9 +6,10 @@ on:
     paths:
       - "episodes/**"
       - ".github/workflows/shorts-factory.yml"
-  schedule:
-    # 00:30 UTC (06:00 IST) & 12:30 UTC (18:00 IST) — builds & schedules 90m before 07:30 & 19:30 IST slots
-    - cron: "30 0,12 * * *"
+  # Paused V1 flat-2D cron while pivoting to V2 3D simulations; use workflow_dispatch when testing
+  # schedule:
+  #   # 00:30 UTC (06:00 IST) & 12:30 UTC (18:00 IST) — builds & schedules 90m before 07:30 & 19:30 IST slots
+  #   - cron: "30 0,12 * * *"
   workflow_dispatch:
     inputs:
       episode_slug:
