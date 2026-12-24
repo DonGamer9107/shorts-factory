@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-23T23:35:06Z",
-  "generated_at_ist": "2026-12-24 05:05:06 IST",
+  "generated_at_utc": "2026-12-24T03:49:53Z",
+  "generated_at_ist": "2026-12-24 09:19:53 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -18,11 +18,11 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep08",
-      "slug": "ep08-blue-eraser-myth",
-      "title": "The Blue Eraser Lie: Why It Tore Every School Notebook",
-      "publish_at_ist": "2026-12-24T07:30:00+05:30",
-      "status": "scheduled_youtube"
+      "id": "ep05",
+      "slug": "ep05-airplane-window-hole",
+      "title": "The Tiny Bleed Hole Mystery in Every Airplane Window",
+      "publish_at_ist": "2026-12-24T19:30:00+05:30",
+      "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
       "reset_date": "2026-12-31",
@@ -39,16 +39,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51464722807,
+        "id": 51503735350,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-23T23:34:52Z",
-        "created_at_ist": "2026-12-24 05:04:52 IST",
-        "updated_at_ist": "2026-12-24 05:04:59 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51464722807"
+        "created_at": "2026-12-24T03:49:39Z",
+        "created_at_ist": "2026-12-24 09:19:39 IST",
+        "updated_at_ist": "2026-12-24 09:19:47 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51503735350"
       }
     },
     {
@@ -257,15 +257,27 @@
   },
   "workflows": [
     {
-      "id": 51464722807,
+      "id": 51503735350,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-24T03:49:39Z",
+      "created_at_ist": "2026-12-24 09:19:39 IST",
+      "updated_at_ist": "2026-12-24 09:19:47 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51503735350"
+    },
+    {
+      "id": 51464722807,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-23T23:34:52Z",
       "created_at_ist": "2026-12-24 05:04:52 IST",
-      "updated_at_ist": "2026-12-24 05:04:59 IST",
+      "updated_at_ist": "2026-12-24 05:05:12 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51464722807"
     },
     {
@@ -423,18 +435,6 @@
       "created_at_ist": "2026-12-22 15:37:52 IST",
       "updated_at_ist": "2026-12-22 15:42:42 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107790"
-    },
-    {
-      "id": 51030107753,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "push",
-      "created_at": "2026-12-22T10:07:52Z",
-      "created_at_ist": "2026-12-22 15:37:52 IST",
-      "updated_at_ist": "2026-12-22 15:38:16 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51030107753"
     }
   ],
   "releases": [
@@ -1033,6 +1033,15 @@
   ],
   "commits": [
     {
+      "sha": "335796424f7d0babe9a8275fc66e7ce7afcc47b9",
+      "short_sha": "3357964",
+      "date_iso": "2026-12-23T23:35:07Z",
+      "date_ist": "2026-12-24 05:05:07 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/335796424f7d0babe9a8275fc66e7ce7afcc47b9"
+    },
+    {
       "sha": "9840fff9da734b379d9e6dbbe643fe5c8858faf7",
       "short_sha": "9840fff",
       "date_iso": "2026-12-23T19:14:19Z",
@@ -1247,18 +1256,17 @@
       "author": "DonGamer9107",
       "subject": "fix(audio): enforce -2.0 dBTP headroom and post-AAC true-peak guard",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/e92c8f4f40c8d33d1398a09fab7ed36d9b5c6e74"
-    },
-    {
-      "sha": "0390fdb42ef19f4188ffb95c8bb30f7e9eaa4407",
-      "short_sha": "0390fdb",
-      "date_iso": "2026-12-22T00:38:21Z",
-      "date_ist": "2026-12-22 06:08:21 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0390fdb42ef19f4188ffb95c8bb30f7e9eaa4407"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-23T23:35:07Z",
+      "timestamp_ist": "2026-12-24 05:05:07 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "3357964 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/335796424f7d0babe9a8275fc66e7ce7afcc47b9"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-23T19:14:19Z",
@@ -1426,14 +1434,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "882d114 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/882d114731bd91e517660d897c44915f36973e14"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T04:31:08Z",
-      "timestamp_ist": "2026-12-22 10:01:08 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "0e8d34a · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0e8d34a028bc2df22c974125c674d2b0cbed478b"
     },
     {
       "kind": "release",
