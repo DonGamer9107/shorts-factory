@@ -304,7 +304,7 @@
       "id": "ep16",
       "slug": "ep16-pacman-only-red-chases",
       "title": "Why Only the Red Ghost Actually Chases You in Pac-Man!",
-      "status": "ready",
+      "status": "queued_to_zapier",
       "publish_at_ist": "2026-12-29T07:30:00+05:30",
       "publish_at_utc": "2026-12-29T02:00:00Z",
       "engine": "auto-producer-v1",
