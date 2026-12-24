@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-24T10:59:48Z",
-  "generated_at_ist": "2026-12-24 16:29:48 IST",
+  "generated_at_utc": "2026-12-24T17:33:49Z",
+  "generated_at_ist": "2026-12-24 23:03:49 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -18,10 +18,10 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep05",
-      "slug": "ep05-airplane-window-hole",
-      "title": "The Tiny Bleed Hole Mystery in Every Airplane Window",
-      "publish_at_ist": "2026-12-24T19:30:00+05:30",
+      "id": "ep09",
+      "slug": "ep09-mona-lisa-theft-1911",
+      "title": "How One 1911 Thief Made the Mona Lisa World Famous",
+      "publish_at_ist": "2026-12-25T07:30:00+05:30",
       "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
@@ -39,16 +39,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51570729241,
+        "id": 51635336352,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-24T10:59:33Z",
-        "created_at_ist": "2026-12-24 16:29:33 IST",
-        "updated_at_ist": "2026-12-24 16:29:40 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51570729241"
+        "created_at": "2026-12-24T17:33:19Z",
+        "created_at_ist": "2026-12-24 23:03:19 IST",
+        "updated_at_ist": "2026-12-24 23:03:39 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51635336352"
       }
     },
     {
@@ -257,15 +257,27 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
-      "id": 51570729241,
+      "id": 51635336352,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-24T17:33:19Z",
+      "created_at_ist": "2026-12-24 23:03:19 IST",
+      "updated_at_ist": "2026-12-24 23:03:39 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51635336352"
+    },
+    {
+      "id": 51570729241,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-24T10:59:33Z",
       "created_at_ist": "2026-12-24 16:29:33 IST",
-      "updated_at_ist": "2026-12-24 16:29:40 IST",
+      "updated_at_ist": "2026-12-24 16:29:55 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51570729241"
     },
     {
@@ -423,18 +435,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "created_at_ist": "2026-12-23 01:12:07 IST",
       "updated_at_ist": "2026-12-23 01:12:27 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51152136960"
-    },
-    {
-      "id": 51149616019,
-      "name": "Build & Release Short for Zapier",
-      "file": "shorts-factory.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-22T19:30:17Z",
-      "created_at_ist": "2026-12-23 01:00:17 IST",
-      "updated_at_ist": "2026-12-23 01:02:04 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51149616019"
     }
   ],
   "releases": [
@@ -1070,6 +1070,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "45848b108b21d148261dc60684d1c9d754a90240",
+      "short_sha": "45848b1",
+      "date_iso": "2026-12-24T10:59:50Z",
+      "date_ist": "2026-12-24 16:29:50 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/45848b108b21d148261dc60684d1c9d754a90240"
+    },
+    {
       "sha": "a400fb8c5dd6d6bf6c356f2631f468fbeda04cd7",
       "short_sha": "a400fb8",
       "date_iso": "2026-12-24T15:51:17+05:30",
@@ -1284,15 +1293,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/cecfa0a214a625a828a2a3911bddd723429bf961"
-    },
-    {
-      "sha": "d5ad9461dc1c09d62872771332fa187e078e97f6",
-      "short_sha": "d5ad946",
-      "date_iso": "2026-12-22T06:33:44+05:30",
-      "date_ist": "2026-12-22 06:33:44 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(ci): stage ep04, ep06, ep08 assets for immediate YouTube upload [direct-release-3]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d5ad9461dc1c09d62872771332fa187e078e97f6"
     }
   ],
   "updates_feed": [
@@ -1311,6 +1311,14 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "chore: pause V1 2D crons ahead of V2 3D simulation pivot [skip ci]",
       "detail": "d6c806f · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/d6c806f2235bb0d20359d75768f0776007b3e321"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-24T10:59:50Z",
+      "timestamp_ist": "2026-12-24 16:29:50 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "45848b1 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/45848b108b21d148261dc60684d1c9d754a90240"
     },
     {
       "kind": "commit",
@@ -1407,14 +1415,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "18faead · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/18faead510afd82d9d2cd9dc24206ea2bb1a3487"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T22:03:15+05:30",
-      "timestamp_ist": "2026-12-22 22:03:15 IST",
-      "title": "chore(schedule): align 12h slots after Dec 22 live drops, preserve cached releases [skip ci]",
-      "detail": "4b0447d · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/4b0447dd741ceaae47850563c7433752a61b6568"
     },
     {
       "kind": "commit",
