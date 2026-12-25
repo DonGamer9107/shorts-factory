@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-24T22:15:47Z",
-  "generated_at_ist": "2026-12-25 03:45:47 IST",
+  "generated_at_utc": "2026-12-25T02:49:17Z",
+  "generated_at_ist": "2026-12-25 08:19:17 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -18,10 +18,10 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep09",
-      "slug": "ep09-mona-lisa-theft-1911",
-      "title": "How One 1911 Thief Made the Mona Lisa World Famous",
-      "publish_at_ist": "2026-12-25T07:30:00+05:30",
+      "id": "ep07",
+      "slug": "ep07-mangalyaan-450-crore",
+      "title": "Mars Mission Cheaper Than a Hollywood Space Movie ($74M vs $100M)",
+      "publish_at_ist": "2026-12-25T19:30:00+05:30",
       "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
@@ -39,16 +39,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51676659851,
+        "id": 51712129400,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-24T22:15:34Z",
-        "created_at_ist": "2026-12-25 03:45:34 IST",
-        "updated_at_ist": "2026-12-25 03:45:42 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51676659851"
+        "created_at": "2026-12-25T02:48:54Z",
+        "created_at_ist": "2026-12-25 08:18:54 IST",
+        "updated_at_ist": "2026-12-25 08:19:08 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51712129400"
       }
     },
     {
@@ -257,15 +257,27 @@
   },
   "workflows": [
     {
-      "id": 51676659851,
+      "id": 51712129400,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-25T02:48:54Z",
+      "created_at_ist": "2026-12-25 08:18:54 IST",
+      "updated_at_ist": "2026-12-25 08:19:08 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51712129400"
+    },
+    {
+      "id": 51676659851,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-24T22:15:34Z",
       "created_at_ist": "2026-12-25 03:45:34 IST",
-      "updated_at_ist": "2026-12-25 03:45:42 IST",
+      "updated_at_ist": "2026-12-25 03:45:53 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51676659851"
     },
     {
@@ -423,18 +435,6 @@
       "created_at_ist": "2026-12-23 10:21:25 IST",
       "updated_at_ist": "2026-12-23 10:21:46 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51250719227"
-    },
-    {
-      "id": 51203277721,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-22T23:59:15Z",
-      "created_at_ist": "2026-12-23 05:29:15 IST",
-      "updated_at_ist": "2026-12-23 05:29:36 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51203277721"
     }
   ],
   "releases": [
@@ -1070,6 +1070,15 @@
   ],
   "commits": [
     {
+      "sha": "66d6f9f30293272996aec1d9848736df077db32d",
+      "short_sha": "66d6f9f",
+      "date_iso": "2026-12-24T22:15:49Z",
+      "date_ist": "2026-12-25 03:45:49 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/66d6f9f30293272996aec1d9848736df077db32d"
+    },
+    {
       "sha": "6348ba6f7008a32af99f7630b0c9f4e2bbc83bdd",
       "short_sha": "6348ba6",
       "date_iso": "2026-12-24T17:33:50Z",
@@ -1284,18 +1293,17 @@
       "author": "DonGamer9107",
       "subject": "chore(dashboard): record ep04, ep06, ep08 YouTube scheduled uploads [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/e7ba26850c898a4f0bd10bb9fdb3202c69485d03"
-    },
-    {
-      "sha": "2ac12bd01016b5ad7917c8342a4caea55dc46167",
-      "short_sha": "2ac12bd",
-      "date_iso": "2026-12-22T01:08:31Z",
-      "date_ist": "2026-12-22 06:38:31 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/2ac12bd01016b5ad7917c8342a4caea55dc46167"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-24T22:15:49Z",
+      "timestamp_ist": "2026-12-25 03:45:49 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "66d6f9f · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/66d6f9f30293272996aec1d9848736df077db32d"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-24T17:33:50Z",
@@ -1431,14 +1439,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "7a29dda · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/7a29ddad4f5b90ca4a122dcf50a71c14b737e7c8"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T19:32:00Z",
-      "timestamp_ist": "2026-12-23 01:02:00 IST",
-      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "detail": "8df02eb · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/8df02eb70633e0226251f2a28b2aba4cdd51f4bf"
     },
     {
       "kind": "release",
