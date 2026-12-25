@@ -1,0 +1,41 @@
+{
+  "slug": "v3-03-straight-pipeline-snap",
+  "engine": "v3",
+  "title": "Why 40C Straight Pipes SNAP! #shorts",
+  "thumb": "BENT STEEL WINS?",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 132,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You waste $10M building a 100% straight desert pipeline—wait, why does bent steel survive?",
+      "spoken": "You waste ten million dollars building a hundred percent straight desert pipeline. Wait, why does bent steel survive?",
+      "gap_ms": 80
+    },
+    {
+      "id": "heat_surge",
+      "text": "At noon, forty-degree desert heat swells iron miles long, shoving every inch forward.",
+      "spoken": "At noon, forty degree desert heat swells iron miles long, shoving every inch forward.",
+      "gap_ms": 85
+    },
+    {
+      "id": "bolt_snap",
+      "text": "Blocked at both ends, straight pipe crushes its bolted clamps, shears steel pins, and buckles.",
+      "spoken": "Blocked at both ends, straight pipe crushes its bolted clamps, shears steel pins, and buckles.",
+      "gap_ms": 85
+    },
+    {
+      "id": "omega_flex",
+      "text": "Now weld one sharp sideways U-bend. Expanding steel folds cleanly sideways without breaking a bolt.",
+      "spoken": "Now weld one sharp sideways U bend. Expanding steel folds cleanly sideways without breaking a bolt.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Spot those giant bends next road trip—did straight look stronger before?",
+      "spoken": "Spot those giant bends next road trip. Did straight look stronger before?",
+      "gap_ms": 110
+    }
+  ]
+}

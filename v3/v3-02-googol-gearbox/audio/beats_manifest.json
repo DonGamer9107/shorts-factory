@@ -1,0 +1,52 @@
+{
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "totalVoDur": 23.413,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You fail this 100-gear speed bet in 2 seconds\u2014why does 1,000 RPM never budge gear 100?",
+      "spoken": "You fail this hundred gear speed bet in two seconds. Why does a thousand RPM never budge gear one hundred?",
+      "wav": "v3\\v3-02-googol-gearbox\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.276,
+      "dur": 5.136
+    },
+    {
+      "id": "spin_fast",
+      "text": "Drive brass gear one at blazing speed. Stage two already drops to one hundred RPM.",
+      "spoken": "Drive brass gear one at blazing speed. Stage two already drops to one hundred RPM.",
+      "wav": "v3\\v3-02-googol-gearbox\\audio\\clips\\beat_01.wav",
+      "start": 5.356,
+      "end": 9.75,
+      "dur": 4.393
+    },
+    {
+      "id": "cascade",
+      "text": "Every linked ratio cuts speed ten times\u2014until gear twenty needs decades per single tooth.",
+      "spoken": "Every linked ratio cuts speed ten times, until gear twenty needs decades per single tooth.",
+      "wav": "v3\\v3-02-googol-gearbox\\audio\\clips\\beat_02.wav",
+      "start": 9.835,
+      "end": 14.525,
+      "dur": 4.69
+    },
+    {
+      "id": "concrete_lock",
+      "text": "Cast gear one hundred inside solid concrete. It looks frozen, yet tiny teeth stack universe-crushing torque.",
+      "spoken": "Cast gear one hundred inside solid concrete. It looks frozen, yet tiny teeth stack universe crushing torque.",
+      "wav": "v3\\v3-02-googol-gearbox\\audio\\clips\\beat_03.wav",
+      "start": 14.61,
+      "end": 20.026,
+      "dur": 5.416
+    },
+    {
+      "id": "loop",
+      "text": "Keep the motor running\u2014does the concrete shatter, or does brass shear first?",
+      "spoken": "Keep the motor running. Does the concrete shatter, or does brass shear first?",
+      "wav": "v3\\v3-02-googol-gearbox\\audio\\clips\\beat_04.wav",
+      "start": 20.111,
+      "end": 23.303,
+      "dur": 3.192
+    }
+  ]
+}

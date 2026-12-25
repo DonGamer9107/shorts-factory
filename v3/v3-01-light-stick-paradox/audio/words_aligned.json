@@ -1,0 +1,943 @@
+{
+  "text": "Your eyes lose this one light year stick bet in two seconds. Why does the far tip stall? Picture a solid titanium rod reaching a distant moon. Shove Earth's end hawk. Zoom inside the metal atoms. Your push never teleports. Atoms collide forward like slow springs. Now fire a beam of light alongside it. Photons beat your push 5,000 times over. Even diamond cannot push faster than sound. Did your gut picture instant motion?",
+  "wordCount": 75,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 4.63,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.34,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.38,
+          "end": 0.66,
+          "beat": "hook"
+        },
+        {
+          "text": "lose",
+          "start": 0.7,
+          "end": 0.9,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 0.94,
+          "end": 1.08,
+          "beat": "hook"
+        },
+        {
+          "text": "one",
+          "start": 1.1,
+          "end": 1.24,
+          "beat": "hook"
+        },
+        {
+          "text": "light",
+          "start": 1.26,
+          "end": 1.54,
+          "beat": "hook"
+        },
+        {
+          "text": "year",
+          "start": 1.66,
+          "end": 1.94,
+          "beat": "hook"
+        },
+        {
+          "text": "stick",
+          "start": 1.98,
+          "end": 2.18,
+          "beat": "hook"
+        },
+        {
+          "text": "bet",
+          "start": 2.3,
+          "end": 2.44,
+          "beat": "hook"
+        },
+        {
+          "text": "in",
+          "start": 2.54,
+          "end": 2.68,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.7,
+          "end": 2.84,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 2.86,
+          "end": 3.14,
+          "beat": "hook"
+        },
+        {
+          "text": "Why",
+          "start": 3.26,
+          "end": 3.41,
+          "beat": "hook"
+        },
+        {
+          "text": "does",
+          "start": 3.42,
+          "end": 3.57,
+          "beat": "hook"
+        },
+        {
+          "text": "the",
+          "start": 3.58,
+          "end": 3.65,
+          "beat": "hook"
+        },
+        {
+          "text": "far",
+          "start": 3.66,
+          "end": 3.8,
+          "beat": "hook"
+        },
+        {
+          "text": "tip",
+          "start": 3.98,
+          "end": 4.12,
+          "beat": "hook"
+        },
+        {
+          "text": "stall?",
+          "start": 4.22,
+          "end": 4.66,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "push_myth",
+      "start": 4.71,
+      "end": 8.876,
+      "words": [
+        {
+          "text": "Picture",
+          "start": 4.79,
+          "end": 5.07,
+          "beat": "push_myth"
+        },
+        {
+          "text": "a",
+          "start": 5.19,
+          "end": 5.26,
+          "beat": "push_myth"
+        },
+        {
+          "text": "solid",
+          "start": 5.27,
+          "end": 5.47,
+          "beat": "push_myth"
+        },
+        {
+          "text": "titanium",
+          "start": 5.51,
+          "end": 6.19,
+          "beat": "push_myth"
+        },
+        {
+          "text": "rod",
+          "start": 6.23,
+          "end": 6.37,
+          "beat": "push_myth"
+        },
+        {
+          "text": "reaching",
+          "start": 6.55,
+          "end": 6.86,
+          "beat": "push_myth"
+        },
+        {
+          "text": "a",
+          "start": 6.87,
+          "end": 6.94,
+          "beat": "push_myth"
+        },
+        {
+          "text": "distant",
+          "start": 6.95,
+          "end": 7.23,
+          "beat": "push_myth"
+        },
+        {
+          "text": "moon.",
+          "start": 7.27,
+          "end": 7.63,
+          "beat": "push_myth"
+        },
+        {
+          "text": "Shove",
+          "start": 7.67,
+          "end": 7.87,
+          "beat": "push_myth"
+        },
+        {
+          "text": "Earth's",
+          "start": 7.91,
+          "end": 8.3,
+          "beat": "push_myth"
+        },
+        {
+          "text": "end",
+          "start": 8.31,
+          "end": 8.45,
+          "beat": "push_myth"
+        },
+        {
+          "text": "hard.",
+          "start": 8.47,
+          "end": 8.91,
+          "beat": "push_myth"
+        }
+      ]
+    },
+    {
+      "id": "xray_wave",
+      "start": 8.961,
+      "end": 14.133,
+      "words": [
+        {
+          "text": "Zoom",
+          "start": 9.041,
+          "end": 9.321,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "inside",
+          "start": 9.361,
+          "end": 9.591,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "the",
+          "start": 9.601,
+          "end": 9.671,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "metal",
+          "start": 9.681,
+          "end": 10.041,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "atoms.",
+          "start": 10.081,
+          "end": 10.521,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "Your",
+          "start": 10.561,
+          "end": 10.711,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "push",
+          "start": 10.721,
+          "end": 11.001,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "never",
+          "start": 11.041,
+          "end": 11.241,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "teleports.",
+          "start": 11.281,
+          "end": 11.961,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "Atoms",
+          "start": 12.001,
+          "end": 12.361,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "collide",
+          "start": 12.481,
+          "end": 12.871,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "forward",
+          "start": 12.881,
+          "end": 13.161,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "like",
+          "start": 13.201,
+          "end": 13.341,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "slow",
+          "start": 13.361,
+          "end": 13.641,
+          "beat": "xray_wave"
+        },
+        {
+          "text": "springs.",
+          "start": 13.681,
+          "end": 14.121,
+          "beat": "xray_wave"
+        }
+      ]
+    },
+    {
+      "id": "photon_race",
+      "start": 14.218,
+      "end": 19.02,
+      "words": [
+        {
+          "text": "Now",
+          "start": 14.218,
+          "end": 14.268,
+          "beat": "photon_race"
+        },
+        {
+          "text": "fire",
+          "start": 14.218,
+          "end": 14.528,
+          "beat": "photon_race"
+        },
+        {
+          "text": "a",
+          "start": 14.538,
+          "end": 14.928,
+          "beat": "photon_race"
+        },
+        {
+          "text": "beam",
+          "start": 14.938,
+          "end": 15.008,
+          "beat": "photon_race"
+        },
+        {
+          "text": "of",
+          "start": 15.018,
+          "end": 15.248,
+          "beat": "photon_race"
+        },
+        {
+          "text": "light",
+          "start": 15.258,
+          "end": 15.408,
+          "beat": "photon_race"
+        },
+        {
+          "text": "alongside",
+          "start": 15.418,
+          "end": 15.648,
+          "beat": "photon_race"
+        },
+        {
+          "text": "it.",
+          "start": 15.658,
+          "end": 16.048,
+          "beat": "photon_race"
+        },
+        {
+          "text": "Photons",
+          "start": 16.058,
+          "end": 16.368,
+          "beat": "photon_race"
+        },
+        {
+          "text": "beat",
+          "start": 16.378,
+          "end": 16.928,
+          "beat": "photon_race"
+        },
+        {
+          "text": "your",
+          "start": 16.938,
+          "end": 17.168,
+          "beat": "photon_race"
+        },
+        {
+          "text": "push",
+          "start": 17.178,
+          "end": 17.328,
+          "beat": "photon_race"
+        },
+        {
+          "text": "fifty",
+          "start": 17.338,
+          "end": 17.648,
+          "beat": "photon_race"
+        },
+        {
+          "text": "thousand",
+          "start": 17.658,
+          "end": 18.368,
+          "beat": "photon_race"
+        },
+        {
+          "text": "times",
+          "start": 18.378,
+          "end": 18.608,
+          "beat": "photon_race"
+        },
+        {
+          "text": "over.",
+          "start": 18.618,
+          "end": 18.898,
+          "beat": "photon_race"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 19.105,
+      "end": 23.254,
+      "words": [
+        {
+          "text": "Even",
+          "start": 19.105,
+          "end": 19.305,
+          "beat": "loop"
+        },
+        {
+          "text": "diamond",
+          "start": 19.345,
+          "end": 19.945,
+          "beat": "loop"
+        },
+        {
+          "text": "cannot",
+          "start": 19.985,
+          "end": 20.265,
+          "beat": "loop"
+        },
+        {
+          "text": "push",
+          "start": 20.305,
+          "end": 20.505,
+          "beat": "loop"
+        },
+        {
+          "text": "faster",
+          "start": 20.545,
+          "end": 20.855,
+          "beat": "loop"
+        },
+        {
+          "text": "than",
+          "start": 20.865,
+          "end": 21.005,
+          "beat": "loop"
+        },
+        {
+          "text": "sound.",
+          "start": 21.025,
+          "end": 21.465,
+          "beat": "loop"
+        },
+        {
+          "text": "Did",
+          "start": 21.505,
+          "end": 21.735,
+          "beat": "loop"
+        },
+        {
+          "text": "your",
+          "start": 21.745,
+          "end": 21.815,
+          "beat": "loop"
+        },
+        {
+          "text": "gut",
+          "start": 21.825,
+          "end": 21.965,
+          "beat": "loop"
+        },
+        {
+          "text": "picture",
+          "start": 22.145,
+          "end": 22.425,
+          "beat": "loop"
+        },
+        {
+          "text": "instant",
+          "start": 22.545,
+          "end": 22.775,
+          "beat": "loop"
+        },
+        {
+          "text": "motion?",
+          "start": 22.785,
+          "end": 23.145,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.34,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.38,
+      "end": 0.66,
+      "beat": "hook"
+    },
+    {
+      "text": "lose",
+      "start": 0.7,
+      "end": 0.9,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 0.94,
+      "end": 1.08,
+      "beat": "hook"
+    },
+    {
+      "text": "one",
+      "start": 1.1,
+      "end": 1.24,
+      "beat": "hook"
+    },
+    {
+      "text": "light",
+      "start": 1.26,
+      "end": 1.54,
+      "beat": "hook"
+    },
+    {
+      "text": "year",
+      "start": 1.66,
+      "end": 1.94,
+      "beat": "hook"
+    },
+    {
+      "text": "stick",
+      "start": 1.98,
+      "end": 2.18,
+      "beat": "hook"
+    },
+    {
+      "text": "bet",
+      "start": 2.3,
+      "end": 2.44,
+      "beat": "hook"
+    },
+    {
+      "text": "in",
+      "start": 2.54,
+      "end": 2.68,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.7,
+      "end": 2.84,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 2.86,
+      "end": 3.14,
+      "beat": "hook"
+    },
+    {
+      "text": "Why",
+      "start": 3.26,
+      "end": 3.41,
+      "beat": "hook"
+    },
+    {
+      "text": "does",
+      "start": 3.42,
+      "end": 3.57,
+      "beat": "hook"
+    },
+    {
+      "text": "the",
+      "start": 3.58,
+      "end": 3.65,
+      "beat": "hook"
+    },
+    {
+      "text": "far",
+      "start": 3.66,
+      "end": 3.8,
+      "beat": "hook"
+    },
+    {
+      "text": "tip",
+      "start": 3.98,
+      "end": 4.12,
+      "beat": "hook"
+    },
+    {
+      "text": "stall?",
+      "start": 4.22,
+      "end": 4.66,
+      "beat": "hook"
+    },
+    {
+      "text": "Picture",
+      "start": 4.79,
+      "end": 5.07,
+      "beat": "push_myth"
+    },
+    {
+      "text": "a",
+      "start": 5.19,
+      "end": 5.26,
+      "beat": "push_myth"
+    },
+    {
+      "text": "solid",
+      "start": 5.27,
+      "end": 5.47,
+      "beat": "push_myth"
+    },
+    {
+      "text": "titanium",
+      "start": 5.51,
+      "end": 6.19,
+      "beat": "push_myth"
+    },
+    {
+      "text": "rod",
+      "start": 6.23,
+      "end": 6.37,
+      "beat": "push_myth"
+    },
+    {
+      "text": "reaching",
+      "start": 6.55,
+      "end": 6.86,
+      "beat": "push_myth"
+    },
+    {
+      "text": "a",
+      "start": 6.87,
+      "end": 6.94,
+      "beat": "push_myth"
+    },
+    {
+      "text": "distant",
+      "start": 6.95,
+      "end": 7.23,
+      "beat": "push_myth"
+    },
+    {
+      "text": "moon.",
+      "start": 7.27,
+      "end": 7.63,
+      "beat": "push_myth"
+    },
+    {
+      "text": "Shove",
+      "start": 7.67,
+      "end": 7.87,
+      "beat": "push_myth"
+    },
+    {
+      "text": "Earth's",
+      "start": 7.91,
+      "end": 8.3,
+      "beat": "push_myth"
+    },
+    {
+      "text": "end",
+      "start": 8.31,
+      "end": 8.45,
+      "beat": "push_myth"
+    },
+    {
+      "text": "hard.",
+      "start": 8.47,
+      "end": 8.91,
+      "beat": "push_myth"
+    },
+    {
+      "text": "Zoom",
+      "start": 9.041,
+      "end": 9.321,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "inside",
+      "start": 9.361,
+      "end": 9.591,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "the",
+      "start": 9.601,
+      "end": 9.671,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "metal",
+      "start": 9.681,
+      "end": 10.041,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "atoms.",
+      "start": 10.081,
+      "end": 10.521,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "Your",
+      "start": 10.561,
+      "end": 10.711,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "push",
+      "start": 10.721,
+      "end": 11.001,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "never",
+      "start": 11.041,
+      "end": 11.241,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "teleports.",
+      "start": 11.281,
+      "end": 11.961,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "Atoms",
+      "start": 12.001,
+      "end": 12.361,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "collide",
+      "start": 12.481,
+      "end": 12.871,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "forward",
+      "start": 12.881,
+      "end": 13.161,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "like",
+      "start": 13.201,
+      "end": 13.341,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "slow",
+      "start": 13.361,
+      "end": 13.641,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "springs.",
+      "start": 13.681,
+      "end": 14.121,
+      "beat": "xray_wave"
+    },
+    {
+      "text": "Now",
+      "start": 14.218,
+      "end": 14.268,
+      "beat": "photon_race"
+    },
+    {
+      "text": "fire",
+      "start": 14.218,
+      "end": 14.528,
+      "beat": "photon_race"
+    },
+    {
+      "text": "a",
+      "start": 14.538,
+      "end": 14.928,
+      "beat": "photon_race"
+    },
+    {
+      "text": "beam",
+      "start": 14.938,
+      "end": 15.008,
+      "beat": "photon_race"
+    },
+    {
+      "text": "of",
+      "start": 15.018,
+      "end": 15.248,
+      "beat": "photon_race"
+    },
+    {
+      "text": "light",
+      "start": 15.258,
+      "end": 15.408,
+      "beat": "photon_race"
+    },
+    {
+      "text": "alongside",
+      "start": 15.418,
+      "end": 15.648,
+      "beat": "photon_race"
+    },
+    {
+      "text": "it.",
+      "start": 15.658,
+      "end": 16.048,
+      "beat": "photon_race"
+    },
+    {
+      "text": "Photons",
+      "start": 16.058,
+      "end": 16.368,
+      "beat": "photon_race"
+    },
+    {
+      "text": "beat",
+      "start": 16.378,
+      "end": 16.928,
+      "beat": "photon_race"
+    },
+    {
+      "text": "your",
+      "start": 16.938,
+      "end": 17.168,
+      "beat": "photon_race"
+    },
+    {
+      "text": "push",
+      "start": 17.178,
+      "end": 17.328,
+      "beat": "photon_race"
+    },
+    {
+      "text": "fifty",
+      "start": 17.338,
+      "end": 17.648,
+      "beat": "photon_race"
+    },
+    {
+      "text": "thousand",
+      "start": 17.658,
+      "end": 18.368,
+      "beat": "photon_race"
+    },
+    {
+      "text": "times",
+      "start": 18.378,
+      "end": 18.608,
+      "beat": "photon_race"
+    },
+    {
+      "text": "over.",
+      "start": 18.618,
+      "end": 18.898,
+      "beat": "photon_race"
+    },
+    {
+      "text": "Even",
+      "start": 19.105,
+      "end": 19.305,
+      "beat": "loop"
+    },
+    {
+      "text": "diamond",
+      "start": 19.345,
+      "end": 19.945,
+      "beat": "loop"
+    },
+    {
+      "text": "cannot",
+      "start": 19.985,
+      "end": 20.265,
+      "beat": "loop"
+    },
+    {
+      "text": "push",
+      "start": 20.305,
+      "end": 20.505,
+      "beat": "loop"
+    },
+    {
+      "text": "faster",
+      "start": 20.545,
+      "end": 20.855,
+      "beat": "loop"
+    },
+    {
+      "text": "than",
+      "start": 20.865,
+      "end": 21.005,
+      "beat": "loop"
+    },
+    {
+      "text": "sound.",
+      "start": 21.025,
+      "end": 21.465,
+      "beat": "loop"
+    },
+    {
+      "text": "Did",
+      "start": 21.505,
+      "end": 21.735,
+      "beat": "loop"
+    },
+    {
+      "text": "your",
+      "start": 21.745,
+      "end": 21.815,
+      "beat": "loop"
+    },
+    {
+      "text": "gut",
+      "start": 21.825,
+      "end": 21.965,
+      "beat": "loop"
+    },
+    {
+      "text": "picture",
+      "start": 22.145,
+      "end": 22.425,
+      "beat": "loop"
+    },
+    {
+      "text": "instant",
+      "start": 22.545,
+      "end": 22.775,
+      "beat": "loop"
+    },
+    {
+      "text": "motion?",
+      "start": 22.785,
+      "end": 23.145,
+      "beat": "loop"
+    }
+  ]
+}

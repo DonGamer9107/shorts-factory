@@ -7,6 +7,168 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
+  "cinema_3d_pilots": [
+    {
+      "generation": "V3",
+      "slug": "v3-01-light-stick-paradox",
+      "title": "Can a 1-Year Stick Beat LIGHT? #shorts",
+      "thumb": "PUSH vs PHOTON",
+      "voice": "am_michael",
+      "bpm": 138,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-01-light-stick-paradox.mp4",
+        "bytes": 10953107,
+        "duration_s": 24.1,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.16",
+          "tp_dbtp": "-1.96",
+          "lra": "1.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 27.19,
+          "luma_min": 20.0,
+          "luma_max": 36.27,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-01-light-stick-paradox_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-02-googol-gearbox",
+      "title": "Why 1,000 RPM FREEZES Gear 100! #shorts",
+      "thumb": "SPINS FOREVER?",
+      "voice": "am_onyx",
+      "bpm": 134,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-02-googol-gearbox.mp4",
+        "bytes": 11632444,
+        "duration_s": 24.15,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.28",
+          "tp_dbtp": "-1.96",
+          "lra": "3.00"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 46.89,
+          "luma_min": 42.46,
+          "luma_max": 56.16,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-02-googol-gearbox_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-03-straight-pipeline-snap",
+      "title": "Why 40C Straight Pipes SNAP! #shorts",
+      "thumb": "BENT STEEL WINS?",
+      "voice": "am_michael",
+      "bpm": 132,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-03-straight-pipeline-snap.mp4",
+        "bytes": 7696254,
+        "duration_s": 25.59,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.15",
+          "tp_dbtp": "-1.95",
+          "lra": "2.00"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 133.26,
+          "luma_min": 131.28,
+          "luma_max": 135.91,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-03-straight-pipeline-snap_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V2",
+      "slug": "v2-01-fastest-ramp-race",
+      "title": "Why the 3D Shortest Path LOSES! #shorts",
+      "thumb": "CURVE vs STRAIGHT",
+      "voice": "am_michael",
+      "bpm": 134,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v2\\v2-01-fastest-ramp-race.mp4",
+        "bytes": 9853358,
+        "duration_s": 23.99,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.10",
+          "tp_dbtp": "-1.91",
+          "lra": "1.90"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 36.66,
+          "luma_min": 33.17,
+          "luma_max": 38.84,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v2\\v2-01-fastest-ramp-race_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V2",
+      "slug": "v2-02-light-heart-caustics",
+      "title": "Why 200 Laser Bounces CURVE! #shorts",
+      "thumb": "1 BEAM = WHAT?",
+      "voice": "am_onyx",
+      "bpm": 130,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v2\\v2-02-light-heart-caustics.mp4",
+        "bytes": 40654108,
+        "duration_s": 24.967,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.28",
+          "tp_dbtp": "-1.91",
+          "lra": "3.60"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 39.21,
+          "luma_min": 23.47,
+          "luma_max": 58.02,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v2\\v2-02-light-heart-caustics_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    }
+  ],
   "summary": {
     "total_episodes": 71,
     "published": 4,

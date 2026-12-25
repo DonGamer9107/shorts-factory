@@ -1,0 +1,20 @@
+{
+  "vo_wav": "v3\\v3-03-straight-pipeline-snap\\audio\\vo_raw.wav",
+  "words_json": "v3\\v3-03-straight-pipeline-snap\\audio\\words_aligned.json",
+  "beats_json": "v3\\v3-03-straight-pipeline-snap\\audio\\beats_manifest.json",
+  "bgm1": "v3\\v3-03-straight-pipeline-snap\\audio\\bgm_pulse.wav",
+  "bgm2": "v3\\v3-03-straight-pipeline-snap\\audio\\bgm_reveal.wav",
+  "sfx": {
+    "gate_latch": "v3\\v3-03-straight-pipeline-snap\\audio\\sfx\\sfx_gate_latch.wav",
+    "whoosh": "v3\\v3-03-straight-pipeline-snap\\audio\\sfx\\sfx_whoosh.wav",
+    "glass_ping": "v3\\v3-03-straight-pipeline-snap\\audio\\sfx\\sfx_glass_ping.wav",
+    "impact_lock": "v3\\v3-03-straight-pipeline-snap\\audio\\sfx\\sfx_impact_lock.wav",
+    "cinema_boom": "v3\\v3-03-straight-pipeline-snap\\audio\\sfx\\sfx_cinema_boom.wav",
+    "metal_snap": "v3\\v3-03-straight-pipeline-snap\\audio\\sfx\\sfx_metal_snap.wav",
+    "mech_whir": "v3\\v3-03-straight-pipeline-snap\\audio\\sfx\\sfx_mech_whir.wav",
+    "photon_zip": "v3\\v3-03-straight-pipeline-snap\\audio\\sfx\\sfx_photon_zip.wav"
+  },
+  "vo_end": 24.742,
+  "recommended_dur": 25.59,
+  "recommended_switch": 12.28
+}

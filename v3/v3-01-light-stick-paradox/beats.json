@@ -1,0 +1,41 @@
+{
+  "slug": "v3-01-light-stick-paradox",
+  "engine": "v3",
+  "title": "Can a 1-Year Stick Beat LIGHT? #shorts",
+  "thumb": "PUSH vs PHOTON",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 138,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose this 1-light-year stick bet in 2 seconds—why does the far tip stall?",
+      "spoken": "Your eyes lose this one light year stick bet in two seconds. Why does the far tip stall?",
+      "gap_ms": 80
+    },
+    {
+      "id": "push_myth",
+      "text": "Picture a solid titanium rod reaching a distant moon. Shove Earth's end hard.",
+      "spoken": "Picture a solid titanium rod reaching a distant moon. Shove Earth's end hard.",
+      "gap_ms": 85
+    },
+    {
+      "id": "xray_wave",
+      "text": "Zoom inside the metal atoms. Your push never teleports—atoms collide forward like slow springs.",
+      "spoken": "Zoom inside the metal atoms. Your push never teleports. Atoms collide forward like slow springs.",
+      "gap_ms": 85
+    },
+    {
+      "id": "photon_race",
+      "text": "Now fire a beam of light alongside it. Photons beat your push fifty thousand times over.",
+      "spoken": "Now fire a beam of light alongside it. Photons beat your push fifty thousand times over.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Even diamond cannot bend faster than sound—did your gut picture instant motion?",
+      "spoken": "Even diamond cannot push faster than sound. Did your gut picture instant motion?",
+      "gap_ms": 110
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "vo_wav": "v3\\v3-02-googol-gearbox\\audio\\vo_raw.wav",
+  "words_json": "v3\\v3-02-googol-gearbox\\audio\\words_aligned.json",
+  "beats_json": "v3\\v3-02-googol-gearbox\\audio\\beats_manifest.json",
+  "bgm1": "v3\\v3-02-googol-gearbox\\audio\\bgm_pulse.wav",
+  "bgm2": "v3\\v3-02-googol-gearbox\\audio\\bgm_reveal.wav",
+  "sfx": {
+    "gate_latch": "v3\\v3-02-googol-gearbox\\audio\\sfx\\sfx_gate_latch.wav",
+    "whoosh": "v3\\v3-02-googol-gearbox\\audio\\sfx\\sfx_whoosh.wav",
+    "glass_ping": "v3\\v3-02-googol-gearbox\\audio\\sfx\\sfx_glass_ping.wav",
+    "impact_lock": "v3\\v3-02-googol-gearbox\\audio\\sfx\\sfx_impact_lock.wav",
+    "cinema_boom": "v3\\v3-02-googol-gearbox\\audio\\sfx\\sfx_cinema_boom.wav",
+    "metal_snap": "v3\\v3-02-googol-gearbox\\audio\\sfx\\sfx_metal_snap.wav",
+    "mech_whir": "v3\\v3-02-googol-gearbox\\audio\\sfx\\sfx_mech_whir.wav",
+    "photon_zip": "v3\\v3-02-googol-gearbox\\audio\\sfx\\sfx_photon_zip.wav"
+  },
+  "vo_end": 23.303,
+  "recommended_dur": 24.15,
+  "recommended_switch": 11.59
+}

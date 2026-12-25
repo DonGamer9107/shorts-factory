@@ -255,6 +255,50 @@ def synth_sfx_library(sfx_dir):
     write_stereo_wav(p, (sub + chime) * 0.85, (sub + chime) * 0.85)
     paths["impact_lock"] = str(p)
 
+    # 5. Deep cinema sub-bass boom (for explosive fractures / relativistic jumps)
+    d = 1.05
+    dt = np.arange(int(d * SR)) / SR
+    bf = 105.0 * np.exp(-dt * 7.5) + 36.0
+    bph = 2.0 * np.pi * np.cumsum(bf) / SR
+    sub_boom = np.sin(bph) * np.minimum(1.0, dt / 0.005) * np.exp(-dt * 3.2) * 0.85
+    grit = np.random.default_rng(77).standard_normal(len(dt)) * np.exp(-dt * 18.0) * 0.16
+    p = sfx_dir / "sfx_cinema_boom.wav"
+    write_stereo_wav(p, sub_boom + grit, sub_boom - grit * 0.5)
+    paths["cinema_boom"] = str(p)
+
+    # 6. Sharp steel bolt snap & fracture crack
+    d = 0.42
+    dt = np.arange(int(d * SR)) / SR
+    rng_m = np.random.default_rng(202)
+    crack = rng_m.standard_normal(len(dt)) * np.exp(-dt * 65.0) * 0.75
+    ring1 = np.sin(2 * np.pi * 880.0 * dt) * np.exp(-dt * 14.0) * 0.35
+    ring2 = np.sin(2 * np.pi * 1395.0 * dt) * np.exp(-dt * 19.0) * 0.22
+    thump = np.sin(2 * np.pi * 130.0 * dt) * np.exp(-dt * 24.0) * 0.55
+    p = sfx_dir / "sfx_metal_snap.wav"
+    write_stereo_wav(p, (crack + ring1 + thump) * 0.82, (crack * 0.85 + ring2 + thump) * 0.82)
+    paths["metal_snap"] = str(p)
+
+    # 7. Precision high-RPM gear ratchet / mechanical turbine hum
+    d = 1.40
+    dt = np.arange(int(d * SR)) / SR
+    env_g = np.minimum(1.0, dt / 0.08) * np.minimum(1.0, (d - dt) / 0.18)
+    ratchet = np.maximum(0.0, np.sin(2 * np.pi * 24.0 * dt)) ** 4
+    body_g = (np.sin(2 * np.pi * 210.0 * dt) * 0.5 + np.sin(2 * np.pi * 420.0 * dt) * 0.25) * (0.45 + 0.55 * ratchet)
+    p = sfx_dir / "sfx_mech_whir.wav"
+    write_stereo_wav(p, body_g * env_g * 0.65, body_g * env_g * 0.62)
+    paths["mech_whir"] = str(p)
+
+    # 8. Fast relativistic photon light-zip sweep
+    d = 0.45
+    dt = np.arange(int(d * SR)) / SR
+    env_p = np.sin(np.pi * dt / d) ** 1.2
+    zf = 240.0 + 1350.0 * np.sin(np.pi * dt / d) ** 1.5
+    zph = 2.0 * np.pi * np.cumsum(zf) / SR
+    zip_s = np.sin(zph) * env_p * 0.62 + np.sin(2.0 * zph) * env_p * 0.18
+    p = sfx_dir / "sfx_photon_zip.wav"
+    write_stereo_wav(p, zip_s * 0.82, zip_s * 0.72)
+    paths["photon_zip"] = str(p)
+
     return paths
 
 

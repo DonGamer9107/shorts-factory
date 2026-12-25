@@ -1,0 +1,7 @@
+[
+  { "key": "mech_whir", "at": 0.25, "gain": 0.16, "lp": 4200, "trim": 1.40 },
+  { "key": "mech_whir", "at": 5.36, "gain": 0.20, "lp": 4500, "trim": 1.40 },
+  { "key": "glass_ping", "at": 9.85, "gain": 0.18, "lp": 5200, "trim": 0.30 },
+  { "key": "cinema_boom", "at": 14.62, "gain": 0.30, "lp": 3800, "trim": 1.05 },
+  { "key": "impact_lock", "at": 20.12, "gain": 0.22, "lp": 5800, "trim": 0.75 }
+]

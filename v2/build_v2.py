@@ -14,14 +14,26 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 
+def resolve_ep_dir(name: str) -> pathlib.Path:
+    for root_name in ("v3", "v2"):
+        cand = ROOT / root_name / name
+        if cand.exists():
+            return cand
+    return ROOT / "v2" / name
+
+
 def build_html(ep_dir: pathlib.Path) -> pathlib.Path:
     beats_cfg = json.loads((ep_dir / "beats.json").read_text(encoding="utf-8"))
     audio_assets = json.loads((ep_dir / "audio" / "audio_assets.json").read_text(encoding="utf-8"))
     words_data = json.loads((ep_dir / "audio" / "words_aligned.json").read_text(encoding="utf-8"))
     beats_manifest = json.loads((ep_dir / "audio" / "beats_manifest.json").read_text(encoding="utf-8"))
 
-    three_js = (ROOT / "vendor" / "three" / "three_v2.iife.min.js").read_text(encoding="utf-8")
-    hud_js = (ROOT / "v2" / "lib" / "v2_hud.js").read_text(encoding="utf-8")
+    use_v3 = beats_cfg.get("engine") == "v3" or ep_dir.parent.name == "v3"
+    three_name = "three_v3.iife.min.js" if use_v3 else "three_v2.iife.min.js"
+    hud_name = "v3_hud.js" if use_v3 else "v2_hud.js"
+
+    three_js = (ROOT / "vendor" / "three" / three_name).read_text(encoding="utf-8")
+    hud_js = (ROOT / "v2" / "lib" / hud_name).read_text(encoding="utf-8")
     scene_js = (ep_dir / "scene.js").read_text(encoding="utf-8")
 
     dur_s = float(beats_cfg.get("duration_s") or audio_assets["recommended_dur"])
@@ -90,8 +102,9 @@ def main():
     ap.add_argument("--stills-only", action="store_true")
     args = ap.parse_args()
 
-    ep_dir = ROOT / "v2" / args.episode
-    out_dir = ROOT / "dist" / "v2"
+    ep_dir = resolve_ep_dir(args.episode)
+    sub_out = "v3" if ep_dir.parent.name == "v3" else "v2"
+    out_dir = ROOT / "dist" / sub_out
     work_dir = ROOT / "work" / args.episode
     out_dir.mkdir(parents=True, exist_ok=True)
     work_dir.mkdir(parents=True, exist_ok=True)

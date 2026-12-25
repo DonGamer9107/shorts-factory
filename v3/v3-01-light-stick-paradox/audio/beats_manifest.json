@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 23.364,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose this 1-light-year stick bet in 2 seconds\u2014why does the far tip stall?",
+      "spoken": "Your eyes lose this one light year stick bet in two seconds. Why does the far tip stall?",
+      "wav": "v3\\v3-01-light-stick-paradox\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 4.63,
+      "dur": 4.49
+    },
+    {
+      "id": "push_myth",
+      "text": "Picture a solid titanium rod reaching a distant moon. Shove Earth's end hard.",
+      "spoken": "Picture a solid titanium rod reaching a distant moon. Shove Earth's end hard.",
+      "wav": "v3\\v3-01-light-stick-paradox\\audio\\clips\\beat_01.wav",
+      "start": 4.71,
+      "end": 8.876,
+      "dur": 4.166
+    },
+    {
+      "id": "xray_wave",
+      "text": "Zoom inside the metal atoms. Your push never teleports\u2014atoms collide forward like slow springs.",
+      "spoken": "Zoom inside the metal atoms. Your push never teleports. Atoms collide forward like slow springs.",
+      "wav": "v3\\v3-01-light-stick-paradox\\audio\\clips\\beat_02.wav",
+      "start": 8.961,
+      "end": 14.133,
+      "dur": 5.172
+    },
+    {
+      "id": "photon_race",
+      "text": "Now fire a beam of light alongside it. Photons beat your push fifty thousand times over.",
+      "spoken": "Now fire a beam of light alongside it. Photons beat your push fifty thousand times over.",
+      "wav": "v3\\v3-01-light-stick-paradox\\audio\\clips\\beat_03.wav",
+      "start": 14.218,
+      "end": 19.02,
+      "dur": 4.802
+    },
+    {
+      "id": "loop",
+      "text": "Even diamond cannot bend faster than sound\u2014did your gut picture instant motion?",
+      "spoken": "Even diamond cannot push faster than sound. Did your gut picture instant motion?",
+      "wav": "v3\\v3-01-light-stick-paradox\\audio\\clips\\beat_04.wav",
+      "start": 19.105,
+      "end": 23.254,
+      "dur": 4.149
+    }
+  ]
+}

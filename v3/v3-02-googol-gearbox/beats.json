@@ -1,0 +1,41 @@
+{
+  "slug": "v3-02-googol-gearbox",
+  "engine": "v3",
+  "title": "Why 1,000 RPM FREEZES Gear 100! #shorts",
+  "thumb": "SPINS FOREVER?",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 134,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You fail this 100-gear speed bet in 2 seconds—why does 1,000 RPM never budge gear 100?",
+      "spoken": "You fail this hundred gear speed bet in two seconds. Why does a thousand RPM never budge gear one hundred?",
+      "gap_ms": 80
+    },
+    {
+      "id": "spin_fast",
+      "text": "Drive brass gear one at blazing speed. Stage two already drops to one hundred RPM.",
+      "spoken": "Drive brass gear one at blazing speed. Stage two already drops to one hundred RPM.",
+      "gap_ms": 85
+    },
+    {
+      "id": "cascade",
+      "text": "Every linked ratio cuts speed ten times—until gear twenty needs decades per single tooth.",
+      "spoken": "Every linked ratio cuts speed ten times, until gear twenty needs decades per single tooth.",
+      "gap_ms": 85
+    },
+    {
+      "id": "concrete_lock",
+      "text": "Cast gear one hundred inside solid concrete. It looks frozen, yet tiny teeth stack universe-crushing torque.",
+      "spoken": "Cast gear one hundred inside solid concrete. It looks frozen, yet tiny teeth stack universe crushing torque.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Keep the motor running—does the concrete shatter, or does brass shear first?",
+      "spoken": "Keep the motor running. Does the concrete shatter, or does brass shear first?",
+      "gap_ms": 110
+    }
+  ]
+}

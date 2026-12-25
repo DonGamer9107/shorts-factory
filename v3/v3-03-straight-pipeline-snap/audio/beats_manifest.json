@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 24.852,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You waste $10M building a 100% straight desert pipeline\u2014wait, why does bent steel survive?",
+      "spoken": "You waste ten million dollars building a hundred percent straight desert pipeline. Wait, why does bent steel survive?",
+      "wav": "v3\\v3-03-straight-pipeline-snap\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.918,
+      "dur": 5.778
+    },
+    {
+      "id": "heat_surge",
+      "text": "At noon, forty-degree desert heat swells iron miles long, shoving every inch forward.",
+      "spoken": "At noon, forty degree desert heat swells iron miles long, shoving every inch forward.",
+      "wav": "v3\\v3-03-straight-pipeline-snap\\audio\\clips\\beat_01.wav",
+      "start": 5.998,
+      "end": 10.45,
+      "dur": 4.452
+    },
+    {
+      "id": "bolt_snap",
+      "text": "Blocked at both ends, straight pipe crushes its bolted clamps, shears steel pins, and buckles.",
+      "spoken": "Blocked at both ends, straight pipe crushes its bolted clamps, shears steel pins, and buckles.",
+      "wav": "v3\\v3-03-straight-pipeline-snap\\audio\\clips\\beat_02.wav",
+      "start": 10.536,
+      "end": 15.175,
+      "dur": 4.64
+    },
+    {
+      "id": "omega_flex",
+      "text": "Now weld one sharp sideways U-bend. Expanding steel folds cleanly sideways without breaking a bolt.",
+      "spoken": "Now weld one sharp sideways U bend. Expanding steel folds cleanly sideways without breaking a bolt.",
+      "wav": "v3\\v3-03-straight-pipeline-snap\\audio\\clips\\beat_03.wav",
+      "start": 15.26,
+      "end": 20.863,
+      "dur": 5.603
+    },
+    {
+      "id": "loop",
+      "text": "Spot those giant bends next road trip\u2014did straight look stronger before?",
+      "spoken": "Spot those giant bends next road trip. Did straight look stronger before?",
+      "wav": "v3\\v3-03-straight-pipeline-snap\\audio\\clips\\beat_04.wav",
+      "start": 20.948,
+      "end": 24.742,
+      "dur": 3.795
+    }
+  ]
+}

@@ -315,6 +315,28 @@ def build_snapshot(fetch_github=True):
         })
     updates_feed.sort(key=lambda x: x.get('timestamp', ''), reverse=True)
 
+    # Index V2/V3 Three.js + UnrealBloom Cinema 3D pilots
+    cinema_pilots = []
+    for gen in ('v3', 'v2'):
+        gdir = ROOT / gen
+        if not gdir.exists():
+            continue
+        for ep_d in sorted(gdir.iterdir()):
+            bfile = ep_d / 'beats.json'
+            if not ep_d.is_dir() or not bfile.exists():
+                continue
+            bcfg = read_json(bfile, {})
+            qa_local = read_json(DIST_DIR / gen / f'{ep_d.name}_qa.json', None)
+            cinema_pilots.append({
+                'generation': gen.upper(),
+                'slug': ep_d.name,
+                'title': bcfg.get('title'),
+                'thumb': bcfg.get('thumb'),
+                'voice': bcfg.get('voice'),
+                'bpm': bcfg.get('bpm'),
+                'qa': qa_local if isinstance(qa_local, dict) and 'passed' in qa_local else None,
+            })
+
     snapshot = {
         'schema_version': 1,
         'repo': REPO,
@@ -324,6 +346,7 @@ def build_snapshot(fetch_github=True):
         'timezone': sched.get('timezone', 'Asia/Kolkata (+05:30)'),
         'default_publish_time_ist': sched.get('default_publish_time_ist', '07:30 & 19:30 (Every 12h)'),
         'horizon_end_ist': sched.get('horizon_end_ist'),
+        'cinema_3d_pilots': cinema_pilots,
         'summary': {
             'total_episodes': len(episodes_out),
             'published': counts['published'],

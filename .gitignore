@@ -10,3 +10,6 @@ tmp_*
 v2/*/audio/*.wav
 v2/*/audio/**/*.wav
 v2/*/story.html
+v3/*/audio/*.wav
+v3/*/audio/**/*.wav
+v3/*/story.html
