@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-25T14:01:23Z",
-  "generated_at_ist": "2026-12-25 19:31:23 IST",
+  "generated_at_utc": "2026-12-25T16:54:47Z",
+  "generated_at_ist": "2026-12-25 22:24:47 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -15,30 +15,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "PUSH vs PHOTON",
       "voice": "am_michael",
       "bpm": 138,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-01-light-stick-paradox.mp4",
-        "bytes": 10953107,
-        "duration_s": 24.1,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.16",
-          "tp_dbtp": "-1.96",
-          "lra": "1.80"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 27.19,
-          "luma_min": 20.0,
-          "luma_max": 36.27,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-01-light-stick-paradox_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -47,30 +24,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "SPINS FOREVER?",
       "voice": "am_onyx",
       "bpm": 134,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-02-googol-gearbox.mp4",
-        "bytes": 11632444,
-        "duration_s": 24.15,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.28",
-          "tp_dbtp": "-1.96",
-          "lra": "3.00"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 46.89,
-          "luma_min": 42.46,
-          "luma_max": 56.16,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-02-googol-gearbox_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -79,30 +33,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "BENT STEEL WINS?",
       "voice": "am_michael",
       "bpm": 132,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-03-straight-pipeline-snap.mp4",
-        "bytes": 7696254,
-        "duration_s": 25.59,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.15",
-          "tp_dbtp": "-1.95",
-          "lra": "2.00"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 133.26,
-          "luma_min": 131.28,
-          "luma_max": 135.91,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-03-straight-pipeline-snap_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -111,30 +42,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "HANGING OVER AIR",
       "voice": "am_michael",
       "bpm": 134,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-04-cantilever-block-overhang.mp4",
-        "bytes": 7064010,
-        "duration_s": 24.53,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.22",
-          "tp_dbtp": "-1.93",
-          "lra": "2.20"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 50.33,
-          "luma_min": 47.45,
-          "luma_max": 55.45,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-04-cantilever-block-overhang_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -143,30 +51,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "MAGNUS FLIGHT!",
       "voice": "am_onyx",
       "bpm": 138,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-05-magnus-basketball-dam.mp4",
-        "bytes": 13216512,
-        "duration_s": 26.92,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.12",
-          "tp_dbtp": "-1.94",
-          "lra": "1.10"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 107.44,
-          "luma_min": 100.41,
-          "luma_max": 122.74,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-05-magnus-basketball-dam_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -175,30 +60,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "CORE TO POLE",
       "voice": "am_michael",
       "bpm": 136,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-06-earth-tunnel-42min.mp4",
-        "bytes": 15207679,
-        "duration_s": 24.83,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.20",
-          "tp_dbtp": "-1.93",
-          "lra": "2.70"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 63.73,
-          "luma_min": 51.09,
-          "luma_max": 93.85,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-06-earth-tunnel-42min_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -207,30 +69,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "CONE vs FLAT",
       "voice": "am_onyx",
       "bpm": 132,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-07-train-cone-wheel-secret.mp4",
-        "bytes": 17185049,
-        "duration_s": 26.26,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.16",
-          "tp_dbtp": "-1.94",
-          "lra": "1.20"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 102.3,
-          "luma_min": 91.13,
-          "luma_max": 109.68,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-07-train-cone-wheel-secret_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -239,30 +78,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "BRAKE TO CATCH!",
       "voice": "am_michael",
       "bpm": 136,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-08-orbital-chase-paradox.mp4",
-        "bytes": 10314725,
-        "duration_s": 24.067,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.20",
-          "tp_dbtp": "-1.87",
-          "lra": "1.80"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 17.79,
-          "luma_min": 14.43,
-          "luma_max": 22.6,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-08-orbital-chase-paradox_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -271,30 +87,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "BOILS IN TUBE!",
       "voice": "am_onyx",
       "bpm": 132,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-09-siphon-vacuum-ceiling.mp4",
-        "bytes": 11499453,
-        "duration_s": 26.2,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.18",
-          "tp_dbtp": "-1.97",
-          "lra": "2.00"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 82.43,
-          "luma_min": 69.11,
-          "luma_max": 89.72,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-09-siphon-vacuum-ceiling_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -303,30 +96,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "UNSTABLE AXIS",
       "voice": "am_michael",
       "bpm": 138,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-10-tennis-racket-flip.mp4",
-        "bytes": 18522277,
-        "duration_s": 26.63,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.14",
-          "tp_dbtp": "-1.90",
-          "lra": "1.80"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 86.89,
-          "luma_min": 79.49,
-          "luma_max": 96.85,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-10-tennis-racket-flip_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -335,30 +105,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "ORDER FROM WAVE",
       "voice": "am_onyx",
       "bpm": 134,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-11-pendulum-wave-sync.mp4",
-        "bytes": 22383051,
-        "duration_s": 26.133,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.11",
-          "tp_dbtp": "-1.94",
-          "lra": "2.10"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 61.89,
-          "luma_min": 51.64,
-          "luma_max": 70.1,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-11-pendulum-wave-sync_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -367,30 +114,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "BULLETPROOF HEAD?",
       "voice": "am_michael",
       "bpm": 138,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-12-prince-ruperts-drop.mp4",
-        "bytes": 16532753,
-        "duration_s": 26.89,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.15",
-          "tp_dbtp": "-1.92",
-          "lra": "1.50"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 64.99,
-          "luma_min": 53.2,
-          "luma_max": 86.75,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-12-prince-ruperts-drop_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -399,30 +123,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "RISES ABOVE RIM!",
       "voice": "am_onyx",
       "bpm": 134,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-13-chain-fountain-mould.mp4",
-        "bytes": 14110626,
-        "duration_s": 25.56,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.20",
-          "tp_dbtp": "-1.90",
-          "lra": "1.80"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 132.24,
-          "luma_min": 128.04,
-          "luma_max": 134.75,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-13-chain-fountain-mould_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -431,30 +132,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "PHANTOM JAM WAVE",
       "voice": "am_michael",
       "bpm": 134,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-14-braking-chain-reaction.mp4",
-        "bytes": 20973765,
-        "duration_s": 25.73,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.11",
-          "tp_dbtp": "-1.94",
-          "lra": "1.50"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 31.74,
-          "luma_min": 28.96,
-          "luma_max": 35.21,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-14-braking-chain-reaction_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -463,30 +141,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "PITCH OVER VOLUME",
       "voice": "am_onyx",
       "bpm": 136,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-15-resonance-wine-glass.mp4",
-        "bytes": 22390410,
-        "duration_s": 27.4,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.23",
-          "tp_dbtp": "-1.87",
-          "lra": "1.50"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 46.38,
-          "luma_min": 34.2,
-          "luma_max": 66.82,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-15-resonance-wine-glass_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -495,30 +150,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "CURVED AIR LOCK",
       "voice": "am_michael",
       "bpm": 134,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-16-bernoulli-ball-levitation.mp4",
-        "bytes": 14513052,
-        "duration_s": 26.85,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.22",
-          "tp_dbtp": "-1.85",
-          "lra": "1.70"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 37.78,
-          "luma_min": 36.23,
-          "luma_max": 39.65,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-16-bernoulli-ball-levitation_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -527,30 +159,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "NO GLUE NEEDED!",
       "voice": "am_onyx",
       "bpm": 130,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-17-bridge-arch-vs-beam.mp4",
-        "bytes": 13703794,
-        "duration_s": 27.06,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.10",
-          "tp_dbtp": "-1.86",
-          "lra": "1.60"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 128.69,
-          "luma_min": 126.48,
-          "luma_max": 131.33,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-17-bridge-arch-vs-beam_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -559,30 +168,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "LIQUID OR GLASS?",
       "voice": "am_michael",
       "bpm": 130,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-18-laminar-vs-turbulent.mp4",
-        "bytes": 8317605,
-        "duration_s": 25.39,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.05",
-          "tp_dbtp": "-1.93",
-          "lra": "1.50"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 41.35,
-          "luma_min": 36.82,
-          "luma_max": 47.05,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-18-laminar-vs-turbulent_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -591,30 +177,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "100% CHANCE MATH?",
       "voice": "am_onyx",
       "bpm": 134,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-19-galton-bell-curve.mp4",
-        "bytes": 15631166,
-        "duration_s": 25.767,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.10",
-          "tp_dbtp": "-1.95",
-          "lra": "1.80"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 68.14,
-          "luma_min": 51.19,
-          "luma_max": 88.32,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-19-galton-bell-curve_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -623,30 +186,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "TWIN ARMS SPLIT",
       "voice": "am_michael",
       "bpm": 136,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-20-double-pendulum-chaos.mp4",
-        "bytes": 19720443,
-        "duration_s": 27.96,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.11",
-          "tp_dbtp": "-1.85",
-          "lra": "1.60"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 53.02,
-          "luma_min": 38.1,
-          "luma_max": 63.15,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-20-double-pendulum-chaos_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -655,30 +195,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "ZERO SECOND SNAP",
       "voice": "am_onyx",
       "bpm": 138,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-21-submarine-crushing-depth.mp4",
-        "bytes": 15538874,
-        "duration_s": 27.13,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.27",
-          "tp_dbtp": "-1.88",
-          "lra": "2.70"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 94.05,
-          "luma_min": 52.62,
-          "luma_max": 162.87,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-21-submarine-crushing-depth_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -687,30 +204,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "HOW NO FALL?",
       "voice": "am_michael",
       "bpm": 134,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-22-gyroscope-gravity-defy.mp4",
-        "bytes": 9733999,
-        "duration_s": 26.03,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.15",
-          "tp_dbtp": "-1.98",
-          "lra": "1.30"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 45.7,
-          "luma_min": 43.23,
-          "luma_max": 49.93,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-22-gyroscope-gravity-defy_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V3",
@@ -719,30 +213,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "SHOCKWAVE CONE",
       "voice": "am_onyx",
       "bpm": 138,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-23-sound-barrier-mach-cone.mp4",
-        "bytes": 22185011,
-        "duration_s": 24.8,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.27",
-          "tp_dbtp": "-1.90",
-          "lra": "3.20"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 168.58,
-          "luma_min": 161.88,
-          "luma_max": 174.62,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-23-sound-barrier-mach-cone_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V2",
@@ -751,30 +222,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "CURVE vs STRAIGHT",
       "voice": "am_michael",
       "bpm": 134,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v2\\v2-01-fastest-ramp-race.mp4",
-        "bytes": 9853358,
-        "duration_s": 23.99,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.10",
-          "tp_dbtp": "-1.91",
-          "lra": "1.90"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 36.66,
-          "luma_min": 33.17,
-          "luma_max": 38.84,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v2\\v2-01-fastest-ramp-race_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     },
     {
       "generation": "V2",
@@ -783,30 +231,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "1 BEAM = WHAT?",
       "voice": "am_onyx",
       "bpm": 130,
-      "qa": {
-        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v2\\v2-02-light-heart-caustics.mp4",
-        "bytes": 40654108,
-        "duration_s": 24.967,
-        "resolution": "1080x1920",
-        "fps": 30.0,
-        "audio": true,
-        "loudness": {
-          "lufs": "-14.28",
-          "tp_dbtp": "-1.91",
-          "lra": "3.60"
-        },
-        "silence_pocket": null,
-        "exposure": {
-          "samples": 16,
-          "luma_mean": 39.21,
-          "luma_min": 23.47,
-          "luma_max": 58.02,
-          "frames_glare_yhigh_ge_245": 0
-        },
-        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v2\\v2-02-light-heart-caustics_contact_sheet.jpg",
-        "failures": [],
-        "passed": true
-      }
+      "qa": null
     }
   ],
   "summary": {
@@ -820,10 +245,10 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep07",
-      "slug": "ep07-mangalyaan-450-crore",
-      "title": "Mars Mission Cheaper Than a Hollywood Space Movie ($74M vs $100M)",
-      "publish_at_ist": "2026-12-25T19:30:00+05:30",
+      "id": "ep10",
+      "slug": "ep10-real-csv-15min-leak",
+      "title": "15 Minutes a Day = 91+ Hours Gone Every Year (Real CSV Proof)",
+      "publish_at_ist": "2026-12-26T07:30:00+05:30",
       "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
@@ -841,16 +266,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51764183815,
+        "id": 51817793262,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
-        "status": "completed",
-        "conclusion": "success",
+        "status": "in_progress",
+        "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-25T09:37:13Z",
-        "created_at_ist": "2026-12-25 15:07:13 IST",
-        "updated_at_ist": "2026-12-25 15:07:32 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51764183815"
+        "created_at": "2026-12-25T16:54:32Z",
+        "created_at_ist": "2026-12-25 22:24:32 IST",
+        "updated_at_ist": "2026-12-25 22:24:40 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51817793262"
       }
     },
     {
@@ -1059,6 +484,18 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
+      "id": 51817793262,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "schedule",
+      "created_at": "2026-12-25T16:54:32Z",
+      "created_at_ist": "2026-12-25 22:24:32 IST",
+      "updated_at_ist": "2026-12-25 22:24:40 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51817793262"
+    },
+    {
       "id": 51764183815,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
@@ -1225,18 +662,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "created_at_ist": "2026-12-23 11:50:50 IST",
       "updated_at_ist": "2026-12-23 11:52:35 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51264855152"
-    },
-    {
-      "id": 51256690180,
-      "name": "Auto-Produce Next Shorts Buffer",
-      "file": "auto-produce-episodes.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-23T05:29:43Z",
-      "created_at_ist": "2026-12-23 10:59:43 IST",
-      "updated_at_ist": "2026-12-23 11:01:11 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51256690180"
     }
   ],
   "releases": [
@@ -1872,6 +1297,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "a3381e927beb639baa90c97089d098beb0f05f73",
+      "short_sha": "a3381e9",
+      "date_iso": "2026-12-25T19:31:35+05:30",
+      "date_ist": "2026-12-25 19:31:35 IST",
+      "author": "DonGamer9107",
+      "subject": "feat(v3): produce 20 QA-verified Cinema 3D Shorts (v3-04..v3-23) [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a3381e927beb639baa90c97089d098beb0f05f73"
+    },
+    {
       "sha": "6fe9ecdc0610abf9ac6700f75825f1594a0ba8ce",
       "short_sha": "6fe9ecd",
       "date_iso": "2026-12-25T15:59:30+05:30",
@@ -2086,18 +1520,17 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/882d114731bd91e517660d897c44915f36973e14"
-    },
-    {
-      "sha": "dd8c103ecf153a31ae1e64b2568e52c2e1ea303c",
-      "short_sha": "dd8c103",
-      "date_iso": "2026-12-22T15:37:29+05:30",
-      "date_ist": "2026-12-22 15:37:29 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(cadence): 12h dual-peak schedule (07:30/19:30 IST), ep09-ep25 ready, stage next 4 [direct-release-4]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/dd8c103ecf153a31ae1e64b2568e52c2e1ea303c"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-25T19:31:35+05:30",
+      "timestamp_ist": "2026-12-25 19:31:35 IST",
+      "title": "feat(v3): produce 20 QA-verified Cinema 3D Shorts (v3-04..v3-23) [skip ci]",
+      "detail": "a3381e9 · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a3381e927beb639baa90c97089d098beb0f05f73"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-25T15:59:30+05:30",
@@ -2225,14 +1658,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "955372c · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/955372c1e58c26c730447f41876cf2a3089a4c13"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-23T06:22:29Z",
-      "timestamp_ist": "2026-12-23 11:52:29 IST",
-      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "detail": "51b1592 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/51b15924820c3b04993dd3126df05a67dafa2a45"
     },
     {
       "kind": "release",
