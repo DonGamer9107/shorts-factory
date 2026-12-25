@@ -1,0 +1,1039 @@
+{
+  "text": "Your eyes lose$100 on the six brick bet before two seconds. Wait, why don't they fall off? Slide block one cleanly half over the edge, then stack five more underneath step by step. Turn on the X-ray center line. Every joint stays balanced right behind the cliff edge below. By brick 6, the top block floats 100% past the cliff with zero glue holding. Stack 1,000 bricks. How far sideways can they reach without tipping?",
+  "wordCount": 83,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.388,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "lose",
+          "start": 0.38,
+          "end": 0.69,
+          "beat": "hook"
+        },
+        {
+          "text": "one",
+          "start": 0.7,
+          "end": 1.01,
+          "beat": "hook"
+        },
+        {
+          "text": "hundred",
+          "start": 1.02,
+          "end": 1.81,
+          "beat": "hook"
+        },
+        {
+          "text": "dollars",
+          "start": 1.82,
+          "end": 1.97,
+          "beat": "hook"
+        },
+        {
+          "text": "on",
+          "start": 1.98,
+          "end": 2.13,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 2.14,
+          "end": 2.45,
+          "beat": "hook"
+        },
+        {
+          "text": "six",
+          "start": 2.46,
+          "end": 2.77,
+          "beat": "hook"
+        },
+        {
+          "text": "brick",
+          "start": 2.78,
+          "end": 2.92,
+          "beat": "hook"
+        },
+        {
+          "text": "bet",
+          "start": 3.1,
+          "end": 3.15,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 3.1,
+          "end": 3.41,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 3.42,
+          "end": 3.57,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.58,
+          "end": 4.05,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 4.06,
+          "end": 4.37,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 4.38,
+          "end": 4.53,
+          "beat": "hook"
+        },
+        {
+          "text": "don't",
+          "start": 4.54,
+          "end": 4.69,
+          "beat": "hook"
+        },
+        {
+          "text": "they",
+          "start": 4.7,
+          "end": 4.77,
+          "beat": "hook"
+        },
+        {
+          "text": "fall",
+          "start": 4.78,
+          "end": 5.01,
+          "beat": "hook"
+        },
+        {
+          "text": "off?",
+          "start": 5.02,
+          "end": 5.3,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "start": 5.468,
+      "end": 10.142,
+      "words": [
+        {
+          "text": "Slide",
+          "start": 5.468,
+          "end": 5.828,
+          "beat": "setup"
+        },
+        {
+          "text": "block",
+          "start": 5.868,
+          "end": 6.148,
+          "beat": "setup"
+        },
+        {
+          "text": "one",
+          "start": 6.188,
+          "end": 6.328,
+          "beat": "setup"
+        },
+        {
+          "text": "cleanly",
+          "start": 6.348,
+          "end": 6.788,
+          "beat": "setup"
+        },
+        {
+          "text": "half",
+          "start": 6.908,
+          "end": 7.138,
+          "beat": "setup"
+        },
+        {
+          "text": "over",
+          "start": 7.148,
+          "end": 7.288,
+          "beat": "setup"
+        },
+        {
+          "text": "the",
+          "start": 7.308,
+          "end": 7.378,
+          "beat": "setup"
+        },
+        {
+          "text": "edge,",
+          "start": 7.388,
+          "end": 7.748,
+          "beat": "setup"
+        },
+        {
+          "text": "then",
+          "start": 7.788,
+          "end": 7.928,
+          "beat": "setup"
+        },
+        {
+          "text": "stack",
+          "start": 8.028,
+          "end": 8.388,
+          "beat": "setup"
+        },
+        {
+          "text": "five",
+          "start": 8.428,
+          "end": 8.628,
+          "beat": "setup"
+        },
+        {
+          "text": "more",
+          "start": 8.668,
+          "end": 8.808,
+          "beat": "setup"
+        },
+        {
+          "text": "underneath",
+          "start": 8.908,
+          "end": 9.268,
+          "beat": "setup"
+        },
+        {
+          "text": "step",
+          "start": 9.388,
+          "end": 9.588,
+          "beat": "setup"
+        },
+        {
+          "text": "by",
+          "start": 9.628,
+          "end": 9.768,
+          "beat": "setup"
+        },
+        {
+          "text": "step.",
+          "start": 9.788,
+          "end": 10.148,
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "id": "xray",
+      "start": 10.227,
+      "end": 15.106,
+      "words": [
+        {
+          "text": "Turn",
+          "start": 10.227,
+          "end": 10.277,
+          "beat": "xray"
+        },
+        {
+          "text": "on",
+          "start": 10.227,
+          "end": 10.537,
+          "beat": "xray"
+        },
+        {
+          "text": "the",
+          "start": 10.547,
+          "end": 10.617,
+          "beat": "xray"
+        },
+        {
+          "text": "X",
+          "start": 10.627,
+          "end": 10.777,
+          "beat": "xray"
+        },
+        {
+          "text": "ray",
+          "start": 10.787,
+          "end": 11.337,
+          "beat": "xray"
+        },
+        {
+          "text": "center",
+          "start": 11.347,
+          "end": 11.657,
+          "beat": "xray"
+        },
+        {
+          "text": "line.",
+          "start": 11.667,
+          "end": 12.057,
+          "beat": "xray"
+        },
+        {
+          "text": "Every",
+          "start": 12.067,
+          "end": 12.297,
+          "beat": "xray"
+        },
+        {
+          "text": "joint",
+          "start": 12.307,
+          "end": 12.697,
+          "beat": "xray"
+        },
+        {
+          "text": "stays",
+          "start": 12.707,
+          "end": 13.017,
+          "beat": "xray"
+        },
+        {
+          "text": "balanced",
+          "start": 13.027,
+          "end": 13.497,
+          "beat": "xray"
+        },
+        {
+          "text": "right",
+          "start": 13.507,
+          "end": 13.737,
+          "beat": "xray"
+        },
+        {
+          "text": "behind",
+          "start": 13.747,
+          "end": 13.977,
+          "beat": "xray"
+        },
+        {
+          "text": "the",
+          "start": 13.987,
+          "end": 14.057,
+          "beat": "xray"
+        },
+        {
+          "text": "cliff",
+          "start": 14.067,
+          "end": 14.457,
+          "beat": "xray"
+        },
+        {
+          "text": "edge",
+          "start": 14.467,
+          "end": 14.697,
+          "beat": "xray"
+        },
+        {
+          "text": "below.",
+          "start": 14.707,
+          "end": 14.987,
+          "beat": "xray"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 15.191,
+      "end": 20,
+      "words": [
+        {
+          "text": "By",
+          "start": 15.191,
+          "end": 15.241,
+          "beat": "payoff"
+        },
+        {
+          "text": "brick",
+          "start": 15.191,
+          "end": 15.341,
+          "beat": "payoff"
+        },
+        {
+          "text": "six,",
+          "start": 15.351,
+          "end": 15.661,
+          "beat": "payoff"
+        },
+        {
+          "text": "the",
+          "start": 15.671,
+          "end": 16.061,
+          "beat": "payoff"
+        },
+        {
+          "text": "top",
+          "start": 16.071,
+          "end": 16.141,
+          "beat": "payoff"
+        },
+        {
+          "text": "block",
+          "start": 16.151,
+          "end": 16.351,
+          "beat": "payoff"
+        },
+        {
+          "text": "floats",
+          "start": 16.391,
+          "end": 16.441,
+          "beat": "payoff"
+        },
+        {
+          "text": "one",
+          "start": 16.391,
+          "end": 16.701,
+          "beat": "payoff"
+        },
+        {
+          "text": "hundred",
+          "start": 16.711,
+          "end": 17.181,
+          "beat": "payoff"
+        },
+        {
+          "text": "percent",
+          "start": 17.191,
+          "end": 17.981,
+          "beat": "payoff"
+        },
+        {
+          "text": "past",
+          "start": 17.991,
+          "end": 18.221,
+          "beat": "payoff"
+        },
+        {
+          "text": "the",
+          "start": 18.231,
+          "end": 18.301,
+          "beat": "payoff"
+        },
+        {
+          "text": "cliff",
+          "start": 18.311,
+          "end": 18.361,
+          "beat": "payoff"
+        },
+        {
+          "text": "with",
+          "start": 18.311,
+          "end": 18.701,
+          "beat": "payoff"
+        },
+        {
+          "text": "zero",
+          "start": 18.711,
+          "end": 18.861,
+          "beat": "payoff"
+        },
+        {
+          "text": "glue",
+          "start": 18.871,
+          "end": 19.101,
+          "beat": "payoff"
+        },
+        {
+          "text": "holding",
+          "start": 19.111,
+          "end": 19.581,
+          "beat": "payoff"
+        },
+        {
+          "text": "it.",
+          "start": 19.591,
+          "end": 19.951,
+          "beat": "payoff"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 20.085,
+      "end": 23.678,
+      "words": [
+        {
+          "text": "Stack",
+          "start": 20.165,
+          "end": 20.215,
+          "beat": "loop"
+        },
+        {
+          "text": "one",
+          "start": 20.165,
+          "end": 20.475,
+          "beat": "loop"
+        },
+        {
+          "text": "thousand",
+          "start": 20.485,
+          "end": 21.035,
+          "beat": "loop"
+        },
+        {
+          "text": "bricks.",
+          "start": 21.045,
+          "end": 21.515,
+          "beat": "loop"
+        },
+        {
+          "text": "How",
+          "start": 21.525,
+          "end": 21.755,
+          "beat": "loop"
+        },
+        {
+          "text": "far",
+          "start": 21.765,
+          "end": 21.995,
+          "beat": "loop"
+        },
+        {
+          "text": "sideways",
+          "start": 22.005,
+          "end": 22.475,
+          "beat": "loop"
+        },
+        {
+          "text": "can",
+          "start": 22.485,
+          "end": 22.555,
+          "beat": "loop"
+        },
+        {
+          "text": "they",
+          "start": 22.565,
+          "end": 22.715,
+          "beat": "loop"
+        },
+        {
+          "text": "reach",
+          "start": 22.725,
+          "end": 22.875,
+          "beat": "loop"
+        },
+        {
+          "text": "without",
+          "start": 22.885,
+          "end": 23.115,
+          "beat": "loop"
+        },
+        {
+          "text": "tipping?",
+          "start": 23.125,
+          "end": 23.565,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "lose",
+      "start": 0.38,
+      "end": 0.69,
+      "beat": "hook"
+    },
+    {
+      "text": "one",
+      "start": 0.7,
+      "end": 1.01,
+      "beat": "hook"
+    },
+    {
+      "text": "hundred",
+      "start": 1.02,
+      "end": 1.81,
+      "beat": "hook"
+    },
+    {
+      "text": "dollars",
+      "start": 1.82,
+      "end": 1.97,
+      "beat": "hook"
+    },
+    {
+      "text": "on",
+      "start": 1.98,
+      "end": 2.13,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 2.14,
+      "end": 2.45,
+      "beat": "hook"
+    },
+    {
+      "text": "six",
+      "start": 2.46,
+      "end": 2.77,
+      "beat": "hook"
+    },
+    {
+      "text": "brick",
+      "start": 2.78,
+      "end": 2.92,
+      "beat": "hook"
+    },
+    {
+      "text": "bet",
+      "start": 3.1,
+      "end": 3.15,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 3.1,
+      "end": 3.41,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 3.42,
+      "end": 3.57,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.58,
+      "end": 4.05,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 4.06,
+      "end": 4.37,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 4.38,
+      "end": 4.53,
+      "beat": "hook"
+    },
+    {
+      "text": "don't",
+      "start": 4.54,
+      "end": 4.69,
+      "beat": "hook"
+    },
+    {
+      "text": "they",
+      "start": 4.7,
+      "end": 4.77,
+      "beat": "hook"
+    },
+    {
+      "text": "fall",
+      "start": 4.78,
+      "end": 5.01,
+      "beat": "hook"
+    },
+    {
+      "text": "off?",
+      "start": 5.02,
+      "end": 5.3,
+      "beat": "hook"
+    },
+    {
+      "text": "Slide",
+      "start": 5.468,
+      "end": 5.828,
+      "beat": "setup"
+    },
+    {
+      "text": "block",
+      "start": 5.868,
+      "end": 6.148,
+      "beat": "setup"
+    },
+    {
+      "text": "one",
+      "start": 6.188,
+      "end": 6.328,
+      "beat": "setup"
+    },
+    {
+      "text": "cleanly",
+      "start": 6.348,
+      "end": 6.788,
+      "beat": "setup"
+    },
+    {
+      "text": "half",
+      "start": 6.908,
+      "end": 7.138,
+      "beat": "setup"
+    },
+    {
+      "text": "over",
+      "start": 7.148,
+      "end": 7.288,
+      "beat": "setup"
+    },
+    {
+      "text": "the",
+      "start": 7.308,
+      "end": 7.378,
+      "beat": "setup"
+    },
+    {
+      "text": "edge,",
+      "start": 7.388,
+      "end": 7.748,
+      "beat": "setup"
+    },
+    {
+      "text": "then",
+      "start": 7.788,
+      "end": 7.928,
+      "beat": "setup"
+    },
+    {
+      "text": "stack",
+      "start": 8.028,
+      "end": 8.388,
+      "beat": "setup"
+    },
+    {
+      "text": "five",
+      "start": 8.428,
+      "end": 8.628,
+      "beat": "setup"
+    },
+    {
+      "text": "more",
+      "start": 8.668,
+      "end": 8.808,
+      "beat": "setup"
+    },
+    {
+      "text": "underneath",
+      "start": 8.908,
+      "end": 9.268,
+      "beat": "setup"
+    },
+    {
+      "text": "step",
+      "start": 9.388,
+      "end": 9.588,
+      "beat": "setup"
+    },
+    {
+      "text": "by",
+      "start": 9.628,
+      "end": 9.768,
+      "beat": "setup"
+    },
+    {
+      "text": "step.",
+      "start": 9.788,
+      "end": 10.148,
+      "beat": "setup"
+    },
+    {
+      "text": "Turn",
+      "start": 10.227,
+      "end": 10.277,
+      "beat": "xray"
+    },
+    {
+      "text": "on",
+      "start": 10.227,
+      "end": 10.537,
+      "beat": "xray"
+    },
+    {
+      "text": "the",
+      "start": 10.547,
+      "end": 10.617,
+      "beat": "xray"
+    },
+    {
+      "text": "X",
+      "start": 10.627,
+      "end": 10.777,
+      "beat": "xray"
+    },
+    {
+      "text": "ray",
+      "start": 10.787,
+      "end": 11.337,
+      "beat": "xray"
+    },
+    {
+      "text": "center",
+      "start": 11.347,
+      "end": 11.657,
+      "beat": "xray"
+    },
+    {
+      "text": "line.",
+      "start": 11.667,
+      "end": 12.057,
+      "beat": "xray"
+    },
+    {
+      "text": "Every",
+      "start": 12.067,
+      "end": 12.297,
+      "beat": "xray"
+    },
+    {
+      "text": "joint",
+      "start": 12.307,
+      "end": 12.697,
+      "beat": "xray"
+    },
+    {
+      "text": "stays",
+      "start": 12.707,
+      "end": 13.017,
+      "beat": "xray"
+    },
+    {
+      "text": "balanced",
+      "start": 13.027,
+      "end": 13.497,
+      "beat": "xray"
+    },
+    {
+      "text": "right",
+      "start": 13.507,
+      "end": 13.737,
+      "beat": "xray"
+    },
+    {
+      "text": "behind",
+      "start": 13.747,
+      "end": 13.977,
+      "beat": "xray"
+    },
+    {
+      "text": "the",
+      "start": 13.987,
+      "end": 14.057,
+      "beat": "xray"
+    },
+    {
+      "text": "cliff",
+      "start": 14.067,
+      "end": 14.457,
+      "beat": "xray"
+    },
+    {
+      "text": "edge",
+      "start": 14.467,
+      "end": 14.697,
+      "beat": "xray"
+    },
+    {
+      "text": "below.",
+      "start": 14.707,
+      "end": 14.987,
+      "beat": "xray"
+    },
+    {
+      "text": "By",
+      "start": 15.191,
+      "end": 15.241,
+      "beat": "payoff"
+    },
+    {
+      "text": "brick",
+      "start": 15.191,
+      "end": 15.341,
+      "beat": "payoff"
+    },
+    {
+      "text": "six,",
+      "start": 15.351,
+      "end": 15.661,
+      "beat": "payoff"
+    },
+    {
+      "text": "the",
+      "start": 15.671,
+      "end": 16.061,
+      "beat": "payoff"
+    },
+    {
+      "text": "top",
+      "start": 16.071,
+      "end": 16.141,
+      "beat": "payoff"
+    },
+    {
+      "text": "block",
+      "start": 16.151,
+      "end": 16.351,
+      "beat": "payoff"
+    },
+    {
+      "text": "floats",
+      "start": 16.391,
+      "end": 16.441,
+      "beat": "payoff"
+    },
+    {
+      "text": "one",
+      "start": 16.391,
+      "end": 16.701,
+      "beat": "payoff"
+    },
+    {
+      "text": "hundred",
+      "start": 16.711,
+      "end": 17.181,
+      "beat": "payoff"
+    },
+    {
+      "text": "percent",
+      "start": 17.191,
+      "end": 17.981,
+      "beat": "payoff"
+    },
+    {
+      "text": "past",
+      "start": 17.991,
+      "end": 18.221,
+      "beat": "payoff"
+    },
+    {
+      "text": "the",
+      "start": 18.231,
+      "end": 18.301,
+      "beat": "payoff"
+    },
+    {
+      "text": "cliff",
+      "start": 18.311,
+      "end": 18.361,
+      "beat": "payoff"
+    },
+    {
+      "text": "with",
+      "start": 18.311,
+      "end": 18.701,
+      "beat": "payoff"
+    },
+    {
+      "text": "zero",
+      "start": 18.711,
+      "end": 18.861,
+      "beat": "payoff"
+    },
+    {
+      "text": "glue",
+      "start": 18.871,
+      "end": 19.101,
+      "beat": "payoff"
+    },
+    {
+      "text": "holding",
+      "start": 19.111,
+      "end": 19.581,
+      "beat": "payoff"
+    },
+    {
+      "text": "it.",
+      "start": 19.591,
+      "end": 19.951,
+      "beat": "payoff"
+    },
+    {
+      "text": "Stack",
+      "start": 20.165,
+      "end": 20.215,
+      "beat": "loop"
+    },
+    {
+      "text": "one",
+      "start": 20.165,
+      "end": 20.475,
+      "beat": "loop"
+    },
+    {
+      "text": "thousand",
+      "start": 20.485,
+      "end": 21.035,
+      "beat": "loop"
+    },
+    {
+      "text": "bricks.",
+      "start": 21.045,
+      "end": 21.515,
+      "beat": "loop"
+    },
+    {
+      "text": "How",
+      "start": 21.525,
+      "end": 21.755,
+      "beat": "loop"
+    },
+    {
+      "text": "far",
+      "start": 21.765,
+      "end": 21.995,
+      "beat": "loop"
+    },
+    {
+      "text": "sideways",
+      "start": 22.005,
+      "end": 22.475,
+      "beat": "loop"
+    },
+    {
+      "text": "can",
+      "start": 22.485,
+      "end": 22.555,
+      "beat": "loop"
+    },
+    {
+      "text": "they",
+      "start": 22.565,
+      "end": 22.715,
+      "beat": "loop"
+    },
+    {
+      "text": "reach",
+      "start": 22.725,
+      "end": 22.875,
+      "beat": "loop"
+    },
+    {
+      "text": "without",
+      "start": 22.885,
+      "end": 23.115,
+      "beat": "loop"
+    },
+    {
+      "text": "tipping?",
+      "start": 23.125,
+      "end": 23.565,
+      "beat": "loop"
+    }
+  ]
+}

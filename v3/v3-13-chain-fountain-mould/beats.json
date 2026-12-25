@@ -1,0 +1,41 @@
+{
+  "slug": "v3-13-chain-fountain-mould",
+  "engine": "v3",
+  "title": "5m Chains LEVITATE Mid-Air! #shorts",
+  "thumb": "RISES ABOVE RIM!",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 134,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your gut fails watching 5 meters of beads before 2 seconds\u2014wait, why do falling links leap UP?",
+      "spoken": "Your gut fails watching five meters of beads before two seconds. Wait, why do falling links leap up?",
+      "gap_ms": 80
+    },
+    {
+      "id": "spill",
+      "text": "Tug one end of coiled gold chain over a glass lip. Falling weight pulls links faster.",
+      "spoken": "Tug one end of coiled gold chain over a glass lip. Falling weight pulls links faster.",
+      "gap_ms": 85
+    },
+    {
+      "id": "fountain",
+      "text": "Instead of sliding across the glass rim, the chain rockets thirty centimeters higher into thin air!",
+      "spoken": "Instead of sliding across the glass rim, the chain rockets thirty centimeters higher into thin air!",
+      "gap_ms": 85
+    },
+    {
+      "id": "kick_math",
+      "text": "Stiff short links bend like rigid rods, kicking backward off the bottom pile with upward reaction force.",
+      "spoken": "Stiff short links bend like rigid rods, kicking backward off the bottom pile with upward reaction force.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Replace stiff steel with soft loose yarn\u2014does yarn still jump above the glass?",
+      "spoken": "Replace stiff steel with soft loose yarn. Does yarn still jump above the glass?",
+      "gap_ms": 110
+    }
+  ]
+}

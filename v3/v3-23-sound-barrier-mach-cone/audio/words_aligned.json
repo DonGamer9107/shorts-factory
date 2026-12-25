@@ -1,0 +1,1003 @@
+{
+  "text": "Your ears miss 1235 jets before two seconds. Wait, why do waves stack in cones? Cruise at Mach 0.7. Pressure spheres ripple peacefully ahead of your nose comb. straight to Mach 1. New ripples cannot escape ahead. All wav stack onto one razor barrier. Punch past Mach 1.6. Quiet proceeds your jet before trailing shock cones slam ear. Two booms hit the ground. Flying faster than sound, do you hear your own engine?",
+  "wordCount": 80,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.229,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "ears",
+          "start": 0.14,
+          "end": 0.29,
+          "beat": "hook"
+        },
+        {
+          "text": "miss",
+          "start": 0.3,
+          "end": 0.61,
+          "beat": "hook"
+        },
+        {
+          "text": "twelve",
+          "start": 0.62,
+          "end": 0.85,
+          "beat": "hook"
+        },
+        {
+          "text": "thirty",
+          "start": 0.86,
+          "end": 1.65,
+          "beat": "hook"
+        },
+        {
+          "text": "five",
+          "start": 1.66,
+          "end": 2.21,
+          "beat": "hook"
+        },
+        {
+          "text": "jets",
+          "start": 2.22,
+          "end": 2.45,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.46,
+          "end": 2.61,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.62,
+          "end": 2.67,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 2.62,
+          "end": 3.09,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.1,
+          "end": 3.49,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 3.5,
+          "end": 3.73,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 3.74,
+          "end": 3.89,
+          "beat": "hook"
+        },
+        {
+          "text": "waves",
+          "start": 3.9,
+          "end": 4.29,
+          "beat": "hook"
+        },
+        {
+          "text": "stack",
+          "start": 4.3,
+          "end": 4.53,
+          "beat": "hook"
+        },
+        {
+          "text": "in",
+          "start": 4.54,
+          "end": 4.69,
+          "beat": "hook"
+        },
+        {
+          "text": "cones?",
+          "start": 4.7,
+          "end": 5.22,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "subsonic",
+      "start": 5.309,
+      "end": 9.858,
+      "words": [
+        {
+          "text": "Cruise",
+          "start": 5.389,
+          "end": 5.439,
+          "beat": "subsonic"
+        },
+        {
+          "text": "at",
+          "start": 5.389,
+          "end": 5.699,
+          "beat": "subsonic"
+        },
+        {
+          "text": "Mach",
+          "start": 5.709,
+          "end": 5.779,
+          "beat": "subsonic"
+        },
+        {
+          "text": "zero",
+          "start": 5.789,
+          "end": 6.179,
+          "beat": "subsonic"
+        },
+        {
+          "text": "point",
+          "start": 6.189,
+          "end": 7.139,
+          "beat": "subsonic"
+        },
+        {
+          "text": "seven.",
+          "start": 7.149,
+          "end": 7.459,
+          "beat": "subsonic"
+        },
+        {
+          "text": "Pressure",
+          "start": 7.469,
+          "end": 7.939,
+          "beat": "subsonic"
+        },
+        {
+          "text": "spheres",
+          "start": 7.949,
+          "end": 7.999,
+          "beat": "subsonic"
+        },
+        {
+          "text": "ripple",
+          "start": 7.949,
+          "end": 8.419,
+          "beat": "subsonic"
+        },
+        {
+          "text": "peacefully",
+          "start": 8.429,
+          "end": 8.739,
+          "beat": "subsonic"
+        },
+        {
+          "text": "ahead",
+          "start": 8.749,
+          "end": 8.899,
+          "beat": "subsonic"
+        },
+        {
+          "text": "of",
+          "start": 8.909,
+          "end": 9.059,
+          "beat": "subsonic"
+        },
+        {
+          "text": "your",
+          "start": 9.069,
+          "end": 9.139,
+          "beat": "subsonic"
+        },
+        {
+          "text": "nose",
+          "start": 9.149,
+          "end": 9.379,
+          "beat": "subsonic"
+        },
+        {
+          "text": "cone.",
+          "start": 9.389,
+          "end": 9.829,
+          "beat": "subsonic"
+        }
+      ]
+    },
+    {
+      "id": "mach_one",
+      "start": 9.943,
+      "end": 14.843,
+      "words": [
+        {
+          "text": "Push",
+          "start": 10.263,
+          "end": 10.313,
+          "beat": "mach_one"
+        },
+        {
+          "text": "straight",
+          "start": 10.263,
+          "end": 10.413,
+          "beat": "mach_one"
+        },
+        {
+          "text": "to",
+          "start": 10.423,
+          "end": 10.493,
+          "beat": "mach_one"
+        },
+        {
+          "text": "Mach",
+          "start": 10.503,
+          "end": 10.813,
+          "beat": "mach_one"
+        },
+        {
+          "text": "one.",
+          "start": 10.823,
+          "end": 11.133,
+          "beat": "mach_one"
+        },
+        {
+          "text": "New",
+          "start": 11.143,
+          "end": 11.293,
+          "beat": "mach_one"
+        },
+        {
+          "text": "ripples",
+          "start": 11.303,
+          "end": 11.773,
+          "beat": "mach_one"
+        },
+        {
+          "text": "cannot",
+          "start": 11.783,
+          "end": 12.013,
+          "beat": "mach_one"
+        },
+        {
+          "text": "escape",
+          "start": 12.023,
+          "end": 12.333,
+          "beat": "mach_one"
+        },
+        {
+          "text": "ahead.",
+          "start": 12.343,
+          "end": 12.733,
+          "beat": "mach_one"
+        },
+        {
+          "text": "All",
+          "start": 12.743,
+          "end": 12.973,
+          "beat": "mach_one"
+        },
+        {
+          "text": "waves",
+          "start": 12.983,
+          "end": 13.373,
+          "beat": "mach_one"
+        },
+        {
+          "text": "stack",
+          "start": 13.383,
+          "end": 13.613,
+          "beat": "mach_one"
+        },
+        {
+          "text": "onto",
+          "start": 13.623,
+          "end": 13.853,
+          "beat": "mach_one"
+        },
+        {
+          "text": "one",
+          "start": 13.863,
+          "end": 14.013,
+          "beat": "mach_one"
+        },
+        {
+          "text": "razor",
+          "start": 14.023,
+          "end": 14.413,
+          "beat": "mach_one"
+        },
+        {
+          "text": "barrier!",
+          "start": 14.423,
+          "end": 14.863,
+          "beat": "mach_one"
+        }
+      ]
+    },
+    {
+      "id": "supersonic",
+      "start": 14.928,
+      "end": 20.092,
+      "words": [
+        {
+          "text": "Punch",
+          "start": 14.928,
+          "end": 14.978,
+          "beat": "supersonic"
+        },
+        {
+          "text": "past",
+          "start": 14.928,
+          "end": 15.318,
+          "beat": "supersonic"
+        },
+        {
+          "text": "Mach",
+          "start": 15.328,
+          "end": 15.478,
+          "beat": "supersonic"
+        },
+        {
+          "text": "one",
+          "start": 15.488,
+          "end": 15.958,
+          "beat": "supersonic"
+        },
+        {
+          "text": "point",
+          "start": 15.968,
+          "end": 16.758,
+          "beat": "supersonic"
+        },
+        {
+          "text": "six.",
+          "start": 16.768,
+          "end": 17.238,
+          "beat": "supersonic"
+        },
+        {
+          "text": "Quiet",
+          "start": 17.248,
+          "end": 17.718,
+          "beat": "supersonic"
+        },
+        {
+          "text": "precedes",
+          "start": 17.728,
+          "end": 17.798,
+          "beat": "supersonic"
+        },
+        {
+          "text": "your",
+          "start": 17.808,
+          "end": 17.858,
+          "beat": "supersonic"
+        },
+        {
+          "text": "jet",
+          "start": 17.808,
+          "end": 18.038,
+          "beat": "supersonic"
+        },
+        {
+          "text": "before",
+          "start": 18.048,
+          "end": 18.358,
+          "beat": "supersonic"
+        },
+        {
+          "text": "trailing",
+          "start": 18.368,
+          "end": 18.758,
+          "beat": "supersonic"
+        },
+        {
+          "text": "shock",
+          "start": 18.768,
+          "end": 19.078,
+          "beat": "supersonic"
+        },
+        {
+          "text": "cones",
+          "start": 19.088,
+          "end": 19.478,
+          "beat": "supersonic"
+        },
+        {
+          "text": "slam",
+          "start": 19.488,
+          "end": 19.718,
+          "beat": "supersonic"
+        },
+        {
+          "text": "ears!",
+          "start": 19.728,
+          "end": 20.008,
+          "beat": "supersonic"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 20.177,
+      "end": 23.964,
+      "words": [
+        {
+          "text": "Two",
+          "start": 20.257,
+          "end": 20.457,
+          "beat": "loop"
+        },
+        {
+          "text": "booms",
+          "start": 20.497,
+          "end": 20.697,
+          "beat": "loop"
+        },
+        {
+          "text": "hit",
+          "start": 20.817,
+          "end": 20.957,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 20.977,
+          "end": 21.047,
+          "beat": "loop"
+        },
+        {
+          "text": "ground.",
+          "start": 21.057,
+          "end": 21.337,
+          "beat": "loop"
+        },
+        {
+          "text": "Flying",
+          "start": 21.377,
+          "end": 21.767,
+          "beat": "loop"
+        },
+        {
+          "text": "faster",
+          "start": 21.777,
+          "end": 22.087,
+          "beat": "loop"
+        },
+        {
+          "text": "than",
+          "start": 22.097,
+          "end": 22.237,
+          "beat": "loop"
+        },
+        {
+          "text": "sound,",
+          "start": 22.257,
+          "end": 22.697,
+          "beat": "loop"
+        },
+        {
+          "text": "do",
+          "start": 22.737,
+          "end": 22.877,
+          "beat": "loop"
+        },
+        {
+          "text": "you",
+          "start": 22.897,
+          "end": 22.967,
+          "beat": "loop"
+        },
+        {
+          "text": "hear",
+          "start": 22.977,
+          "end": 23.177,
+          "beat": "loop"
+        },
+        {
+          "text": "your",
+          "start": 23.217,
+          "end": 23.287,
+          "beat": "loop"
+        },
+        {
+          "text": "own",
+          "start": 23.297,
+          "end": 23.447,
+          "beat": "loop"
+        },
+        {
+          "text": "engine?",
+          "start": 23.457,
+          "end": 23.977,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "ears",
+      "start": 0.14,
+      "end": 0.29,
+      "beat": "hook"
+    },
+    {
+      "text": "miss",
+      "start": 0.3,
+      "end": 0.61,
+      "beat": "hook"
+    },
+    {
+      "text": "twelve",
+      "start": 0.62,
+      "end": 0.85,
+      "beat": "hook"
+    },
+    {
+      "text": "thirty",
+      "start": 0.86,
+      "end": 1.65,
+      "beat": "hook"
+    },
+    {
+      "text": "five",
+      "start": 1.66,
+      "end": 2.21,
+      "beat": "hook"
+    },
+    {
+      "text": "jets",
+      "start": 2.22,
+      "end": 2.45,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.46,
+      "end": 2.61,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.62,
+      "end": 2.67,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 2.62,
+      "end": 3.09,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.1,
+      "end": 3.49,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 3.5,
+      "end": 3.73,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 3.74,
+      "end": 3.89,
+      "beat": "hook"
+    },
+    {
+      "text": "waves",
+      "start": 3.9,
+      "end": 4.29,
+      "beat": "hook"
+    },
+    {
+      "text": "stack",
+      "start": 4.3,
+      "end": 4.53,
+      "beat": "hook"
+    },
+    {
+      "text": "in",
+      "start": 4.54,
+      "end": 4.69,
+      "beat": "hook"
+    },
+    {
+      "text": "cones?",
+      "start": 4.7,
+      "end": 5.22,
+      "beat": "hook"
+    },
+    {
+      "text": "Cruise",
+      "start": 5.389,
+      "end": 5.439,
+      "beat": "subsonic"
+    },
+    {
+      "text": "at",
+      "start": 5.389,
+      "end": 5.699,
+      "beat": "subsonic"
+    },
+    {
+      "text": "Mach",
+      "start": 5.709,
+      "end": 5.779,
+      "beat": "subsonic"
+    },
+    {
+      "text": "zero",
+      "start": 5.789,
+      "end": 6.179,
+      "beat": "subsonic"
+    },
+    {
+      "text": "point",
+      "start": 6.189,
+      "end": 7.139,
+      "beat": "subsonic"
+    },
+    {
+      "text": "seven.",
+      "start": 7.149,
+      "end": 7.459,
+      "beat": "subsonic"
+    },
+    {
+      "text": "Pressure",
+      "start": 7.469,
+      "end": 7.939,
+      "beat": "subsonic"
+    },
+    {
+      "text": "spheres",
+      "start": 7.949,
+      "end": 7.999,
+      "beat": "subsonic"
+    },
+    {
+      "text": "ripple",
+      "start": 7.949,
+      "end": 8.419,
+      "beat": "subsonic"
+    },
+    {
+      "text": "peacefully",
+      "start": 8.429,
+      "end": 8.739,
+      "beat": "subsonic"
+    },
+    {
+      "text": "ahead",
+      "start": 8.749,
+      "end": 8.899,
+      "beat": "subsonic"
+    },
+    {
+      "text": "of",
+      "start": 8.909,
+      "end": 9.059,
+      "beat": "subsonic"
+    },
+    {
+      "text": "your",
+      "start": 9.069,
+      "end": 9.139,
+      "beat": "subsonic"
+    },
+    {
+      "text": "nose",
+      "start": 9.149,
+      "end": 9.379,
+      "beat": "subsonic"
+    },
+    {
+      "text": "cone.",
+      "start": 9.389,
+      "end": 9.829,
+      "beat": "subsonic"
+    },
+    {
+      "text": "Push",
+      "start": 10.263,
+      "end": 10.313,
+      "beat": "mach_one"
+    },
+    {
+      "text": "straight",
+      "start": 10.263,
+      "end": 10.413,
+      "beat": "mach_one"
+    },
+    {
+      "text": "to",
+      "start": 10.423,
+      "end": 10.493,
+      "beat": "mach_one"
+    },
+    {
+      "text": "Mach",
+      "start": 10.503,
+      "end": 10.813,
+      "beat": "mach_one"
+    },
+    {
+      "text": "one.",
+      "start": 10.823,
+      "end": 11.133,
+      "beat": "mach_one"
+    },
+    {
+      "text": "New",
+      "start": 11.143,
+      "end": 11.293,
+      "beat": "mach_one"
+    },
+    {
+      "text": "ripples",
+      "start": 11.303,
+      "end": 11.773,
+      "beat": "mach_one"
+    },
+    {
+      "text": "cannot",
+      "start": 11.783,
+      "end": 12.013,
+      "beat": "mach_one"
+    },
+    {
+      "text": "escape",
+      "start": 12.023,
+      "end": 12.333,
+      "beat": "mach_one"
+    },
+    {
+      "text": "ahead.",
+      "start": 12.343,
+      "end": 12.733,
+      "beat": "mach_one"
+    },
+    {
+      "text": "All",
+      "start": 12.743,
+      "end": 12.973,
+      "beat": "mach_one"
+    },
+    {
+      "text": "waves",
+      "start": 12.983,
+      "end": 13.373,
+      "beat": "mach_one"
+    },
+    {
+      "text": "stack",
+      "start": 13.383,
+      "end": 13.613,
+      "beat": "mach_one"
+    },
+    {
+      "text": "onto",
+      "start": 13.623,
+      "end": 13.853,
+      "beat": "mach_one"
+    },
+    {
+      "text": "one",
+      "start": 13.863,
+      "end": 14.013,
+      "beat": "mach_one"
+    },
+    {
+      "text": "razor",
+      "start": 14.023,
+      "end": 14.413,
+      "beat": "mach_one"
+    },
+    {
+      "text": "barrier!",
+      "start": 14.423,
+      "end": 14.863,
+      "beat": "mach_one"
+    },
+    {
+      "text": "Punch",
+      "start": 14.928,
+      "end": 14.978,
+      "beat": "supersonic"
+    },
+    {
+      "text": "past",
+      "start": 14.928,
+      "end": 15.318,
+      "beat": "supersonic"
+    },
+    {
+      "text": "Mach",
+      "start": 15.328,
+      "end": 15.478,
+      "beat": "supersonic"
+    },
+    {
+      "text": "one",
+      "start": 15.488,
+      "end": 15.958,
+      "beat": "supersonic"
+    },
+    {
+      "text": "point",
+      "start": 15.968,
+      "end": 16.758,
+      "beat": "supersonic"
+    },
+    {
+      "text": "six.",
+      "start": 16.768,
+      "end": 17.238,
+      "beat": "supersonic"
+    },
+    {
+      "text": "Quiet",
+      "start": 17.248,
+      "end": 17.718,
+      "beat": "supersonic"
+    },
+    {
+      "text": "precedes",
+      "start": 17.728,
+      "end": 17.798,
+      "beat": "supersonic"
+    },
+    {
+      "text": "your",
+      "start": 17.808,
+      "end": 17.858,
+      "beat": "supersonic"
+    },
+    {
+      "text": "jet",
+      "start": 17.808,
+      "end": 18.038,
+      "beat": "supersonic"
+    },
+    {
+      "text": "before",
+      "start": 18.048,
+      "end": 18.358,
+      "beat": "supersonic"
+    },
+    {
+      "text": "trailing",
+      "start": 18.368,
+      "end": 18.758,
+      "beat": "supersonic"
+    },
+    {
+      "text": "shock",
+      "start": 18.768,
+      "end": 19.078,
+      "beat": "supersonic"
+    },
+    {
+      "text": "cones",
+      "start": 19.088,
+      "end": 19.478,
+      "beat": "supersonic"
+    },
+    {
+      "text": "slam",
+      "start": 19.488,
+      "end": 19.718,
+      "beat": "supersonic"
+    },
+    {
+      "text": "ears!",
+      "start": 19.728,
+      "end": 20.008,
+      "beat": "supersonic"
+    },
+    {
+      "text": "Two",
+      "start": 20.257,
+      "end": 20.457,
+      "beat": "loop"
+    },
+    {
+      "text": "booms",
+      "start": 20.497,
+      "end": 20.697,
+      "beat": "loop"
+    },
+    {
+      "text": "hit",
+      "start": 20.817,
+      "end": 20.957,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 20.977,
+      "end": 21.047,
+      "beat": "loop"
+    },
+    {
+      "text": "ground.",
+      "start": 21.057,
+      "end": 21.337,
+      "beat": "loop"
+    },
+    {
+      "text": "Flying",
+      "start": 21.377,
+      "end": 21.767,
+      "beat": "loop"
+    },
+    {
+      "text": "faster",
+      "start": 21.777,
+      "end": 22.087,
+      "beat": "loop"
+    },
+    {
+      "text": "than",
+      "start": 22.097,
+      "end": 22.237,
+      "beat": "loop"
+    },
+    {
+      "text": "sound,",
+      "start": 22.257,
+      "end": 22.697,
+      "beat": "loop"
+    },
+    {
+      "text": "do",
+      "start": 22.737,
+      "end": 22.877,
+      "beat": "loop"
+    },
+    {
+      "text": "you",
+      "start": 22.897,
+      "end": 22.967,
+      "beat": "loop"
+    },
+    {
+      "text": "hear",
+      "start": 22.977,
+      "end": 23.177,
+      "beat": "loop"
+    },
+    {
+      "text": "your",
+      "start": 23.217,
+      "end": 23.287,
+      "beat": "loop"
+    },
+    {
+      "text": "own",
+      "start": 23.297,
+      "end": 23.447,
+      "beat": "loop"
+    },
+    {
+      "text": "engine?",
+      "start": 23.457,
+      "end": 23.977,
+      "beat": "loop"
+    }
+  ]
+}

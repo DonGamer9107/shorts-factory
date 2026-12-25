@@ -1,0 +1,991 @@
+{
+  "text": "Your eyes lose five million on flat beams before two seconds under ten tons. Wait, why do stones hold? load a straight concrete span over canyon. The bottom stretches in tension, cracks open, and collapses. Now stack ten unglued wedge blocks across an arch curve pinned clean between canyon walls. Adding heavier trucks forces every stone wedge tighter into compression. Zero bending tension anyway. 2,000-year Roman arches still carry traffic. What breaks a stone arch first?",
+  "wordCount": 79,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.796,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.34,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.38,
+          "end": 0.66,
+          "beat": "hook"
+        },
+        {
+          "text": "lose",
+          "start": 0.7,
+          "end": 0.98,
+          "beat": "hook"
+        },
+        {
+          "text": "five",
+          "start": 1.02,
+          "end": 1.3,
+          "beat": "hook"
+        },
+        {
+          "text": "million",
+          "start": 1.34,
+          "end": 1.62,
+          "beat": "hook"
+        },
+        {
+          "text": "on",
+          "start": 1.66,
+          "end": 1.8,
+          "beat": "hook"
+        },
+        {
+          "text": "flat",
+          "start": 1.82,
+          "end": 2.1,
+          "beat": "hook"
+        },
+        {
+          "text": "beams",
+          "start": 2.14,
+          "end": 2.42,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.62,
+          "end": 2.85,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.86,
+          "end": 3,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds",
+          "start": 3.1,
+          "end": 3.38,
+          "beat": "hook"
+        },
+        {
+          "text": "under",
+          "start": 3.42,
+          "end": 3.56,
+          "beat": "hook"
+        },
+        {
+          "text": "ten",
+          "start": 3.66,
+          "end": 3.8,
+          "beat": "hook"
+        },
+        {
+          "text": "tons.",
+          "start": 3.9,
+          "end": 4.34,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 4.38,
+          "end": 4.69,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 4.7,
+          "end": 4.9,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 4.94,
+          "end": 5.08,
+          "beat": "hook"
+        },
+        {
+          "text": "stones",
+          "start": 5.1,
+          "end": 5.38,
+          "beat": "hook"
+        },
+        {
+          "text": "hold?",
+          "start": 5.42,
+          "end": 5.7,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "beam_fail",
+      "start": 5.876,
+      "end": 11.337,
+      "words": [
+        {
+          "text": "Load",
+          "start": 5.956,
+          "end": 6.006,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "a",
+          "start": 5.956,
+          "end": 6.186,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "straight",
+          "start": 6.196,
+          "end": 6.346,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "concrete",
+          "start": 6.356,
+          "end": 6.666,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "span",
+          "start": 6.676,
+          "end": 7.066,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "over",
+          "start": 7.076,
+          "end": 7.466,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "a",
+          "start": 7.476,
+          "end": 7.706,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "canyon.",
+          "start": 7.716,
+          "end": 8.266,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "The",
+          "start": 8.276,
+          "end": 8.346,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "bottom",
+          "start": 8.356,
+          "end": 8.666,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "stretches",
+          "start": 8.676,
+          "end": 9.226,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "in",
+          "start": 9.236,
+          "end": 9.386,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "tension,",
+          "start": 9.396,
+          "end": 9.946,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "cracks",
+          "start": 9.956,
+          "end": 10.346,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "open,",
+          "start": 10.356,
+          "end": 10.586,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "and",
+          "start": 10.596,
+          "end": 10.746,
+          "beat": "beam_fail"
+        },
+        {
+          "text": "collapses.",
+          "start": 10.756,
+          "end": 11.276,
+          "beat": "beam_fail"
+        }
+      ]
+    },
+    {
+      "id": "arch_stack",
+      "start": 11.422,
+      "end": 16.507,
+      "words": [
+        {
+          "text": "Now",
+          "start": 11.422,
+          "end": 11.622,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "stack",
+          "start": 11.662,
+          "end": 11.942,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "ten",
+          "start": 11.982,
+          "end": 12.122,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "unglued",
+          "start": 12.222,
+          "end": 12.742,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "wedge",
+          "start": 12.782,
+          "end": 13.092,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "blocks",
+          "start": 13.102,
+          "end": 13.462,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "across",
+          "start": 13.502,
+          "end": 13.732,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "an",
+          "start": 13.742,
+          "end": 13.812,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "arch",
+          "start": 13.822,
+          "end": 14.182,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "curve",
+          "start": 14.222,
+          "end": 14.502,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "pinned",
+          "start": 14.542,
+          "end": 14.932,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "cleanly",
+          "start": 14.942,
+          "end": 15.252,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "between",
+          "start": 15.262,
+          "end": 15.572,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "canyon",
+          "start": 15.582,
+          "end": 16.052,
+          "beat": "arch_stack"
+        },
+        {
+          "text": "walls.",
+          "start": 16.062,
+          "end": 16.502,
+          "beat": "arch_stack"
+        }
+      ]
+    },
+    {
+      "id": "compression",
+      "start": 16.592,
+      "end": 21.951,
+      "words": [
+        {
+          "text": "Adding",
+          "start": 16.592,
+          "end": 16.872,
+          "beat": "compression"
+        },
+        {
+          "text": "heavier",
+          "start": 16.912,
+          "end": 17.222,
+          "beat": "compression"
+        },
+        {
+          "text": "trucks",
+          "start": 17.232,
+          "end": 17.512,
+          "beat": "compression"
+        },
+        {
+          "text": "forces",
+          "start": 17.552,
+          "end": 17.912,
+          "beat": "compression"
+        },
+        {
+          "text": "every",
+          "start": 18.032,
+          "end": 18.262,
+          "beat": "compression"
+        },
+        {
+          "text": "stone",
+          "start": 18.272,
+          "end": 18.632,
+          "beat": "compression"
+        },
+        {
+          "text": "wedge",
+          "start": 18.672,
+          "end": 19.112,
+          "beat": "compression"
+        },
+        {
+          "text": "tighter",
+          "start": 19.152,
+          "end": 19.542,
+          "beat": "compression"
+        },
+        {
+          "text": "into",
+          "start": 19.552,
+          "end": 19.692,
+          "beat": "compression"
+        },
+        {
+          "text": "compression,",
+          "start": 19.792,
+          "end": 20.312,
+          "beat": "compression"
+        },
+        {
+          "text": "zero",
+          "start": 20.432,
+          "end": 20.632,
+          "beat": "compression"
+        },
+        {
+          "text": "bending",
+          "start": 20.752,
+          "end": 21.112,
+          "beat": "compression"
+        },
+        {
+          "text": "tension",
+          "start": 21.152,
+          "end": 21.432,
+          "beat": "compression"
+        },
+        {
+          "text": "anywhere!",
+          "start": 21.472,
+          "end": 21.832,
+          "beat": "compression"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 22.036,
+      "end": 26.21,
+      "words": [
+        {
+          "text": "Two",
+          "start": 22.276,
+          "end": 22.326,
+          "beat": "loop"
+        },
+        {
+          "text": "thousand",
+          "start": 22.276,
+          "end": 22.906,
+          "beat": "loop"
+        },
+        {
+          "text": "year",
+          "start": 22.916,
+          "end": 23.226,
+          "beat": "loop"
+        },
+        {
+          "text": "Roman",
+          "start": 23.236,
+          "end": 23.706,
+          "beat": "loop"
+        },
+        {
+          "text": "arches",
+          "start": 23.716,
+          "end": 23.866,
+          "beat": "loop"
+        },
+        {
+          "text": "still",
+          "start": 23.876,
+          "end": 24.106,
+          "beat": "loop"
+        },
+        {
+          "text": "carry",
+          "start": 24.116,
+          "end": 24.556,
+          "beat": "loop"
+        },
+        {
+          "text": "traffic.",
+          "start": 24.676,
+          "end": 24.726,
+          "beat": "loop"
+        },
+        {
+          "text": "What",
+          "start": 24.676,
+          "end": 24.826,
+          "beat": "loop"
+        },
+        {
+          "text": "breaks",
+          "start": 24.836,
+          "end": 25.146,
+          "beat": "loop"
+        },
+        {
+          "text": "a",
+          "start": 25.156,
+          "end": 25.226,
+          "beat": "loop"
+        },
+        {
+          "text": "stone",
+          "start": 25.236,
+          "end": 25.546,
+          "beat": "loop"
+        },
+        {
+          "text": "arch",
+          "start": 25.556,
+          "end": 25.866,
+          "beat": "loop"
+        },
+        {
+          "text": "first?",
+          "start": 25.876,
+          "end": 26.156,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.34,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.38,
+      "end": 0.66,
+      "beat": "hook"
+    },
+    {
+      "text": "lose",
+      "start": 0.7,
+      "end": 0.98,
+      "beat": "hook"
+    },
+    {
+      "text": "five",
+      "start": 1.02,
+      "end": 1.3,
+      "beat": "hook"
+    },
+    {
+      "text": "million",
+      "start": 1.34,
+      "end": 1.62,
+      "beat": "hook"
+    },
+    {
+      "text": "on",
+      "start": 1.66,
+      "end": 1.8,
+      "beat": "hook"
+    },
+    {
+      "text": "flat",
+      "start": 1.82,
+      "end": 2.1,
+      "beat": "hook"
+    },
+    {
+      "text": "beams",
+      "start": 2.14,
+      "end": 2.42,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.62,
+      "end": 2.85,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.86,
+      "end": 3,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds",
+      "start": 3.1,
+      "end": 3.38,
+      "beat": "hook"
+    },
+    {
+      "text": "under",
+      "start": 3.42,
+      "end": 3.56,
+      "beat": "hook"
+    },
+    {
+      "text": "ten",
+      "start": 3.66,
+      "end": 3.8,
+      "beat": "hook"
+    },
+    {
+      "text": "tons.",
+      "start": 3.9,
+      "end": 4.34,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 4.38,
+      "end": 4.69,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 4.7,
+      "end": 4.9,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 4.94,
+      "end": 5.08,
+      "beat": "hook"
+    },
+    {
+      "text": "stones",
+      "start": 5.1,
+      "end": 5.38,
+      "beat": "hook"
+    },
+    {
+      "text": "hold?",
+      "start": 5.42,
+      "end": 5.7,
+      "beat": "hook"
+    },
+    {
+      "text": "Load",
+      "start": 5.956,
+      "end": 6.006,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "a",
+      "start": 5.956,
+      "end": 6.186,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "straight",
+      "start": 6.196,
+      "end": 6.346,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "concrete",
+      "start": 6.356,
+      "end": 6.666,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "span",
+      "start": 6.676,
+      "end": 7.066,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "over",
+      "start": 7.076,
+      "end": 7.466,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "a",
+      "start": 7.476,
+      "end": 7.706,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "canyon.",
+      "start": 7.716,
+      "end": 8.266,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "The",
+      "start": 8.276,
+      "end": 8.346,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "bottom",
+      "start": 8.356,
+      "end": 8.666,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "stretches",
+      "start": 8.676,
+      "end": 9.226,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "in",
+      "start": 9.236,
+      "end": 9.386,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "tension,",
+      "start": 9.396,
+      "end": 9.946,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "cracks",
+      "start": 9.956,
+      "end": 10.346,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "open,",
+      "start": 10.356,
+      "end": 10.586,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "and",
+      "start": 10.596,
+      "end": 10.746,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "collapses.",
+      "start": 10.756,
+      "end": 11.276,
+      "beat": "beam_fail"
+    },
+    {
+      "text": "Now",
+      "start": 11.422,
+      "end": 11.622,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "stack",
+      "start": 11.662,
+      "end": 11.942,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "ten",
+      "start": 11.982,
+      "end": 12.122,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "unglued",
+      "start": 12.222,
+      "end": 12.742,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "wedge",
+      "start": 12.782,
+      "end": 13.092,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "blocks",
+      "start": 13.102,
+      "end": 13.462,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "across",
+      "start": 13.502,
+      "end": 13.732,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "an",
+      "start": 13.742,
+      "end": 13.812,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "arch",
+      "start": 13.822,
+      "end": 14.182,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "curve",
+      "start": 14.222,
+      "end": 14.502,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "pinned",
+      "start": 14.542,
+      "end": 14.932,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "cleanly",
+      "start": 14.942,
+      "end": 15.252,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "between",
+      "start": 15.262,
+      "end": 15.572,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "canyon",
+      "start": 15.582,
+      "end": 16.052,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "walls.",
+      "start": 16.062,
+      "end": 16.502,
+      "beat": "arch_stack"
+    },
+    {
+      "text": "Adding",
+      "start": 16.592,
+      "end": 16.872,
+      "beat": "compression"
+    },
+    {
+      "text": "heavier",
+      "start": 16.912,
+      "end": 17.222,
+      "beat": "compression"
+    },
+    {
+      "text": "trucks",
+      "start": 17.232,
+      "end": 17.512,
+      "beat": "compression"
+    },
+    {
+      "text": "forces",
+      "start": 17.552,
+      "end": 17.912,
+      "beat": "compression"
+    },
+    {
+      "text": "every",
+      "start": 18.032,
+      "end": 18.262,
+      "beat": "compression"
+    },
+    {
+      "text": "stone",
+      "start": 18.272,
+      "end": 18.632,
+      "beat": "compression"
+    },
+    {
+      "text": "wedge",
+      "start": 18.672,
+      "end": 19.112,
+      "beat": "compression"
+    },
+    {
+      "text": "tighter",
+      "start": 19.152,
+      "end": 19.542,
+      "beat": "compression"
+    },
+    {
+      "text": "into",
+      "start": 19.552,
+      "end": 19.692,
+      "beat": "compression"
+    },
+    {
+      "text": "compression,",
+      "start": 19.792,
+      "end": 20.312,
+      "beat": "compression"
+    },
+    {
+      "text": "zero",
+      "start": 20.432,
+      "end": 20.632,
+      "beat": "compression"
+    },
+    {
+      "text": "bending",
+      "start": 20.752,
+      "end": 21.112,
+      "beat": "compression"
+    },
+    {
+      "text": "tension",
+      "start": 21.152,
+      "end": 21.432,
+      "beat": "compression"
+    },
+    {
+      "text": "anywhere!",
+      "start": 21.472,
+      "end": 21.832,
+      "beat": "compression"
+    },
+    {
+      "text": "Two",
+      "start": 22.276,
+      "end": 22.326,
+      "beat": "loop"
+    },
+    {
+      "text": "thousand",
+      "start": 22.276,
+      "end": 22.906,
+      "beat": "loop"
+    },
+    {
+      "text": "year",
+      "start": 22.916,
+      "end": 23.226,
+      "beat": "loop"
+    },
+    {
+      "text": "Roman",
+      "start": 23.236,
+      "end": 23.706,
+      "beat": "loop"
+    },
+    {
+      "text": "arches",
+      "start": 23.716,
+      "end": 23.866,
+      "beat": "loop"
+    },
+    {
+      "text": "still",
+      "start": 23.876,
+      "end": 24.106,
+      "beat": "loop"
+    },
+    {
+      "text": "carry",
+      "start": 24.116,
+      "end": 24.556,
+      "beat": "loop"
+    },
+    {
+      "text": "traffic.",
+      "start": 24.676,
+      "end": 24.726,
+      "beat": "loop"
+    },
+    {
+      "text": "What",
+      "start": 24.676,
+      "end": 24.826,
+      "beat": "loop"
+    },
+    {
+      "text": "breaks",
+      "start": 24.836,
+      "end": 25.146,
+      "beat": "loop"
+    },
+    {
+      "text": "a",
+      "start": 25.156,
+      "end": 25.226,
+      "beat": "loop"
+    },
+    {
+      "text": "stone",
+      "start": 25.236,
+      "end": 25.546,
+      "beat": "loop"
+    },
+    {
+      "text": "arch",
+      "start": 25.556,
+      "end": 25.866,
+      "beat": "loop"
+    },
+    {
+      "text": "first?",
+      "start": 25.876,
+      "end": 26.156,
+      "beat": "loop"
+    }
+  ]
+}

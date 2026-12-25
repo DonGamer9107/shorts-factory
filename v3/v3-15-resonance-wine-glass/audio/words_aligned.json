@@ -1,0 +1,1003 @@
+{
+  "text": "Your loudest shout fails on Crystal before two seconds. Wait, why does 556 Hz tear it apart? Last 400 Hz wave straight acros crisp lead crystal. Pressure, pulses, miss natural time. Now sweep the dial straight to 556 Hz. Every crest pushes in phase with rim flex. lips wobbles double every millisecond until crystal walls exceed elastic bend and burst outward. Same speaker power. Dead on timing. Why does adding water immediately save the glass?",
+  "wordCount": 80,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.81,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "loudest",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "shout",
+          "start": 0.38,
+          "end": 0.77,
+          "beat": "hook"
+        },
+        {
+          "text": "fails",
+          "start": 0.78,
+          "end": 1.09,
+          "beat": "hook"
+        },
+        {
+          "text": "on",
+          "start": 1.1,
+          "end": 1.41,
+          "beat": "hook"
+        },
+        {
+          "text": "crystal",
+          "start": 1.42,
+          "end": 1.57,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 1.58,
+          "end": 2.05,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.06,
+          "end": 2.29,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 2.3,
+          "end": 2.53,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 2.54,
+          "end": 2.59,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 2.54,
+          "end": 3.01,
+          "beat": "hook"
+        },
+        {
+          "text": "does",
+          "start": 3.02,
+          "end": 3.33,
+          "beat": "hook"
+        },
+        {
+          "text": "five",
+          "start": 3.34,
+          "end": 3.57,
+          "beat": "hook"
+        },
+        {
+          "text": "fifty",
+          "start": 3.58,
+          "end": 3.73,
+          "beat": "hook"
+        },
+        {
+          "text": "six",
+          "start": 3.74,
+          "end": 4.61,
+          "beat": "hook"
+        },
+        {
+          "text": "hertz",
+          "start": 4.62,
+          "end": 5.01,
+          "beat": "hook"
+        },
+        {
+          "text": "tear",
+          "start": 5.02,
+          "end": 5.25,
+          "beat": "hook"
+        },
+        {
+          "text": "it",
+          "start": 5.26,
+          "end": 5.41,
+          "beat": "hook"
+        },
+        {
+          "text": "apart?",
+          "start": 5.42,
+          "end": 5.7,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "off_pitch",
+      "start": 5.89,
+      "end": 11.007,
+      "words": [
+        {
+          "text": "Blast",
+          "start": 5.97,
+          "end": 6.02,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "four",
+          "start": 5.97,
+          "end": 6.28,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "hundred",
+          "start": 6.29,
+          "end": 6.68,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "hertz",
+          "start": 6.69,
+          "end": 7.08,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "waves",
+          "start": 7.09,
+          "end": 7.48,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "straight",
+          "start": 7.49,
+          "end": 7.64,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "across",
+          "start": 7.65,
+          "end": 7.88,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "crisp",
+          "start": 7.89,
+          "end": 8.28,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "lead",
+          "start": 8.29,
+          "end": 8.68,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "crystal.",
+          "start": 8.69,
+          "end": 9.16,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "Pressure",
+          "start": 9.17,
+          "end": 9.48,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "pulses",
+          "start": 9.49,
+          "end": 10.04,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "miss",
+          "start": 10.05,
+          "end": 10.36,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "natural",
+          "start": 10.37,
+          "end": 10.6,
+          "beat": "off_pitch"
+        },
+        {
+          "text": "timing.",
+          "start": 10.61,
+          "end": 10.89,
+          "beat": "off_pitch"
+        }
+      ]
+    },
+    {
+      "id": "tune_in",
+      "start": 11.092,
+      "end": 16.412,
+      "words": [
+        {
+          "text": "Now",
+          "start": 11.092,
+          "end": 11.142,
+          "beat": "tune_in"
+        },
+        {
+          "text": "sweep",
+          "start": 11.092,
+          "end": 11.322,
+          "beat": "tune_in"
+        },
+        {
+          "text": "the",
+          "start": 11.332,
+          "end": 11.642,
+          "beat": "tune_in"
+        },
+        {
+          "text": "dial",
+          "start": 11.652,
+          "end": 11.722,
+          "beat": "tune_in"
+        },
+        {
+          "text": "straight",
+          "start": 11.732,
+          "end": 12.202,
+          "beat": "tune_in"
+        },
+        {
+          "text": "to",
+          "start": 12.212,
+          "end": 12.442,
+          "beat": "tune_in"
+        },
+        {
+          "text": "five",
+          "start": 12.452,
+          "end": 12.602,
+          "beat": "tune_in"
+        },
+        {
+          "text": "fifty",
+          "start": 12.612,
+          "end": 13.482,
+          "beat": "tune_in"
+        },
+        {
+          "text": "six",
+          "start": 13.492,
+          "end": 14.012,
+          "beat": "tune_in"
+        },
+        {
+          "text": "hertz.",
+          "start": 14.052,
+          "end": 14.102,
+          "beat": "tune_in"
+        },
+        {
+          "text": "Every",
+          "start": 14.052,
+          "end": 14.282,
+          "beat": "tune_in"
+        },
+        {
+          "text": "crest",
+          "start": 14.292,
+          "end": 14.602,
+          "beat": "tune_in"
+        },
+        {
+          "text": "pushes",
+          "start": 14.612,
+          "end": 15.002,
+          "beat": "tune_in"
+        },
+        {
+          "text": "in",
+          "start": 15.012,
+          "end": 15.162,
+          "beat": "tune_in"
+        },
+        {
+          "text": "phase",
+          "start": 15.172,
+          "end": 15.482,
+          "beat": "tune_in"
+        },
+        {
+          "text": "with",
+          "start": 15.492,
+          "end": 15.642,
+          "beat": "tune_in"
+        },
+        {
+          "text": "rim",
+          "start": 15.652,
+          "end": 15.962,
+          "beat": "tune_in"
+        },
+        {
+          "text": "flex.",
+          "start": 15.972,
+          "end": 16.412,
+          "beat": "tune_in"
+        }
+      ]
+    },
+    {
+      "id": "shatter",
+      "start": 16.497,
+      "end": 21.991,
+      "words": [
+        {
+          "text": "Ellipse",
+          "start": 16.577,
+          "end": 16.777,
+          "beat": "shatter"
+        },
+        {
+          "text": "wobbles",
+          "start": 16.897,
+          "end": 17.257,
+          "beat": "shatter"
+        },
+        {
+          "text": "double",
+          "start": 17.377,
+          "end": 17.657,
+          "beat": "shatter"
+        },
+        {
+          "text": "every",
+          "start": 17.697,
+          "end": 17.847,
+          "beat": "shatter"
+        },
+        {
+          "text": "millisecond",
+          "start": 17.857,
+          "end": 18.377,
+          "beat": "shatter"
+        },
+        {
+          "text": "until",
+          "start": 18.497,
+          "end": 18.697,
+          "beat": "shatter"
+        },
+        {
+          "text": "crystal",
+          "start": 18.737,
+          "end": 19.177,
+          "beat": "shatter"
+        },
+        {
+          "text": "walls",
+          "start": 19.217,
+          "end": 19.577,
+          "beat": "shatter"
+        },
+        {
+          "text": "exceed",
+          "start": 19.617,
+          "end": 20.057,
+          "beat": "shatter"
+        },
+        {
+          "text": "elastic",
+          "start": 20.177,
+          "end": 20.617,
+          "beat": "shatter"
+        },
+        {
+          "text": "bend",
+          "start": 20.657,
+          "end": 20.797,
+          "beat": "shatter"
+        },
+        {
+          "text": "and",
+          "start": 21.057,
+          "end": 21.127,
+          "beat": "shatter"
+        },
+        {
+          "text": "burst",
+          "start": 21.137,
+          "end": 21.447,
+          "beat": "shatter"
+        },
+        {
+          "text": "outward!",
+          "start": 21.457,
+          "end": 21.897,
+          "beat": "shatter"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 22.076,
+      "end": 26.553,
+      "words": [
+        {
+          "text": "Same",
+          "start": 22.076,
+          "end": 22.356,
+          "beat": "loop"
+        },
+        {
+          "text": "speaker",
+          "start": 22.396,
+          "end": 22.756,
+          "beat": "loop"
+        },
+        {
+          "text": "power,",
+          "start": 22.796,
+          "end": 23.156,
+          "beat": "loop"
+        },
+        {
+          "text": "dead",
+          "start": 23.196,
+          "end": 23.396,
+          "beat": "loop"
+        },
+        {
+          "text": "on",
+          "start": 23.436,
+          "end": 23.576,
+          "beat": "loop"
+        },
+        {
+          "text": "timing.",
+          "start": 23.596,
+          "end": 24.036,
+          "beat": "loop"
+        },
+        {
+          "text": "Why",
+          "start": 24.076,
+          "end": 24.276,
+          "beat": "loop"
+        },
+        {
+          "text": "does",
+          "start": 24.316,
+          "end": 24.516,
+          "beat": "loop"
+        },
+        {
+          "text": "adding",
+          "start": 24.556,
+          "end": 24.836,
+          "beat": "loop"
+        },
+        {
+          "text": "water",
+          "start": 24.876,
+          "end": 25.156,
+          "beat": "loop"
+        },
+        {
+          "text": "immediately",
+          "start": 25.196,
+          "end": 25.636,
+          "beat": "loop"
+        },
+        {
+          "text": "save",
+          "start": 25.676,
+          "end": 25.956,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 25.996,
+          "end": 26.066,
+          "beat": "loop"
+        },
+        {
+          "text": "glass?",
+          "start": 26.076,
+          "end": 26.516,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "loudest",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "shout",
+      "start": 0.38,
+      "end": 0.77,
+      "beat": "hook"
+    },
+    {
+      "text": "fails",
+      "start": 0.78,
+      "end": 1.09,
+      "beat": "hook"
+    },
+    {
+      "text": "on",
+      "start": 1.1,
+      "end": 1.41,
+      "beat": "hook"
+    },
+    {
+      "text": "crystal",
+      "start": 1.42,
+      "end": 1.57,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 1.58,
+      "end": 2.05,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.06,
+      "end": 2.29,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 2.3,
+      "end": 2.53,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 2.54,
+      "end": 2.59,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 2.54,
+      "end": 3.01,
+      "beat": "hook"
+    },
+    {
+      "text": "does",
+      "start": 3.02,
+      "end": 3.33,
+      "beat": "hook"
+    },
+    {
+      "text": "five",
+      "start": 3.34,
+      "end": 3.57,
+      "beat": "hook"
+    },
+    {
+      "text": "fifty",
+      "start": 3.58,
+      "end": 3.73,
+      "beat": "hook"
+    },
+    {
+      "text": "six",
+      "start": 3.74,
+      "end": 4.61,
+      "beat": "hook"
+    },
+    {
+      "text": "hertz",
+      "start": 4.62,
+      "end": 5.01,
+      "beat": "hook"
+    },
+    {
+      "text": "tear",
+      "start": 5.02,
+      "end": 5.25,
+      "beat": "hook"
+    },
+    {
+      "text": "it",
+      "start": 5.26,
+      "end": 5.41,
+      "beat": "hook"
+    },
+    {
+      "text": "apart?",
+      "start": 5.42,
+      "end": 5.7,
+      "beat": "hook"
+    },
+    {
+      "text": "Blast",
+      "start": 5.97,
+      "end": 6.02,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "four",
+      "start": 5.97,
+      "end": 6.28,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "hundred",
+      "start": 6.29,
+      "end": 6.68,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "hertz",
+      "start": 6.69,
+      "end": 7.08,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "waves",
+      "start": 7.09,
+      "end": 7.48,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "straight",
+      "start": 7.49,
+      "end": 7.64,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "across",
+      "start": 7.65,
+      "end": 7.88,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "crisp",
+      "start": 7.89,
+      "end": 8.28,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "lead",
+      "start": 8.29,
+      "end": 8.68,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "crystal.",
+      "start": 8.69,
+      "end": 9.16,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "Pressure",
+      "start": 9.17,
+      "end": 9.48,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "pulses",
+      "start": 9.49,
+      "end": 10.04,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "miss",
+      "start": 10.05,
+      "end": 10.36,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "natural",
+      "start": 10.37,
+      "end": 10.6,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "timing.",
+      "start": 10.61,
+      "end": 10.89,
+      "beat": "off_pitch"
+    },
+    {
+      "text": "Now",
+      "start": 11.092,
+      "end": 11.142,
+      "beat": "tune_in"
+    },
+    {
+      "text": "sweep",
+      "start": 11.092,
+      "end": 11.322,
+      "beat": "tune_in"
+    },
+    {
+      "text": "the",
+      "start": 11.332,
+      "end": 11.642,
+      "beat": "tune_in"
+    },
+    {
+      "text": "dial",
+      "start": 11.652,
+      "end": 11.722,
+      "beat": "tune_in"
+    },
+    {
+      "text": "straight",
+      "start": 11.732,
+      "end": 12.202,
+      "beat": "tune_in"
+    },
+    {
+      "text": "to",
+      "start": 12.212,
+      "end": 12.442,
+      "beat": "tune_in"
+    },
+    {
+      "text": "five",
+      "start": 12.452,
+      "end": 12.602,
+      "beat": "tune_in"
+    },
+    {
+      "text": "fifty",
+      "start": 12.612,
+      "end": 13.482,
+      "beat": "tune_in"
+    },
+    {
+      "text": "six",
+      "start": 13.492,
+      "end": 14.012,
+      "beat": "tune_in"
+    },
+    {
+      "text": "hertz.",
+      "start": 14.052,
+      "end": 14.102,
+      "beat": "tune_in"
+    },
+    {
+      "text": "Every",
+      "start": 14.052,
+      "end": 14.282,
+      "beat": "tune_in"
+    },
+    {
+      "text": "crest",
+      "start": 14.292,
+      "end": 14.602,
+      "beat": "tune_in"
+    },
+    {
+      "text": "pushes",
+      "start": 14.612,
+      "end": 15.002,
+      "beat": "tune_in"
+    },
+    {
+      "text": "in",
+      "start": 15.012,
+      "end": 15.162,
+      "beat": "tune_in"
+    },
+    {
+      "text": "phase",
+      "start": 15.172,
+      "end": 15.482,
+      "beat": "tune_in"
+    },
+    {
+      "text": "with",
+      "start": 15.492,
+      "end": 15.642,
+      "beat": "tune_in"
+    },
+    {
+      "text": "rim",
+      "start": 15.652,
+      "end": 15.962,
+      "beat": "tune_in"
+    },
+    {
+      "text": "flex.",
+      "start": 15.972,
+      "end": 16.412,
+      "beat": "tune_in"
+    },
+    {
+      "text": "Ellipse",
+      "start": 16.577,
+      "end": 16.777,
+      "beat": "shatter"
+    },
+    {
+      "text": "wobbles",
+      "start": 16.897,
+      "end": 17.257,
+      "beat": "shatter"
+    },
+    {
+      "text": "double",
+      "start": 17.377,
+      "end": 17.657,
+      "beat": "shatter"
+    },
+    {
+      "text": "every",
+      "start": 17.697,
+      "end": 17.847,
+      "beat": "shatter"
+    },
+    {
+      "text": "millisecond",
+      "start": 17.857,
+      "end": 18.377,
+      "beat": "shatter"
+    },
+    {
+      "text": "until",
+      "start": 18.497,
+      "end": 18.697,
+      "beat": "shatter"
+    },
+    {
+      "text": "crystal",
+      "start": 18.737,
+      "end": 19.177,
+      "beat": "shatter"
+    },
+    {
+      "text": "walls",
+      "start": 19.217,
+      "end": 19.577,
+      "beat": "shatter"
+    },
+    {
+      "text": "exceed",
+      "start": 19.617,
+      "end": 20.057,
+      "beat": "shatter"
+    },
+    {
+      "text": "elastic",
+      "start": 20.177,
+      "end": 20.617,
+      "beat": "shatter"
+    },
+    {
+      "text": "bend",
+      "start": 20.657,
+      "end": 20.797,
+      "beat": "shatter"
+    },
+    {
+      "text": "and",
+      "start": 21.057,
+      "end": 21.127,
+      "beat": "shatter"
+    },
+    {
+      "text": "burst",
+      "start": 21.137,
+      "end": 21.447,
+      "beat": "shatter"
+    },
+    {
+      "text": "outward!",
+      "start": 21.457,
+      "end": 21.897,
+      "beat": "shatter"
+    },
+    {
+      "text": "Same",
+      "start": 22.076,
+      "end": 22.356,
+      "beat": "loop"
+    },
+    {
+      "text": "speaker",
+      "start": 22.396,
+      "end": 22.756,
+      "beat": "loop"
+    },
+    {
+      "text": "power,",
+      "start": 22.796,
+      "end": 23.156,
+      "beat": "loop"
+    },
+    {
+      "text": "dead",
+      "start": 23.196,
+      "end": 23.396,
+      "beat": "loop"
+    },
+    {
+      "text": "on",
+      "start": 23.436,
+      "end": 23.576,
+      "beat": "loop"
+    },
+    {
+      "text": "timing.",
+      "start": 23.596,
+      "end": 24.036,
+      "beat": "loop"
+    },
+    {
+      "text": "Why",
+      "start": 24.076,
+      "end": 24.276,
+      "beat": "loop"
+    },
+    {
+      "text": "does",
+      "start": 24.316,
+      "end": 24.516,
+      "beat": "loop"
+    },
+    {
+      "text": "adding",
+      "start": 24.556,
+      "end": 24.836,
+      "beat": "loop"
+    },
+    {
+      "text": "water",
+      "start": 24.876,
+      "end": 25.156,
+      "beat": "loop"
+    },
+    {
+      "text": "immediately",
+      "start": 25.196,
+      "end": 25.636,
+      "beat": "loop"
+    },
+    {
+      "text": "save",
+      "start": 25.676,
+      "end": 25.956,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 25.996,
+      "end": 26.066,
+      "beat": "loop"
+    },
+    {
+      "text": "glass?",
+      "start": 26.076,
+      "end": 26.516,
+      "beat": "loop"
+    }
+  ]
+}

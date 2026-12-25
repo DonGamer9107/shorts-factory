@@ -1,0 +1,41 @@
+{
+  "slug": "v3-20-double-pendulum-chaos",
+  "engine": "v3",
+  "title": "0.001mm Shift = TOTAL Chaos! #shorts",
+  "thumb": "TWIN ARMS SPLIT",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 136,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You lose track of 2 identical arms before 4 seconds\u2014wait, why does 0.001mm erase the future?",
+      "spoken": "You lose track of two identical arms before four seconds. Wait, why does a thousandth of a millimeter erase the future?",
+      "gap_ms": 80
+    },
+    {
+      "id": "sync_start",
+      "text": "Release cyan and gold double arms side by side, separated by less than a bacterium's width.",
+      "spoken": "Release cyan and gold double arms side by side, separated by less than a bacterium's width.",
+      "gap_ms": 85
+    },
+    {
+      "id": "diverge",
+      "text": "For three swings they overlap identically\u2014then tiny angle errors double exponentially every loop!",
+      "spoken": "For three swings they overlap identically, then tiny angle errors double exponentially every loop!",
+      "gap_ms": 85
+    },
+    {
+      "id": "chaos",
+      "text": "By second four, gold whips clockwise while cyan tumbles wildly backward across opposite space.",
+      "spoken": "By second four, gold whips clockwise while cyan tumbles wildly backward across opposite space.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "That exact math caps weather forecasts\u2014could supercomputers predict ten loops out?",
+      "spoken": "That exact math caps weather forecasts. Could supercomputers predict ten loops out?",
+      "gap_ms": 110
+    }
+  ]
+}

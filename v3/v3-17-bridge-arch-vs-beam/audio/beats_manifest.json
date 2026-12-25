@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 26.32,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose $5M on flat beams before 2 seconds under 10 tons\u2014wait, why do stones hold?",
+      "spoken": "Your eyes lose five million on flat beams before two seconds under ten tons. Wait, why do stones hold?",
+      "wav": "v3\\v3-17-bridge-arch-vs-beam\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.796,
+      "dur": 5.656
+    },
+    {
+      "id": "beam_fail",
+      "text": "Load a straight concrete span over a canyon. The bottom stretches in tension, cracks open, and collapses.",
+      "spoken": "Load a straight concrete span over a canyon. The bottom stretches in tension, cracks open, and collapses.",
+      "wav": "v3\\v3-17-bridge-arch-vs-beam\\audio\\clips\\beat_01.wav",
+      "start": 5.876,
+      "end": 11.337,
+      "dur": 5.461
+    },
+    {
+      "id": "arch_stack",
+      "text": "Now stack ten unglued wedge blocks across an arch curve pinned cleanly between canyon walls.",
+      "spoken": "Now stack ten unglued wedge blocks across an arch curve pinned cleanly between canyon walls.",
+      "wav": "v3\\v3-17-bridge-arch-vs-beam\\audio\\clips\\beat_02.wav",
+      "start": 11.422,
+      "end": 16.507,
+      "dur": 5.085
+    },
+    {
+      "id": "compression",
+      "text": "Adding heavier trucks forces every stone wedge tighter into compression\u2014zero bending tension anywhere!",
+      "spoken": "Adding heavier trucks forces every stone wedge tighter into compression, zero bending tension anywhere!",
+      "wav": "v3\\v3-17-bridge-arch-vs-beam\\audio\\clips\\beat_03.wav",
+      "start": 16.592,
+      "end": 21.951,
+      "dur": 5.359
+    },
+    {
+      "id": "loop",
+      "text": "Two-thousand-year Roman arches still carry traffic\u2014what breaks a stone arch first?",
+      "spoken": "Two thousand year Roman arches still carry traffic. What breaks a stone arch first?",
+      "wav": "v3\\v3-17-bridge-arch-vs-beam\\audio\\clips\\beat_04.wav",
+      "start": 22.036,
+      "end": 26.21,
+      "dur": 4.174
+    }
+  ]
+}

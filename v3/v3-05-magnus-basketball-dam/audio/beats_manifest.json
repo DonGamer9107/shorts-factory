@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 26.182,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your gut fails this 120-meter dam drop bet before 2 seconds\u2014wait, why does tiny spin fly?",
+      "spoken": "Your gut fails this one hundred twenty meter dam drop bet before two seconds. Wait, why does tiny spin fly?",
+      "wav": "v3\\v3-05-magnus-basketball-dam\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.983,
+      "dur": 5.843
+    },
+    {
+      "id": "drop_plain",
+      "text": "Drop an ordinary basketball straight down. Gravity pulls it cleanly into the dam base below.",
+      "spoken": "Drop an ordinary basketball straight down. Gravity pulls it cleanly into the dam base below.",
+      "wav": "v3\\v3-05-magnus-basketball-dam\\audio\\clips\\beat_01.wav",
+      "start": 6.063,
+      "end": 10.938,
+      "dur": 4.874
+    },
+    {
+      "id": "spin_reveal",
+      "text": "Now flick crisp backspin at release. Spinning seams drag air backward, kicking forward pressure upward.",
+      "spoken": "Now flick crisp backspin at release. Spinning seams drag air backward, kicking forward pressure upward.",
+      "wav": "v3\\v3-05-magnus-basketball-dam\\audio\\clips\\beat_02.wav",
+      "start": 11.023,
+      "end": 16.538,
+      "dur": 5.515
+    },
+    {
+      "id": "flight",
+      "text": "Watch it curve forty meters horizontally past the concrete wall like a flying saucer.",
+      "spoken": "Watch it curve forty meters horizontally past the concrete wall like a flying saucer.",
+      "wav": "v3\\v3-05-magnus-basketball-dam\\audio\\clips\\beat_03.wav",
+      "start": 16.623,
+      "end": 21.16,
+      "dur": 4.537
+    },
+    {
+      "id": "loop",
+      "text": "Soccer pros bend free kicks the exact same way\u2014front spin or backspin flies farther?",
+      "spoken": "Soccer pros bend free kicks the exact same way. Front spin or backspin flies farther?",
+      "wav": "v3\\v3-05-magnus-basketball-dam\\audio\\clips\\beat_04.wav",
+      "start": 21.245,
+      "end": 26.072,
+      "dur": 4.827
+    }
+  ]
+}

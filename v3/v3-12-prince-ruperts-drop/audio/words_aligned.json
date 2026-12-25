@@ -1,0 +1,1039 @@
+{
+  "text": "Your sledgehammer fails on two centimeter glass before two seconds. Wait, why does one pinch turn it to dust? or molten glass into icy water. The outer shell cools solid, crushing an invisible tense core. slam a steel hammer onto the bulb head. 4,000 megapascals of surface lock deflects cold. Now nick the paper thin tail once. Tension chains crack inward at 1600 meters per second. Bulletproof front. Fragile back. Could you spot the hidden tension layer before its shadow?",
+  "wordCount": 83,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.732,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.29,
+          "beat": "hook"
+        },
+        {
+          "text": "sledgehammer",
+          "start": 0.3,
+          "end": 0.98,
+          "beat": "hook"
+        },
+        {
+          "text": "fails",
+          "start": 1.02,
+          "end": 1.3,
+          "beat": "hook"
+        },
+        {
+          "text": "on",
+          "start": 1.34,
+          "end": 1.48,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 1.5,
+          "end": 1.64,
+          "beat": "hook"
+        },
+        {
+          "text": "centimeter",
+          "start": 1.74,
+          "end": 2.29,
+          "beat": "hook"
+        },
+        {
+          "text": "glass",
+          "start": 2.3,
+          "end": 2.58,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.7,
+          "end": 2.93,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.94,
+          "end": 3.08,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.18,
+          "end": 3.54,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.66,
+          "end": 3.94,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 3.98,
+          "end": 4.13,
+          "beat": "hook"
+        },
+        {
+          "text": "does",
+          "start": 4.14,
+          "end": 4.34,
+          "beat": "hook"
+        },
+        {
+          "text": "one",
+          "start": 4.38,
+          "end": 4.52,
+          "beat": "hook"
+        },
+        {
+          "text": "pinch",
+          "start": 4.54,
+          "end": 4.85,
+          "beat": "hook"
+        },
+        {
+          "text": "turn",
+          "start": 4.86,
+          "end": 5.06,
+          "beat": "hook"
+        },
+        {
+          "text": "it",
+          "start": 5.1,
+          "end": 5.17,
+          "beat": "hook"
+        },
+        {
+          "text": "to",
+          "start": 5.18,
+          "end": 5.32,
+          "beat": "hook"
+        },
+        {
+          "text": "dust?",
+          "start": 5.34,
+          "end": 5.7,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "hammer",
+      "start": 5.812,
+      "end": 11.011,
+      "words": [
+        {
+          "text": "Pour",
+          "start": 5.892,
+          "end": 6.032,
+          "beat": "hammer"
+        },
+        {
+          "text": "molten",
+          "start": 6.212,
+          "end": 6.412,
+          "beat": "hammer"
+        },
+        {
+          "text": "glass",
+          "start": 6.532,
+          "end": 6.812,
+          "beat": "hammer"
+        },
+        {
+          "text": "into",
+          "start": 6.852,
+          "end": 6.992,
+          "beat": "hammer"
+        },
+        {
+          "text": "icy",
+          "start": 7.092,
+          "end": 7.372,
+          "beat": "hammer"
+        },
+        {
+          "text": "water.",
+          "start": 7.412,
+          "end": 7.692,
+          "beat": "hammer"
+        },
+        {
+          "text": "The",
+          "start": 7.812,
+          "end": 7.882,
+          "beat": "hammer"
+        },
+        {
+          "text": "outer",
+          "start": 7.892,
+          "end": 8.172,
+          "beat": "hammer"
+        },
+        {
+          "text": "shell",
+          "start": 8.212,
+          "end": 8.492,
+          "beat": "hammer"
+        },
+        {
+          "text": "cools",
+          "start": 8.532,
+          "end": 8.892,
+          "beat": "hammer"
+        },
+        {
+          "text": "solid,",
+          "start": 8.932,
+          "end": 9.372,
+          "beat": "hammer"
+        },
+        {
+          "text": "crushing",
+          "start": 9.412,
+          "end": 9.772,
+          "beat": "hammer"
+        },
+        {
+          "text": "an",
+          "start": 9.812,
+          "end": 9.882,
+          "beat": "hammer"
+        },
+        {
+          "text": "invisible",
+          "start": 9.892,
+          "end": 10.282,
+          "beat": "hammer"
+        },
+        {
+          "text": "tense",
+          "start": 10.292,
+          "end": 10.572,
+          "beat": "hammer"
+        },
+        {
+          "text": "core.",
+          "start": 10.612,
+          "end": 10.972,
+          "beat": "hammer"
+        }
+      ]
+    },
+    {
+      "id": "smash",
+      "start": 11.096,
+      "end": 16.244,
+      "words": [
+        {
+          "text": "Slam",
+          "start": 11.176,
+          "end": 11.226,
+          "beat": "smash"
+        },
+        {
+          "text": "a",
+          "start": 11.176,
+          "end": 11.486,
+          "beat": "smash"
+        },
+        {
+          "text": "steel",
+          "start": 11.496,
+          "end": 11.646,
+          "beat": "smash"
+        },
+        {
+          "text": "hammer",
+          "start": 11.656,
+          "end": 11.886,
+          "beat": "smash"
+        },
+        {
+          "text": "onto",
+          "start": 11.896,
+          "end": 12.126,
+          "beat": "smash"
+        },
+        {
+          "text": "the",
+          "start": 12.136,
+          "end": 12.286,
+          "beat": "smash"
+        },
+        {
+          "text": "bulb",
+          "start": 12.296,
+          "end": 12.366,
+          "beat": "smash"
+        },
+        {
+          "text": "head.",
+          "start": 12.376,
+          "end": 12.766,
+          "beat": "smash"
+        },
+        {
+          "text": "Four",
+          "start": 12.776,
+          "end": 12.826,
+          "beat": "smash"
+        },
+        {
+          "text": "thousand",
+          "start": 12.776,
+          "end": 13.086,
+          "beat": "smash"
+        },
+        {
+          "text": "megapascals",
+          "start": 13.096,
+          "end": 13.646,
+          "beat": "smash"
+        },
+        {
+          "text": "of",
+          "start": 13.656,
+          "end": 14.606,
+          "beat": "smash"
+        },
+        {
+          "text": "surface",
+          "start": 14.616,
+          "end": 14.686,
+          "beat": "smash"
+        },
+        {
+          "text": "lock",
+          "start": 14.696,
+          "end": 15.006,
+          "beat": "smash"
+        },
+        {
+          "text": "deflects",
+          "start": 15.016,
+          "end": 15.326,
+          "beat": "smash"
+        },
+        {
+          "text": "it",
+          "start": 15.336,
+          "end": 15.886,
+          "beat": "smash"
+        },
+        {
+          "text": "cold.",
+          "start": 15.896,
+          "end": 16.176,
+          "beat": "smash"
+        }
+      ]
+    },
+    {
+      "id": "tail_nip",
+      "start": 16.329,
+      "end": 21.766,
+      "words": [
+        {
+          "text": "Now",
+          "start": 16.329,
+          "end": 16.379,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "nick",
+          "start": 16.329,
+          "end": 16.559,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "the",
+          "start": 16.569,
+          "end": 16.879,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "paper",
+          "start": 16.889,
+          "end": 16.959,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "thin",
+          "start": 16.969,
+          "end": 17.199,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "tail",
+          "start": 17.209,
+          "end": 17.599,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "once.",
+          "start": 17.609,
+          "end": 17.999,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "Tension",
+          "start": 18.009,
+          "end": 18.479,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "chains",
+          "start": 18.489,
+          "end": 18.879,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "crack",
+          "start": 18.889,
+          "end": 19.279,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "inward",
+          "start": 19.289,
+          "end": 19.599,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "at",
+          "start": 19.609,
+          "end": 19.999,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "sixteen",
+          "start": 20.009,
+          "end": 20.159,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "hundred",
+          "start": 20.169,
+          "end": 20.799,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "meters",
+          "start": 20.809,
+          "end": 21.199,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "per",
+          "start": 21.209,
+          "end": 21.359,
+          "beat": "tail_nip"
+        },
+        {
+          "text": "second!",
+          "start": 21.369,
+          "end": 21.729,
+          "beat": "tail_nip"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 21.851,
+      "end": 26.044,
+      "words": [
+        {
+          "text": "Bulletproof",
+          "start": 21.931,
+          "end": 22.451,
+          "beat": "loop"
+        },
+        {
+          "text": "front,",
+          "start": 22.491,
+          "end": 22.771,
+          "beat": "loop"
+        },
+        {
+          "text": "fragile",
+          "start": 22.811,
+          "end": 23.171,
+          "beat": "loop"
+        },
+        {
+          "text": "back.",
+          "start": 23.211,
+          "end": 23.491,
+          "beat": "loop"
+        },
+        {
+          "text": "Could",
+          "start": 23.531,
+          "end": 23.731,
+          "beat": "loop"
+        },
+        {
+          "text": "you",
+          "start": 23.771,
+          "end": 23.841,
+          "beat": "loop"
+        },
+        {
+          "text": "spot",
+          "start": 23.851,
+          "end": 24.051,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 24.091,
+          "end": 24.161,
+          "beat": "loop"
+        },
+        {
+          "text": "hidden",
+          "start": 24.171,
+          "end": 24.451,
+          "beat": "loop"
+        },
+        {
+          "text": "tension",
+          "start": 24.491,
+          "end": 24.851,
+          "beat": "loop"
+        },
+        {
+          "text": "layer",
+          "start": 24.891,
+          "end": 25.171,
+          "beat": "loop"
+        },
+        {
+          "text": "before",
+          "start": 25.211,
+          "end": 25.441,
+          "beat": "loop"
+        },
+        {
+          "text": "it",
+          "start": 25.451,
+          "end": 25.591,
+          "beat": "loop"
+        },
+        {
+          "text": "shattered?",
+          "start": 25.611,
+          "end": 26.051,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.29,
+      "beat": "hook"
+    },
+    {
+      "text": "sledgehammer",
+      "start": 0.3,
+      "end": 0.98,
+      "beat": "hook"
+    },
+    {
+      "text": "fails",
+      "start": 1.02,
+      "end": 1.3,
+      "beat": "hook"
+    },
+    {
+      "text": "on",
+      "start": 1.34,
+      "end": 1.48,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 1.5,
+      "end": 1.64,
+      "beat": "hook"
+    },
+    {
+      "text": "centimeter",
+      "start": 1.74,
+      "end": 2.29,
+      "beat": "hook"
+    },
+    {
+      "text": "glass",
+      "start": 2.3,
+      "end": 2.58,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.7,
+      "end": 2.93,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.94,
+      "end": 3.08,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.18,
+      "end": 3.54,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.66,
+      "end": 3.94,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 3.98,
+      "end": 4.13,
+      "beat": "hook"
+    },
+    {
+      "text": "does",
+      "start": 4.14,
+      "end": 4.34,
+      "beat": "hook"
+    },
+    {
+      "text": "one",
+      "start": 4.38,
+      "end": 4.52,
+      "beat": "hook"
+    },
+    {
+      "text": "pinch",
+      "start": 4.54,
+      "end": 4.85,
+      "beat": "hook"
+    },
+    {
+      "text": "turn",
+      "start": 4.86,
+      "end": 5.06,
+      "beat": "hook"
+    },
+    {
+      "text": "it",
+      "start": 5.1,
+      "end": 5.17,
+      "beat": "hook"
+    },
+    {
+      "text": "to",
+      "start": 5.18,
+      "end": 5.32,
+      "beat": "hook"
+    },
+    {
+      "text": "dust?",
+      "start": 5.34,
+      "end": 5.7,
+      "beat": "hook"
+    },
+    {
+      "text": "Pour",
+      "start": 5.892,
+      "end": 6.032,
+      "beat": "hammer"
+    },
+    {
+      "text": "molten",
+      "start": 6.212,
+      "end": 6.412,
+      "beat": "hammer"
+    },
+    {
+      "text": "glass",
+      "start": 6.532,
+      "end": 6.812,
+      "beat": "hammer"
+    },
+    {
+      "text": "into",
+      "start": 6.852,
+      "end": 6.992,
+      "beat": "hammer"
+    },
+    {
+      "text": "icy",
+      "start": 7.092,
+      "end": 7.372,
+      "beat": "hammer"
+    },
+    {
+      "text": "water.",
+      "start": 7.412,
+      "end": 7.692,
+      "beat": "hammer"
+    },
+    {
+      "text": "The",
+      "start": 7.812,
+      "end": 7.882,
+      "beat": "hammer"
+    },
+    {
+      "text": "outer",
+      "start": 7.892,
+      "end": 8.172,
+      "beat": "hammer"
+    },
+    {
+      "text": "shell",
+      "start": 8.212,
+      "end": 8.492,
+      "beat": "hammer"
+    },
+    {
+      "text": "cools",
+      "start": 8.532,
+      "end": 8.892,
+      "beat": "hammer"
+    },
+    {
+      "text": "solid,",
+      "start": 8.932,
+      "end": 9.372,
+      "beat": "hammer"
+    },
+    {
+      "text": "crushing",
+      "start": 9.412,
+      "end": 9.772,
+      "beat": "hammer"
+    },
+    {
+      "text": "an",
+      "start": 9.812,
+      "end": 9.882,
+      "beat": "hammer"
+    },
+    {
+      "text": "invisible",
+      "start": 9.892,
+      "end": 10.282,
+      "beat": "hammer"
+    },
+    {
+      "text": "tense",
+      "start": 10.292,
+      "end": 10.572,
+      "beat": "hammer"
+    },
+    {
+      "text": "core.",
+      "start": 10.612,
+      "end": 10.972,
+      "beat": "hammer"
+    },
+    {
+      "text": "Slam",
+      "start": 11.176,
+      "end": 11.226,
+      "beat": "smash"
+    },
+    {
+      "text": "a",
+      "start": 11.176,
+      "end": 11.486,
+      "beat": "smash"
+    },
+    {
+      "text": "steel",
+      "start": 11.496,
+      "end": 11.646,
+      "beat": "smash"
+    },
+    {
+      "text": "hammer",
+      "start": 11.656,
+      "end": 11.886,
+      "beat": "smash"
+    },
+    {
+      "text": "onto",
+      "start": 11.896,
+      "end": 12.126,
+      "beat": "smash"
+    },
+    {
+      "text": "the",
+      "start": 12.136,
+      "end": 12.286,
+      "beat": "smash"
+    },
+    {
+      "text": "bulb",
+      "start": 12.296,
+      "end": 12.366,
+      "beat": "smash"
+    },
+    {
+      "text": "head.",
+      "start": 12.376,
+      "end": 12.766,
+      "beat": "smash"
+    },
+    {
+      "text": "Four",
+      "start": 12.776,
+      "end": 12.826,
+      "beat": "smash"
+    },
+    {
+      "text": "thousand",
+      "start": 12.776,
+      "end": 13.086,
+      "beat": "smash"
+    },
+    {
+      "text": "megapascals",
+      "start": 13.096,
+      "end": 13.646,
+      "beat": "smash"
+    },
+    {
+      "text": "of",
+      "start": 13.656,
+      "end": 14.606,
+      "beat": "smash"
+    },
+    {
+      "text": "surface",
+      "start": 14.616,
+      "end": 14.686,
+      "beat": "smash"
+    },
+    {
+      "text": "lock",
+      "start": 14.696,
+      "end": 15.006,
+      "beat": "smash"
+    },
+    {
+      "text": "deflects",
+      "start": 15.016,
+      "end": 15.326,
+      "beat": "smash"
+    },
+    {
+      "text": "it",
+      "start": 15.336,
+      "end": 15.886,
+      "beat": "smash"
+    },
+    {
+      "text": "cold.",
+      "start": 15.896,
+      "end": 16.176,
+      "beat": "smash"
+    },
+    {
+      "text": "Now",
+      "start": 16.329,
+      "end": 16.379,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "nick",
+      "start": 16.329,
+      "end": 16.559,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "the",
+      "start": 16.569,
+      "end": 16.879,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "paper",
+      "start": 16.889,
+      "end": 16.959,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "thin",
+      "start": 16.969,
+      "end": 17.199,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "tail",
+      "start": 17.209,
+      "end": 17.599,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "once.",
+      "start": 17.609,
+      "end": 17.999,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "Tension",
+      "start": 18.009,
+      "end": 18.479,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "chains",
+      "start": 18.489,
+      "end": 18.879,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "crack",
+      "start": 18.889,
+      "end": 19.279,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "inward",
+      "start": 19.289,
+      "end": 19.599,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "at",
+      "start": 19.609,
+      "end": 19.999,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "sixteen",
+      "start": 20.009,
+      "end": 20.159,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "hundred",
+      "start": 20.169,
+      "end": 20.799,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "meters",
+      "start": 20.809,
+      "end": 21.199,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "per",
+      "start": 21.209,
+      "end": 21.359,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "second!",
+      "start": 21.369,
+      "end": 21.729,
+      "beat": "tail_nip"
+    },
+    {
+      "text": "Bulletproof",
+      "start": 21.931,
+      "end": 22.451,
+      "beat": "loop"
+    },
+    {
+      "text": "front,",
+      "start": 22.491,
+      "end": 22.771,
+      "beat": "loop"
+    },
+    {
+      "text": "fragile",
+      "start": 22.811,
+      "end": 23.171,
+      "beat": "loop"
+    },
+    {
+      "text": "back.",
+      "start": 23.211,
+      "end": 23.491,
+      "beat": "loop"
+    },
+    {
+      "text": "Could",
+      "start": 23.531,
+      "end": 23.731,
+      "beat": "loop"
+    },
+    {
+      "text": "you",
+      "start": 23.771,
+      "end": 23.841,
+      "beat": "loop"
+    },
+    {
+      "text": "spot",
+      "start": 23.851,
+      "end": 24.051,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 24.091,
+      "end": 24.161,
+      "beat": "loop"
+    },
+    {
+      "text": "hidden",
+      "start": 24.171,
+      "end": 24.451,
+      "beat": "loop"
+    },
+    {
+      "text": "tension",
+      "start": 24.491,
+      "end": 24.851,
+      "beat": "loop"
+    },
+    {
+      "text": "layer",
+      "start": 24.891,
+      "end": 25.171,
+      "beat": "loop"
+    },
+    {
+      "text": "before",
+      "start": 25.211,
+      "end": 25.441,
+      "beat": "loop"
+    },
+    {
+      "text": "it",
+      "start": 25.451,
+      "end": 25.591,
+      "beat": "loop"
+    },
+    {
+      "text": "shattered?",
+      "start": 25.611,
+      "end": 26.051,
+      "beat": "loop"
+    }
+  ]
+}

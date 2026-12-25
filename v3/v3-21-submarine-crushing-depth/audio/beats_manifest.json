@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 26.39,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your steel hull fails at 400 meters before 2 seconds\u2014wait, why does 20ms crush subs?",
+      "spoken": "Your steel hull fails at four hundred meters before two seconds. Wait, why does twenty milliseconds crush subs?",
+      "wav": "v3\\v3-21-submarine-crushing-depth\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.907,
+      "dur": 5.767
+    },
+    {
+      "id": "dive",
+      "text": "Dive past sunlight. Every ten meters adds another full atmosphere squeezing every square inch.",
+      "spoken": "Dive past sunlight. Every ten meters adds another full atmosphere squeezing every square inch.",
+      "wav": "v3\\v3-21-submarine-crushing-depth\\audio\\clips\\beat_01.wav",
+      "start": 5.987,
+      "end": 10.947,
+      "dur": 4.96
+    },
+    {
+      "id": "stress",
+      "text": "At four hundred meters, four hundred tons press every door. Spheres hold strong until one flaw bends.",
+      "spoken": "At four hundred meters, four hundred tons press every door. Spheres hold strong until one flaw bends.",
+      "wav": "v3\\v3-21-submarine-crushing-depth\\audio\\clips\\beat_02.wav",
+      "start": 11.032,
+      "end": 16.604,
+      "dur": 5.572
+    },
+    {
+      "id": "implode",
+      "text": "Once hull curvature dimples even one millimeter, ocean weight folds the chamber inward faster than sound!",
+      "spoken": "Once hull curvature dimples even one millimeter, ocean weight folds the chamber inward faster than sound!",
+      "wav": "v3\\v3-21-submarine-crushing-depth\\audio\\clips\\beat_03.wav",
+      "start": 16.689,
+      "end": 22.026,
+      "dur": 5.337
+    },
+    {
+      "id": "loop",
+      "text": "Air compresses brutally\u2014why does a solid steel bolt survive ten kilometers deep?",
+      "spoken": "Air compresses brutally. Why does a solid steel bolt survive ten kilometers deep?",
+      "wav": "v3\\v3-21-submarine-crushing-depth\\audio\\clips\\beat_04.wav",
+      "start": 22.111,
+      "end": 26.28,
+      "dur": 4.169
+    }
+  ]
+}

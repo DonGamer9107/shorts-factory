@@ -1,0 +1,1051 @@
+{
+  "text": "Your instinct fails this 12,000 kilometer earth bet before two seconds. Wait, why do both tunnels tie at 42? Crack Earth open and drill a straight vacuum tube from New York straight through the molten core. Gravity pulls you to eight kilometers per second at the center, then cleanly breaks you upward. Now drill a short shallow tunnel to London instead. Same 42 minute exact arrival. Zero friction needed. What happens if you forget to grab the ladder at the end?",
+  "wordCount": 84,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 6.639,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "instinct",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "fails",
+          "start": 0.38,
+          "end": 0.77,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 0.78,
+          "end": 1.09,
+          "beat": "hook"
+        },
+        {
+          "text": "twelve",
+          "start": 1.1,
+          "end": 1.25,
+          "beat": "hook"
+        },
+        {
+          "text": "thousand",
+          "start": 1.26,
+          "end": 2.05,
+          "beat": "hook"
+        },
+        {
+          "text": "kilometer",
+          "start": 2.06,
+          "end": 2.61,
+          "beat": "hook"
+        },
+        {
+          "text": "Earth",
+          "start": 2.62,
+          "end": 3.01,
+          "beat": "hook"
+        },
+        {
+          "text": "bet",
+          "start": 3.02,
+          "end": 3.33,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 3.34,
+          "end": 3.65,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 3.66,
+          "end": 3.71,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.66,
+          "end": 3.81,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.82,
+          "end": 4.29,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 4.3,
+          "end": 4.69,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 4.7,
+          "end": 4.93,
+          "beat": "hook"
+        },
+        {
+          "text": "both",
+          "start": 4.94,
+          "end": 5.09,
+          "beat": "hook"
+        },
+        {
+          "text": "tunnels",
+          "start": 5.1,
+          "end": 5.25,
+          "beat": "hook"
+        },
+        {
+          "text": "tie",
+          "start": 5.26,
+          "end": 5.65,
+          "beat": "hook"
+        },
+        {
+          "text": "at",
+          "start": 5.66,
+          "end": 5.89,
+          "beat": "hook"
+        },
+        {
+          "text": "forty",
+          "start": 5.9,
+          "end": 6.05,
+          "beat": "hook"
+        },
+        {
+          "text": "two?",
+          "start": 6.06,
+          "end": 6.66,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "cutaway",
+      "start": 6.719,
+      "end": 11.095,
+      "words": [
+        {
+          "text": "Crack",
+          "start": 6.799,
+          "end": 7.029,
+          "beat": "cutaway"
+        },
+        {
+          "text": "Earth",
+          "start": 7.039,
+          "end": 7.319,
+          "beat": "cutaway"
+        },
+        {
+          "text": "open",
+          "start": 7.359,
+          "end": 7.559,
+          "beat": "cutaway"
+        },
+        {
+          "text": "and",
+          "start": 7.599,
+          "end": 7.739,
+          "beat": "cutaway"
+        },
+        {
+          "text": "drill",
+          "start": 7.759,
+          "end": 8.039,
+          "beat": "cutaway"
+        },
+        {
+          "text": "a",
+          "start": 8.079,
+          "end": 8.149,
+          "beat": "cutaway"
+        },
+        {
+          "text": "straight",
+          "start": 8.159,
+          "end": 8.439,
+          "beat": "cutaway"
+        },
+        {
+          "text": "vacuum",
+          "start": 8.479,
+          "end": 8.919,
+          "beat": "cutaway"
+        },
+        {
+          "text": "tube",
+          "start": 8.959,
+          "end": 9.189,
+          "beat": "cutaway"
+        },
+        {
+          "text": "from",
+          "start": 9.199,
+          "end": 9.339,
+          "beat": "cutaway"
+        },
+        {
+          "text": "New",
+          "start": 9.359,
+          "end": 9.499,
+          "beat": "cutaway"
+        },
+        {
+          "text": "York",
+          "start": 9.599,
+          "end": 9.739,
+          "beat": "cutaway"
+        },
+        {
+          "text": "straight",
+          "start": 9.839,
+          "end": 10.039,
+          "beat": "cutaway"
+        },
+        {
+          "text": "through",
+          "start": 10.079,
+          "end": 10.229,
+          "beat": "cutaway"
+        },
+        {
+          "text": "the",
+          "start": 10.239,
+          "end": 10.309,
+          "beat": "cutaway"
+        },
+        {
+          "text": "molten",
+          "start": 10.319,
+          "end": 10.599,
+          "beat": "cutaway"
+        },
+        {
+          "text": "core.",
+          "start": 10.719,
+          "end": 11.079,
+          "beat": "cutaway"
+        }
+      ]
+    },
+    {
+      "id": "core_speed",
+      "start": 11.18,
+      "end": 15.54,
+      "words": [
+        {
+          "text": "Gravity",
+          "start": 11.18,
+          "end": 11.62,
+          "beat": "core_speed"
+        },
+        {
+          "text": "pulls",
+          "start": 11.66,
+          "end": 11.89,
+          "beat": "core_speed"
+        },
+        {
+          "text": "you",
+          "start": 11.9,
+          "end": 12.04,
+          "beat": "core_speed"
+        },
+        {
+          "text": "to",
+          "start": 12.06,
+          "end": 12.2,
+          "beat": "core_speed"
+        },
+        {
+          "text": "eight",
+          "start": 12.22,
+          "end": 12.42,
+          "beat": "core_speed"
+        },
+        {
+          "text": "kilometers",
+          "start": 12.46,
+          "end": 13.01,
+          "beat": "core_speed"
+        },
+        {
+          "text": "per",
+          "start": 13.02,
+          "end": 13.16,
+          "beat": "core_speed"
+        },
+        {
+          "text": "second",
+          "start": 13.18,
+          "end": 13.46,
+          "beat": "core_speed"
+        },
+        {
+          "text": "at",
+          "start": 13.5,
+          "end": 13.64,
+          "beat": "core_speed"
+        },
+        {
+          "text": "the",
+          "start": 13.66,
+          "end": 13.73,
+          "beat": "core_speed"
+        },
+        {
+          "text": "center,",
+          "start": 13.74,
+          "end": 14.13,
+          "beat": "core_speed"
+        },
+        {
+          "text": "then",
+          "start": 14.14,
+          "end": 14.28,
+          "beat": "core_speed"
+        },
+        {
+          "text": "cleanly",
+          "start": 14.38,
+          "end": 14.69,
+          "beat": "core_speed"
+        },
+        {
+          "text": "brakes",
+          "start": 14.7,
+          "end": 14.98,
+          "beat": "core_speed"
+        },
+        {
+          "text": "you",
+          "start": 15.02,
+          "end": 15.09,
+          "beat": "core_speed"
+        },
+        {
+          "text": "upward.",
+          "start": 15.1,
+          "end": 15.46,
+          "beat": "core_speed"
+        }
+      ]
+    },
+    {
+      "id": "angle_tie",
+      "start": 15.625,
+      "end": 20.232,
+      "words": [
+        {
+          "text": "Now",
+          "start": 15.625,
+          "end": 15.675,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "drill",
+          "start": 15.625,
+          "end": 15.855,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "a",
+          "start": 15.865,
+          "end": 16.175,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "short",
+          "start": 16.185,
+          "end": 16.255,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "shallow",
+          "start": 16.265,
+          "end": 16.575,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "tunnel",
+          "start": 16.585,
+          "end": 16.895,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "to",
+          "start": 16.905,
+          "end": 17.215,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "London",
+          "start": 17.225,
+          "end": 17.375,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "instead.",
+          "start": 17.385,
+          "end": 17.695,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "Same",
+          "start": 17.705,
+          "end": 18.255,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "forty",
+          "start": 18.265,
+          "end": 18.655,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "two",
+          "start": 18.665,
+          "end": 19.135,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "minute",
+          "start": 19.145,
+          "end": 19.375,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "exact",
+          "start": 19.385,
+          "end": 19.695,
+          "beat": "angle_tie"
+        },
+        {
+          "text": "arrival!",
+          "start": 19.705,
+          "end": 20.145,
+          "beat": "angle_tie"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 20.317,
+      "end": 23.984,
+      "words": [
+        {
+          "text": "Zero",
+          "start": 20.477,
+          "end": 20.757,
+          "beat": "loop"
+        },
+        {
+          "text": "friction",
+          "start": 20.797,
+          "end": 21.077,
+          "beat": "loop"
+        },
+        {
+          "text": "needed.",
+          "start": 21.117,
+          "end": 21.477,
+          "beat": "loop"
+        },
+        {
+          "text": "What",
+          "start": 21.597,
+          "end": 21.747,
+          "beat": "loop"
+        },
+        {
+          "text": "happens",
+          "start": 21.757,
+          "end": 22.037,
+          "beat": "loop"
+        },
+        {
+          "text": "if",
+          "start": 22.077,
+          "end": 22.147,
+          "beat": "loop"
+        },
+        {
+          "text": "you",
+          "start": 22.157,
+          "end": 22.297,
+          "beat": "loop"
+        },
+        {
+          "text": "forget",
+          "start": 22.317,
+          "end": 22.597,
+          "beat": "loop"
+        },
+        {
+          "text": "to",
+          "start": 22.637,
+          "end": 22.777,
+          "beat": "loop"
+        },
+        {
+          "text": "grab",
+          "start": 22.797,
+          "end": 22.997,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 23.037,
+          "end": 23.107,
+          "beat": "loop"
+        },
+        {
+          "text": "ladder",
+          "start": 23.117,
+          "end": 23.397,
+          "beat": "loop"
+        },
+        {
+          "text": "at",
+          "start": 23.437,
+          "end": 23.507,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 23.517,
+          "end": 23.587,
+          "beat": "loop"
+        },
+        {
+          "text": "end?",
+          "start": 23.597,
+          "end": 23.877,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "instinct",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "fails",
+      "start": 0.38,
+      "end": 0.77,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 0.78,
+      "end": 1.09,
+      "beat": "hook"
+    },
+    {
+      "text": "twelve",
+      "start": 1.1,
+      "end": 1.25,
+      "beat": "hook"
+    },
+    {
+      "text": "thousand",
+      "start": 1.26,
+      "end": 2.05,
+      "beat": "hook"
+    },
+    {
+      "text": "kilometer",
+      "start": 2.06,
+      "end": 2.61,
+      "beat": "hook"
+    },
+    {
+      "text": "Earth",
+      "start": 2.62,
+      "end": 3.01,
+      "beat": "hook"
+    },
+    {
+      "text": "bet",
+      "start": 3.02,
+      "end": 3.33,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 3.34,
+      "end": 3.65,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 3.66,
+      "end": 3.71,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.66,
+      "end": 3.81,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.82,
+      "end": 4.29,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 4.3,
+      "end": 4.69,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 4.7,
+      "end": 4.93,
+      "beat": "hook"
+    },
+    {
+      "text": "both",
+      "start": 4.94,
+      "end": 5.09,
+      "beat": "hook"
+    },
+    {
+      "text": "tunnels",
+      "start": 5.1,
+      "end": 5.25,
+      "beat": "hook"
+    },
+    {
+      "text": "tie",
+      "start": 5.26,
+      "end": 5.65,
+      "beat": "hook"
+    },
+    {
+      "text": "at",
+      "start": 5.66,
+      "end": 5.89,
+      "beat": "hook"
+    },
+    {
+      "text": "forty",
+      "start": 5.9,
+      "end": 6.05,
+      "beat": "hook"
+    },
+    {
+      "text": "two?",
+      "start": 6.06,
+      "end": 6.66,
+      "beat": "hook"
+    },
+    {
+      "text": "Crack",
+      "start": 6.799,
+      "end": 7.029,
+      "beat": "cutaway"
+    },
+    {
+      "text": "Earth",
+      "start": 7.039,
+      "end": 7.319,
+      "beat": "cutaway"
+    },
+    {
+      "text": "open",
+      "start": 7.359,
+      "end": 7.559,
+      "beat": "cutaway"
+    },
+    {
+      "text": "and",
+      "start": 7.599,
+      "end": 7.739,
+      "beat": "cutaway"
+    },
+    {
+      "text": "drill",
+      "start": 7.759,
+      "end": 8.039,
+      "beat": "cutaway"
+    },
+    {
+      "text": "a",
+      "start": 8.079,
+      "end": 8.149,
+      "beat": "cutaway"
+    },
+    {
+      "text": "straight",
+      "start": 8.159,
+      "end": 8.439,
+      "beat": "cutaway"
+    },
+    {
+      "text": "vacuum",
+      "start": 8.479,
+      "end": 8.919,
+      "beat": "cutaway"
+    },
+    {
+      "text": "tube",
+      "start": 8.959,
+      "end": 9.189,
+      "beat": "cutaway"
+    },
+    {
+      "text": "from",
+      "start": 9.199,
+      "end": 9.339,
+      "beat": "cutaway"
+    },
+    {
+      "text": "New",
+      "start": 9.359,
+      "end": 9.499,
+      "beat": "cutaway"
+    },
+    {
+      "text": "York",
+      "start": 9.599,
+      "end": 9.739,
+      "beat": "cutaway"
+    },
+    {
+      "text": "straight",
+      "start": 9.839,
+      "end": 10.039,
+      "beat": "cutaway"
+    },
+    {
+      "text": "through",
+      "start": 10.079,
+      "end": 10.229,
+      "beat": "cutaway"
+    },
+    {
+      "text": "the",
+      "start": 10.239,
+      "end": 10.309,
+      "beat": "cutaway"
+    },
+    {
+      "text": "molten",
+      "start": 10.319,
+      "end": 10.599,
+      "beat": "cutaway"
+    },
+    {
+      "text": "core.",
+      "start": 10.719,
+      "end": 11.079,
+      "beat": "cutaway"
+    },
+    {
+      "text": "Gravity",
+      "start": 11.18,
+      "end": 11.62,
+      "beat": "core_speed"
+    },
+    {
+      "text": "pulls",
+      "start": 11.66,
+      "end": 11.89,
+      "beat": "core_speed"
+    },
+    {
+      "text": "you",
+      "start": 11.9,
+      "end": 12.04,
+      "beat": "core_speed"
+    },
+    {
+      "text": "to",
+      "start": 12.06,
+      "end": 12.2,
+      "beat": "core_speed"
+    },
+    {
+      "text": "eight",
+      "start": 12.22,
+      "end": 12.42,
+      "beat": "core_speed"
+    },
+    {
+      "text": "kilometers",
+      "start": 12.46,
+      "end": 13.01,
+      "beat": "core_speed"
+    },
+    {
+      "text": "per",
+      "start": 13.02,
+      "end": 13.16,
+      "beat": "core_speed"
+    },
+    {
+      "text": "second",
+      "start": 13.18,
+      "end": 13.46,
+      "beat": "core_speed"
+    },
+    {
+      "text": "at",
+      "start": 13.5,
+      "end": 13.64,
+      "beat": "core_speed"
+    },
+    {
+      "text": "the",
+      "start": 13.66,
+      "end": 13.73,
+      "beat": "core_speed"
+    },
+    {
+      "text": "center,",
+      "start": 13.74,
+      "end": 14.13,
+      "beat": "core_speed"
+    },
+    {
+      "text": "then",
+      "start": 14.14,
+      "end": 14.28,
+      "beat": "core_speed"
+    },
+    {
+      "text": "cleanly",
+      "start": 14.38,
+      "end": 14.69,
+      "beat": "core_speed"
+    },
+    {
+      "text": "brakes",
+      "start": 14.7,
+      "end": 14.98,
+      "beat": "core_speed"
+    },
+    {
+      "text": "you",
+      "start": 15.02,
+      "end": 15.09,
+      "beat": "core_speed"
+    },
+    {
+      "text": "upward.",
+      "start": 15.1,
+      "end": 15.46,
+      "beat": "core_speed"
+    },
+    {
+      "text": "Now",
+      "start": 15.625,
+      "end": 15.675,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "drill",
+      "start": 15.625,
+      "end": 15.855,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "a",
+      "start": 15.865,
+      "end": 16.175,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "short",
+      "start": 16.185,
+      "end": 16.255,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "shallow",
+      "start": 16.265,
+      "end": 16.575,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "tunnel",
+      "start": 16.585,
+      "end": 16.895,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "to",
+      "start": 16.905,
+      "end": 17.215,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "London",
+      "start": 17.225,
+      "end": 17.375,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "instead.",
+      "start": 17.385,
+      "end": 17.695,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "Same",
+      "start": 17.705,
+      "end": 18.255,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "forty",
+      "start": 18.265,
+      "end": 18.655,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "two",
+      "start": 18.665,
+      "end": 19.135,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "minute",
+      "start": 19.145,
+      "end": 19.375,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "exact",
+      "start": 19.385,
+      "end": 19.695,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "arrival!",
+      "start": 19.705,
+      "end": 20.145,
+      "beat": "angle_tie"
+    },
+    {
+      "text": "Zero",
+      "start": 20.477,
+      "end": 20.757,
+      "beat": "loop"
+    },
+    {
+      "text": "friction",
+      "start": 20.797,
+      "end": 21.077,
+      "beat": "loop"
+    },
+    {
+      "text": "needed.",
+      "start": 21.117,
+      "end": 21.477,
+      "beat": "loop"
+    },
+    {
+      "text": "What",
+      "start": 21.597,
+      "end": 21.747,
+      "beat": "loop"
+    },
+    {
+      "text": "happens",
+      "start": 21.757,
+      "end": 22.037,
+      "beat": "loop"
+    },
+    {
+      "text": "if",
+      "start": 22.077,
+      "end": 22.147,
+      "beat": "loop"
+    },
+    {
+      "text": "you",
+      "start": 22.157,
+      "end": 22.297,
+      "beat": "loop"
+    },
+    {
+      "text": "forget",
+      "start": 22.317,
+      "end": 22.597,
+      "beat": "loop"
+    },
+    {
+      "text": "to",
+      "start": 22.637,
+      "end": 22.777,
+      "beat": "loop"
+    },
+    {
+      "text": "grab",
+      "start": 22.797,
+      "end": 22.997,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 23.037,
+      "end": 23.107,
+      "beat": "loop"
+    },
+    {
+      "text": "ladder",
+      "start": 23.117,
+      "end": 23.397,
+      "beat": "loop"
+    },
+    {
+      "text": "at",
+      "start": 23.437,
+      "end": 23.507,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 23.517,
+      "end": 23.587,
+      "beat": "loop"
+    },
+    {
+      "text": "end?",
+      "start": 23.597,
+      "end": 23.877,
+      "beat": "loop"
+    }
+  ]
+}

@@ -1,0 +1,943 @@
+{
+  "text": "Your eyes lose track of 15 swings before two seconds. Wait, why do they snap back a line? Hold 15 glowing spheres behind one laser bar. Each wire gets slightly shorter step by step. Release together, faster short pendulums race ahead, carving smooth ocean snakes in mid-air. Halfway through, they split into opposing twin helices before snapping back into one razor line. Zero magnets or motors, only wire length math. Which frame looked most impossible.",
+  "wordCount": 75,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.061,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.38,
+          "end": 0.69,
+          "beat": "hook"
+        },
+        {
+          "text": "lose",
+          "start": 0.7,
+          "end": 0.93,
+          "beat": "hook"
+        },
+        {
+          "text": "track",
+          "start": 0.94,
+          "end": 1.17,
+          "beat": "hook"
+        },
+        {
+          "text": "of",
+          "start": 1.18,
+          "end": 1.33,
+          "beat": "hook"
+        },
+        {
+          "text": "fifteen",
+          "start": 1.34,
+          "end": 1.73,
+          "beat": "hook"
+        },
+        {
+          "text": "swings",
+          "start": 1.74,
+          "end": 2.21,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.22,
+          "end": 2.53,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.54,
+          "end": 2.77,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 2.78,
+          "end": 3.25,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.26,
+          "end": 3.65,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 3.66,
+          "end": 3.81,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 3.82,
+          "end": 3.89,
+          "beat": "hook"
+        },
+        {
+          "text": "they",
+          "start": 3.9,
+          "end": 4.05,
+          "beat": "hook"
+        },
+        {
+          "text": "snap",
+          "start": 4.06,
+          "end": 4.37,
+          "beat": "hook"
+        },
+        {
+          "text": "back",
+          "start": 4.38,
+          "end": 4.53,
+          "beat": "hook"
+        },
+        {
+          "text": "aligned?",
+          "start": 4.54,
+          "end": 4.98,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "start": 5.141,
+      "end": 10.491,
+      "words": [
+        {
+          "text": "Hold",
+          "start": 5.301,
+          "end": 5.501,
+          "beat": "release"
+        },
+        {
+          "text": "fifteen",
+          "start": 5.541,
+          "end": 5.821,
+          "beat": "release"
+        },
+        {
+          "text": "glowing",
+          "start": 5.861,
+          "end": 6.221,
+          "beat": "release"
+        },
+        {
+          "text": "spheres",
+          "start": 6.261,
+          "end": 6.701,
+          "beat": "release"
+        },
+        {
+          "text": "behind",
+          "start": 6.741,
+          "end": 6.941,
+          "beat": "release"
+        },
+        {
+          "text": "one",
+          "start": 6.981,
+          "end": 7.121,
+          "beat": "release"
+        },
+        {
+          "text": "laser",
+          "start": 7.141,
+          "end": 7.501,
+          "beat": "release"
+        },
+        {
+          "text": "bar.",
+          "start": 7.541,
+          "end": 7.981,
+          "beat": "release"
+        },
+        {
+          "text": "Each",
+          "start": 8.021,
+          "end": 8.221,
+          "beat": "release"
+        },
+        {
+          "text": "wire",
+          "start": 8.261,
+          "end": 8.541,
+          "beat": "release"
+        },
+        {
+          "text": "gets",
+          "start": 8.581,
+          "end": 8.811,
+          "beat": "release"
+        },
+        {
+          "text": "slightly",
+          "start": 8.821,
+          "end": 9.181,
+          "beat": "release"
+        },
+        {
+          "text": "shorter",
+          "start": 9.221,
+          "end": 9.661,
+          "beat": "release"
+        },
+        {
+          "text": "step",
+          "start": 9.701,
+          "end": 9.901,
+          "beat": "release"
+        },
+        {
+          "text": "by",
+          "start": 9.941,
+          "end": 10.081,
+          "beat": "release"
+        },
+        {
+          "text": "step.",
+          "start": 10.101,
+          "end": 10.381,
+          "beat": "release"
+        }
+      ]
+    },
+    {
+      "id": "snake",
+      "start": 10.576,
+      "end": 15.555,
+      "words": [
+        {
+          "text": "Release",
+          "start": 10.576,
+          "end": 10.626,
+          "beat": "snake"
+        },
+        {
+          "text": "together.",
+          "start": 10.576,
+          "end": 10.966,
+          "beat": "snake"
+        },
+        {
+          "text": "Faster",
+          "start": 10.976,
+          "end": 11.286,
+          "beat": "snake"
+        },
+        {
+          "text": "short",
+          "start": 11.296,
+          "end": 11.686,
+          "beat": "snake"
+        },
+        {
+          "text": "pendulums",
+          "start": 11.696,
+          "end": 11.926,
+          "beat": "snake"
+        },
+        {
+          "text": "race",
+          "start": 11.936,
+          "end": 12.646,
+          "beat": "snake"
+        },
+        {
+          "text": "ahead,",
+          "start": 12.656,
+          "end": 12.886,
+          "beat": "snake"
+        },
+        {
+          "text": "carving",
+          "start": 12.896,
+          "end": 13.286,
+          "beat": "snake"
+        },
+        {
+          "text": "smooth",
+          "start": 13.296,
+          "end": 13.766,
+          "beat": "snake"
+        },
+        {
+          "text": "ocean",
+          "start": 13.776,
+          "end": 14.086,
+          "beat": "snake"
+        },
+        {
+          "text": "snakes",
+          "start": 14.096,
+          "end": 14.486,
+          "beat": "snake"
+        },
+        {
+          "text": "in",
+          "start": 14.496,
+          "end": 14.886,
+          "beat": "snake"
+        },
+        {
+          "text": "mid",
+          "start": 14.896,
+          "end": 14.966,
+          "beat": "snake"
+        },
+        {
+          "text": "air.",
+          "start": 14.976,
+          "end": 15.576,
+          "beat": "snake"
+        }
+      ]
+    },
+    {
+      "id": "helices",
+      "start": 15.64,
+      "end": 20.572,
+      "words": [
+        {
+          "text": "Halfway",
+          "start": 15.64,
+          "end": 16,
+          "beat": "helices"
+        },
+        {
+          "text": "through,",
+          "start": 16.12,
+          "end": 16.43,
+          "beat": "helices"
+        },
+        {
+          "text": "they",
+          "start": 16.44,
+          "end": 16.58,
+          "beat": "helices"
+        },
+        {
+          "text": "split",
+          "start": 16.6,
+          "end": 16.91,
+          "beat": "helices"
+        },
+        {
+          "text": "into",
+          "start": 16.92,
+          "end": 17.06,
+          "beat": "helices"
+        },
+        {
+          "text": "opposing",
+          "start": 17.08,
+          "end": 17.44,
+          "beat": "helices"
+        },
+        {
+          "text": "twin",
+          "start": 17.48,
+          "end": 17.76,
+          "beat": "helices"
+        },
+        {
+          "text": "helices",
+          "start": 17.8,
+          "end": 18.48,
+          "beat": "helices"
+        },
+        {
+          "text": "before",
+          "start": 18.6,
+          "end": 18.83,
+          "beat": "helices"
+        },
+        {
+          "text": "snapping",
+          "start": 18.84,
+          "end": 19.23,
+          "beat": "helices"
+        },
+        {
+          "text": "back",
+          "start": 19.24,
+          "end": 19.38,
+          "beat": "helices"
+        },
+        {
+          "text": "into",
+          "start": 19.4,
+          "end": 19.54,
+          "beat": "helices"
+        },
+        {
+          "text": "one",
+          "start": 19.56,
+          "end": 19.7,
+          "beat": "helices"
+        },
+        {
+          "text": "razor",
+          "start": 19.8,
+          "end": 20.16,
+          "beat": "helices"
+        },
+        {
+          "text": "line!",
+          "start": 20.2,
+          "end": 20.56,
+          "beat": "helices"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 20.657,
+      "end": 25.288,
+      "words": [
+        {
+          "text": "Zero",
+          "start": 20.817,
+          "end": 21.017,
+          "beat": "loop"
+        },
+        {
+          "text": "magnets",
+          "start": 21.137,
+          "end": 21.577,
+          "beat": "loop"
+        },
+        {
+          "text": "or",
+          "start": 21.617,
+          "end": 21.757,
+          "beat": "loop"
+        },
+        {
+          "text": "motors,",
+          "start": 21.777,
+          "end": 22.217,
+          "beat": "loop"
+        },
+        {
+          "text": "only",
+          "start": 22.257,
+          "end": 22.397,
+          "beat": "loop"
+        },
+        {
+          "text": "wire",
+          "start": 22.497,
+          "end": 22.777,
+          "beat": "loop"
+        },
+        {
+          "text": "length",
+          "start": 22.817,
+          "end": 23.097,
+          "beat": "loop"
+        },
+        {
+          "text": "math.",
+          "start": 23.137,
+          "end": 23.577,
+          "beat": "loop"
+        },
+        {
+          "text": "Which",
+          "start": 23.617,
+          "end": 23.817,
+          "beat": "loop"
+        },
+        {
+          "text": "frame",
+          "start": 23.857,
+          "end": 24.137,
+          "beat": "loop"
+        },
+        {
+          "text": "looked",
+          "start": 24.177,
+          "end": 24.457,
+          "beat": "loop"
+        },
+        {
+          "text": "most",
+          "start": 24.497,
+          "end": 24.637,
+          "beat": "loop"
+        },
+        {
+          "text": "impossible?",
+          "start": 24.657,
+          "end": 25.177,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.38,
+      "end": 0.69,
+      "beat": "hook"
+    },
+    {
+      "text": "lose",
+      "start": 0.7,
+      "end": 0.93,
+      "beat": "hook"
+    },
+    {
+      "text": "track",
+      "start": 0.94,
+      "end": 1.17,
+      "beat": "hook"
+    },
+    {
+      "text": "of",
+      "start": 1.18,
+      "end": 1.33,
+      "beat": "hook"
+    },
+    {
+      "text": "fifteen",
+      "start": 1.34,
+      "end": 1.73,
+      "beat": "hook"
+    },
+    {
+      "text": "swings",
+      "start": 1.74,
+      "end": 2.21,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.22,
+      "end": 2.53,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.54,
+      "end": 2.77,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 2.78,
+      "end": 3.25,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.26,
+      "end": 3.65,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 3.66,
+      "end": 3.81,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 3.82,
+      "end": 3.89,
+      "beat": "hook"
+    },
+    {
+      "text": "they",
+      "start": 3.9,
+      "end": 4.05,
+      "beat": "hook"
+    },
+    {
+      "text": "snap",
+      "start": 4.06,
+      "end": 4.37,
+      "beat": "hook"
+    },
+    {
+      "text": "back",
+      "start": 4.38,
+      "end": 4.53,
+      "beat": "hook"
+    },
+    {
+      "text": "aligned?",
+      "start": 4.54,
+      "end": 4.98,
+      "beat": "hook"
+    },
+    {
+      "text": "Hold",
+      "start": 5.301,
+      "end": 5.501,
+      "beat": "release"
+    },
+    {
+      "text": "fifteen",
+      "start": 5.541,
+      "end": 5.821,
+      "beat": "release"
+    },
+    {
+      "text": "glowing",
+      "start": 5.861,
+      "end": 6.221,
+      "beat": "release"
+    },
+    {
+      "text": "spheres",
+      "start": 6.261,
+      "end": 6.701,
+      "beat": "release"
+    },
+    {
+      "text": "behind",
+      "start": 6.741,
+      "end": 6.941,
+      "beat": "release"
+    },
+    {
+      "text": "one",
+      "start": 6.981,
+      "end": 7.121,
+      "beat": "release"
+    },
+    {
+      "text": "laser",
+      "start": 7.141,
+      "end": 7.501,
+      "beat": "release"
+    },
+    {
+      "text": "bar.",
+      "start": 7.541,
+      "end": 7.981,
+      "beat": "release"
+    },
+    {
+      "text": "Each",
+      "start": 8.021,
+      "end": 8.221,
+      "beat": "release"
+    },
+    {
+      "text": "wire",
+      "start": 8.261,
+      "end": 8.541,
+      "beat": "release"
+    },
+    {
+      "text": "gets",
+      "start": 8.581,
+      "end": 8.811,
+      "beat": "release"
+    },
+    {
+      "text": "slightly",
+      "start": 8.821,
+      "end": 9.181,
+      "beat": "release"
+    },
+    {
+      "text": "shorter",
+      "start": 9.221,
+      "end": 9.661,
+      "beat": "release"
+    },
+    {
+      "text": "step",
+      "start": 9.701,
+      "end": 9.901,
+      "beat": "release"
+    },
+    {
+      "text": "by",
+      "start": 9.941,
+      "end": 10.081,
+      "beat": "release"
+    },
+    {
+      "text": "step.",
+      "start": 10.101,
+      "end": 10.381,
+      "beat": "release"
+    },
+    {
+      "text": "Release",
+      "start": 10.576,
+      "end": 10.626,
+      "beat": "snake"
+    },
+    {
+      "text": "together.",
+      "start": 10.576,
+      "end": 10.966,
+      "beat": "snake"
+    },
+    {
+      "text": "Faster",
+      "start": 10.976,
+      "end": 11.286,
+      "beat": "snake"
+    },
+    {
+      "text": "short",
+      "start": 11.296,
+      "end": 11.686,
+      "beat": "snake"
+    },
+    {
+      "text": "pendulums",
+      "start": 11.696,
+      "end": 11.926,
+      "beat": "snake"
+    },
+    {
+      "text": "race",
+      "start": 11.936,
+      "end": 12.646,
+      "beat": "snake"
+    },
+    {
+      "text": "ahead,",
+      "start": 12.656,
+      "end": 12.886,
+      "beat": "snake"
+    },
+    {
+      "text": "carving",
+      "start": 12.896,
+      "end": 13.286,
+      "beat": "snake"
+    },
+    {
+      "text": "smooth",
+      "start": 13.296,
+      "end": 13.766,
+      "beat": "snake"
+    },
+    {
+      "text": "ocean",
+      "start": 13.776,
+      "end": 14.086,
+      "beat": "snake"
+    },
+    {
+      "text": "snakes",
+      "start": 14.096,
+      "end": 14.486,
+      "beat": "snake"
+    },
+    {
+      "text": "in",
+      "start": 14.496,
+      "end": 14.886,
+      "beat": "snake"
+    },
+    {
+      "text": "mid",
+      "start": 14.896,
+      "end": 14.966,
+      "beat": "snake"
+    },
+    {
+      "text": "air.",
+      "start": 14.976,
+      "end": 15.576,
+      "beat": "snake"
+    },
+    {
+      "text": "Halfway",
+      "start": 15.64,
+      "end": 16,
+      "beat": "helices"
+    },
+    {
+      "text": "through,",
+      "start": 16.12,
+      "end": 16.43,
+      "beat": "helices"
+    },
+    {
+      "text": "they",
+      "start": 16.44,
+      "end": 16.58,
+      "beat": "helices"
+    },
+    {
+      "text": "split",
+      "start": 16.6,
+      "end": 16.91,
+      "beat": "helices"
+    },
+    {
+      "text": "into",
+      "start": 16.92,
+      "end": 17.06,
+      "beat": "helices"
+    },
+    {
+      "text": "opposing",
+      "start": 17.08,
+      "end": 17.44,
+      "beat": "helices"
+    },
+    {
+      "text": "twin",
+      "start": 17.48,
+      "end": 17.76,
+      "beat": "helices"
+    },
+    {
+      "text": "helices",
+      "start": 17.8,
+      "end": 18.48,
+      "beat": "helices"
+    },
+    {
+      "text": "before",
+      "start": 18.6,
+      "end": 18.83,
+      "beat": "helices"
+    },
+    {
+      "text": "snapping",
+      "start": 18.84,
+      "end": 19.23,
+      "beat": "helices"
+    },
+    {
+      "text": "back",
+      "start": 19.24,
+      "end": 19.38,
+      "beat": "helices"
+    },
+    {
+      "text": "into",
+      "start": 19.4,
+      "end": 19.54,
+      "beat": "helices"
+    },
+    {
+      "text": "one",
+      "start": 19.56,
+      "end": 19.7,
+      "beat": "helices"
+    },
+    {
+      "text": "razor",
+      "start": 19.8,
+      "end": 20.16,
+      "beat": "helices"
+    },
+    {
+      "text": "line!",
+      "start": 20.2,
+      "end": 20.56,
+      "beat": "helices"
+    },
+    {
+      "text": "Zero",
+      "start": 20.817,
+      "end": 21.017,
+      "beat": "loop"
+    },
+    {
+      "text": "magnets",
+      "start": 21.137,
+      "end": 21.577,
+      "beat": "loop"
+    },
+    {
+      "text": "or",
+      "start": 21.617,
+      "end": 21.757,
+      "beat": "loop"
+    },
+    {
+      "text": "motors,",
+      "start": 21.777,
+      "end": 22.217,
+      "beat": "loop"
+    },
+    {
+      "text": "only",
+      "start": 22.257,
+      "end": 22.397,
+      "beat": "loop"
+    },
+    {
+      "text": "wire",
+      "start": 22.497,
+      "end": 22.777,
+      "beat": "loop"
+    },
+    {
+      "text": "length",
+      "start": 22.817,
+      "end": 23.097,
+      "beat": "loop"
+    },
+    {
+      "text": "math.",
+      "start": 23.137,
+      "end": 23.577,
+      "beat": "loop"
+    },
+    {
+      "text": "Which",
+      "start": 23.617,
+      "end": 23.817,
+      "beat": "loop"
+    },
+    {
+      "text": "frame",
+      "start": 23.857,
+      "end": 24.137,
+      "beat": "loop"
+    },
+    {
+      "text": "looked",
+      "start": 24.177,
+      "end": 24.457,
+      "beat": "loop"
+    },
+    {
+      "text": "most",
+      "start": 24.497,
+      "end": 24.637,
+      "beat": "loop"
+    },
+    {
+      "text": "impossible?",
+      "start": 24.657,
+      "end": 25.177,
+      "beat": "loop"
+    }
+  ]
+}

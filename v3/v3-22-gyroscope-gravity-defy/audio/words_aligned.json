@@ -1,0 +1,967 @@
+{
+  "text": "Your motionless wheel slams the table before one second. Wait, why does 3000 RPM hover flat? Balance an unspun gyroscope rim sideways on a sharp steel needle. Gravity flips it straight down. Now crank the rotor up to 3,000 RPM and set it on that same pinpoint. Gravity tries tipping the axle, yet spinning angular momentum redirects the twist 90 degrees. Instead of crashing, it orbits flat. What happens when friction slows it down?",
+  "wordCount": 77,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.746,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "motionless",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "wheel",
+          "start": 0.38,
+          "end": 0.85,
+          "beat": "hook"
+        },
+        {
+          "text": "slams",
+          "start": 0.86,
+          "end": 1.25,
+          "beat": "hook"
+        },
+        {
+          "text": "the",
+          "start": 1.26,
+          "end": 1.65,
+          "beat": "hook"
+        },
+        {
+          "text": "table",
+          "start": 1.66,
+          "end": 1.73,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 1.74,
+          "end": 2.05,
+          "beat": "hook"
+        },
+        {
+          "text": "one",
+          "start": 2.06,
+          "end": 2.37,
+          "beat": "hook"
+        },
+        {
+          "text": "second.",
+          "start": 2.38,
+          "end": 2.53,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 2.54,
+          "end": 3.01,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 3.02,
+          "end": 3.41,
+          "beat": "hook"
+        },
+        {
+          "text": "does",
+          "start": 3.42,
+          "end": 3.57,
+          "beat": "hook"
+        },
+        {
+          "text": "three",
+          "start": 3.58,
+          "end": 3.81,
+          "beat": "hook"
+        },
+        {
+          "text": "thousand",
+          "start": 3.82,
+          "end": 4.53,
+          "beat": "hook"
+        },
+        {
+          "text": "RPM",
+          "start": 4.54,
+          "end": 5.17,
+          "beat": "hook"
+        },
+        {
+          "text": "hover",
+          "start": 5.18,
+          "end": 5.41,
+          "beat": "hook"
+        },
+        {
+          "text": "flat?",
+          "start": 5.42,
+          "end": 5.78,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "drop_dead",
+      "start": 5.826,
+      "end": 11.154,
+      "words": [
+        {
+          "text": "Balance",
+          "start": 5.906,
+          "end": 6.266,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "an",
+          "start": 6.306,
+          "end": 6.376,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "unspun",
+          "start": 6.386,
+          "end": 6.826,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "gyroscope",
+          "start": 6.866,
+          "end": 7.656,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "rim",
+          "start": 7.666,
+          "end": 7.946,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "sideways",
+          "start": 7.986,
+          "end": 8.426,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "on",
+          "start": 8.466,
+          "end": 8.606,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "a",
+          "start": 8.626,
+          "end": 8.696,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "sharp",
+          "start": 8.706,
+          "end": 8.986,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "steel",
+          "start": 9.026,
+          "end": 9.226,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "needle.",
+          "start": 9.266,
+          "end": 9.706,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "Gravity",
+          "start": 9.746,
+          "end": 10.106,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "flips",
+          "start": 10.146,
+          "end": 10.456,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "it",
+          "start": 10.466,
+          "end": 10.536,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "straight",
+          "start": 10.546,
+          "end": 10.746,
+          "beat": "drop_dead"
+        },
+        {
+          "text": "down.",
+          "start": 10.786,
+          "end": 11.066,
+          "beat": "drop_dead"
+        }
+      ]
+    },
+    {
+      "id": "spin_up",
+      "start": 11.239,
+      "end": 15.334,
+      "words": [
+        {
+          "text": "Now",
+          "start": 11.239,
+          "end": 11.289,
+          "beat": "spin_up"
+        },
+        {
+          "text": "crank",
+          "start": 11.239,
+          "end": 11.469,
+          "beat": "spin_up"
+        },
+        {
+          "text": "the",
+          "start": 11.479,
+          "end": 11.789,
+          "beat": "spin_up"
+        },
+        {
+          "text": "rotor",
+          "start": 11.799,
+          "end": 11.869,
+          "beat": "spin_up"
+        },
+        {
+          "text": "up",
+          "start": 11.879,
+          "end": 12.189,
+          "beat": "spin_up"
+        },
+        {
+          "text": "to",
+          "start": 12.199,
+          "end": 12.349,
+          "beat": "spin_up"
+        },
+        {
+          "text": "three",
+          "start": 12.359,
+          "end": 12.509,
+          "beat": "spin_up"
+        },
+        {
+          "text": "thousand",
+          "start": 12.519,
+          "end": 13.149,
+          "beat": "spin_up"
+        },
+        {
+          "text": "RPM",
+          "start": 13.159,
+          "end": 13.949,
+          "beat": "spin_up"
+        },
+        {
+          "text": "and",
+          "start": 13.959,
+          "end": 14.029,
+          "beat": "spin_up"
+        },
+        {
+          "text": "set",
+          "start": 14.039,
+          "end": 14.189,
+          "beat": "spin_up"
+        },
+        {
+          "text": "it",
+          "start": 14.199,
+          "end": 14.349,
+          "beat": "spin_up"
+        },
+        {
+          "text": "on",
+          "start": 14.359,
+          "end": 14.429,
+          "beat": "spin_up"
+        },
+        {
+          "text": "that",
+          "start": 14.439,
+          "end": 14.509,
+          "beat": "spin_up"
+        },
+        {
+          "text": "same",
+          "start": 14.519,
+          "end": 14.749,
+          "beat": "spin_up"
+        },
+        {
+          "text": "pinpoint.",
+          "start": 14.759,
+          "end": 15.359,
+          "beat": "spin_up"
+        }
+      ]
+    },
+    {
+      "id": "precess",
+      "start": 15.419,
+      "end": 21.359,
+      "words": [
+        {
+          "text": "Gravity",
+          "start": 15.419,
+          "end": 15.469,
+          "beat": "precess"
+        },
+        {
+          "text": "tries",
+          "start": 15.419,
+          "end": 15.889,
+          "beat": "precess"
+        },
+        {
+          "text": "tipping",
+          "start": 15.899,
+          "end": 16.129,
+          "beat": "precess"
+        },
+        {
+          "text": "the",
+          "start": 16.139,
+          "end": 16.529,
+          "beat": "precess"
+        },
+        {
+          "text": "axle,",
+          "start": 16.539,
+          "end": 16.609,
+          "beat": "precess"
+        },
+        {
+          "text": "yet",
+          "start": 16.619,
+          "end": 17.089,
+          "beat": "precess"
+        },
+        {
+          "text": "spinning",
+          "start": 17.099,
+          "end": 17.329,
+          "beat": "precess"
+        },
+        {
+          "text": "angular",
+          "start": 17.339,
+          "end": 17.809,
+          "beat": "precess"
+        },
+        {
+          "text": "momentum",
+          "start": 17.819,
+          "end": 18.289,
+          "beat": "precess"
+        },
+        {
+          "text": "redirects",
+          "start": 18.299,
+          "end": 18.849,
+          "beat": "precess"
+        },
+        {
+          "text": "the",
+          "start": 18.859,
+          "end": 19.569,
+          "beat": "precess"
+        },
+        {
+          "text": "twist",
+          "start": 19.579,
+          "end": 19.649,
+          "beat": "precess"
+        },
+        {
+          "text": "ninety",
+          "start": 19.659,
+          "end": 20.049,
+          "beat": "precess"
+        },
+        {
+          "text": "degrees",
+          "start": 20.059,
+          "end": 20.369,
+          "beat": "precess"
+        },
+        {
+          "text": "sideways!",
+          "start": 20.379,
+          "end": 21.299,
+          "beat": "precess"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 21.444,
+      "end": 25.182,
+      "words": [
+        {
+          "text": "Instead",
+          "start": 21.444,
+          "end": 21.754,
+          "beat": "loop"
+        },
+        {
+          "text": "of",
+          "start": 21.764,
+          "end": 21.834,
+          "beat": "loop"
+        },
+        {
+          "text": "crashing,",
+          "start": 21.844,
+          "end": 22.314,
+          "beat": "loop"
+        },
+        {
+          "text": "it",
+          "start": 22.324,
+          "end": 22.464,
+          "beat": "loop"
+        },
+        {
+          "text": "orbits",
+          "start": 22.484,
+          "end": 22.924,
+          "beat": "loop"
+        },
+        {
+          "text": "flat.",
+          "start": 22.964,
+          "end": 23.324,
+          "beat": "loop"
+        },
+        {
+          "text": "What",
+          "start": 23.364,
+          "end": 23.594,
+          "beat": "loop"
+        },
+        {
+          "text": "happens",
+          "start": 23.604,
+          "end": 23.834,
+          "beat": "loop"
+        },
+        {
+          "text": "when",
+          "start": 23.844,
+          "end": 23.984,
+          "beat": "loop"
+        },
+        {
+          "text": "friction",
+          "start": 24.084,
+          "end": 24.364,
+          "beat": "loop"
+        },
+        {
+          "text": "slows",
+          "start": 24.404,
+          "end": 24.764,
+          "beat": "loop"
+        },
+        {
+          "text": "it",
+          "start": 24.804,
+          "end": 24.874,
+          "beat": "loop"
+        },
+        {
+          "text": "down?",
+          "start": 24.884,
+          "end": 25.084,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "motionless",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "wheel",
+      "start": 0.38,
+      "end": 0.85,
+      "beat": "hook"
+    },
+    {
+      "text": "slams",
+      "start": 0.86,
+      "end": 1.25,
+      "beat": "hook"
+    },
+    {
+      "text": "the",
+      "start": 1.26,
+      "end": 1.65,
+      "beat": "hook"
+    },
+    {
+      "text": "table",
+      "start": 1.66,
+      "end": 1.73,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 1.74,
+      "end": 2.05,
+      "beat": "hook"
+    },
+    {
+      "text": "one",
+      "start": 2.06,
+      "end": 2.37,
+      "beat": "hook"
+    },
+    {
+      "text": "second.",
+      "start": 2.38,
+      "end": 2.53,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 2.54,
+      "end": 3.01,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 3.02,
+      "end": 3.41,
+      "beat": "hook"
+    },
+    {
+      "text": "does",
+      "start": 3.42,
+      "end": 3.57,
+      "beat": "hook"
+    },
+    {
+      "text": "three",
+      "start": 3.58,
+      "end": 3.81,
+      "beat": "hook"
+    },
+    {
+      "text": "thousand",
+      "start": 3.82,
+      "end": 4.53,
+      "beat": "hook"
+    },
+    {
+      "text": "RPM",
+      "start": 4.54,
+      "end": 5.17,
+      "beat": "hook"
+    },
+    {
+      "text": "hover",
+      "start": 5.18,
+      "end": 5.41,
+      "beat": "hook"
+    },
+    {
+      "text": "flat?",
+      "start": 5.42,
+      "end": 5.78,
+      "beat": "hook"
+    },
+    {
+      "text": "Balance",
+      "start": 5.906,
+      "end": 6.266,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "an",
+      "start": 6.306,
+      "end": 6.376,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "unspun",
+      "start": 6.386,
+      "end": 6.826,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "gyroscope",
+      "start": 6.866,
+      "end": 7.656,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "rim",
+      "start": 7.666,
+      "end": 7.946,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "sideways",
+      "start": 7.986,
+      "end": 8.426,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "on",
+      "start": 8.466,
+      "end": 8.606,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "a",
+      "start": 8.626,
+      "end": 8.696,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "sharp",
+      "start": 8.706,
+      "end": 8.986,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "steel",
+      "start": 9.026,
+      "end": 9.226,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "needle.",
+      "start": 9.266,
+      "end": 9.706,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "Gravity",
+      "start": 9.746,
+      "end": 10.106,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "flips",
+      "start": 10.146,
+      "end": 10.456,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "it",
+      "start": 10.466,
+      "end": 10.536,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "straight",
+      "start": 10.546,
+      "end": 10.746,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "down.",
+      "start": 10.786,
+      "end": 11.066,
+      "beat": "drop_dead"
+    },
+    {
+      "text": "Now",
+      "start": 11.239,
+      "end": 11.289,
+      "beat": "spin_up"
+    },
+    {
+      "text": "crank",
+      "start": 11.239,
+      "end": 11.469,
+      "beat": "spin_up"
+    },
+    {
+      "text": "the",
+      "start": 11.479,
+      "end": 11.789,
+      "beat": "spin_up"
+    },
+    {
+      "text": "rotor",
+      "start": 11.799,
+      "end": 11.869,
+      "beat": "spin_up"
+    },
+    {
+      "text": "up",
+      "start": 11.879,
+      "end": 12.189,
+      "beat": "spin_up"
+    },
+    {
+      "text": "to",
+      "start": 12.199,
+      "end": 12.349,
+      "beat": "spin_up"
+    },
+    {
+      "text": "three",
+      "start": 12.359,
+      "end": 12.509,
+      "beat": "spin_up"
+    },
+    {
+      "text": "thousand",
+      "start": 12.519,
+      "end": 13.149,
+      "beat": "spin_up"
+    },
+    {
+      "text": "RPM",
+      "start": 13.159,
+      "end": 13.949,
+      "beat": "spin_up"
+    },
+    {
+      "text": "and",
+      "start": 13.959,
+      "end": 14.029,
+      "beat": "spin_up"
+    },
+    {
+      "text": "set",
+      "start": 14.039,
+      "end": 14.189,
+      "beat": "spin_up"
+    },
+    {
+      "text": "it",
+      "start": 14.199,
+      "end": 14.349,
+      "beat": "spin_up"
+    },
+    {
+      "text": "on",
+      "start": 14.359,
+      "end": 14.429,
+      "beat": "spin_up"
+    },
+    {
+      "text": "that",
+      "start": 14.439,
+      "end": 14.509,
+      "beat": "spin_up"
+    },
+    {
+      "text": "same",
+      "start": 14.519,
+      "end": 14.749,
+      "beat": "spin_up"
+    },
+    {
+      "text": "pinpoint.",
+      "start": 14.759,
+      "end": 15.359,
+      "beat": "spin_up"
+    },
+    {
+      "text": "Gravity",
+      "start": 15.419,
+      "end": 15.469,
+      "beat": "precess"
+    },
+    {
+      "text": "tries",
+      "start": 15.419,
+      "end": 15.889,
+      "beat": "precess"
+    },
+    {
+      "text": "tipping",
+      "start": 15.899,
+      "end": 16.129,
+      "beat": "precess"
+    },
+    {
+      "text": "the",
+      "start": 16.139,
+      "end": 16.529,
+      "beat": "precess"
+    },
+    {
+      "text": "axle,",
+      "start": 16.539,
+      "end": 16.609,
+      "beat": "precess"
+    },
+    {
+      "text": "yet",
+      "start": 16.619,
+      "end": 17.089,
+      "beat": "precess"
+    },
+    {
+      "text": "spinning",
+      "start": 17.099,
+      "end": 17.329,
+      "beat": "precess"
+    },
+    {
+      "text": "angular",
+      "start": 17.339,
+      "end": 17.809,
+      "beat": "precess"
+    },
+    {
+      "text": "momentum",
+      "start": 17.819,
+      "end": 18.289,
+      "beat": "precess"
+    },
+    {
+      "text": "redirects",
+      "start": 18.299,
+      "end": 18.849,
+      "beat": "precess"
+    },
+    {
+      "text": "the",
+      "start": 18.859,
+      "end": 19.569,
+      "beat": "precess"
+    },
+    {
+      "text": "twist",
+      "start": 19.579,
+      "end": 19.649,
+      "beat": "precess"
+    },
+    {
+      "text": "ninety",
+      "start": 19.659,
+      "end": 20.049,
+      "beat": "precess"
+    },
+    {
+      "text": "degrees",
+      "start": 20.059,
+      "end": 20.369,
+      "beat": "precess"
+    },
+    {
+      "text": "sideways!",
+      "start": 20.379,
+      "end": 21.299,
+      "beat": "precess"
+    },
+    {
+      "text": "Instead",
+      "start": 21.444,
+      "end": 21.754,
+      "beat": "loop"
+    },
+    {
+      "text": "of",
+      "start": 21.764,
+      "end": 21.834,
+      "beat": "loop"
+    },
+    {
+      "text": "crashing,",
+      "start": 21.844,
+      "end": 22.314,
+      "beat": "loop"
+    },
+    {
+      "text": "it",
+      "start": 22.324,
+      "end": 22.464,
+      "beat": "loop"
+    },
+    {
+      "text": "orbits",
+      "start": 22.484,
+      "end": 22.924,
+      "beat": "loop"
+    },
+    {
+      "text": "flat.",
+      "start": 22.964,
+      "end": 23.324,
+      "beat": "loop"
+    },
+    {
+      "text": "What",
+      "start": 23.364,
+      "end": 23.594,
+      "beat": "loop"
+    },
+    {
+      "text": "happens",
+      "start": 23.604,
+      "end": 23.834,
+      "beat": "loop"
+    },
+    {
+      "text": "when",
+      "start": 23.844,
+      "end": 23.984,
+      "beat": "loop"
+    },
+    {
+      "text": "friction",
+      "start": 24.084,
+      "end": 24.364,
+      "beat": "loop"
+    },
+    {
+      "text": "slows",
+      "start": 24.404,
+      "end": 24.764,
+      "beat": "loop"
+    },
+    {
+      "text": "it",
+      "start": 24.804,
+      "end": 24.874,
+      "beat": "loop"
+    },
+    {
+      "text": "down?",
+      "start": 24.884,
+      "end": 25.084,
+      "beat": "loop"
+    }
+  ]
+}

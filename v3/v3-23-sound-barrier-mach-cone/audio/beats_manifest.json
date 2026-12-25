@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 24.074,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your ears miss 1,235 km/h jets before 2 seconds\u2014wait, why do waves stack in cones?",
+      "spoken": "Your ears miss twelve thirty five jets before two seconds. Wait, why do waves stack in cones?",
+      "wav": "v3\\v3-23-sound-barrier-mach-cone\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.229,
+      "dur": 5.089
+    },
+    {
+      "id": "subsonic",
+      "text": "Cruise at Mach zero point seven. Pressure spheres ripple peacefully ahead of your nose cone.",
+      "spoken": "Cruise at Mach zero point seven. Pressure spheres ripple peacefully ahead of your nose cone.",
+      "wav": "v3\\v3-23-sound-barrier-mach-cone\\audio\\clips\\beat_01.wav",
+      "start": 5.309,
+      "end": 9.858,
+      "dur": 4.548
+    },
+    {
+      "id": "mach_one",
+      "text": "Push straight to Mach one. New ripples cannot escape ahead\u2014all waves stack onto one razor barrier!",
+      "spoken": "Push straight to Mach one. New ripples cannot escape ahead. All waves stack onto one razor barrier!",
+      "wav": "v3\\v3-23-sound-barrier-mach-cone\\audio\\clips\\beat_02.wav",
+      "start": 9.943,
+      "end": 14.843,
+      "dur": 4.901
+    },
+    {
+      "id": "supersonic",
+      "text": "Punch past Mach one point six. Quiet precedes your jet before trailing shock cones slam ears!",
+      "spoken": "Punch past Mach one point six. Quiet precedes your jet before trailing shock cones slam ears!",
+      "wav": "v3\\v3-23-sound-barrier-mach-cone\\audio\\clips\\beat_03.wav",
+      "start": 14.928,
+      "end": 20.092,
+      "dur": 5.164
+    },
+    {
+      "id": "loop",
+      "text": "Two booms hit the ground\u2014flying twice sound speed, do you hear your own engine?",
+      "spoken": "Two booms hit the ground. Flying faster than sound, do you hear your own engine?",
+      "wav": "v3\\v3-23-sound-barrier-mach-cone\\audio\\clips\\beat_04.wav",
+      "start": 20.177,
+      "end": 23.964,
+      "dur": 3.787
+    }
+  ]
+}

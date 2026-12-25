@@ -1,0 +1,41 @@
+{
+  "slug": "v3-16-bernoulli-ball-levitation",
+  "engine": "v3",
+  "title": "45-Deg Jet FLOATS a Sphere! #shorts",
+  "thumb": "CURVED AIR LOCK",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 134,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your ball drops off a 45-degree jet before 2 seconds\u2014wait, why does this sphere hover tilted?",
+      "spoken": "Your ball drops off a forty five degree jet before two seconds. Wait, why does this sphere hover tilted?",
+      "gap_ms": 80
+    },
+    {
+      "id": "vertical",
+      "text": "Blast high-speed air upward around a lightweight sphere. Fast airflow hugs curved plastic walls.",
+      "spoken": "Blast high speed air upward around a lightweight sphere. Fast airflow hugs curved plastic walls.",
+      "gap_ms": 85
+    },
+    {
+      "id": "tilt_45",
+      "text": "Now tilt the entire blower forty-five degrees sideways. Gravity pulls down, yet airflow bends downward underneath.",
+      "spoken": "Now tilt the entire blower forty five degrees sideways. Gravity pulls down, yet airflow bends downward underneath.",
+      "gap_ms": 85
+    },
+    {
+      "id": "coanda_lock",
+      "text": "Diverting fast air down creates pure upward reaction lift, locking the sphere suspended mid-air!",
+      "spoken": "Diverting fast air down creates pure upward reaction lift, locking the sphere suspended mid air!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Swap the sphere for a flat brick\u2014does the brick still float at forty-five degrees?",
+      "spoken": "Swap the sphere for a flat brick. Does the brick still float at forty five degrees?",
+      "gap_ms": 110
+    }
+  ]
+}

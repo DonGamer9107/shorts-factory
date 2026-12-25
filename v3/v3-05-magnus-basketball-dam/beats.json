@@ -1,0 +1,41 @@
+{
+  "slug": "v3-05-magnus-basketball-dam",
+  "engine": "v3",
+  "title": "120m Dam Spin: Ball FLIES Away! #shorts",
+  "thumb": "MAGNUS FLIGHT!",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 138,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your gut fails this 120-meter dam drop bet before 2 seconds\u2014wait, why does tiny spin fly?",
+      "spoken": "Your gut fails this one hundred twenty meter dam drop bet before two seconds. Wait, why does tiny spin fly?",
+      "gap_ms": 80
+    },
+    {
+      "id": "drop_plain",
+      "text": "Drop an ordinary basketball straight down. Gravity pulls it cleanly into the dam base below.",
+      "spoken": "Drop an ordinary basketball straight down. Gravity pulls it cleanly into the dam base below.",
+      "gap_ms": 85
+    },
+    {
+      "id": "spin_reveal",
+      "text": "Now flick crisp backspin at release. Spinning seams drag air backward, kicking forward pressure upward.",
+      "spoken": "Now flick crisp backspin at release. Spinning seams drag air backward, kicking forward pressure upward.",
+      "gap_ms": 85
+    },
+    {
+      "id": "flight",
+      "text": "Watch it curve forty meters horizontally past the concrete wall like a flying saucer.",
+      "spoken": "Watch it curve forty meters horizontally past the concrete wall like a flying saucer.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Soccer pros bend free kicks the exact same way\u2014front spin or backspin flies farther?",
+      "spoken": "Soccer pros bend free kicks the exact same way. Front spin or backspin flies farther?",
+      "gap_ms": 110
+    }
+  ]
+}

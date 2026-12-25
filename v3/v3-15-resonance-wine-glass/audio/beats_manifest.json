@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 26.663,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your loudest shout fails on crystal before 2 seconds\u2014wait, why does 556 Hz tear it apart?",
+      "spoken": "Your loudest shout fails on crystal before two seconds. Wait, why does five fifty six hertz tear it apart?",
+      "wav": "v3\\v3-15-resonance-wine-glass\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.81,
+      "dur": 5.67
+    },
+    {
+      "id": "off_pitch",
+      "text": "Blast four hundred hertz waves straight across crisp lead crystal. Pressure pulses miss natural timing.",
+      "spoken": "Blast four hundred hertz waves straight across crisp lead crystal. Pressure pulses miss natural timing.",
+      "wav": "v3\\v3-15-resonance-wine-glass\\audio\\clips\\beat_01.wav",
+      "start": 5.89,
+      "end": 11.007,
+      "dur": 5.117
+    },
+    {
+      "id": "tune_in",
+      "text": "Now sweep the dial straight to five fifty-six hertz. Every crest pushes in phase with rim flex.",
+      "spoken": "Now sweep the dial straight to five fifty six hertz. Every crest pushes in phase with rim flex.",
+      "wav": "v3\\v3-15-resonance-wine-glass\\audio\\clips\\beat_02.wav",
+      "start": 11.092,
+      "end": 16.412,
+      "dur": 5.319
+    },
+    {
+      "id": "shatter",
+      "text": "Ellipse wobbles double every millisecond until crystal walls exceed elastic bend and burst outward!",
+      "spoken": "Ellipse wobbles double every millisecond until crystal walls exceed elastic bend and burst outward!",
+      "wav": "v3\\v3-15-resonance-wine-glass\\audio\\clips\\beat_03.wav",
+      "start": 16.497,
+      "end": 21.991,
+      "dur": 5.494
+    },
+    {
+      "id": "loop",
+      "text": "Same speaker power, dead-on timing\u2014why does adding water immediately save the glass?",
+      "spoken": "Same speaker power, dead on timing. Why does adding water immediately save the glass?",
+      "wav": "v3\\v3-15-resonance-wine-glass\\audio\\clips\\beat_04.wav",
+      "start": 22.076,
+      "end": 26.553,
+      "dur": 4.477
+    }
+  ]
+}

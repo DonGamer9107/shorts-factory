@@ -1,0 +1,943 @@
+{
+  "text": "Your eyes fail this one burn space chase bet before two seconds. Wait, why do rockets break? fire thrusters forward straight toward the space station ahead. Extra energy boosts you into a higher orbit. Higher orbits move physically slower, so speeding up actually drops you farther behind. Now fire retro breaks backward. You dip lower, move faster, and climb right up to dock. Every space capsule docks backward. Would you have hit forward thrust first?",
+  "wordCount": 75,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.051,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.22,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.38,
+          "end": 0.61,
+          "beat": "hook"
+        },
+        {
+          "text": "fail",
+          "start": 0.62,
+          "end": 0.82,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 0.94,
+          "end": 1.08,
+          "beat": "hook"
+        },
+        {
+          "text": "one",
+          "start": 1.1,
+          "end": 1.24,
+          "beat": "hook"
+        },
+        {
+          "text": "burn",
+          "start": 1.26,
+          "end": 1.54,
+          "beat": "hook"
+        },
+        {
+          "text": "space",
+          "start": 1.74,
+          "end": 1.94,
+          "beat": "hook"
+        },
+        {
+          "text": "chase",
+          "start": 2.06,
+          "end": 2.34,
+          "beat": "hook"
+        },
+        {
+          "text": "bet",
+          "start": 2.38,
+          "end": 2.52,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.78,
+          "end": 3.01,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 3.02,
+          "end": 3.16,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.18,
+          "end": 3.46,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.66,
+          "end": 3.94,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 3.98,
+          "end": 4.13,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 4.14,
+          "end": 4.28,
+          "beat": "hook"
+        },
+        {
+          "text": "rockets",
+          "start": 4.3,
+          "end": 4.58,
+          "beat": "hook"
+        },
+        {
+          "text": "brake?",
+          "start": 4.62,
+          "end": 4.98,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "boost_wrong",
+      "start": 5.131,
+      "end": 10.572,
+      "words": [
+        {
+          "text": "Fire",
+          "start": 5.211,
+          "end": 5.491,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "thrusters",
+          "start": 5.531,
+          "end": 5.971,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "forward",
+          "start": 6.011,
+          "end": 6.371,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "straight",
+          "start": 6.491,
+          "end": 6.771,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "toward",
+          "start": 6.811,
+          "end": 7.011,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "the",
+          "start": 7.051,
+          "end": 7.121,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "space",
+          "start": 7.131,
+          "end": 7.411,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "station",
+          "start": 7.451,
+          "end": 7.731,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "ahead.",
+          "start": 7.771,
+          "end": 8.211,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "Extra",
+          "start": 8.331,
+          "end": 8.611,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "energy",
+          "start": 8.651,
+          "end": 8.931,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "boosts",
+          "start": 8.971,
+          "end": 9.361,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "you",
+          "start": 9.371,
+          "end": 9.511,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "into",
+          "start": 9.531,
+          "end": 9.671,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "a",
+          "start": 9.691,
+          "end": 9.761,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "higher",
+          "start": 9.771,
+          "end": 10.051,
+          "beat": "boost_wrong"
+        },
+        {
+          "text": "orbit.",
+          "start": 10.091,
+          "end": 10.531,
+          "beat": "boost_wrong"
+        }
+      ]
+    },
+    {
+      "id": "higher_slower",
+      "start": 10.657,
+      "end": 14.973,
+      "words": [
+        {
+          "text": "Higher",
+          "start": 10.657,
+          "end": 11.017,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "orbits",
+          "start": 11.057,
+          "end": 11.417,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "move",
+          "start": 11.457,
+          "end": 11.657,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "physically",
+          "start": 11.697,
+          "end": 12.087,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "slower,",
+          "start": 12.097,
+          "end": 12.567,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "so",
+          "start": 12.577,
+          "end": 12.717,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "speeding",
+          "start": 12.817,
+          "end": 13.207,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "up",
+          "start": 13.217,
+          "end": 13.357,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "actually",
+          "start": 13.457,
+          "end": 13.687,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "drops",
+          "start": 13.697,
+          "end": 14.057,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "you",
+          "start": 14.097,
+          "end": 14.237,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "farther",
+          "start": 14.257,
+          "end": 14.567,
+          "beat": "higher_slower"
+        },
+        {
+          "text": "behind!",
+          "start": 14.577,
+          "end": 14.937,
+          "beat": "higher_slower"
+        }
+      ]
+    },
+    {
+      "id": "brake_catch",
+      "start": 15.058,
+      "end": 19.555,
+      "words": [
+        {
+          "text": "Now",
+          "start": 15.058,
+          "end": 15.258,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "fire",
+          "start": 15.298,
+          "end": 15.578,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "retro",
+          "start": 15.618,
+          "end": 16.058,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "brakes",
+          "start": 16.098,
+          "end": 16.298,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "backward.",
+          "start": 16.338,
+          "end": 16.778,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "You",
+          "start": 16.818,
+          "end": 16.958,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "dip",
+          "start": 16.978,
+          "end": 17.178,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "lower,",
+          "start": 17.218,
+          "end": 17.658,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "move",
+          "start": 17.698,
+          "end": 17.898,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "faster,",
+          "start": 17.938,
+          "end": 18.248,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "and",
+          "start": 18.258,
+          "end": 18.398,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "climb",
+          "start": 18.418,
+          "end": 18.698,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "right",
+          "start": 18.738,
+          "end": 18.878,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "up",
+          "start": 18.898,
+          "end": 18.968,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "to",
+          "start": 18.978,
+          "end": 19.118,
+          "beat": "brake_catch"
+        },
+        {
+          "text": "dock.",
+          "start": 19.138,
+          "end": 19.578,
+          "beat": "brake_catch"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 19.64,
+      "end": 23.227,
+      "words": [
+        {
+          "text": "Every",
+          "start": 19.72,
+          "end": 19.95,
+          "beat": "loop"
+        },
+        {
+          "text": "space",
+          "start": 19.96,
+          "end": 20.16,
+          "beat": "loop"
+        },
+        {
+          "text": "capsule",
+          "start": 20.2,
+          "end": 20.64,
+          "beat": "loop"
+        },
+        {
+          "text": "docks",
+          "start": 20.68,
+          "end": 20.96,
+          "beat": "loop"
+        },
+        {
+          "text": "backward.",
+          "start": 21.08,
+          "end": 21.52,
+          "beat": "loop"
+        },
+        {
+          "text": "Would",
+          "start": 21.56,
+          "end": 21.71,
+          "beat": "loop"
+        },
+        {
+          "text": "you",
+          "start": 21.72,
+          "end": 21.79,
+          "beat": "loop"
+        },
+        {
+          "text": "have",
+          "start": 21.8,
+          "end": 21.94,
+          "beat": "loop"
+        },
+        {
+          "text": "hit",
+          "start": 21.96,
+          "end": 22.1,
+          "beat": "loop"
+        },
+        {
+          "text": "forward",
+          "start": 22.2,
+          "end": 22.48,
+          "beat": "loop"
+        },
+        {
+          "text": "thrust",
+          "start": 22.52,
+          "end": 22.88,
+          "beat": "loop"
+        },
+        {
+          "text": "first?",
+          "start": 22.92,
+          "end": 23.12,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.22,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.38,
+      "end": 0.61,
+      "beat": "hook"
+    },
+    {
+      "text": "fail",
+      "start": 0.62,
+      "end": 0.82,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 0.94,
+      "end": 1.08,
+      "beat": "hook"
+    },
+    {
+      "text": "one",
+      "start": 1.1,
+      "end": 1.24,
+      "beat": "hook"
+    },
+    {
+      "text": "burn",
+      "start": 1.26,
+      "end": 1.54,
+      "beat": "hook"
+    },
+    {
+      "text": "space",
+      "start": 1.74,
+      "end": 1.94,
+      "beat": "hook"
+    },
+    {
+      "text": "chase",
+      "start": 2.06,
+      "end": 2.34,
+      "beat": "hook"
+    },
+    {
+      "text": "bet",
+      "start": 2.38,
+      "end": 2.52,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.78,
+      "end": 3.01,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 3.02,
+      "end": 3.16,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.18,
+      "end": 3.46,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.66,
+      "end": 3.94,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 3.98,
+      "end": 4.13,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 4.14,
+      "end": 4.28,
+      "beat": "hook"
+    },
+    {
+      "text": "rockets",
+      "start": 4.3,
+      "end": 4.58,
+      "beat": "hook"
+    },
+    {
+      "text": "brake?",
+      "start": 4.62,
+      "end": 4.98,
+      "beat": "hook"
+    },
+    {
+      "text": "Fire",
+      "start": 5.211,
+      "end": 5.491,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "thrusters",
+      "start": 5.531,
+      "end": 5.971,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "forward",
+      "start": 6.011,
+      "end": 6.371,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "straight",
+      "start": 6.491,
+      "end": 6.771,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "toward",
+      "start": 6.811,
+      "end": 7.011,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "the",
+      "start": 7.051,
+      "end": 7.121,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "space",
+      "start": 7.131,
+      "end": 7.411,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "station",
+      "start": 7.451,
+      "end": 7.731,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "ahead.",
+      "start": 7.771,
+      "end": 8.211,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "Extra",
+      "start": 8.331,
+      "end": 8.611,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "energy",
+      "start": 8.651,
+      "end": 8.931,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "boosts",
+      "start": 8.971,
+      "end": 9.361,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "you",
+      "start": 9.371,
+      "end": 9.511,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "into",
+      "start": 9.531,
+      "end": 9.671,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "a",
+      "start": 9.691,
+      "end": 9.761,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "higher",
+      "start": 9.771,
+      "end": 10.051,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "orbit.",
+      "start": 10.091,
+      "end": 10.531,
+      "beat": "boost_wrong"
+    },
+    {
+      "text": "Higher",
+      "start": 10.657,
+      "end": 11.017,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "orbits",
+      "start": 11.057,
+      "end": 11.417,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "move",
+      "start": 11.457,
+      "end": 11.657,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "physically",
+      "start": 11.697,
+      "end": 12.087,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "slower,",
+      "start": 12.097,
+      "end": 12.567,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "so",
+      "start": 12.577,
+      "end": 12.717,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "speeding",
+      "start": 12.817,
+      "end": 13.207,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "up",
+      "start": 13.217,
+      "end": 13.357,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "actually",
+      "start": 13.457,
+      "end": 13.687,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "drops",
+      "start": 13.697,
+      "end": 14.057,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "you",
+      "start": 14.097,
+      "end": 14.237,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "farther",
+      "start": 14.257,
+      "end": 14.567,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "behind!",
+      "start": 14.577,
+      "end": 14.937,
+      "beat": "higher_slower"
+    },
+    {
+      "text": "Now",
+      "start": 15.058,
+      "end": 15.258,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "fire",
+      "start": 15.298,
+      "end": 15.578,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "retro",
+      "start": 15.618,
+      "end": 16.058,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "brakes",
+      "start": 16.098,
+      "end": 16.298,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "backward.",
+      "start": 16.338,
+      "end": 16.778,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "You",
+      "start": 16.818,
+      "end": 16.958,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "dip",
+      "start": 16.978,
+      "end": 17.178,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "lower,",
+      "start": 17.218,
+      "end": 17.658,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "move",
+      "start": 17.698,
+      "end": 17.898,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "faster,",
+      "start": 17.938,
+      "end": 18.248,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "and",
+      "start": 18.258,
+      "end": 18.398,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "climb",
+      "start": 18.418,
+      "end": 18.698,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "right",
+      "start": 18.738,
+      "end": 18.878,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "up",
+      "start": 18.898,
+      "end": 18.968,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "to",
+      "start": 18.978,
+      "end": 19.118,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "dock.",
+      "start": 19.138,
+      "end": 19.578,
+      "beat": "brake_catch"
+    },
+    {
+      "text": "Every",
+      "start": 19.72,
+      "end": 19.95,
+      "beat": "loop"
+    },
+    {
+      "text": "space",
+      "start": 19.96,
+      "end": 20.16,
+      "beat": "loop"
+    },
+    {
+      "text": "capsule",
+      "start": 20.2,
+      "end": 20.64,
+      "beat": "loop"
+    },
+    {
+      "text": "docks",
+      "start": 20.68,
+      "end": 20.96,
+      "beat": "loop"
+    },
+    {
+      "text": "backward.",
+      "start": 21.08,
+      "end": 21.52,
+      "beat": "loop"
+    },
+    {
+      "text": "Would",
+      "start": 21.56,
+      "end": 21.71,
+      "beat": "loop"
+    },
+    {
+      "text": "you",
+      "start": 21.72,
+      "end": 21.79,
+      "beat": "loop"
+    },
+    {
+      "text": "have",
+      "start": 21.8,
+      "end": 21.94,
+      "beat": "loop"
+    },
+    {
+      "text": "hit",
+      "start": 21.96,
+      "end": 22.1,
+      "beat": "loop"
+    },
+    {
+      "text": "forward",
+      "start": 22.2,
+      "end": 22.48,
+      "beat": "loop"
+    },
+    {
+      "text": "thrust",
+      "start": 22.52,
+      "end": 22.88,
+      "beat": "loop"
+    },
+    {
+      "text": "first?",
+      "start": 22.92,
+      "end": 23.12,
+      "beat": "loop"
+    }
+  ]
+}

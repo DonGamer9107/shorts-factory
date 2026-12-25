@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 24.65,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes swear 5 liters of water froze solid before 2 seconds\u2014wait, why look motionless?",
+      "spoken": "Your eyes swear five liters of water froze solid before two seconds. Wait, why look motionless?",
+      "wav": "v3\\v3-18-laminar-vs-turbulent\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.217,
+      "dur": 5.077
+    },
+    {
+      "id": "laminar",
+      "text": "Tape a square across a calm rubber balloon and poke cleanly inside. Smooth layers glide silently.",
+      "spoken": "Tape a square across a calm rubber balloon and poke cleanly inside. Smooth layers glide silently.",
+      "wav": "v3\\v3-18-laminar-vs-turbulent\\audio\\clips\\beat_01.wav",
+      "start": 5.297,
+      "end": 10.538,
+      "dur": 5.241
+    },
+    {
+      "id": "layers",
+      "text": "Every water sheet travels along the exact same parallel path with zero cross-mixing eddies.",
+      "spoken": "Every water sheet travels along the exact same parallel path with zero cross mixing eddies.",
+      "wav": "v3\\v3-18-laminar-vs-turbulent\\audio\\clips\\beat_02.wav",
+      "start": 10.623,
+      "end": 15.363,
+      "dur": 4.74
+    },
+    {
+      "id": "flick",
+      "text": "Now tap the nozzle tip once. Parallel layers shatter instantly into roaring, churning silver chaos!",
+      "spoken": "Now tap the nozzle tip once. Parallel layers shatter instantly into roaring, churning silver chaos!",
+      "wav": "v3\\v3-18-laminar-vs-turbulent\\audio\\clips\\beat_03.wav",
+      "start": 15.448,
+      "end": 20.968,
+      "dur": 5.52
+    },
+    {
+      "id": "loop",
+      "text": "Notice no camera shutter trick\u2014did frame one look solid glass to you?",
+      "spoken": "Notice no camera shutter trick. Did frame one look solid glass to you?",
+      "wav": "v3\\v3-18-laminar-vs-turbulent\\audio\\clips\\beat_04.wav",
+      "start": 21.053,
+      "end": 24.54,
+      "dur": 3.486
+    }
+  ]
+}

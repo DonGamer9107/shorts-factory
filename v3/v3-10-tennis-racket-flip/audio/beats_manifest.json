@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 25.894,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes reject this 180-degree zero-G flip before 2 seconds\u2014why does solid metal reverse mid-air?",
+      "spoken": "Your eyes reject this hundred eighty degree zero G flip before two seconds. Why does solid metal reverse mid air?",
+      "wav": "v3\\v3-10-tennis-racket-flip\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 6.519,
+      "dur": 6.379
+    },
+    {
+      "id": "spin_axes",
+      "text": "Spin a steel T-handle in zero gravity. Short axis stays steady; long axis spins smooth.",
+      "spoken": "Spin a steel T handle in zero gravity. Short axis stays steady. Long axis spins smooth.",
+      "wav": "v3\\v3-10-tennis-racket-flip\\audio\\clips\\beat_01.wav",
+      "start": 6.599,
+      "end": 11.624,
+      "dur": 5.025
+    },
+    {
+      "id": "middle_axis",
+      "text": "Now twist the middle wing nut axis. Tiny wobble forces grow exponentially every quarter turn.",
+      "spoken": "Now twist the middle wing nut axis. Tiny wobble forces grow exponentially every quarter turn.",
+      "wav": "v3\\v3-10-tennis-racket-flip\\audio\\clips\\beat_02.wav",
+      "start": 11.709,
+      "end": 17.164,
+      "dur": 5.455
+    },
+    {
+      "id": "snap_flip",
+      "text": "With zero external torque, it snaps upside down, locks briefly, and flips endlessly!",
+      "spoken": "With zero external torque, it snaps upside down, locks briefly, and flips endlessly!",
+      "wav": "v3\\v3-10-tennis-racket-flip\\audio\\clips\\beat_03.wav",
+      "start": 17.249,
+      "end": 21.896,
+      "dur": 4.647
+    },
+    {
+      "id": "loop",
+      "text": "Test this with a flat phone over your bed\u2014why does it never flip around the screen?",
+      "spoken": "Test this with a flat phone over your bed. Why does it never flip around the screen?",
+      "wav": "v3\\v3-10-tennis-racket-flip\\audio\\clips\\beat_04.wav",
+      "start": 21.981,
+      "end": 25.784,
+      "dur": 3.803
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 25.398,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose track of 15 swings before 2 seconds\u2014wait, why do they snap back aligned?",
+      "spoken": "Your eyes lose track of fifteen swings before two seconds. Wait, why do they snap back aligned?",
+      "wav": "v3\\v3-11-pendulum-wave-sync\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.061,
+      "dur": 4.921
+    },
+    {
+      "id": "release",
+      "text": "Hold fifteen glowing spheres behind one laser bar. Each wire gets slightly shorter step by step.",
+      "spoken": "Hold fifteen glowing spheres behind one laser bar. Each wire gets slightly shorter step by step.",
+      "wav": "v3\\v3-11-pendulum-wave-sync\\audio\\clips\\beat_01.wav",
+      "start": 5.141,
+      "end": 10.491,
+      "dur": 5.35
+    },
+    {
+      "id": "snake",
+      "text": "Release together. Faster short pendulums race ahead, carving smooth ocean snakes in mid-air.",
+      "spoken": "Release together. Faster short pendulums race ahead, carving smooth ocean snakes in mid air.",
+      "wav": "v3\\v3-11-pendulum-wave-sync\\audio\\clips\\beat_02.wav",
+      "start": 10.576,
+      "end": 15.555,
+      "dur": 4.979
+    },
+    {
+      "id": "helices",
+      "text": "Halfway through, they split into opposing twin helices before snapping back into one razor line!",
+      "spoken": "Halfway through, they split into opposing twin helices before snapping back into one razor line!",
+      "wav": "v3\\v3-11-pendulum-wave-sync\\audio\\clips\\beat_03.wav",
+      "start": 15.64,
+      "end": 20.572,
+      "dur": 4.933
+    },
+    {
+      "id": "loop",
+      "text": "Zero magnets or motors\u2014only wire length math. Which frame looked most impossible?",
+      "spoken": "Zero magnets or motors, only wire length math. Which frame looked most impossible?",
+      "wav": "v3\\v3-11-pendulum-wave-sync\\audio\\clips\\beat_04.wav",
+      "start": 20.657,
+      "end": 25.288,
+      "dur": 4.631
+    }
+  ]
+}

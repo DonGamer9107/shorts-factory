@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 23.788,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose $100 on this 6-brick bet before 2 seconds\u2014wait, why don't they fall off?",
+      "spoken": "Your eyes lose one hundred dollars on this six brick bet before two seconds. Wait, why don't they fall off?",
+      "wav": "v3\\v3-04-cantilever-block-overhang\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.388,
+      "dur": 5.248
+    },
+    {
+      "id": "setup",
+      "text": "Slide block one cleanly half over the edge, then stack five more underneath step by step.",
+      "spoken": "Slide block one cleanly half over the edge, then stack five more underneath step by step.",
+      "wav": "v3\\v3-04-cantilever-block-overhang\\audio\\clips\\beat_01.wav",
+      "start": 5.468,
+      "end": 10.142,
+      "dur": 4.673
+    },
+    {
+      "id": "xray",
+      "text": "Turn on the X-ray center line. Every joint stays balanced right behind the cliff edge below.",
+      "spoken": "Turn on the X ray center line. Every joint stays balanced right behind the cliff edge below.",
+      "wav": "v3\\v3-04-cantilever-block-overhang\\audio\\clips\\beat_02.wav",
+      "start": 10.227,
+      "end": 15.106,
+      "dur": 4.879
+    },
+    {
+      "id": "payoff",
+      "text": "By brick six, the top block floats 100 percent past the cliff with zero glue holding it.",
+      "spoken": "By brick six, the top block floats one hundred percent past the cliff with zero glue holding it.",
+      "wav": "v3\\v3-04-cantilever-block-overhang\\audio\\clips\\beat_03.wav",
+      "start": 15.191,
+      "end": 20.0,
+      "dur": 4.809
+    },
+    {
+      "id": "loop",
+      "text": "Stack one thousand bricks\u2014how far sideways can they reach without tipping?",
+      "spoken": "Stack one thousand bricks. How far sideways can they reach without tipping?",
+      "wav": "v3\\v3-04-cantilever-block-overhang\\audio\\clips\\beat_04.wav",
+      "start": 20.085,
+      "end": 23.678,
+      "dur": 3.593
+    }
+  ]
+}

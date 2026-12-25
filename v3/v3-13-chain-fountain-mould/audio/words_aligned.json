@@ -1,0 +1,1015 @@
+{
+  "text": "Your gut fails watching five meters of beads before two seconds. Wait, why do falling links leap up? Hug one end of coiled gold chain over a glass lip. Falling weight pulls links fast. Instead of sliding across the glass rim, the chain rockets 30 centimeters higher into thin air. Stiff short links bend like rigid raws, kicking backward off the bottom pile with upward reaction force. Does yarn still jump above the glass?",
+  "wordCount": 81,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.407,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.34,
+          "beat": "hook"
+        },
+        {
+          "text": "gut",
+          "start": 0.38,
+          "end": 0.52,
+          "beat": "hook"
+        },
+        {
+          "text": "fails",
+          "start": 0.62,
+          "end": 0.9,
+          "beat": "hook"
+        },
+        {
+          "text": "watching",
+          "start": 1.02,
+          "end": 1.3,
+          "beat": "hook"
+        },
+        {
+          "text": "five",
+          "start": 1.34,
+          "end": 1.62,
+          "beat": "hook"
+        },
+        {
+          "text": "meters",
+          "start": 1.66,
+          "end": 1.94,
+          "beat": "hook"
+        },
+        {
+          "text": "of",
+          "start": 1.98,
+          "end": 2.05,
+          "beat": "hook"
+        },
+        {
+          "text": "beads",
+          "start": 2.06,
+          "end": 2.58,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.62,
+          "end": 2.85,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.86,
+          "end": 3,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.1,
+          "end": 3.46,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.58,
+          "end": 3.94,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 3.98,
+          "end": 4.13,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 4.14,
+          "end": 4.28,
+          "beat": "hook"
+        },
+        {
+          "text": "falling",
+          "start": 4.3,
+          "end": 4.58,
+          "beat": "hook"
+        },
+        {
+          "text": "links",
+          "start": 4.62,
+          "end": 4.82,
+          "beat": "hook"
+        },
+        {
+          "text": "leap",
+          "start": 4.94,
+          "end": 5.09,
+          "beat": "hook"
+        },
+        {
+          "text": "up?",
+          "start": 5.1,
+          "end": 5.38,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "spill",
+      "start": 5.487,
+      "end": 9.918,
+      "words": [
+        {
+          "text": "Tug",
+          "start": 5.487,
+          "end": 5.767,
+          "beat": "spill"
+        },
+        {
+          "text": "one",
+          "start": 5.807,
+          "end": 5.947,
+          "beat": "spill"
+        },
+        {
+          "text": "end",
+          "start": 5.967,
+          "end": 6.107,
+          "beat": "spill"
+        },
+        {
+          "text": "of",
+          "start": 6.127,
+          "end": 6.267,
+          "beat": "spill"
+        },
+        {
+          "text": "coiled",
+          "start": 6.287,
+          "end": 6.647,
+          "beat": "spill"
+        },
+        {
+          "text": "gold",
+          "start": 6.687,
+          "end": 6.887,
+          "beat": "spill"
+        },
+        {
+          "text": "chain",
+          "start": 6.927,
+          "end": 7.207,
+          "beat": "spill"
+        },
+        {
+          "text": "over",
+          "start": 7.247,
+          "end": 7.387,
+          "beat": "spill"
+        },
+        {
+          "text": "a",
+          "start": 7.407,
+          "end": 7.477,
+          "beat": "spill"
+        },
+        {
+          "text": "glass",
+          "start": 7.487,
+          "end": 7.767,
+          "beat": "spill"
+        },
+        {
+          "text": "lip.",
+          "start": 7.807,
+          "end": 8.247,
+          "beat": "spill"
+        },
+        {
+          "text": "Falling",
+          "start": 8.287,
+          "end": 8.597,
+          "beat": "spill"
+        },
+        {
+          "text": "weight",
+          "start": 8.607,
+          "end": 8.807,
+          "beat": "spill"
+        },
+        {
+          "text": "pulls",
+          "start": 8.847,
+          "end": 9.157,
+          "beat": "spill"
+        },
+        {
+          "text": "links",
+          "start": 9.167,
+          "end": 9.447,
+          "beat": "spill"
+        },
+        {
+          "text": "faster.",
+          "start": 9.567,
+          "end": 9.847,
+          "beat": "spill"
+        }
+      ]
+    },
+    {
+      "id": "fountain",
+      "start": 10.003,
+      "end": 14.967,
+      "words": [
+        {
+          "text": "Instead",
+          "start": 10.003,
+          "end": 10.313,
+          "beat": "fountain"
+        },
+        {
+          "text": "of",
+          "start": 10.323,
+          "end": 10.463,
+          "beat": "fountain"
+        },
+        {
+          "text": "sliding",
+          "start": 10.483,
+          "end": 10.873,
+          "beat": "fountain"
+        },
+        {
+          "text": "across",
+          "start": 10.883,
+          "end": 11.113,
+          "beat": "fountain"
+        },
+        {
+          "text": "the",
+          "start": 11.123,
+          "end": 11.193,
+          "beat": "fountain"
+        },
+        {
+          "text": "glass",
+          "start": 11.203,
+          "end": 11.483,
+          "beat": "fountain"
+        },
+        {
+          "text": "rim,",
+          "start": 11.523,
+          "end": 12.043,
+          "beat": "fountain"
+        },
+        {
+          "text": "the",
+          "start": 12.083,
+          "end": 12.223,
+          "beat": "fountain"
+        },
+        {
+          "text": "chain",
+          "start": 12.243,
+          "end": 12.443,
+          "beat": "fountain"
+        },
+        {
+          "text": "rockets",
+          "start": 12.483,
+          "end": 12.923,
+          "beat": "fountain"
+        },
+        {
+          "text": "thirty",
+          "start": 13.043,
+          "end": 13.323,
+          "beat": "fountain"
+        },
+        {
+          "text": "centimeters",
+          "start": 13.363,
+          "end": 13.833,
+          "beat": "fountain"
+        },
+        {
+          "text": "higher",
+          "start": 13.843,
+          "end": 14.073,
+          "beat": "fountain"
+        },
+        {
+          "text": "into",
+          "start": 14.083,
+          "end": 14.223,
+          "beat": "fountain"
+        },
+        {
+          "text": "thin",
+          "start": 14.323,
+          "end": 14.523,
+          "beat": "fountain"
+        },
+        {
+          "text": "air!",
+          "start": 14.563,
+          "end": 14.843,
+          "beat": "fountain"
+        }
+      ]
+    },
+    {
+      "id": "kick_math",
+      "start": 15.052,
+      "end": 20.697,
+      "words": [
+        {
+          "text": "Stiff",
+          "start": 15.132,
+          "end": 15.412,
+          "beat": "kick_math"
+        },
+        {
+          "text": "short",
+          "start": 15.452,
+          "end": 15.652,
+          "beat": "kick_math"
+        },
+        {
+          "text": "links",
+          "start": 15.692,
+          "end": 15.972,
+          "beat": "kick_math"
+        },
+        {
+          "text": "bend",
+          "start": 16.092,
+          "end": 16.232,
+          "beat": "kick_math"
+        },
+        {
+          "text": "like",
+          "start": 16.332,
+          "end": 16.472,
+          "beat": "kick_math"
+        },
+        {
+          "text": "rigid",
+          "start": 16.492,
+          "end": 16.772,
+          "beat": "kick_math"
+        },
+        {
+          "text": "rods,",
+          "start": 16.812,
+          "end": 17.442,
+          "beat": "kick_math"
+        },
+        {
+          "text": "kicking",
+          "start": 17.452,
+          "end": 17.812,
+          "beat": "kick_math"
+        },
+        {
+          "text": "backward",
+          "start": 17.852,
+          "end": 18.132,
+          "beat": "kick_math"
+        },
+        {
+          "text": "off",
+          "start": 18.252,
+          "end": 18.392,
+          "beat": "kick_math"
+        },
+        {
+          "text": "the",
+          "start": 18.412,
+          "end": 18.552,
+          "beat": "kick_math"
+        },
+        {
+          "text": "bottom",
+          "start": 18.572,
+          "end": 18.852,
+          "beat": "kick_math"
+        },
+        {
+          "text": "pile",
+          "start": 18.892,
+          "end": 19.172,
+          "beat": "kick_math"
+        },
+        {
+          "text": "with",
+          "start": 19.212,
+          "end": 19.352,
+          "beat": "kick_math"
+        },
+        {
+          "text": "upward",
+          "start": 19.452,
+          "end": 19.732,
+          "beat": "kick_math"
+        },
+        {
+          "text": "reaction",
+          "start": 19.852,
+          "end": 20.212,
+          "beat": "kick_math"
+        },
+        {
+          "text": "force.",
+          "start": 20.252,
+          "end": 20.692,
+          "beat": "kick_math"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 20.782,
+      "end": 24.706,
+      "words": [
+        {
+          "text": "Replace",
+          "start": 22.942,
+          "end": 22.992,
+          "beat": "loop"
+        },
+        {
+          "text": "stiff",
+          "start": 22.942,
+          "end": 23.142,
+          "beat": "loop"
+        },
+        {
+          "text": "steel",
+          "start": 23.182,
+          "end": 23.232,
+          "beat": "loop"
+        },
+        {
+          "text": "with",
+          "start": 23.182,
+          "end": 23.492,
+          "beat": "loop"
+        },
+        {
+          "text": "soft",
+          "start": 23.502,
+          "end": 23.552,
+          "beat": "loop"
+        },
+        {
+          "text": "loose",
+          "start": 23.502,
+          "end": 23.702,
+          "beat": "loop"
+        },
+        {
+          "text": "yarn.",
+          "start": 23.742,
+          "end": 23.792,
+          "beat": "loop"
+        },
+        {
+          "text": "Does",
+          "start": 23.742,
+          "end": 23.942,
+          "beat": "loop"
+        },
+        {
+          "text": "yarn",
+          "start": 23.982,
+          "end": 24.032,
+          "beat": "loop"
+        },
+        {
+          "text": "still",
+          "start": 23.982,
+          "end": 24.212,
+          "beat": "loop"
+        },
+        {
+          "text": "jump",
+          "start": 24.222,
+          "end": 24.272,
+          "beat": "loop"
+        },
+        {
+          "text": "above",
+          "start": 24.222,
+          "end": 24.292,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 24.302,
+          "end": 24.352,
+          "beat": "loop"
+        },
+        {
+          "text": "glass?",
+          "start": 24.302,
+          "end": 24.662,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.34,
+      "beat": "hook"
+    },
+    {
+      "text": "gut",
+      "start": 0.38,
+      "end": 0.52,
+      "beat": "hook"
+    },
+    {
+      "text": "fails",
+      "start": 0.62,
+      "end": 0.9,
+      "beat": "hook"
+    },
+    {
+      "text": "watching",
+      "start": 1.02,
+      "end": 1.3,
+      "beat": "hook"
+    },
+    {
+      "text": "five",
+      "start": 1.34,
+      "end": 1.62,
+      "beat": "hook"
+    },
+    {
+      "text": "meters",
+      "start": 1.66,
+      "end": 1.94,
+      "beat": "hook"
+    },
+    {
+      "text": "of",
+      "start": 1.98,
+      "end": 2.05,
+      "beat": "hook"
+    },
+    {
+      "text": "beads",
+      "start": 2.06,
+      "end": 2.58,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.62,
+      "end": 2.85,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.86,
+      "end": 3,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.1,
+      "end": 3.46,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.58,
+      "end": 3.94,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 3.98,
+      "end": 4.13,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 4.14,
+      "end": 4.28,
+      "beat": "hook"
+    },
+    {
+      "text": "falling",
+      "start": 4.3,
+      "end": 4.58,
+      "beat": "hook"
+    },
+    {
+      "text": "links",
+      "start": 4.62,
+      "end": 4.82,
+      "beat": "hook"
+    },
+    {
+      "text": "leap",
+      "start": 4.94,
+      "end": 5.09,
+      "beat": "hook"
+    },
+    {
+      "text": "up?",
+      "start": 5.1,
+      "end": 5.38,
+      "beat": "hook"
+    },
+    {
+      "text": "Tug",
+      "start": 5.487,
+      "end": 5.767,
+      "beat": "spill"
+    },
+    {
+      "text": "one",
+      "start": 5.807,
+      "end": 5.947,
+      "beat": "spill"
+    },
+    {
+      "text": "end",
+      "start": 5.967,
+      "end": 6.107,
+      "beat": "spill"
+    },
+    {
+      "text": "of",
+      "start": 6.127,
+      "end": 6.267,
+      "beat": "spill"
+    },
+    {
+      "text": "coiled",
+      "start": 6.287,
+      "end": 6.647,
+      "beat": "spill"
+    },
+    {
+      "text": "gold",
+      "start": 6.687,
+      "end": 6.887,
+      "beat": "spill"
+    },
+    {
+      "text": "chain",
+      "start": 6.927,
+      "end": 7.207,
+      "beat": "spill"
+    },
+    {
+      "text": "over",
+      "start": 7.247,
+      "end": 7.387,
+      "beat": "spill"
+    },
+    {
+      "text": "a",
+      "start": 7.407,
+      "end": 7.477,
+      "beat": "spill"
+    },
+    {
+      "text": "glass",
+      "start": 7.487,
+      "end": 7.767,
+      "beat": "spill"
+    },
+    {
+      "text": "lip.",
+      "start": 7.807,
+      "end": 8.247,
+      "beat": "spill"
+    },
+    {
+      "text": "Falling",
+      "start": 8.287,
+      "end": 8.597,
+      "beat": "spill"
+    },
+    {
+      "text": "weight",
+      "start": 8.607,
+      "end": 8.807,
+      "beat": "spill"
+    },
+    {
+      "text": "pulls",
+      "start": 8.847,
+      "end": 9.157,
+      "beat": "spill"
+    },
+    {
+      "text": "links",
+      "start": 9.167,
+      "end": 9.447,
+      "beat": "spill"
+    },
+    {
+      "text": "faster.",
+      "start": 9.567,
+      "end": 9.847,
+      "beat": "spill"
+    },
+    {
+      "text": "Instead",
+      "start": 10.003,
+      "end": 10.313,
+      "beat": "fountain"
+    },
+    {
+      "text": "of",
+      "start": 10.323,
+      "end": 10.463,
+      "beat": "fountain"
+    },
+    {
+      "text": "sliding",
+      "start": 10.483,
+      "end": 10.873,
+      "beat": "fountain"
+    },
+    {
+      "text": "across",
+      "start": 10.883,
+      "end": 11.113,
+      "beat": "fountain"
+    },
+    {
+      "text": "the",
+      "start": 11.123,
+      "end": 11.193,
+      "beat": "fountain"
+    },
+    {
+      "text": "glass",
+      "start": 11.203,
+      "end": 11.483,
+      "beat": "fountain"
+    },
+    {
+      "text": "rim,",
+      "start": 11.523,
+      "end": 12.043,
+      "beat": "fountain"
+    },
+    {
+      "text": "the",
+      "start": 12.083,
+      "end": 12.223,
+      "beat": "fountain"
+    },
+    {
+      "text": "chain",
+      "start": 12.243,
+      "end": 12.443,
+      "beat": "fountain"
+    },
+    {
+      "text": "rockets",
+      "start": 12.483,
+      "end": 12.923,
+      "beat": "fountain"
+    },
+    {
+      "text": "thirty",
+      "start": 13.043,
+      "end": 13.323,
+      "beat": "fountain"
+    },
+    {
+      "text": "centimeters",
+      "start": 13.363,
+      "end": 13.833,
+      "beat": "fountain"
+    },
+    {
+      "text": "higher",
+      "start": 13.843,
+      "end": 14.073,
+      "beat": "fountain"
+    },
+    {
+      "text": "into",
+      "start": 14.083,
+      "end": 14.223,
+      "beat": "fountain"
+    },
+    {
+      "text": "thin",
+      "start": 14.323,
+      "end": 14.523,
+      "beat": "fountain"
+    },
+    {
+      "text": "air!",
+      "start": 14.563,
+      "end": 14.843,
+      "beat": "fountain"
+    },
+    {
+      "text": "Stiff",
+      "start": 15.132,
+      "end": 15.412,
+      "beat": "kick_math"
+    },
+    {
+      "text": "short",
+      "start": 15.452,
+      "end": 15.652,
+      "beat": "kick_math"
+    },
+    {
+      "text": "links",
+      "start": 15.692,
+      "end": 15.972,
+      "beat": "kick_math"
+    },
+    {
+      "text": "bend",
+      "start": 16.092,
+      "end": 16.232,
+      "beat": "kick_math"
+    },
+    {
+      "text": "like",
+      "start": 16.332,
+      "end": 16.472,
+      "beat": "kick_math"
+    },
+    {
+      "text": "rigid",
+      "start": 16.492,
+      "end": 16.772,
+      "beat": "kick_math"
+    },
+    {
+      "text": "rods,",
+      "start": 16.812,
+      "end": 17.442,
+      "beat": "kick_math"
+    },
+    {
+      "text": "kicking",
+      "start": 17.452,
+      "end": 17.812,
+      "beat": "kick_math"
+    },
+    {
+      "text": "backward",
+      "start": 17.852,
+      "end": 18.132,
+      "beat": "kick_math"
+    },
+    {
+      "text": "off",
+      "start": 18.252,
+      "end": 18.392,
+      "beat": "kick_math"
+    },
+    {
+      "text": "the",
+      "start": 18.412,
+      "end": 18.552,
+      "beat": "kick_math"
+    },
+    {
+      "text": "bottom",
+      "start": 18.572,
+      "end": 18.852,
+      "beat": "kick_math"
+    },
+    {
+      "text": "pile",
+      "start": 18.892,
+      "end": 19.172,
+      "beat": "kick_math"
+    },
+    {
+      "text": "with",
+      "start": 19.212,
+      "end": 19.352,
+      "beat": "kick_math"
+    },
+    {
+      "text": "upward",
+      "start": 19.452,
+      "end": 19.732,
+      "beat": "kick_math"
+    },
+    {
+      "text": "reaction",
+      "start": 19.852,
+      "end": 20.212,
+      "beat": "kick_math"
+    },
+    {
+      "text": "force.",
+      "start": 20.252,
+      "end": 20.692,
+      "beat": "kick_math"
+    },
+    {
+      "text": "Replace",
+      "start": 22.942,
+      "end": 22.992,
+      "beat": "loop"
+    },
+    {
+      "text": "stiff",
+      "start": 22.942,
+      "end": 23.142,
+      "beat": "loop"
+    },
+    {
+      "text": "steel",
+      "start": 23.182,
+      "end": 23.232,
+      "beat": "loop"
+    },
+    {
+      "text": "with",
+      "start": 23.182,
+      "end": 23.492,
+      "beat": "loop"
+    },
+    {
+      "text": "soft",
+      "start": 23.502,
+      "end": 23.552,
+      "beat": "loop"
+    },
+    {
+      "text": "loose",
+      "start": 23.502,
+      "end": 23.702,
+      "beat": "loop"
+    },
+    {
+      "text": "yarn.",
+      "start": 23.742,
+      "end": 23.792,
+      "beat": "loop"
+    },
+    {
+      "text": "Does",
+      "start": 23.742,
+      "end": 23.942,
+      "beat": "loop"
+    },
+    {
+      "text": "yarn",
+      "start": 23.982,
+      "end": 24.032,
+      "beat": "loop"
+    },
+    {
+      "text": "still",
+      "start": 23.982,
+      "end": 24.212,
+      "beat": "loop"
+    },
+    {
+      "text": "jump",
+      "start": 24.222,
+      "end": 24.272,
+      "beat": "loop"
+    },
+    {
+      "text": "above",
+      "start": 24.222,
+      "end": 24.292,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 24.302,
+      "end": 24.352,
+      "beat": "loop"
+    },
+    {
+      "text": "glass?",
+      "start": 24.302,
+      "end": 24.662,
+      "beat": "loop"
+    }
+  ]
+}

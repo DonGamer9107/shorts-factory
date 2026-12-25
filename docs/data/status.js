@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-25T09:37:26Z",
-  "generated_at_ist": "2026-12-25 15:07:26 IST",
+  "generated_at_utc": "2026-12-25T14:01:23Z",
+  "generated_at_ist": "2026-12-25 19:31:23 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -100,6 +100,646 @@ window.__SHORTS_DASHBOARD_DATA__ = {
           "frames_glare_yhigh_ge_245": 0
         },
         "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-03-straight-pipeline-snap_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-04-cantilever-block-overhang",
+      "title": "6 Loose Bricks Defy GRAVITY! #shorts",
+      "thumb": "HANGING OVER AIR",
+      "voice": "am_michael",
+      "bpm": 134,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-04-cantilever-block-overhang.mp4",
+        "bytes": 7064010,
+        "duration_s": 24.53,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.22",
+          "tp_dbtp": "-1.93",
+          "lra": "2.20"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 50.33,
+          "luma_min": 47.45,
+          "luma_max": 55.45,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-04-cantilever-block-overhang_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-05-magnus-basketball-dam",
+      "title": "120m Dam Spin: Ball FLIES Away! #shorts",
+      "thumb": "MAGNUS FLIGHT!",
+      "voice": "am_onyx",
+      "bpm": 138,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-05-magnus-basketball-dam.mp4",
+        "bytes": 13216512,
+        "duration_s": 26.92,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.12",
+          "tp_dbtp": "-1.94",
+          "lra": "1.10"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 107.44,
+          "luma_min": 100.41,
+          "luma_max": 122.74,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-05-magnus-basketball-dam_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-06-earth-tunnel-42min",
+      "title": "Earth Tunnel: 42 Minute RULE! #shorts",
+      "thumb": "CORE TO POLE",
+      "voice": "am_michael",
+      "bpm": 136,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-06-earth-tunnel-42min.mp4",
+        "bytes": 15207679,
+        "duration_s": 24.83,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.20",
+          "tp_dbtp": "-1.93",
+          "lra": "2.70"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 63.73,
+          "luma_min": 51.09,
+          "luma_max": 93.85,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-06-earth-tunnel-42min_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-07-train-cone-wheel-secret",
+      "title": "100-Ton Trains Turn NO Steering! #shorts",
+      "thumb": "CONE vs FLAT",
+      "voice": "am_onyx",
+      "bpm": 132,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-07-train-cone-wheel-secret.mp4",
+        "bytes": 17185049,
+        "duration_s": 26.26,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.16",
+          "tp_dbtp": "-1.94",
+          "lra": "1.20"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 102.3,
+          "luma_min": 91.13,
+          "luma_max": 109.68,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-07-train-cone-wheel-secret_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-08-orbital-chase-paradox",
+      "title": "1 Burn in Orbit LOSES Race! #shorts",
+      "thumb": "BRAKE TO CATCH!",
+      "voice": "am_michael",
+      "bpm": 136,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-08-orbital-chase-paradox.mp4",
+        "bytes": 10314725,
+        "duration_s": 24.067,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.20",
+          "tp_dbtp": "-1.87",
+          "lra": "1.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 17.79,
+          "luma_min": 14.43,
+          "luma_max": 22.6,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-08-orbital-chase-paradox_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-09-siphon-vacuum-ceiling",
+      "title": "Why Water Siphons FAIL at 10.3m! #shorts",
+      "thumb": "BOILS IN TUBE!",
+      "voice": "am_onyx",
+      "bpm": 132,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-09-siphon-vacuum-ceiling.mp4",
+        "bytes": 11499453,
+        "duration_s": 26.2,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.18",
+          "tp_dbtp": "-1.97",
+          "lra": "2.00"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 82.43,
+          "luma_min": 69.11,
+          "luma_max": 89.72,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-09-siphon-vacuum-ceiling_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-10-tennis-racket-flip",
+      "title": "Zero-G Bolts FLIP 180 Deg! #shorts",
+      "thumb": "UNSTABLE AXIS",
+      "voice": "am_michael",
+      "bpm": 138,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-10-tennis-racket-flip.mp4",
+        "bytes": 18522277,
+        "duration_s": 26.63,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.14",
+          "tp_dbtp": "-1.90",
+          "lra": "1.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 86.89,
+          "luma_min": 79.49,
+          "luma_max": 96.85,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-10-tennis-racket-flip_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-11-pendulum-wave-sync",
+      "title": "15 Pendulums Break CHAOS! #shorts",
+      "thumb": "ORDER FROM WAVE",
+      "voice": "am_onyx",
+      "bpm": 134,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-11-pendulum-wave-sync.mp4",
+        "bytes": 22383051,
+        "duration_s": 26.133,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.11",
+          "tp_dbtp": "-1.94",
+          "lra": "2.10"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 61.89,
+          "luma_min": 51.64,
+          "luma_max": 70.1,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-11-pendulum-wave-sync_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-12-prince-ruperts-drop",
+      "title": "Hammer vs 1 Pinch: 1,600m/s! #shorts",
+      "thumb": "BULLETPROOF HEAD?",
+      "voice": "am_michael",
+      "bpm": 138,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-12-prince-ruperts-drop.mp4",
+        "bytes": 16532753,
+        "duration_s": 26.89,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.15",
+          "tp_dbtp": "-1.92",
+          "lra": "1.50"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 64.99,
+          "luma_min": 53.2,
+          "luma_max": 86.75,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-12-prince-ruperts-drop_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-13-chain-fountain-mould",
+      "title": "5m Chains LEVITATE Mid-Air! #shorts",
+      "thumb": "RISES ABOVE RIM!",
+      "voice": "am_onyx",
+      "bpm": 134,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-13-chain-fountain-mould.mp4",
+        "bytes": 14110626,
+        "duration_s": 25.56,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.20",
+          "tp_dbtp": "-1.90",
+          "lra": "1.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 132.24,
+          "luma_min": 128.04,
+          "luma_max": 134.75,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-13-chain-fountain-mould_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-14-braking-chain-reaction",
+      "title": "1-Sec Brake Traps 24 Cars! #shorts",
+      "thumb": "PHANTOM JAM WAVE",
+      "voice": "am_michael",
+      "bpm": 134,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-14-braking-chain-reaction.mp4",
+        "bytes": 20973765,
+        "duration_s": 25.73,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.11",
+          "tp_dbtp": "-1.94",
+          "lra": "1.50"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 31.74,
+          "luma_min": 28.96,
+          "luma_max": 35.21,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-14-braking-chain-reaction_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-15-resonance-wine-glass",
+      "title": "556 Hz Tears Crystal APART! #shorts",
+      "thumb": "PITCH OVER VOLUME",
+      "voice": "am_onyx",
+      "bpm": 136,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-15-resonance-wine-glass.mp4",
+        "bytes": 22390410,
+        "duration_s": 27.4,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.23",
+          "tp_dbtp": "-1.87",
+          "lra": "1.50"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 46.38,
+          "luma_min": 34.2,
+          "luma_max": 66.82,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-15-resonance-wine-glass_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-16-bernoulli-ball-levitation",
+      "title": "45-Deg Jet FLOATS a Sphere! #shorts",
+      "thumb": "CURVED AIR LOCK",
+      "voice": "am_michael",
+      "bpm": 134,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-16-bernoulli-ball-levitation.mp4",
+        "bytes": 14513052,
+        "duration_s": 26.85,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.22",
+          "tp_dbtp": "-1.85",
+          "lra": "1.70"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 37.78,
+          "luma_min": 36.23,
+          "luma_max": 39.65,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-16-bernoulli-ball-levitation_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-17-bridge-arch-vs-beam",
+      "title": "10 Loose Stones Beat BEAM! #shorts",
+      "thumb": "NO GLUE NEEDED!",
+      "voice": "am_onyx",
+      "bpm": 130,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-17-bridge-arch-vs-beam.mp4",
+        "bytes": 13703794,
+        "duration_s": 27.06,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.10",
+          "tp_dbtp": "-1.86",
+          "lra": "1.60"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 128.69,
+          "luma_min": 126.48,
+          "luma_max": 131.33,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-17-bridge-arch-vs-beam_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-18-laminar-vs-turbulent",
+      "title": "0-Move Water? FROZEN Jet! #shorts",
+      "thumb": "LIQUID OR GLASS?",
+      "voice": "am_michael",
+      "bpm": 130,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-18-laminar-vs-turbulent.mp4",
+        "bytes": 8317605,
+        "duration_s": 25.39,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.05",
+          "tp_dbtp": "-1.93",
+          "lra": "1.50"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 41.35,
+          "luma_min": 36.82,
+          "luma_max": 47.05,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-18-laminar-vs-turbulent_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-19-galton-bell-curve",
+      "title": "300 Drops Draw ONE Bell! #shorts",
+      "thumb": "100% CHANCE MATH?",
+      "voice": "am_onyx",
+      "bpm": 134,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-19-galton-bell-curve.mp4",
+        "bytes": 15631166,
+        "duration_s": 25.767,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.10",
+          "tp_dbtp": "-1.95",
+          "lra": "1.80"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 68.14,
+          "luma_min": 51.19,
+          "luma_max": 88.32,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-19-galton-bell-curve_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-20-double-pendulum-chaos",
+      "title": "0.001mm Shift = TOTAL Chaos! #shorts",
+      "thumb": "TWIN ARMS SPLIT",
+      "voice": "am_michael",
+      "bpm": 136,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-20-double-pendulum-chaos.mp4",
+        "bytes": 19720443,
+        "duration_s": 27.96,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.11",
+          "tp_dbtp": "-1.85",
+          "lra": "1.60"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 53.02,
+          "luma_min": 38.1,
+          "luma_max": 63.15,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-20-double-pendulum-chaos_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-21-submarine-crushing-depth",
+      "title": "400m Deep: 20ms CRUSH! #shorts",
+      "thumb": "ZERO SECOND SNAP",
+      "voice": "am_onyx",
+      "bpm": 138,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-21-submarine-crushing-depth.mp4",
+        "bytes": 15538874,
+        "duration_s": 27.13,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.27",
+          "tp_dbtp": "-1.88",
+          "lra": "2.70"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 94.05,
+          "luma_min": 52.62,
+          "luma_max": 162.87,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-21-submarine-crushing-depth_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-22-gyroscope-gravity-defy",
+      "title": "3,000 RPM FLOATS on 1 Tip! #shorts",
+      "thumb": "HOW NO FALL?",
+      "voice": "am_michael",
+      "bpm": 134,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-22-gyroscope-gravity-defy.mp4",
+        "bytes": 9733999,
+        "duration_s": 26.03,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.15",
+          "tp_dbtp": "-1.98",
+          "lra": "1.30"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 45.7,
+          "luma_min": 43.23,
+          "luma_max": 49.93,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-22-gyroscope-gravity-defy_contact_sheet.jpg",
+        "failures": [],
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-23-sound-barrier-mach-cone",
+      "title": "1,235 km/h Forms Sound WALL! #shorts",
+      "thumb": "SHOCKWAVE CONE",
+      "voice": "am_onyx",
+      "bpm": 138,
+      "qa": {
+        "file": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-23-sound-barrier-mach-cone.mp4",
+        "bytes": 22185011,
+        "duration_s": 24.8,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "audio": true,
+        "loudness": {
+          "lufs": "-14.27",
+          "tp_dbtp": "-1.90",
+          "lra": "3.20"
+        },
+        "silence_pocket": null,
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 168.58,
+          "luma_min": 161.88,
+          "luma_max": 174.62,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "sheet": "C:\\Users\\Admin\\.gemini\\antigravity\\scratch\\shorts-factory\\dist\\v3\\v3-23-sound-barrier-mach-cone_contact_sheet.jpg",
         "failures": [],
         "passed": true
       }
@@ -204,12 +844,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "id": 51764183815,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "event": "schedule",
         "created_at": "2026-12-25T09:37:13Z",
         "created_at_ist": "2026-12-25 15:07:13 IST",
-        "updated_at_ist": "2026-12-25 15:07:20 IST",
+        "updated_at_ist": "2026-12-25 15:07:32 IST",
         "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51764183815"
       }
     },
@@ -422,12 +1062,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "id": 51764183815,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "event": "schedule",
       "created_at": "2026-12-25T09:37:13Z",
       "created_at_ist": "2026-12-25 15:07:13 IST",
-      "updated_at_ist": "2026-12-25 15:07:20 IST",
+      "updated_at_ist": "2026-12-25 15:07:32 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51764183815"
     },
     {
@@ -1232,6 +1872,24 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "6fe9ecdc0610abf9ac6700f75825f1594a0ba8ce",
+      "short_sha": "6fe9ecd",
+      "date_iso": "2026-12-25T15:59:30+05:30",
+      "date_ist": "2026-12-25 15:59:30 IST",
+      "author": "DonGamer9107",
+      "subject": "feat(v3): add UnrealBloom PBR shader cinema 3D engine and 3 flagship Shorts [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/6fe9ecdc0610abf9ac6700f75825f1594a0ba8ce"
+    },
+    {
+      "sha": "0d5f317d2476496b371936eb5accea6651c57d75",
+      "short_sha": "0d5f317",
+      "date_iso": "2026-12-25T09:37:27Z",
+      "date_ist": "2026-12-25 15:07:27 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0d5f317d2476496b371936eb5accea6651c57d75"
+    },
+    {
       "sha": "bc60127755b70b6a0406f6e90de1c9dfd65ff0bc",
       "short_sha": "bc60127",
       "date_iso": "2026-12-25T02:49:19Z",
@@ -1437,27 +2095,25 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "DonGamer9107",
       "subject": "feat(cadence): 12h dual-peak schedule (07:30/19:30 IST), ep09-ep25 ready, stage next 4 [direct-release-4]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/dd8c103ecf153a31ae1e64b2568e52c2e1ea303c"
-    },
-    {
-      "sha": "0e8d34a028bc2df22c974125c674d2b0cbed478b",
-      "short_sha": "0e8d34a",
-      "date_iso": "2026-12-22T04:31:08Z",
-      "date_ist": "2026-12-22 10:01:08 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0e8d34a028bc2df22c974125c674d2b0cbed478b"
-    },
-    {
-      "sha": "1f66a026f57a95f0efd70dba154a81944aa53bf7",
-      "short_sha": "1f66a02",
-      "date_iso": "2026-12-22T06:40:43+05:30",
-      "date_ist": "2026-12-22 06:40:43 IST",
-      "author": "DonGamer9107",
-      "subject": "chore(schedule): align ep04, ep06, ep08 status=scheduled_youtube [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1f66a026f57a95f0efd70dba154a81944aa53bf7"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-25T15:59:30+05:30",
+      "timestamp_ist": "2026-12-25 15:59:30 IST",
+      "title": "feat(v3): add UnrealBloom PBR shader cinema 3D engine and 3 flagship Shorts [skip ci]",
+      "detail": "6fe9ecd · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/6fe9ecdc0610abf9ac6700f75825f1594a0ba8ce"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-25T09:37:27Z",
+      "timestamp_ist": "2026-12-25 15:07:27 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "0d5f317 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0d5f317d2476496b371936eb5accea6651c57d75"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-25T02:49:19Z",
@@ -1585,22 +2241,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Release short-ep14-ep14-why-yawning-is-contagious published",
       "detail": "28.467s · LUFS -14.07 · Glare 0",
       "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep14-ep14-why-yawning-is-contagious"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-23T04:51:42Z",
-      "timestamp_ist": "2026-12-23 10:21:42 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "ce36640 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/ce366407c48e9a75d812493472a8765ae57b7bd2"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-22T23:59:28Z",
-      "timestamp_ist": "2026-12-23 05:29:28 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "18faead · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/18faead510afd82d9d2cd9dc24206ea2bb1a3487"
     },
     {
       "kind": "release",

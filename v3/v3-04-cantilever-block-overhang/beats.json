@@ -1,0 +1,41 @@
+{
+  "slug": "v3-04-cantilever-block-overhang",
+  "engine": "v3",
+  "title": "6 Loose Bricks Defy GRAVITY! #shorts",
+  "thumb": "HANGING OVER AIR",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 134,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose $100 on this 6-brick bet before 2 seconds\u2014wait, why don't they fall off?",
+      "spoken": "Your eyes lose one hundred dollars on this six brick bet before two seconds. Wait, why don't they fall off?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Slide block one cleanly half over the edge, then stack five more underneath step by step.",
+      "spoken": "Slide block one cleanly half over the edge, then stack five more underneath step by step.",
+      "gap_ms": 85
+    },
+    {
+      "id": "xray",
+      "text": "Turn on the X-ray center line. Every joint stays balanced right behind the cliff edge below.",
+      "spoken": "Turn on the X ray center line. Every joint stays balanced right behind the cliff edge below.",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "By brick six, the top block floats 100 percent past the cliff with zero glue holding it.",
+      "spoken": "By brick six, the top block floats one hundred percent past the cliff with zero glue holding it.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Stack one thousand bricks\u2014how far sideways can they reach without tipping?",
+      "spoken": "Stack one thousand bricks. How far sideways can they reach without tipping?",
+      "gap_ms": 110
+    }
+  ]
+}

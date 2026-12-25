@@ -1,0 +1,8 @@
+[
+  { "key": "glass_ping", "at": 1.65, "gain": 0.22, "lp": 5600, "trim": 0.35 },
+  { "key": "gate_latch", "at": 5.18, "gain": 0.20, "lp": 4800, "trim": 0.40 },
+  { "key": "whoosh", "at": 10.65, "gain": 0.20, "lp": 4600, "trim": 0.55 },
+  { "key": "photon_zip", "at": 15.68, "gain": 0.18, "lp": 5400, "trim": 0.45 },
+  { "key": "cinema_boom", "at": 20.32, "gain": 0.28, "lp": 4000, "trim": 1.05 },
+  { "key": "impact_lock", "at": 20.68, "gain": 0.22, "lp": 5800, "trim": 0.75 }
+]

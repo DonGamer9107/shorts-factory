@@ -1,0 +1,41 @@
+{
+  "slug": "v3-17-bridge-arch-vs-beam",
+  "engine": "v3",
+  "title": "10 Loose Stones Beat BEAM! #shorts",
+  "thumb": "NO GLUE NEEDED!",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 130,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose $5M on flat beams before 2 seconds under 10 tons\u2014wait, why do stones hold?",
+      "spoken": "Your eyes lose five million on flat beams before two seconds under ten tons. Wait, why do stones hold?",
+      "gap_ms": 80
+    },
+    {
+      "id": "beam_fail",
+      "text": "Load a straight concrete span over a canyon. The bottom stretches in tension, cracks open, and collapses.",
+      "spoken": "Load a straight concrete span over a canyon. The bottom stretches in tension, cracks open, and collapses.",
+      "gap_ms": 85
+    },
+    {
+      "id": "arch_stack",
+      "text": "Now stack ten unglued wedge blocks across an arch curve pinned cleanly between canyon walls.",
+      "spoken": "Now stack ten unglued wedge blocks across an arch curve pinned cleanly between canyon walls.",
+      "gap_ms": 85
+    },
+    {
+      "id": "compression",
+      "text": "Adding heavier trucks forces every stone wedge tighter into compression\u2014zero bending tension anywhere!",
+      "spoken": "Adding heavier trucks forces every stone wedge tighter into compression, zero bending tension anywhere!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Two-thousand-year Roman arches still carry traffic\u2014what breaks a stone arch first?",
+      "spoken": "Two thousand year Roman arches still carry traffic. What breaks a stone arch first?",
+      "gap_ms": 110
+    }
+  ]
+}

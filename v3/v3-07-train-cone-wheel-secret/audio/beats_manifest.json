@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 25.516,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You wreck 100 tons of steel before 2 seconds on flat wheels\u2014wait, why do cones steer?",
+      "spoken": "You wreck one hundred tons of steel before two seconds on flat wheels. Wait, why do cones steer?",
+      "wav": "v3\\v3-07-train-cone-wheel-secret\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.01,
+      "dur": 4.87
+    },
+    {
+      "id": "flat_fail",
+      "text": "Lock two flat cylinders onto one solid axle around a sharp bend. Both roll identical distance and derail.",
+      "spoken": "Lock two flat cylinders onto one solid axle around a sharp bend. Both roll identical distance and derail.",
+      "wav": "v3\\v3-07-train-cone-wheel-secret\\audio\\clips\\beat_01.wav",
+      "start": 5.09,
+      "end": 11.429,
+      "dur": 6.339
+    },
+    {
+      "id": "cone_shift",
+      "text": "Now carve a three-degree bevel cone onto every steel wheel. Watch the axle slide outward.",
+      "spoken": "Now carve a three degree bevel cone onto every steel wheel. Watch the axle slide outward.",
+      "wav": "v3\\v3-07-train-cone-wheel-secret\\audio\\clips\\beat_02.wav",
+      "start": 11.514,
+      "end": 16.246,
+      "dur": 4.732
+    },
+    {
+      "id": "payoff",
+      "text": "The outer wheel rides a wider circle automatically, steering 100 cars without steering gears.",
+      "spoken": "The outer wheel rides a wider circle automatically, steering one hundred cars without steering gears.",
+      "wav": "v3\\v3-07-train-cone-wheel-secret\\audio\\clips\\beat_03.wav",
+      "start": 16.331,
+      "end": 21.626,
+      "dur": 5.295
+    },
+    {
+      "id": "loop",
+      "text": "Zero computer chips needed\u2014did you spot the bevel next time at the station?",
+      "spoken": "Zero computer chips needed. Did you spot the bevel next time at the station?",
+      "wav": "v3\\v3-07-train-cone-wheel-secret\\audio\\clips\\beat_04.wav",
+      "start": 21.711,
+      "end": 25.406,
+      "dur": 3.694
+    }
+  ]
+}

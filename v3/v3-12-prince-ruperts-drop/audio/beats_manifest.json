@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 26.154,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your sledgehammer fails on 2-cm glass before 2 seconds\u2014wait, why does 1 pinch turn it to dust?",
+      "spoken": "Your sledgehammer fails on two centimeter glass before two seconds. Wait, why does one pinch turn it to dust?",
+      "wav": "v3\\v3-12-prince-ruperts-drop\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.732,
+      "dur": 5.592
+    },
+    {
+      "id": "hammer",
+      "text": "Pour molten glass into icy water. The outer shell cools solid, crushing an invisible tense core.",
+      "spoken": "Pour molten glass into icy water. The outer shell cools solid, crushing an invisible tense core.",
+      "wav": "v3\\v3-12-prince-ruperts-drop\\audio\\clips\\beat_01.wav",
+      "start": 5.812,
+      "end": 11.011,
+      "dur": 5.199
+    },
+    {
+      "id": "smash",
+      "text": "Slam a steel hammer onto the bulb head. Four thousand megapascals of surface lock deflects it cold.",
+      "spoken": "Slam a steel hammer onto the bulb head. Four thousand megapascals of surface lock deflects it cold.",
+      "wav": "v3\\v3-12-prince-ruperts-drop\\audio\\clips\\beat_02.wav",
+      "start": 11.096,
+      "end": 16.244,
+      "dur": 5.148
+    },
+    {
+      "id": "tail_nip",
+      "text": "Now nick the paper-thin tail once. Tension chains crack inward at sixteen hundred meters per second!",
+      "spoken": "Now nick the paper thin tail once. Tension chains crack inward at sixteen hundred meters per second!",
+      "wav": "v3\\v3-12-prince-ruperts-drop\\audio\\clips\\beat_03.wav",
+      "start": 16.329,
+      "end": 21.766,
+      "dur": 5.437
+    },
+    {
+      "id": "loop",
+      "text": "Bulletproof front, fragile back\u2014could you spot the hidden tension layer before it shattered?",
+      "spoken": "Bulletproof front, fragile back. Could you spot the hidden tension layer before it shattered?",
+      "wav": "v3\\v3-12-prince-ruperts-drop\\audio\\clips\\beat_04.wav",
+      "start": 21.851,
+      "end": 26.044,
+      "dur": 4.193
+    }
+  ]
+}

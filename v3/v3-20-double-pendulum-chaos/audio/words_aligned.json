@@ -1,0 +1,967 @@
+{
+  "text": "You lose track of two identical arms before four seconds. Wait, why does a thousandth of a millimeter erase the future? release cyan and gold double arm side by side, separated by less than a bacterium's wick. three swings they overlap identically, then tiny angle arrows double exponentially every loop. By second four, Gold whips clockwise while cyan tumbles wildly backward across opposite space. At exact math caps weather forecasts, could supercomputers predict 10 loops out?",
+  "wordCount": 77,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 6.564,
+      "words": [
+        {
+          "text": "You",
+          "start": 0.14,
+          "end": 0.28,
+          "beat": "hook"
+        },
+        {
+          "text": "lose",
+          "start": 0.38,
+          "end": 0.58,
+          "beat": "hook"
+        },
+        {
+          "text": "track",
+          "start": 0.62,
+          "end": 0.82,
+          "beat": "hook"
+        },
+        {
+          "text": "of",
+          "start": 0.86,
+          "end": 1,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 1.02,
+          "end": 1.16,
+          "beat": "hook"
+        },
+        {
+          "text": "identical",
+          "start": 1.26,
+          "end": 1.78,
+          "beat": "hook"
+        },
+        {
+          "text": "arms",
+          "start": 1.82,
+          "end": 2.18,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.22,
+          "end": 2.53,
+          "beat": "hook"
+        },
+        {
+          "text": "four",
+          "start": 2.54,
+          "end": 2.82,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 2.86,
+          "end": 3.22,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.34,
+          "end": 3.7,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 3.74,
+          "end": 3.94,
+          "beat": "hook"
+        },
+        {
+          "text": "does",
+          "start": 3.98,
+          "end": 4.13,
+          "beat": "hook"
+        },
+        {
+          "text": "a",
+          "start": 4.14,
+          "end": 4.28,
+          "beat": "hook"
+        },
+        {
+          "text": "thousandth",
+          "start": 4.3,
+          "end": 4.82,
+          "beat": "hook"
+        },
+        {
+          "text": "of",
+          "start": 4.86,
+          "end": 4.93,
+          "beat": "hook"
+        },
+        {
+          "text": "a",
+          "start": 4.94,
+          "end": 5.01,
+          "beat": "hook"
+        },
+        {
+          "text": "millimeter",
+          "start": 5.02,
+          "end": 5.46,
+          "beat": "hook"
+        },
+        {
+          "text": "erase",
+          "start": 5.58,
+          "end": 5.94,
+          "beat": "hook"
+        },
+        {
+          "text": "the",
+          "start": 6.06,
+          "end": 6.13,
+          "beat": "hook"
+        },
+        {
+          "text": "future?",
+          "start": 6.14,
+          "end": 6.5,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "sync_start",
+      "start": 6.644,
+      "end": 11.69,
+      "words": [
+        {
+          "text": "Release",
+          "start": 6.724,
+          "end": 7.004,
+          "beat": "sync_start"
+        },
+        {
+          "text": "cyan",
+          "start": 7.044,
+          "end": 7.324,
+          "beat": "sync_start"
+        },
+        {
+          "text": "and",
+          "start": 7.524,
+          "end": 7.594,
+          "beat": "sync_start"
+        },
+        {
+          "text": "gold",
+          "start": 7.604,
+          "end": 7.964,
+          "beat": "sync_start"
+        },
+        {
+          "text": "double",
+          "start": 8.004,
+          "end": 8.284,
+          "beat": "sync_start"
+        },
+        {
+          "text": "arms",
+          "start": 8.324,
+          "end": 8.464,
+          "beat": "sync_start"
+        },
+        {
+          "text": "side",
+          "start": 8.724,
+          "end": 9.004,
+          "beat": "sync_start"
+        },
+        {
+          "text": "by",
+          "start": 9.044,
+          "end": 9.184,
+          "beat": "sync_start"
+        },
+        {
+          "text": "side,",
+          "start": 9.204,
+          "end": 9.564,
+          "beat": "sync_start"
+        },
+        {
+          "text": "separated",
+          "start": 9.604,
+          "end": 9.964,
+          "beat": "sync_start"
+        },
+        {
+          "text": "by",
+          "start": 10.004,
+          "end": 10.144,
+          "beat": "sync_start"
+        },
+        {
+          "text": "less",
+          "start": 10.164,
+          "end": 10.364,
+          "beat": "sync_start"
+        },
+        {
+          "text": "than",
+          "start": 10.404,
+          "end": 10.544,
+          "beat": "sync_start"
+        },
+        {
+          "text": "a",
+          "start": 10.564,
+          "end": 10.704,
+          "beat": "sync_start"
+        },
+        {
+          "text": "bacterium's",
+          "start": 10.724,
+          "end": 11.354,
+          "beat": "sync_start"
+        },
+        {
+          "text": "width.",
+          "start": 11.364,
+          "end": 11.644,
+          "beat": "sync_start"
+        }
+      ]
+    },
+    {
+      "id": "diverge",
+      "start": 11.775,
+      "end": 17.023,
+      "words": [
+        {
+          "text": "For",
+          "start": 12.015,
+          "end": 12.065,
+          "beat": "diverge"
+        },
+        {
+          "text": "three",
+          "start": 12.015,
+          "end": 12.245,
+          "beat": "diverge"
+        },
+        {
+          "text": "swings",
+          "start": 12.255,
+          "end": 12.645,
+          "beat": "diverge"
+        },
+        {
+          "text": "they",
+          "start": 12.655,
+          "end": 12.805,
+          "beat": "diverge"
+        },
+        {
+          "text": "overlap",
+          "start": 12.815,
+          "end": 13.285,
+          "beat": "diverge"
+        },
+        {
+          "text": "identically,",
+          "start": 13.295,
+          "end": 13.925,
+          "beat": "diverge"
+        },
+        {
+          "text": "then",
+          "start": 13.935,
+          "end": 14.245,
+          "beat": "diverge"
+        },
+        {
+          "text": "tiny",
+          "start": 14.255,
+          "end": 14.565,
+          "beat": "diverge"
+        },
+        {
+          "text": "angle",
+          "start": 14.575,
+          "end": 14.965,
+          "beat": "diverge"
+        },
+        {
+          "text": "errors",
+          "start": 14.975,
+          "end": 15.365,
+          "beat": "diverge"
+        },
+        {
+          "text": "double",
+          "start": 15.375,
+          "end": 15.765,
+          "beat": "diverge"
+        },
+        {
+          "text": "exponentially",
+          "start": 15.775,
+          "end": 16.325,
+          "beat": "diverge"
+        },
+        {
+          "text": "every",
+          "start": 16.335,
+          "end": 16.565,
+          "beat": "diverge"
+        },
+        {
+          "text": "loop!",
+          "start": 16.575,
+          "end": 16.935,
+          "beat": "diverge"
+        }
+      ]
+    },
+    {
+      "id": "chaos",
+      "start": 17.108,
+      "end": 22.762,
+      "words": [
+        {
+          "text": "By",
+          "start": 17.108,
+          "end": 17.248,
+          "beat": "chaos"
+        },
+        {
+          "text": "second",
+          "start": 17.268,
+          "end": 17.468,
+          "beat": "chaos"
+        },
+        {
+          "text": "four,",
+          "start": 17.508,
+          "end": 17.788,
+          "beat": "chaos"
+        },
+        {
+          "text": "gold",
+          "start": 17.828,
+          "end": 18.108,
+          "beat": "chaos"
+        },
+        {
+          "text": "whips",
+          "start": 18.148,
+          "end": 18.538,
+          "beat": "chaos"
+        },
+        {
+          "text": "clockwise",
+          "start": 18.548,
+          "end": 19.068,
+          "beat": "chaos"
+        },
+        {
+          "text": "while",
+          "start": 19.108,
+          "end": 19.258,
+          "beat": "chaos"
+        },
+        {
+          "text": "cyan",
+          "start": 19.268,
+          "end": 19.708,
+          "beat": "chaos"
+        },
+        {
+          "text": "tumbles",
+          "start": 19.988,
+          "end": 20.348,
+          "beat": "chaos"
+        },
+        {
+          "text": "wildly",
+          "start": 20.468,
+          "end": 20.908,
+          "beat": "chaos"
+        },
+        {
+          "text": "backward",
+          "start": 20.948,
+          "end": 21.308,
+          "beat": "chaos"
+        },
+        {
+          "text": "across",
+          "start": 21.428,
+          "end": 21.738,
+          "beat": "chaos"
+        },
+        {
+          "text": "opposite",
+          "start": 21.748,
+          "end": 22.188,
+          "beat": "chaos"
+        },
+        {
+          "text": "space.",
+          "start": 22.308,
+          "end": 22.668,
+          "beat": "chaos"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 22.847,
+      "end": 27.11,
+      "words": [
+        {
+          "text": "That",
+          "start": 22.927,
+          "end": 23.067,
+          "beat": "loop"
+        },
+        {
+          "text": "exact",
+          "start": 23.087,
+          "end": 23.367,
+          "beat": "loop"
+        },
+        {
+          "text": "math",
+          "start": 23.407,
+          "end": 23.607,
+          "beat": "loop"
+        },
+        {
+          "text": "caps",
+          "start": 23.727,
+          "end": 24.117,
+          "beat": "loop"
+        },
+        {
+          "text": "weather",
+          "start": 24.127,
+          "end": 24.407,
+          "beat": "loop"
+        },
+        {
+          "text": "forecasts.",
+          "start": 24.447,
+          "end": 25.047,
+          "beat": "loop"
+        },
+        {
+          "text": "Could",
+          "start": 25.087,
+          "end": 25.227,
+          "beat": "loop"
+        },
+        {
+          "text": "supercomputers",
+          "start": 25.327,
+          "end": 25.957,
+          "beat": "loop"
+        },
+        {
+          "text": "predict",
+          "start": 25.967,
+          "end": 26.247,
+          "beat": "loop"
+        },
+        {
+          "text": "ten",
+          "start": 26.287,
+          "end": 26.487,
+          "beat": "loop"
+        },
+        {
+          "text": "loops",
+          "start": 26.527,
+          "end": 26.837,
+          "beat": "loop"
+        },
+        {
+          "text": "out?",
+          "start": 26.847,
+          "end": 27.127,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "You",
+      "start": 0.14,
+      "end": 0.28,
+      "beat": "hook"
+    },
+    {
+      "text": "lose",
+      "start": 0.38,
+      "end": 0.58,
+      "beat": "hook"
+    },
+    {
+      "text": "track",
+      "start": 0.62,
+      "end": 0.82,
+      "beat": "hook"
+    },
+    {
+      "text": "of",
+      "start": 0.86,
+      "end": 1,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 1.02,
+      "end": 1.16,
+      "beat": "hook"
+    },
+    {
+      "text": "identical",
+      "start": 1.26,
+      "end": 1.78,
+      "beat": "hook"
+    },
+    {
+      "text": "arms",
+      "start": 1.82,
+      "end": 2.18,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.22,
+      "end": 2.53,
+      "beat": "hook"
+    },
+    {
+      "text": "four",
+      "start": 2.54,
+      "end": 2.82,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 2.86,
+      "end": 3.22,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.34,
+      "end": 3.7,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 3.74,
+      "end": 3.94,
+      "beat": "hook"
+    },
+    {
+      "text": "does",
+      "start": 3.98,
+      "end": 4.13,
+      "beat": "hook"
+    },
+    {
+      "text": "a",
+      "start": 4.14,
+      "end": 4.28,
+      "beat": "hook"
+    },
+    {
+      "text": "thousandth",
+      "start": 4.3,
+      "end": 4.82,
+      "beat": "hook"
+    },
+    {
+      "text": "of",
+      "start": 4.86,
+      "end": 4.93,
+      "beat": "hook"
+    },
+    {
+      "text": "a",
+      "start": 4.94,
+      "end": 5.01,
+      "beat": "hook"
+    },
+    {
+      "text": "millimeter",
+      "start": 5.02,
+      "end": 5.46,
+      "beat": "hook"
+    },
+    {
+      "text": "erase",
+      "start": 5.58,
+      "end": 5.94,
+      "beat": "hook"
+    },
+    {
+      "text": "the",
+      "start": 6.06,
+      "end": 6.13,
+      "beat": "hook"
+    },
+    {
+      "text": "future?",
+      "start": 6.14,
+      "end": 6.5,
+      "beat": "hook"
+    },
+    {
+      "text": "Release",
+      "start": 6.724,
+      "end": 7.004,
+      "beat": "sync_start"
+    },
+    {
+      "text": "cyan",
+      "start": 7.044,
+      "end": 7.324,
+      "beat": "sync_start"
+    },
+    {
+      "text": "and",
+      "start": 7.524,
+      "end": 7.594,
+      "beat": "sync_start"
+    },
+    {
+      "text": "gold",
+      "start": 7.604,
+      "end": 7.964,
+      "beat": "sync_start"
+    },
+    {
+      "text": "double",
+      "start": 8.004,
+      "end": 8.284,
+      "beat": "sync_start"
+    },
+    {
+      "text": "arms",
+      "start": 8.324,
+      "end": 8.464,
+      "beat": "sync_start"
+    },
+    {
+      "text": "side",
+      "start": 8.724,
+      "end": 9.004,
+      "beat": "sync_start"
+    },
+    {
+      "text": "by",
+      "start": 9.044,
+      "end": 9.184,
+      "beat": "sync_start"
+    },
+    {
+      "text": "side,",
+      "start": 9.204,
+      "end": 9.564,
+      "beat": "sync_start"
+    },
+    {
+      "text": "separated",
+      "start": 9.604,
+      "end": 9.964,
+      "beat": "sync_start"
+    },
+    {
+      "text": "by",
+      "start": 10.004,
+      "end": 10.144,
+      "beat": "sync_start"
+    },
+    {
+      "text": "less",
+      "start": 10.164,
+      "end": 10.364,
+      "beat": "sync_start"
+    },
+    {
+      "text": "than",
+      "start": 10.404,
+      "end": 10.544,
+      "beat": "sync_start"
+    },
+    {
+      "text": "a",
+      "start": 10.564,
+      "end": 10.704,
+      "beat": "sync_start"
+    },
+    {
+      "text": "bacterium's",
+      "start": 10.724,
+      "end": 11.354,
+      "beat": "sync_start"
+    },
+    {
+      "text": "width.",
+      "start": 11.364,
+      "end": 11.644,
+      "beat": "sync_start"
+    },
+    {
+      "text": "For",
+      "start": 12.015,
+      "end": 12.065,
+      "beat": "diverge"
+    },
+    {
+      "text": "three",
+      "start": 12.015,
+      "end": 12.245,
+      "beat": "diverge"
+    },
+    {
+      "text": "swings",
+      "start": 12.255,
+      "end": 12.645,
+      "beat": "diverge"
+    },
+    {
+      "text": "they",
+      "start": 12.655,
+      "end": 12.805,
+      "beat": "diverge"
+    },
+    {
+      "text": "overlap",
+      "start": 12.815,
+      "end": 13.285,
+      "beat": "diverge"
+    },
+    {
+      "text": "identically,",
+      "start": 13.295,
+      "end": 13.925,
+      "beat": "diverge"
+    },
+    {
+      "text": "then",
+      "start": 13.935,
+      "end": 14.245,
+      "beat": "diverge"
+    },
+    {
+      "text": "tiny",
+      "start": 14.255,
+      "end": 14.565,
+      "beat": "diverge"
+    },
+    {
+      "text": "angle",
+      "start": 14.575,
+      "end": 14.965,
+      "beat": "diverge"
+    },
+    {
+      "text": "errors",
+      "start": 14.975,
+      "end": 15.365,
+      "beat": "diverge"
+    },
+    {
+      "text": "double",
+      "start": 15.375,
+      "end": 15.765,
+      "beat": "diverge"
+    },
+    {
+      "text": "exponentially",
+      "start": 15.775,
+      "end": 16.325,
+      "beat": "diverge"
+    },
+    {
+      "text": "every",
+      "start": 16.335,
+      "end": 16.565,
+      "beat": "diverge"
+    },
+    {
+      "text": "loop!",
+      "start": 16.575,
+      "end": 16.935,
+      "beat": "diverge"
+    },
+    {
+      "text": "By",
+      "start": 17.108,
+      "end": 17.248,
+      "beat": "chaos"
+    },
+    {
+      "text": "second",
+      "start": 17.268,
+      "end": 17.468,
+      "beat": "chaos"
+    },
+    {
+      "text": "four,",
+      "start": 17.508,
+      "end": 17.788,
+      "beat": "chaos"
+    },
+    {
+      "text": "gold",
+      "start": 17.828,
+      "end": 18.108,
+      "beat": "chaos"
+    },
+    {
+      "text": "whips",
+      "start": 18.148,
+      "end": 18.538,
+      "beat": "chaos"
+    },
+    {
+      "text": "clockwise",
+      "start": 18.548,
+      "end": 19.068,
+      "beat": "chaos"
+    },
+    {
+      "text": "while",
+      "start": 19.108,
+      "end": 19.258,
+      "beat": "chaos"
+    },
+    {
+      "text": "cyan",
+      "start": 19.268,
+      "end": 19.708,
+      "beat": "chaos"
+    },
+    {
+      "text": "tumbles",
+      "start": 19.988,
+      "end": 20.348,
+      "beat": "chaos"
+    },
+    {
+      "text": "wildly",
+      "start": 20.468,
+      "end": 20.908,
+      "beat": "chaos"
+    },
+    {
+      "text": "backward",
+      "start": 20.948,
+      "end": 21.308,
+      "beat": "chaos"
+    },
+    {
+      "text": "across",
+      "start": 21.428,
+      "end": 21.738,
+      "beat": "chaos"
+    },
+    {
+      "text": "opposite",
+      "start": 21.748,
+      "end": 22.188,
+      "beat": "chaos"
+    },
+    {
+      "text": "space.",
+      "start": 22.308,
+      "end": 22.668,
+      "beat": "chaos"
+    },
+    {
+      "text": "That",
+      "start": 22.927,
+      "end": 23.067,
+      "beat": "loop"
+    },
+    {
+      "text": "exact",
+      "start": 23.087,
+      "end": 23.367,
+      "beat": "loop"
+    },
+    {
+      "text": "math",
+      "start": 23.407,
+      "end": 23.607,
+      "beat": "loop"
+    },
+    {
+      "text": "caps",
+      "start": 23.727,
+      "end": 24.117,
+      "beat": "loop"
+    },
+    {
+      "text": "weather",
+      "start": 24.127,
+      "end": 24.407,
+      "beat": "loop"
+    },
+    {
+      "text": "forecasts.",
+      "start": 24.447,
+      "end": 25.047,
+      "beat": "loop"
+    },
+    {
+      "text": "Could",
+      "start": 25.087,
+      "end": 25.227,
+      "beat": "loop"
+    },
+    {
+      "text": "supercomputers",
+      "start": 25.327,
+      "end": 25.957,
+      "beat": "loop"
+    },
+    {
+      "text": "predict",
+      "start": 25.967,
+      "end": 26.247,
+      "beat": "loop"
+    },
+    {
+      "text": "ten",
+      "start": 26.287,
+      "end": 26.487,
+      "beat": "loop"
+    },
+    {
+      "text": "loops",
+      "start": 26.527,
+      "end": 26.837,
+      "beat": "loop"
+    },
+    {
+      "text": "out?",
+      "start": 26.847,
+      "end": 27.127,
+      "beat": "loop"
+    }
+  ]
+}

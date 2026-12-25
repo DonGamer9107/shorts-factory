@@ -1,0 +1,1027 @@
+{
+  "text": "Your ball drops off a 45 degree jet before two seconds. Wait, why does this sphere hover tilted? Last high-speed air upward around a lightweight sphere. Fast airflow hugs curved plastic walls. Now tilt the entire blower 45 degrees sideways. Gravity pulls down, yet airflow bends downward underneath. Diverting fast air down creates pure upward reaction lift, locking the sphere suspended mid air. Swap the sphere for a flat brick. Does the brick still float at 45 degrees?",
+  "wordCount": 82,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.306,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "ball",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "drops",
+          "start": 0.38,
+          "end": 0.61,
+          "beat": "hook"
+        },
+        {
+          "text": "off",
+          "start": 0.62,
+          "end": 0.85,
+          "beat": "hook"
+        },
+        {
+          "text": "a",
+          "start": 0.86,
+          "end": 1.01,
+          "beat": "hook"
+        },
+        {
+          "text": "forty",
+          "start": 1.02,
+          "end": 1.17,
+          "beat": "hook"
+        },
+        {
+          "text": "five",
+          "start": 1.18,
+          "end": 1.65,
+          "beat": "hook"
+        },
+        {
+          "text": "degree",
+          "start": 1.66,
+          "end": 1.97,
+          "beat": "hook"
+        },
+        {
+          "text": "jet",
+          "start": 1.98,
+          "end": 2.37,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.38,
+          "end": 2.61,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.62,
+          "end": 2.85,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 2.86,
+          "end": 3.33,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.34,
+          "end": 3.65,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 3.66,
+          "end": 3.89,
+          "beat": "hook"
+        },
+        {
+          "text": "does",
+          "start": 3.9,
+          "end": 4.05,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 4.06,
+          "end": 4.21,
+          "beat": "hook"
+        },
+        {
+          "text": "sphere",
+          "start": 4.22,
+          "end": 4.53,
+          "beat": "hook"
+        },
+        {
+          "text": "hover",
+          "start": 4.54,
+          "end": 4.85,
+          "beat": "hook"
+        },
+        {
+          "text": "tilted?",
+          "start": 4.86,
+          "end": 5.22,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "vertical",
+      "start": 5.386,
+      "end": 10.557,
+      "words": [
+        {
+          "text": "Blast",
+          "start": 5.466,
+          "end": 5.516,
+          "beat": "vertical"
+        },
+        {
+          "text": "high",
+          "start": 5.466,
+          "end": 5.776,
+          "beat": "vertical"
+        },
+        {
+          "text": "speed",
+          "start": 5.786,
+          "end": 6.336,
+          "beat": "vertical"
+        },
+        {
+          "text": "air",
+          "start": 6.346,
+          "end": 6.576,
+          "beat": "vertical"
+        },
+        {
+          "text": "upward",
+          "start": 6.586,
+          "end": 6.896,
+          "beat": "vertical"
+        },
+        {
+          "text": "around",
+          "start": 6.906,
+          "end": 7.136,
+          "beat": "vertical"
+        },
+        {
+          "text": "a",
+          "start": 7.146,
+          "end": 7.216,
+          "beat": "vertical"
+        },
+        {
+          "text": "lightweight",
+          "start": 7.226,
+          "end": 7.696,
+          "beat": "vertical"
+        },
+        {
+          "text": "sphere.",
+          "start": 7.706,
+          "end": 8.256,
+          "beat": "vertical"
+        },
+        {
+          "text": "Fast",
+          "start": 8.266,
+          "end": 8.496,
+          "beat": "vertical"
+        },
+        {
+          "text": "airflow",
+          "start": 8.506,
+          "end": 8.976,
+          "beat": "vertical"
+        },
+        {
+          "text": "hugs",
+          "start": 8.986,
+          "end": 9.376,
+          "beat": "vertical"
+        },
+        {
+          "text": "curved",
+          "start": 9.386,
+          "end": 9.776,
+          "beat": "vertical"
+        },
+        {
+          "text": "plastic",
+          "start": 9.786,
+          "end": 10.096,
+          "beat": "vertical"
+        },
+        {
+          "text": "walls.",
+          "start": 10.106,
+          "end": 10.546,
+          "beat": "vertical"
+        }
+      ]
+    },
+    {
+      "id": "tilt_45",
+      "start": 10.642,
+      "end": 16.781,
+      "words": [
+        {
+          "text": "Now",
+          "start": 10.642,
+          "end": 10.692,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "tilt",
+          "start": 10.642,
+          "end": 10.872,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "the",
+          "start": 10.882,
+          "end": 11.192,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "entire",
+          "start": 11.202,
+          "end": 11.272,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "blower",
+          "start": 11.282,
+          "end": 11.592,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "forty",
+          "start": 11.602,
+          "end": 12.232,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "five",
+          "start": 12.242,
+          "end": 12.712,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "degrees",
+          "start": 12.722,
+          "end": 13.112,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "sideways.",
+          "start": 13.122,
+          "end": 13.752,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "Gravity",
+          "start": 13.762,
+          "end": 14.152,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "pulls",
+          "start": 14.162,
+          "end": 14.472,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "down,",
+          "start": 14.482,
+          "end": 14.792,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "yet",
+          "start": 14.802,
+          "end": 15.032,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "airflow",
+          "start": 15.042,
+          "end": 15.512,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "bends",
+          "start": 15.522,
+          "end": 15.832,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "downward",
+          "start": 15.842,
+          "end": 16.232,
+          "beat": "tilt_45"
+        },
+        {
+          "text": "underneath.",
+          "start": 16.242,
+          "end": 16.682,
+          "beat": "tilt_45"
+        }
+      ]
+    },
+    {
+      "id": "coanda_lock",
+      "start": 16.866,
+      "end": 21.956,
+      "words": [
+        {
+          "text": "Diverting",
+          "start": 16.866,
+          "end": 17.386,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "fast",
+          "start": 17.426,
+          "end": 17.566,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "air",
+          "start": 17.666,
+          "end": 17.946,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "down",
+          "start": 17.986,
+          "end": 18.126,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "creates",
+          "start": 18.226,
+          "end": 18.506,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "pure",
+          "start": 18.546,
+          "end": 18.826,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "upward",
+          "start": 18.866,
+          "end": 19.146,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "reaction",
+          "start": 19.266,
+          "end": 19.626,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "lift,",
+          "start": 19.666,
+          "end": 20.106,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "locking",
+          "start": 20.146,
+          "end": 20.456,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "the",
+          "start": 20.466,
+          "end": 20.536,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "sphere",
+          "start": 20.546,
+          "end": 20.906,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "suspended",
+          "start": 20.946,
+          "end": 21.306,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "mid",
+          "start": 21.346,
+          "end": 21.486,
+          "beat": "coanda_lock"
+        },
+        {
+          "text": "air!",
+          "start": 21.586,
+          "end": 21.866,
+          "beat": "coanda_lock"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 22.041,
+      "end": 26.001,
+      "words": [
+        {
+          "text": "Swap",
+          "start": 22.041,
+          "end": 22.091,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 22.041,
+          "end": 22.431,
+          "beat": "loop"
+        },
+        {
+          "text": "sphere",
+          "start": 22.441,
+          "end": 22.511,
+          "beat": "loop"
+        },
+        {
+          "text": "for",
+          "start": 22.521,
+          "end": 22.831,
+          "beat": "loop"
+        },
+        {
+          "text": "a",
+          "start": 22.841,
+          "end": 22.911,
+          "beat": "loop"
+        },
+        {
+          "text": "flat",
+          "start": 22.921,
+          "end": 22.991,
+          "beat": "loop"
+        },
+        {
+          "text": "brick.",
+          "start": 23.001,
+          "end": 23.231,
+          "beat": "loop"
+        },
+        {
+          "text": "Does",
+          "start": 23.241,
+          "end": 23.631,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 23.641,
+          "end": 23.871,
+          "beat": "loop"
+        },
+        {
+          "text": "brick",
+          "start": 23.881,
+          "end": 23.951,
+          "beat": "loop"
+        },
+        {
+          "text": "still",
+          "start": 23.961,
+          "end": 24.271,
+          "beat": "loop"
+        },
+        {
+          "text": "float",
+          "start": 24.281,
+          "end": 24.431,
+          "beat": "loop"
+        },
+        {
+          "text": "at",
+          "start": 24.441,
+          "end": 24.751,
+          "beat": "loop"
+        },
+        {
+          "text": "forty",
+          "start": 24.761,
+          "end": 24.911,
+          "beat": "loop"
+        },
+        {
+          "text": "five",
+          "start": 24.921,
+          "end": 25.391,
+          "beat": "loop"
+        },
+        {
+          "text": "degrees?",
+          "start": 25.401,
+          "end": 25.921,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "ball",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "drops",
+      "start": 0.38,
+      "end": 0.61,
+      "beat": "hook"
+    },
+    {
+      "text": "off",
+      "start": 0.62,
+      "end": 0.85,
+      "beat": "hook"
+    },
+    {
+      "text": "a",
+      "start": 0.86,
+      "end": 1.01,
+      "beat": "hook"
+    },
+    {
+      "text": "forty",
+      "start": 1.02,
+      "end": 1.17,
+      "beat": "hook"
+    },
+    {
+      "text": "five",
+      "start": 1.18,
+      "end": 1.65,
+      "beat": "hook"
+    },
+    {
+      "text": "degree",
+      "start": 1.66,
+      "end": 1.97,
+      "beat": "hook"
+    },
+    {
+      "text": "jet",
+      "start": 1.98,
+      "end": 2.37,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.38,
+      "end": 2.61,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.62,
+      "end": 2.85,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 2.86,
+      "end": 3.33,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.34,
+      "end": 3.65,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 3.66,
+      "end": 3.89,
+      "beat": "hook"
+    },
+    {
+      "text": "does",
+      "start": 3.9,
+      "end": 4.05,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 4.06,
+      "end": 4.21,
+      "beat": "hook"
+    },
+    {
+      "text": "sphere",
+      "start": 4.22,
+      "end": 4.53,
+      "beat": "hook"
+    },
+    {
+      "text": "hover",
+      "start": 4.54,
+      "end": 4.85,
+      "beat": "hook"
+    },
+    {
+      "text": "tilted?",
+      "start": 4.86,
+      "end": 5.22,
+      "beat": "hook"
+    },
+    {
+      "text": "Blast",
+      "start": 5.466,
+      "end": 5.516,
+      "beat": "vertical"
+    },
+    {
+      "text": "high",
+      "start": 5.466,
+      "end": 5.776,
+      "beat": "vertical"
+    },
+    {
+      "text": "speed",
+      "start": 5.786,
+      "end": 6.336,
+      "beat": "vertical"
+    },
+    {
+      "text": "air",
+      "start": 6.346,
+      "end": 6.576,
+      "beat": "vertical"
+    },
+    {
+      "text": "upward",
+      "start": 6.586,
+      "end": 6.896,
+      "beat": "vertical"
+    },
+    {
+      "text": "around",
+      "start": 6.906,
+      "end": 7.136,
+      "beat": "vertical"
+    },
+    {
+      "text": "a",
+      "start": 7.146,
+      "end": 7.216,
+      "beat": "vertical"
+    },
+    {
+      "text": "lightweight",
+      "start": 7.226,
+      "end": 7.696,
+      "beat": "vertical"
+    },
+    {
+      "text": "sphere.",
+      "start": 7.706,
+      "end": 8.256,
+      "beat": "vertical"
+    },
+    {
+      "text": "Fast",
+      "start": 8.266,
+      "end": 8.496,
+      "beat": "vertical"
+    },
+    {
+      "text": "airflow",
+      "start": 8.506,
+      "end": 8.976,
+      "beat": "vertical"
+    },
+    {
+      "text": "hugs",
+      "start": 8.986,
+      "end": 9.376,
+      "beat": "vertical"
+    },
+    {
+      "text": "curved",
+      "start": 9.386,
+      "end": 9.776,
+      "beat": "vertical"
+    },
+    {
+      "text": "plastic",
+      "start": 9.786,
+      "end": 10.096,
+      "beat": "vertical"
+    },
+    {
+      "text": "walls.",
+      "start": 10.106,
+      "end": 10.546,
+      "beat": "vertical"
+    },
+    {
+      "text": "Now",
+      "start": 10.642,
+      "end": 10.692,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "tilt",
+      "start": 10.642,
+      "end": 10.872,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "the",
+      "start": 10.882,
+      "end": 11.192,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "entire",
+      "start": 11.202,
+      "end": 11.272,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "blower",
+      "start": 11.282,
+      "end": 11.592,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "forty",
+      "start": 11.602,
+      "end": 12.232,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "five",
+      "start": 12.242,
+      "end": 12.712,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "degrees",
+      "start": 12.722,
+      "end": 13.112,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "sideways.",
+      "start": 13.122,
+      "end": 13.752,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "Gravity",
+      "start": 13.762,
+      "end": 14.152,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "pulls",
+      "start": 14.162,
+      "end": 14.472,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "down,",
+      "start": 14.482,
+      "end": 14.792,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "yet",
+      "start": 14.802,
+      "end": 15.032,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "airflow",
+      "start": 15.042,
+      "end": 15.512,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "bends",
+      "start": 15.522,
+      "end": 15.832,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "downward",
+      "start": 15.842,
+      "end": 16.232,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "underneath.",
+      "start": 16.242,
+      "end": 16.682,
+      "beat": "tilt_45"
+    },
+    {
+      "text": "Diverting",
+      "start": 16.866,
+      "end": 17.386,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "fast",
+      "start": 17.426,
+      "end": 17.566,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "air",
+      "start": 17.666,
+      "end": 17.946,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "down",
+      "start": 17.986,
+      "end": 18.126,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "creates",
+      "start": 18.226,
+      "end": 18.506,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "pure",
+      "start": 18.546,
+      "end": 18.826,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "upward",
+      "start": 18.866,
+      "end": 19.146,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "reaction",
+      "start": 19.266,
+      "end": 19.626,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "lift,",
+      "start": 19.666,
+      "end": 20.106,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "locking",
+      "start": 20.146,
+      "end": 20.456,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "the",
+      "start": 20.466,
+      "end": 20.536,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "sphere",
+      "start": 20.546,
+      "end": 20.906,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "suspended",
+      "start": 20.946,
+      "end": 21.306,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "mid",
+      "start": 21.346,
+      "end": 21.486,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "air!",
+      "start": 21.586,
+      "end": 21.866,
+      "beat": "coanda_lock"
+    },
+    {
+      "text": "Swap",
+      "start": 22.041,
+      "end": 22.091,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 22.041,
+      "end": 22.431,
+      "beat": "loop"
+    },
+    {
+      "text": "sphere",
+      "start": 22.441,
+      "end": 22.511,
+      "beat": "loop"
+    },
+    {
+      "text": "for",
+      "start": 22.521,
+      "end": 22.831,
+      "beat": "loop"
+    },
+    {
+      "text": "a",
+      "start": 22.841,
+      "end": 22.911,
+      "beat": "loop"
+    },
+    {
+      "text": "flat",
+      "start": 22.921,
+      "end": 22.991,
+      "beat": "loop"
+    },
+    {
+      "text": "brick.",
+      "start": 23.001,
+      "end": 23.231,
+      "beat": "loop"
+    },
+    {
+      "text": "Does",
+      "start": 23.241,
+      "end": 23.631,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 23.641,
+      "end": 23.871,
+      "beat": "loop"
+    },
+    {
+      "text": "brick",
+      "start": 23.881,
+      "end": 23.951,
+      "beat": "loop"
+    },
+    {
+      "text": "still",
+      "start": 23.961,
+      "end": 24.271,
+      "beat": "loop"
+    },
+    {
+      "text": "float",
+      "start": 24.281,
+      "end": 24.431,
+      "beat": "loop"
+    },
+    {
+      "text": "at",
+      "start": 24.441,
+      "end": 24.751,
+      "beat": "loop"
+    },
+    {
+      "text": "forty",
+      "start": 24.761,
+      "end": 24.911,
+      "beat": "loop"
+    },
+    {
+      "text": "five",
+      "start": 24.921,
+      "end": 25.391,
+      "beat": "loop"
+    },
+    {
+      "text": "degrees?",
+      "start": 25.401,
+      "end": 25.921,
+      "beat": "loop"
+    }
+  ]
+}

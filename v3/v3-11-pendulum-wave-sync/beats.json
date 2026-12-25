@@ -1,0 +1,41 @@
+{
+  "slug": "v3-11-pendulum-wave-sync",
+  "engine": "v3",
+  "title": "15 Pendulums Break CHAOS! #shorts",
+  "thumb": "ORDER FROM WAVE",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 134,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose track of 15 swings before 2 seconds\u2014wait, why do they snap back aligned?",
+      "spoken": "Your eyes lose track of fifteen swings before two seconds. Wait, why do they snap back aligned?",
+      "gap_ms": 80
+    },
+    {
+      "id": "release",
+      "text": "Hold fifteen glowing spheres behind one laser bar. Each wire gets slightly shorter step by step.",
+      "spoken": "Hold fifteen glowing spheres behind one laser bar. Each wire gets slightly shorter step by step.",
+      "gap_ms": 85
+    },
+    {
+      "id": "snake",
+      "text": "Release together. Faster short pendulums race ahead, carving smooth ocean snakes in mid-air.",
+      "spoken": "Release together. Faster short pendulums race ahead, carving smooth ocean snakes in mid air.",
+      "gap_ms": 85
+    },
+    {
+      "id": "helices",
+      "text": "Halfway through, they split into opposing twin helices before snapping back into one razor line!",
+      "spoken": "Halfway through, they split into opposing twin helices before snapping back into one razor line!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Zero magnets or motors\u2014only wire length math. Which frame looked most impossible?",
+      "spoken": "Zero magnets or motors, only wire length math. Which frame looked most impossible?",
+      "gap_ms": 110
+    }
+  ]
+}

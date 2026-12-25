@@ -1,0 +1,41 @@
+{
+  "slug": "v3-19-galton-bell-curve",
+  "engine": "v3",
+  "title": "300 Drops Draw ONE Bell! #shorts",
+  "thumb": "100% CHANCE MATH?",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 134,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You lose a $50 bet on 300 random bounces before 2 seconds\u2014wait, why do they stack ordered?",
+      "spoken": "You lose fifty dollars betting on three hundred random bounces before two seconds. Wait, why do they stack ordered?",
+      "gap_ms": 80
+    },
+    {
+      "id": "pins",
+      "text": "Drop brass spheres straight onto ten staggered rows of steel pins. Every hit flips fifty-fifty.",
+      "spoken": "Drop brass spheres straight onto ten staggered rows of steel pins. Every hit flips fifty fifty.",
+      "gap_ms": 85
+    },
+    {
+      "id": "combine",
+      "text": "Reaching the far edge needs ten rare rights in a row, while center paths stack hundreds of combinations.",
+      "spoken": "Reaching the far edge needs ten rare rights in a row, while center paths stack hundreds of combinations.",
+      "gap_ms": 85
+    },
+    {
+      "id": "gaussian",
+      "text": "Before ball three hundred settles, columns match nature's exact Gaussian curve line cleanly!",
+      "spoken": "Before ball three hundred settles, columns match nature's exact Gaussian curve line cleanly!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Tilt the board five degrees right\u2014does the bell break or just shift sideways?",
+      "spoken": "Tilt the board five degrees right. Does the bell break or just shift sideways?",
+      "gap_ms": 110
+    }
+  ]
+}

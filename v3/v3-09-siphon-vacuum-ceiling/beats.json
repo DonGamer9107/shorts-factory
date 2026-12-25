@@ -1,0 +1,41 @@
+{
+  "slug": "v3-09-siphon-vacuum-ceiling",
+  "engine": "v3",
+  "title": "Why Water Siphons FAIL at 10.3m! #shorts",
+  "thumb": "BOILS IN TUBE!",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 132,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your siphon stalls dead at 10.3 meters before 2 seconds\u2014wait, why does cold water boil?",
+      "spoken": "Your siphon stalls dead at ten point three meters before two seconds. Wait, why does cold water boil?",
+      "gap_ms": 80
+    },
+    {
+      "id": "flow_low",
+      "text": "Start a four-meter glass tube over the tank wall. Falling exit pulls atmospheric pressure up.",
+      "spoken": "Start a four meter glass tube over the tank wall. Falling exit pulls atmospheric pressure up.",
+      "gap_ms": 85
+    },
+    {
+      "id": "limit_height",
+      "text": "Now raise the top arch past ten meters high. Air pressure outside hits its maximum push.",
+      "spoken": "Now raise the top arch past ten meters high. Air pressure outside hits its maximum push.",
+      "gap_ms": 85
+    },
+    {
+      "id": "cavitation",
+      "text": "At ten point three meters, pressure drops to zero, water snaps into cold vapor bubbles, and drains!",
+      "spoken": "At ten point three meters, pressure drops to zero, water snaps into cold vapor bubbles, and drains!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Not suction\u2014just air pushing up. What liquid climbs twelve times higher than water?",
+      "spoken": "Not suction, just air pushing up. What liquid climbs twelve times higher than water?",
+      "gap_ms": 110
+    }
+  ]
+}

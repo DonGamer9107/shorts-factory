@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 24.993,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You lose hours behind 24 cars before 4 seconds after one tap\u2014wait, why do jams move back?",
+      "spoken": "You lose hours behind twenty four cars before four seconds after one tap. Wait, why do jams move back?",
+      "wav": "v3\\v3-14-braking-chain-reaction\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.689,
+      "dur": 5.549
+    },
+    {
+      "id": "cruise",
+      "text": "Start twenty-four cars spacing evenly around a smooth circular track at identical speed.",
+      "spoken": "Start twenty four cars spacing evenly around a smooth circular track at identical speed.",
+      "wav": "v3\\v3-14-braking-chain-reaction\\audio\\clips\\beat_01.wav",
+      "start": 5.769,
+      "end": 10.484,
+      "dur": 4.716
+    },
+    {
+      "id": "one_tap",
+      "text": "Car one taps brakes for one second. Human reaction delay forces car two to brake harder.",
+      "spoken": "Car one taps brakes for one second. Human reaction delay forces car two to brake harder.",
+      "wav": "v3\\v3-14-braking-chain-reaction\\audio\\clips\\beat_02.wav",
+      "start": 10.569,
+      "end": 15.679,
+      "dur": 5.109
+    },
+    {
+      "id": "wave_back",
+      "text": "Now a red shockwave crawls backward around the ring endlessly long after car one speeds away!",
+      "spoken": "Now a red shockwave crawls backward around the ring endlessly long after car one speeds away!",
+      "wav": "v3\\v3-14-braking-chain-reaction\\audio\\clips\\beat_03.wav",
+      "start": 15.764,
+      "end": 20.809,
+      "dur": 5.045
+    },
+    {
+      "id": "loop",
+      "text": "Zero accidents, one lazy tap\u2014leave two car lengths gap or stay tight?",
+      "spoken": "Zero accidents, one lazy tap. Leave two car lengths gap or stay tight?",
+      "wav": "v3\\v3-14-braking-chain-reaction\\audio\\clips\\beat_04.wav",
+      "start": 20.894,
+      "end": 24.883,
+      "dur": 3.989
+    }
+  ]
+}

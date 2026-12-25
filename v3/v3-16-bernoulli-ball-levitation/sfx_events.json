@@ -1,0 +1,6 @@
+[
+  { "key": "whoosh", "at": 5.39, "gain": 0.18, "lp": 4200, "trim": 0.55 },
+  { "key": "mech_whir", "at": 10.64, "gain": 0.22, "lp": 4800, "trim": 1.40 },
+  { "key": "photon_zip", "at": 16.87, "gain": 0.20, "lp": 5800, "trim": 0.50 },
+  { "key": "impact_lock", "at": 22.04, "gain": 0.22, "lp": 5800, "trim": 0.75 }
+]

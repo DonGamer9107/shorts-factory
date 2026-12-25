@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 26.111,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your ball drops off a 45-degree jet before 2 seconds\u2014wait, why does this sphere hover tilted?",
+      "spoken": "Your ball drops off a forty five degree jet before two seconds. Wait, why does this sphere hover tilted?",
+      "wav": "v3\\v3-16-bernoulli-ball-levitation\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.306,
+      "dur": 5.166
+    },
+    {
+      "id": "vertical",
+      "text": "Blast high-speed air upward around a lightweight sphere. Fast airflow hugs curved plastic walls.",
+      "spoken": "Blast high speed air upward around a lightweight sphere. Fast airflow hugs curved plastic walls.",
+      "wav": "v3\\v3-16-bernoulli-ball-levitation\\audio\\clips\\beat_01.wav",
+      "start": 5.386,
+      "end": 10.557,
+      "dur": 5.172
+    },
+    {
+      "id": "tilt_45",
+      "text": "Now tilt the entire blower forty-five degrees sideways. Gravity pulls down, yet airflow bends downward underneath.",
+      "spoken": "Now tilt the entire blower forty five degrees sideways. Gravity pulls down, yet airflow bends downward underneath.",
+      "wav": "v3\\v3-16-bernoulli-ball-levitation\\audio\\clips\\beat_02.wav",
+      "start": 10.642,
+      "end": 16.781,
+      "dur": 6.139
+    },
+    {
+      "id": "coanda_lock",
+      "text": "Diverting fast air down creates pure upward reaction lift, locking the sphere suspended mid-air!",
+      "spoken": "Diverting fast air down creates pure upward reaction lift, locking the sphere suspended mid air!",
+      "wav": "v3\\v3-16-bernoulli-ball-levitation\\audio\\clips\\beat_03.wav",
+      "start": 16.866,
+      "end": 21.956,
+      "dur": 5.09
+    },
+    {
+      "id": "loop",
+      "text": "Swap the sphere for a flat brick\u2014does the brick still float at forty-five degrees?",
+      "spoken": "Swap the sphere for a flat brick. Does the brick still float at forty five degrees?",
+      "wav": "v3\\v3-16-bernoulli-ball-levitation\\audio\\clips\\beat_04.wav",
+      "start": 22.041,
+      "end": 26.001,
+      "dur": 3.96
+    }
+  ]
+}

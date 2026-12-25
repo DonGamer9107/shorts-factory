@@ -1,0 +1,7 @@
+[
+  { "key": "whoosh", "at": 5.99, "gain": 0.20, "lp": 3800, "trim": 0.60 },
+  { "key": "mech_whir", "at": 11.05, "gain": 0.22, "lp": 3200, "trim": 1.35 },
+  { "key": "metal_snap", "at": 16.69, "gain": 0.30, "lp": 6200, "trim": 0.45 },
+  { "key": "cinema_boom", "at": 16.71, "gain": 0.34, "lp": 3600, "trim": 1.15 },
+  { "key": "impact_lock", "at": 22.12, "gain": 0.22, "lp": 5400, "trim": 0.75 }
+]

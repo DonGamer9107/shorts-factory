@@ -1,0 +1,1003 @@
+{
+  "text": "You lose$50 betting on 300 random bounces before seconds. Wait, why do they stack orders? Drop brass sphere straight onto 10 staggered rows of steel pin. Every hit flips 50-50. Reaching the far edge needs ten rare rights in a row, while center paths stack hundreds of combinations. Before ball 300 settles, columns match nature's exact Gaussian curve line cleanly. Tilt the board 5 degrees right. Does the bell break or just shift sideways?",
+  "wordCount": 80,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.859,
+      "words": [
+        {
+          "text": "You",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "lose",
+          "start": 0.14,
+          "end": 0.29,
+          "beat": "hook"
+        },
+        {
+          "text": "fifty",
+          "start": 0.3,
+          "end": 0.61,
+          "beat": "hook"
+        },
+        {
+          "text": "dollars",
+          "start": 0.62,
+          "end": 1.25,
+          "beat": "hook"
+        },
+        {
+          "text": "betting",
+          "start": 1.26,
+          "end": 1.73,
+          "beat": "hook"
+        },
+        {
+          "text": "on",
+          "start": 1.74,
+          "end": 1.89,
+          "beat": "hook"
+        },
+        {
+          "text": "three",
+          "start": 1.9,
+          "end": 1.95,
+          "beat": "hook"
+        },
+        {
+          "text": "hundred",
+          "start": 1.9,
+          "end": 2.45,
+          "beat": "hook"
+        },
+        {
+          "text": "random",
+          "start": 2.46,
+          "end": 2.85,
+          "beat": "hook"
+        },
+        {
+          "text": "bounces",
+          "start": 2.86,
+          "end": 3.41,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 3.42,
+          "end": 3.97,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 3.98,
+          "end": 4.45,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 4.46,
+          "end": 4.51,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 4.46,
+          "end": 4.77,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 4.78,
+          "end": 4.93,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 4.94,
+          "end": 5.01,
+          "beat": "hook"
+        },
+        {
+          "text": "they",
+          "start": 5.02,
+          "end": 5.17,
+          "beat": "hook"
+        },
+        {
+          "text": "stack",
+          "start": 5.18,
+          "end": 5.41,
+          "beat": "hook"
+        },
+        {
+          "text": "ordered?",
+          "start": 5.42,
+          "end": 5.78,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "pins",
+      "start": 5.939,
+      "end": 10.803,
+      "words": [
+        {
+          "text": "Drop",
+          "start": 5.939,
+          "end": 5.989,
+          "beat": "pins"
+        },
+        {
+          "text": "brass",
+          "start": 5.939,
+          "end": 6.249,
+          "beat": "pins"
+        },
+        {
+          "text": "spheres",
+          "start": 6.259,
+          "end": 6.489,
+          "beat": "pins"
+        },
+        {
+          "text": "straight",
+          "start": 6.499,
+          "end": 7.129,
+          "beat": "pins"
+        },
+        {
+          "text": "onto",
+          "start": 7.139,
+          "end": 7.369,
+          "beat": "pins"
+        },
+        {
+          "text": "ten",
+          "start": 7.379,
+          "end": 7.529,
+          "beat": "pins"
+        },
+        {
+          "text": "staggered",
+          "start": 7.539,
+          "end": 7.769,
+          "beat": "pins"
+        },
+        {
+          "text": "rows",
+          "start": 7.779,
+          "end": 8.249,
+          "beat": "pins"
+        },
+        {
+          "text": "of",
+          "start": 8.259,
+          "end": 8.569,
+          "beat": "pins"
+        },
+        {
+          "text": "steel",
+          "start": 8.579,
+          "end": 8.649,
+          "beat": "pins"
+        },
+        {
+          "text": "pins.",
+          "start": 8.659,
+          "end": 8.969,
+          "beat": "pins"
+        },
+        {
+          "text": "Every",
+          "start": 8.979,
+          "end": 9.369,
+          "beat": "pins"
+        },
+        {
+          "text": "hit",
+          "start": 9.379,
+          "end": 9.609,
+          "beat": "pins"
+        },
+        {
+          "text": "flips",
+          "start": 9.619,
+          "end": 9.769,
+          "beat": "pins"
+        },
+        {
+          "text": "fifty",
+          "start": 9.779,
+          "end": 10.089,
+          "beat": "pins"
+        },
+        {
+          "text": "fifty.",
+          "start": 10.099,
+          "end": 10.779,
+          "beat": "pins"
+        }
+      ]
+    },
+    {
+      "id": "combine",
+      "start": 10.888,
+      "end": 15.987,
+      "words": [
+        {
+          "text": "Reaching",
+          "start": 10.888,
+          "end": 11.278,
+          "beat": "combine"
+        },
+        {
+          "text": "the",
+          "start": 11.288,
+          "end": 11.358,
+          "beat": "combine"
+        },
+        {
+          "text": "far",
+          "start": 11.368,
+          "end": 11.508,
+          "beat": "combine"
+        },
+        {
+          "text": "edge",
+          "start": 11.608,
+          "end": 11.888,
+          "beat": "combine"
+        },
+        {
+          "text": "needs",
+          "start": 12.008,
+          "end": 12.208,
+          "beat": "combine"
+        },
+        {
+          "text": "ten",
+          "start": 12.248,
+          "end": 12.388,
+          "beat": "combine"
+        },
+        {
+          "text": "rare",
+          "start": 12.488,
+          "end": 12.768,
+          "beat": "combine"
+        },
+        {
+          "text": "rights",
+          "start": 12.808,
+          "end": 13.168,
+          "beat": "combine"
+        },
+        {
+          "text": "in",
+          "start": 13.208,
+          "end": 13.278,
+          "beat": "combine"
+        },
+        {
+          "text": "a",
+          "start": 13.288,
+          "end": 13.358,
+          "beat": "combine"
+        },
+        {
+          "text": "row,",
+          "start": 13.368,
+          "end": 13.648,
+          "beat": "combine"
+        },
+        {
+          "text": "while",
+          "start": 13.688,
+          "end": 13.888,
+          "beat": "combine"
+        },
+        {
+          "text": "center",
+          "start": 13.928,
+          "end": 14.208,
+          "beat": "combine"
+        },
+        {
+          "text": "paths",
+          "start": 14.248,
+          "end": 14.638,
+          "beat": "combine"
+        },
+        {
+          "text": "stack",
+          "start": 14.648,
+          "end": 14.928,
+          "beat": "combine"
+        },
+        {
+          "text": "hundreds",
+          "start": 14.968,
+          "end": 15.248,
+          "beat": "combine"
+        },
+        {
+          "text": "of",
+          "start": 15.288,
+          "end": 15.358,
+          "beat": "combine"
+        },
+        {
+          "text": "combinations.",
+          "start": 15.368,
+          "end": 15.968,
+          "beat": "combine"
+        }
+      ]
+    },
+    {
+      "id": "gaussian",
+      "start": 16.072,
+      "end": 21.03,
+      "words": [
+        {
+          "text": "Before",
+          "start": 16.072,
+          "end": 16.122,
+          "beat": "gaussian"
+        },
+        {
+          "text": "ball",
+          "start": 16.072,
+          "end": 16.382,
+          "beat": "gaussian"
+        },
+        {
+          "text": "three",
+          "start": 16.392,
+          "end": 16.702,
+          "beat": "gaussian"
+        },
+        {
+          "text": "hundred",
+          "start": 16.712,
+          "end": 17.262,
+          "beat": "gaussian"
+        },
+        {
+          "text": "settles,",
+          "start": 17.272,
+          "end": 17.742,
+          "beat": "gaussian"
+        },
+        {
+          "text": "columns",
+          "start": 17.752,
+          "end": 18.142,
+          "beat": "gaussian"
+        },
+        {
+          "text": "match",
+          "start": 18.152,
+          "end": 18.462,
+          "beat": "gaussian"
+        },
+        {
+          "text": "nature's",
+          "start": 18.472,
+          "end": 19.022,
+          "beat": "gaussian"
+        },
+        {
+          "text": "exact",
+          "start": 19.032,
+          "end": 19.342,
+          "beat": "gaussian"
+        },
+        {
+          "text": "Gaussian",
+          "start": 19.352,
+          "end": 20.062,
+          "beat": "gaussian"
+        },
+        {
+          "text": "curve",
+          "start": 20.072,
+          "end": 20.302,
+          "beat": "gaussian"
+        },
+        {
+          "text": "line",
+          "start": 20.312,
+          "end": 20.542,
+          "beat": "gaussian"
+        },
+        {
+          "text": "cleanly!",
+          "start": 20.552,
+          "end": 20.992,
+          "beat": "gaussian"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 21.115,
+      "end": 24.92,
+      "words": [
+        {
+          "text": "Tilt",
+          "start": 21.195,
+          "end": 21.475,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 21.515,
+          "end": 21.585,
+          "beat": "loop"
+        },
+        {
+          "text": "board",
+          "start": 21.595,
+          "end": 21.795,
+          "beat": "loop"
+        },
+        {
+          "text": "five",
+          "start": 21.915,
+          "end": 22.115,
+          "beat": "loop"
+        },
+        {
+          "text": "degrees",
+          "start": 22.155,
+          "end": 22.465,
+          "beat": "loop"
+        },
+        {
+          "text": "right.",
+          "start": 22.475,
+          "end": 22.835,
+          "beat": "loop"
+        },
+        {
+          "text": "Does",
+          "start": 22.875,
+          "end": 23.105,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 23.115,
+          "end": 23.185,
+          "beat": "loop"
+        },
+        {
+          "text": "bell",
+          "start": 23.195,
+          "end": 23.425,
+          "beat": "loop"
+        },
+        {
+          "text": "break",
+          "start": 23.435,
+          "end": 23.715,
+          "beat": "loop"
+        },
+        {
+          "text": "or",
+          "start": 23.755,
+          "end": 23.895,
+          "beat": "loop"
+        },
+        {
+          "text": "just",
+          "start": 23.915,
+          "end": 24.055,
+          "beat": "loop"
+        },
+        {
+          "text": "shift",
+          "start": 24.075,
+          "end": 24.355,
+          "beat": "loop"
+        },
+        {
+          "text": "sideways?",
+          "start": 24.395,
+          "end": 24.835,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "You",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "lose",
+      "start": 0.14,
+      "end": 0.29,
+      "beat": "hook"
+    },
+    {
+      "text": "fifty",
+      "start": 0.3,
+      "end": 0.61,
+      "beat": "hook"
+    },
+    {
+      "text": "dollars",
+      "start": 0.62,
+      "end": 1.25,
+      "beat": "hook"
+    },
+    {
+      "text": "betting",
+      "start": 1.26,
+      "end": 1.73,
+      "beat": "hook"
+    },
+    {
+      "text": "on",
+      "start": 1.74,
+      "end": 1.89,
+      "beat": "hook"
+    },
+    {
+      "text": "three",
+      "start": 1.9,
+      "end": 1.95,
+      "beat": "hook"
+    },
+    {
+      "text": "hundred",
+      "start": 1.9,
+      "end": 2.45,
+      "beat": "hook"
+    },
+    {
+      "text": "random",
+      "start": 2.46,
+      "end": 2.85,
+      "beat": "hook"
+    },
+    {
+      "text": "bounces",
+      "start": 2.86,
+      "end": 3.41,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 3.42,
+      "end": 3.97,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 3.98,
+      "end": 4.45,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 4.46,
+      "end": 4.51,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 4.46,
+      "end": 4.77,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 4.78,
+      "end": 4.93,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 4.94,
+      "end": 5.01,
+      "beat": "hook"
+    },
+    {
+      "text": "they",
+      "start": 5.02,
+      "end": 5.17,
+      "beat": "hook"
+    },
+    {
+      "text": "stack",
+      "start": 5.18,
+      "end": 5.41,
+      "beat": "hook"
+    },
+    {
+      "text": "ordered?",
+      "start": 5.42,
+      "end": 5.78,
+      "beat": "hook"
+    },
+    {
+      "text": "Drop",
+      "start": 5.939,
+      "end": 5.989,
+      "beat": "pins"
+    },
+    {
+      "text": "brass",
+      "start": 5.939,
+      "end": 6.249,
+      "beat": "pins"
+    },
+    {
+      "text": "spheres",
+      "start": 6.259,
+      "end": 6.489,
+      "beat": "pins"
+    },
+    {
+      "text": "straight",
+      "start": 6.499,
+      "end": 7.129,
+      "beat": "pins"
+    },
+    {
+      "text": "onto",
+      "start": 7.139,
+      "end": 7.369,
+      "beat": "pins"
+    },
+    {
+      "text": "ten",
+      "start": 7.379,
+      "end": 7.529,
+      "beat": "pins"
+    },
+    {
+      "text": "staggered",
+      "start": 7.539,
+      "end": 7.769,
+      "beat": "pins"
+    },
+    {
+      "text": "rows",
+      "start": 7.779,
+      "end": 8.249,
+      "beat": "pins"
+    },
+    {
+      "text": "of",
+      "start": 8.259,
+      "end": 8.569,
+      "beat": "pins"
+    },
+    {
+      "text": "steel",
+      "start": 8.579,
+      "end": 8.649,
+      "beat": "pins"
+    },
+    {
+      "text": "pins.",
+      "start": 8.659,
+      "end": 8.969,
+      "beat": "pins"
+    },
+    {
+      "text": "Every",
+      "start": 8.979,
+      "end": 9.369,
+      "beat": "pins"
+    },
+    {
+      "text": "hit",
+      "start": 9.379,
+      "end": 9.609,
+      "beat": "pins"
+    },
+    {
+      "text": "flips",
+      "start": 9.619,
+      "end": 9.769,
+      "beat": "pins"
+    },
+    {
+      "text": "fifty",
+      "start": 9.779,
+      "end": 10.089,
+      "beat": "pins"
+    },
+    {
+      "text": "fifty.",
+      "start": 10.099,
+      "end": 10.779,
+      "beat": "pins"
+    },
+    {
+      "text": "Reaching",
+      "start": 10.888,
+      "end": 11.278,
+      "beat": "combine"
+    },
+    {
+      "text": "the",
+      "start": 11.288,
+      "end": 11.358,
+      "beat": "combine"
+    },
+    {
+      "text": "far",
+      "start": 11.368,
+      "end": 11.508,
+      "beat": "combine"
+    },
+    {
+      "text": "edge",
+      "start": 11.608,
+      "end": 11.888,
+      "beat": "combine"
+    },
+    {
+      "text": "needs",
+      "start": 12.008,
+      "end": 12.208,
+      "beat": "combine"
+    },
+    {
+      "text": "ten",
+      "start": 12.248,
+      "end": 12.388,
+      "beat": "combine"
+    },
+    {
+      "text": "rare",
+      "start": 12.488,
+      "end": 12.768,
+      "beat": "combine"
+    },
+    {
+      "text": "rights",
+      "start": 12.808,
+      "end": 13.168,
+      "beat": "combine"
+    },
+    {
+      "text": "in",
+      "start": 13.208,
+      "end": 13.278,
+      "beat": "combine"
+    },
+    {
+      "text": "a",
+      "start": 13.288,
+      "end": 13.358,
+      "beat": "combine"
+    },
+    {
+      "text": "row,",
+      "start": 13.368,
+      "end": 13.648,
+      "beat": "combine"
+    },
+    {
+      "text": "while",
+      "start": 13.688,
+      "end": 13.888,
+      "beat": "combine"
+    },
+    {
+      "text": "center",
+      "start": 13.928,
+      "end": 14.208,
+      "beat": "combine"
+    },
+    {
+      "text": "paths",
+      "start": 14.248,
+      "end": 14.638,
+      "beat": "combine"
+    },
+    {
+      "text": "stack",
+      "start": 14.648,
+      "end": 14.928,
+      "beat": "combine"
+    },
+    {
+      "text": "hundreds",
+      "start": 14.968,
+      "end": 15.248,
+      "beat": "combine"
+    },
+    {
+      "text": "of",
+      "start": 15.288,
+      "end": 15.358,
+      "beat": "combine"
+    },
+    {
+      "text": "combinations.",
+      "start": 15.368,
+      "end": 15.968,
+      "beat": "combine"
+    },
+    {
+      "text": "Before",
+      "start": 16.072,
+      "end": 16.122,
+      "beat": "gaussian"
+    },
+    {
+      "text": "ball",
+      "start": 16.072,
+      "end": 16.382,
+      "beat": "gaussian"
+    },
+    {
+      "text": "three",
+      "start": 16.392,
+      "end": 16.702,
+      "beat": "gaussian"
+    },
+    {
+      "text": "hundred",
+      "start": 16.712,
+      "end": 17.262,
+      "beat": "gaussian"
+    },
+    {
+      "text": "settles,",
+      "start": 17.272,
+      "end": 17.742,
+      "beat": "gaussian"
+    },
+    {
+      "text": "columns",
+      "start": 17.752,
+      "end": 18.142,
+      "beat": "gaussian"
+    },
+    {
+      "text": "match",
+      "start": 18.152,
+      "end": 18.462,
+      "beat": "gaussian"
+    },
+    {
+      "text": "nature's",
+      "start": 18.472,
+      "end": 19.022,
+      "beat": "gaussian"
+    },
+    {
+      "text": "exact",
+      "start": 19.032,
+      "end": 19.342,
+      "beat": "gaussian"
+    },
+    {
+      "text": "Gaussian",
+      "start": 19.352,
+      "end": 20.062,
+      "beat": "gaussian"
+    },
+    {
+      "text": "curve",
+      "start": 20.072,
+      "end": 20.302,
+      "beat": "gaussian"
+    },
+    {
+      "text": "line",
+      "start": 20.312,
+      "end": 20.542,
+      "beat": "gaussian"
+    },
+    {
+      "text": "cleanly!",
+      "start": 20.552,
+      "end": 20.992,
+      "beat": "gaussian"
+    },
+    {
+      "text": "Tilt",
+      "start": 21.195,
+      "end": 21.475,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 21.515,
+      "end": 21.585,
+      "beat": "loop"
+    },
+    {
+      "text": "board",
+      "start": 21.595,
+      "end": 21.795,
+      "beat": "loop"
+    },
+    {
+      "text": "five",
+      "start": 21.915,
+      "end": 22.115,
+      "beat": "loop"
+    },
+    {
+      "text": "degrees",
+      "start": 22.155,
+      "end": 22.465,
+      "beat": "loop"
+    },
+    {
+      "text": "right.",
+      "start": 22.475,
+      "end": 22.835,
+      "beat": "loop"
+    },
+    {
+      "text": "Does",
+      "start": 22.875,
+      "end": 23.105,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 23.115,
+      "end": 23.185,
+      "beat": "loop"
+    },
+    {
+      "text": "bell",
+      "start": 23.195,
+      "end": 23.425,
+      "beat": "loop"
+    },
+    {
+      "text": "break",
+      "start": 23.435,
+      "end": 23.715,
+      "beat": "loop"
+    },
+    {
+      "text": "or",
+      "start": 23.755,
+      "end": 23.895,
+      "beat": "loop"
+    },
+    {
+      "text": "just",
+      "start": 23.915,
+      "end": 24.055,
+      "beat": "loop"
+    },
+    {
+      "text": "shift",
+      "start": 24.075,
+      "end": 24.355,
+      "beat": "loop"
+    },
+    {
+      "text": "sideways?",
+      "start": 24.395,
+      "end": 24.835,
+      "beat": "loop"
+    }
+  ]
+}

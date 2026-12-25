@@ -1,0 +1,41 @@
+{
+  "slug": "v3-23-sound-barrier-mach-cone",
+  "engine": "v3",
+  "title": "1,235 km/h Forms Sound WALL! #shorts",
+  "thumb": "SHOCKWAVE CONE",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 138,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your ears miss 1,235 km/h jets before 2 seconds\u2014wait, why do waves stack in cones?",
+      "spoken": "Your ears miss twelve thirty five jets before two seconds. Wait, why do waves stack in cones?",
+      "gap_ms": 80
+    },
+    {
+      "id": "subsonic",
+      "text": "Cruise at Mach zero point seven. Pressure spheres ripple peacefully ahead of your nose cone.",
+      "spoken": "Cruise at Mach zero point seven. Pressure spheres ripple peacefully ahead of your nose cone.",
+      "gap_ms": 85
+    },
+    {
+      "id": "mach_one",
+      "text": "Push straight to Mach one. New ripples cannot escape ahead\u2014all waves stack onto one razor barrier!",
+      "spoken": "Push straight to Mach one. New ripples cannot escape ahead. All waves stack onto one razor barrier!",
+      "gap_ms": 85
+    },
+    {
+      "id": "supersonic",
+      "text": "Punch past Mach one point six. Quiet precedes your jet before trailing shock cones slam ears!",
+      "spoken": "Punch past Mach one point six. Quiet precedes your jet before trailing shock cones slam ears!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Two booms hit the ground\u2014flying twice sound speed, do you hear your own engine?",
+      "spoken": "Two booms hit the ground. Flying faster than sound, do you hear your own engine?",
+      "gap_ms": 110
+    }
+  ]
+}

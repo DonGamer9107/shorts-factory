@@ -1,0 +1,41 @@
+{
+  "slug": "v3-08-orbital-chase-paradox",
+  "engine": "v3",
+  "title": "1 Burn in Orbit LOSES Race! #shorts",
+  "thumb": "BRAKE TO CATCH!",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 136,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes fail this 1-burn space chase bet before 2 seconds\u2014wait, why do rockets brake?",
+      "spoken": "Your eyes fail this one burn space chase bet before two seconds. Wait, why do rockets brake?",
+      "gap_ms": 80
+    },
+    {
+      "id": "boost_wrong",
+      "text": "Fire thrusters forward straight toward the space station ahead. Extra energy boosts you into a higher orbit.",
+      "spoken": "Fire thrusters forward straight toward the space station ahead. Extra energy boosts you into a higher orbit.",
+      "gap_ms": 85
+    },
+    {
+      "id": "higher_slower",
+      "text": "Higher orbits move physically slower, so speeding up actually drops you farther behind!",
+      "spoken": "Higher orbits move physically slower, so speeding up actually drops you farther behind!",
+      "gap_ms": 85
+    },
+    {
+      "id": "brake_catch",
+      "text": "Now fire retro-brakes backward. You dip lower, move faster, and climb right up to dock.",
+      "spoken": "Now fire retro brakes backward. You dip lower, move faster, and climb right up to dock.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Every space capsule docks backward\u2014would you have hit forward thrust first?",
+      "spoken": "Every space capsule docks backward. Would you have hit forward thrust first?",
+      "gap_ms": 110
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "v3-22-gyroscope-gravity-defy",
+  "engine": "v3",
+  "title": "3,000 RPM FLOATS on 1 Tip! #shorts",
+  "thumb": "HOW NO FALL?",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 134,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your motionless wheel slams the table before 1 second\u2014wait, why does 3,000 RPM hover flat?",
+      "spoken": "Your motionless wheel slams the table before one second. Wait, why does three thousand RPM hover flat?",
+      "gap_ms": 80
+    },
+    {
+      "id": "drop_dead",
+      "text": "Balance an unspun gyroscope rim sideways on a sharp steel needle. Gravity flips it straight down.",
+      "spoken": "Balance an unspun gyroscope rim sideways on a sharp steel needle. Gravity flips it straight down.",
+      "gap_ms": 85
+    },
+    {
+      "id": "spin_up",
+      "text": "Now crank the rotor up to three thousand RPM and set it on that same pinpoint.",
+      "spoken": "Now crank the rotor up to three thousand RPM and set it on that same pinpoint.",
+      "gap_ms": 85
+    },
+    {
+      "id": "precess",
+      "text": "Gravity tries tipping the axle, yet spinning angular momentum redirects the twist ninety degrees sideways!",
+      "spoken": "Gravity tries tipping the axle, yet spinning angular momentum redirects the twist ninety degrees sideways!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Instead of crashing, it orbits flat\u2014what happens when friction slows it down?",
+      "spoken": "Instead of crashing, it orbits flat. What happens when friction slows it down?",
+      "gap_ms": 110
+    }
+  ]
+}

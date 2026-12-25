@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 24.094,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your instinct fails this 12,700-km Earth bet before 2 seconds\u2014wait, why do both tunnels tie at 42?",
+      "spoken": "Your instinct fails this twelve thousand kilometer Earth bet before two seconds. Wait, why do both tunnels tie at forty two?",
+      "wav": "v3\\v3-06-earth-tunnel-42min\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 6.639,
+      "dur": 6.499
+    },
+    {
+      "id": "cutaway",
+      "text": "Crack Earth open and drill a straight vacuum tube from New York straight through the molten core.",
+      "spoken": "Crack Earth open and drill a straight vacuum tube from New York straight through the molten core.",
+      "wav": "v3\\v3-06-earth-tunnel-42min\\audio\\clips\\beat_01.wav",
+      "start": 6.719,
+      "end": 11.095,
+      "dur": 4.376
+    },
+    {
+      "id": "core_speed",
+      "text": "Gravity pulls you to eight kilometers per second at the center, then cleanly brakes you upward.",
+      "spoken": "Gravity pulls you to eight kilometers per second at the center, then cleanly brakes you upward.",
+      "wav": "v3\\v3-06-earth-tunnel-42min\\audio\\clips\\beat_02.wav",
+      "start": 11.18,
+      "end": 15.54,
+      "dur": 4.36
+    },
+    {
+      "id": "angle_tie",
+      "text": "Now drill a short shallow tunnel to London instead. Same forty-two minute exact arrival!",
+      "spoken": "Now drill a short shallow tunnel to London instead. Same forty two minute exact arrival!",
+      "wav": "v3\\v3-06-earth-tunnel-42min\\audio\\clips\\beat_03.wav",
+      "start": 15.625,
+      "end": 20.232,
+      "dur": 4.607
+    },
+    {
+      "id": "loop",
+      "text": "Zero friction needed\u2014what happens if you forget to grab the ladder at the end?",
+      "spoken": "Zero friction needed. What happens if you forget to grab the ladder at the end?",
+      "wav": "v3\\v3-06-earth-tunnel-42min\\audio\\clips\\beat_04.wav",
+      "start": 20.317,
+      "end": 23.984,
+      "dur": 3.667
+    }
+  ]
+}

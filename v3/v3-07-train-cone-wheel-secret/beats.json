@@ -1,0 +1,41 @@
+{
+  "slug": "v3-07-train-cone-wheel-secret",
+  "engine": "v3",
+  "title": "100-Ton Trains Turn NO Steering! #shorts",
+  "thumb": "CONE vs FLAT",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 132,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You wreck 100 tons of steel before 2 seconds on flat wheels\u2014wait, why do cones steer?",
+      "spoken": "You wreck one hundred tons of steel before two seconds on flat wheels. Wait, why do cones steer?",
+      "gap_ms": 80
+    },
+    {
+      "id": "flat_fail",
+      "text": "Lock two flat cylinders onto one solid axle around a sharp bend. Both roll identical distance and derail.",
+      "spoken": "Lock two flat cylinders onto one solid axle around a sharp bend. Both roll identical distance and derail.",
+      "gap_ms": 85
+    },
+    {
+      "id": "cone_shift",
+      "text": "Now carve a three-degree bevel cone onto every steel wheel. Watch the axle slide outward.",
+      "spoken": "Now carve a three degree bevel cone onto every steel wheel. Watch the axle slide outward.",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "The outer wheel rides a wider circle automatically, steering 100 cars without steering gears.",
+      "spoken": "The outer wheel rides a wider circle automatically, steering one hundred cars without steering gears.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Zero computer chips needed\u2014did you spot the bevel next time at the station?",
+      "spoken": "Zero computer chips needed. Did you spot the bevel next time at the station?",
+      "gap_ms": 110
+    }
+  ]
+}

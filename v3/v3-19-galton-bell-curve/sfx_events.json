@@ -1,0 +1,7 @@
+[
+  { "key": "gate_latch", "at": 0.22, "gain": 0.20, "lp": 5200, "trim": 0.45 },
+  { "key": "whoosh", "at": 5.95, "gain": 0.20, "lp": 4800, "trim": 0.55 },
+  { "key": "glass_ping", "at": 10.92, "gain": 0.18, "lp": 5600, "trim": 0.38 },
+  { "key": "cinema_boom", "at": 16.08, "gain": 0.28, "lp": 4000, "trim": 1.05 },
+  { "key": "impact_lock", "at": 21.15, "gain": 0.22, "lp": 5800, "trim": 0.75 }
+]

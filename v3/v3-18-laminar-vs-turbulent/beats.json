@@ -1,0 +1,41 @@
+{
+  "slug": "v3-18-laminar-vs-turbulent",
+  "engine": "v3",
+  "title": "0-Move Water? FROZEN Jet! #shorts",
+  "thumb": "LIQUID OR GLASS?",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 130,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes swear 5 liters of water froze solid before 2 seconds\u2014wait, why look motionless?",
+      "spoken": "Your eyes swear five liters of water froze solid before two seconds. Wait, why look motionless?",
+      "gap_ms": 80
+    },
+    {
+      "id": "laminar",
+      "text": "Tape a square across a calm rubber balloon and poke cleanly inside. Smooth layers glide silently.",
+      "spoken": "Tape a square across a calm rubber balloon and poke cleanly inside. Smooth layers glide silently.",
+      "gap_ms": 85
+    },
+    {
+      "id": "layers",
+      "text": "Every water sheet travels along the exact same parallel path with zero cross-mixing eddies.",
+      "spoken": "Every water sheet travels along the exact same parallel path with zero cross mixing eddies.",
+      "gap_ms": 85
+    },
+    {
+      "id": "flick",
+      "text": "Now tap the nozzle tip once. Parallel layers shatter instantly into roaring, churning silver chaos!",
+      "spoken": "Now tap the nozzle tip once. Parallel layers shatter instantly into roaring, churning silver chaos!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Notice no camera shutter trick\u2014did frame one look solid glass to you?",
+      "spoken": "Notice no camera shutter trick. Did frame one look solid glass to you?",
+      "gap_ms": 110
+    }
+  ]
+}

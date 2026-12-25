@@ -1,0 +1,41 @@
+{
+  "slug": "v3-12-prince-ruperts-drop",
+  "engine": "v3",
+  "title": "Hammer vs 1 Pinch: 1,600m/s! #shorts",
+  "thumb": "BULLETPROOF HEAD?",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 138,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your sledgehammer fails on 2-cm glass before 2 seconds\u2014wait, why does 1 pinch turn it to dust?",
+      "spoken": "Your sledgehammer fails on two centimeter glass before two seconds. Wait, why does one pinch turn it to dust?",
+      "gap_ms": 80
+    },
+    {
+      "id": "hammer",
+      "text": "Pour molten glass into icy water. The outer shell cools solid, crushing an invisible tense core.",
+      "spoken": "Pour molten glass into icy water. The outer shell cools solid, crushing an invisible tense core.",
+      "gap_ms": 85
+    },
+    {
+      "id": "smash",
+      "text": "Slam a steel hammer onto the bulb head. Four thousand megapascals of surface lock deflects it cold.",
+      "spoken": "Slam a steel hammer onto the bulb head. Four thousand megapascals of surface lock deflects it cold.",
+      "gap_ms": 85
+    },
+    {
+      "id": "tail_nip",
+      "text": "Now nick the paper-thin tail once. Tension chains crack inward at sixteen hundred meters per second!",
+      "spoken": "Now nick the paper thin tail once. Tension chains crack inward at sixteen hundred meters per second!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Bulletproof front, fragile back\u2014could you spot the hidden tension layer before it shattered?",
+      "spoken": "Bulletproof front, fragile back. Could you spot the hidden tension layer before it shattered?",
+      "gap_ms": 110
+    }
+  ]
+}

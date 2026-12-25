@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 25.464,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your siphon stalls dead at 10.3 meters before 2 seconds\u2014wait, why does cold water boil?",
+      "spoken": "Your siphon stalls dead at ten point three meters before two seconds. Wait, why does cold water boil?",
+      "wav": "v3\\v3-09-siphon-vacuum-ceiling\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.466,
+      "dur": 5.326
+    },
+    {
+      "id": "flow_low",
+      "text": "Start a four-meter glass tube over the tank wall. Falling exit pulls atmospheric pressure up.",
+      "spoken": "Start a four meter glass tube over the tank wall. Falling exit pulls atmospheric pressure up.",
+      "wav": "v3\\v3-09-siphon-vacuum-ceiling\\audio\\clips\\beat_01.wav",
+      "start": 5.546,
+      "end": 10.464,
+      "dur": 4.918
+    },
+    {
+      "id": "limit_height",
+      "text": "Now raise the top arch past ten meters high. Air pressure outside hits its maximum push.",
+      "spoken": "Now raise the top arch past ten meters high. Air pressure outside hits its maximum push.",
+      "wav": "v3\\v3-09-siphon-vacuum-ceiling\\audio\\clips\\beat_02.wav",
+      "start": 10.549,
+      "end": 15.425,
+      "dur": 4.876
+    },
+    {
+      "id": "cavitation",
+      "text": "At ten point three meters, pressure drops to zero, water snaps into cold vapor bubbles, and drains!",
+      "spoken": "At ten point three meters, pressure drops to zero, water snaps into cold vapor bubbles, and drains!",
+      "wav": "v3\\v3-09-siphon-vacuum-ceiling\\audio\\clips\\beat_03.wav",
+      "start": 15.51,
+      "end": 20.93,
+      "dur": 5.42
+    },
+    {
+      "id": "loop",
+      "text": "Not suction\u2014just air pushing up. What liquid climbs twelve times higher than water?",
+      "spoken": "Not suction, just air pushing up. What liquid climbs twelve times higher than water?",
+      "wav": "v3\\v3-09-siphon-vacuum-ceiling\\audio\\clips\\beat_04.wav",
+      "start": 21.015,
+      "end": 25.354,
+      "dur": 4.339
+    }
+  ]
+}

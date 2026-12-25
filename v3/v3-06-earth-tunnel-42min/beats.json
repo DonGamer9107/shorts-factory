@@ -1,0 +1,41 @@
+{
+  "slug": "v3-06-earth-tunnel-42min",
+  "engine": "v3",
+  "title": "Earth Tunnel: 42 Minute RULE! #shorts",
+  "thumb": "CORE TO POLE",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 136,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your instinct fails this 12,700-km Earth bet before 2 seconds\u2014wait, why do both tunnels tie at 42?",
+      "spoken": "Your instinct fails this twelve thousand kilometer Earth bet before two seconds. Wait, why do both tunnels tie at forty two?",
+      "gap_ms": 80
+    },
+    {
+      "id": "cutaway",
+      "text": "Crack Earth open and drill a straight vacuum tube from New York straight through the molten core.",
+      "spoken": "Crack Earth open and drill a straight vacuum tube from New York straight through the molten core.",
+      "gap_ms": 85
+    },
+    {
+      "id": "core_speed",
+      "text": "Gravity pulls you to eight kilometers per second at the center, then cleanly brakes you upward.",
+      "spoken": "Gravity pulls you to eight kilometers per second at the center, then cleanly brakes you upward.",
+      "gap_ms": 85
+    },
+    {
+      "id": "angle_tie",
+      "text": "Now drill a short shallow tunnel to London instead. Same forty-two minute exact arrival!",
+      "spoken": "Now drill a short shallow tunnel to London instead. Same forty two minute exact arrival!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Zero friction needed\u2014what happens if you forget to grab the ladder at the end?",
+      "spoken": "Zero friction needed. What happens if you forget to grab the ladder at the end?",
+      "gap_ms": 110
+    }
+  ]
+}

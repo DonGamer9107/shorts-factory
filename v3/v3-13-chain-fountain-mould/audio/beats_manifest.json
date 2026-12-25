@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 24.816,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your gut fails watching 5 meters of beads before 2 seconds\u2014wait, why do falling links leap UP?",
+      "spoken": "Your gut fails watching five meters of beads before two seconds. Wait, why do falling links leap up?",
+      "wav": "v3\\v3-13-chain-fountain-mould\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.407,
+      "dur": 5.267
+    },
+    {
+      "id": "spill",
+      "text": "Tug one end of coiled gold chain over a glass lip. Falling weight pulls links faster.",
+      "spoken": "Tug one end of coiled gold chain over a glass lip. Falling weight pulls links faster.",
+      "wav": "v3\\v3-13-chain-fountain-mould\\audio\\clips\\beat_01.wav",
+      "start": 5.487,
+      "end": 9.918,
+      "dur": 4.431
+    },
+    {
+      "id": "fountain",
+      "text": "Instead of sliding across the glass rim, the chain rockets thirty centimeters higher into thin air!",
+      "spoken": "Instead of sliding across the glass rim, the chain rockets thirty centimeters higher into thin air!",
+      "wav": "v3\\v3-13-chain-fountain-mould\\audio\\clips\\beat_02.wav",
+      "start": 10.003,
+      "end": 14.967,
+      "dur": 4.964
+    },
+    {
+      "id": "kick_math",
+      "text": "Stiff short links bend like rigid rods, kicking backward off the bottom pile with upward reaction force.",
+      "spoken": "Stiff short links bend like rigid rods, kicking backward off the bottom pile with upward reaction force.",
+      "wav": "v3\\v3-13-chain-fountain-mould\\audio\\clips\\beat_03.wav",
+      "start": 15.052,
+      "end": 20.697,
+      "dur": 5.645
+    },
+    {
+      "id": "loop",
+      "text": "Replace stiff steel with soft loose yarn\u2014does yarn still jump above the glass?",
+      "spoken": "Replace stiff steel with soft loose yarn. Does yarn still jump above the glass?",
+      "wav": "v3\\v3-13-chain-fountain-mould\\audio\\clips\\beat_04.wav",
+      "start": 20.782,
+      "end": 24.706,
+      "dur": 3.923
+    }
+  ]
+}

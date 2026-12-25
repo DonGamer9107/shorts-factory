@@ -1,0 +1,41 @@
+{
+  "slug": "v3-10-tennis-racket-flip",
+  "engine": "v3",
+  "title": "Zero-G Bolts FLIP 180 Deg! #shorts",
+  "thumb": "UNSTABLE AXIS",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 138,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes reject this 180-degree zero-G flip before 2 seconds\u2014why does solid metal reverse mid-air?",
+      "spoken": "Your eyes reject this hundred eighty degree zero G flip before two seconds. Why does solid metal reverse mid air?",
+      "gap_ms": 80
+    },
+    {
+      "id": "spin_axes",
+      "text": "Spin a steel T-handle in zero gravity. Short axis stays steady; long axis spins smooth.",
+      "spoken": "Spin a steel T handle in zero gravity. Short axis stays steady. Long axis spins smooth.",
+      "gap_ms": 85
+    },
+    {
+      "id": "middle_axis",
+      "text": "Now twist the middle wing nut axis. Tiny wobble forces grow exponentially every quarter turn.",
+      "spoken": "Now twist the middle wing nut axis. Tiny wobble forces grow exponentially every quarter turn.",
+      "gap_ms": 85
+    },
+    {
+      "id": "snap_flip",
+      "text": "With zero external torque, it snaps upside down, locks briefly, and flips endlessly!",
+      "spoken": "With zero external torque, it snaps upside down, locks briefly, and flips endlessly!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Test this with a flat phone over your bed\u2014why does it never flip around the screen?",
+      "spoken": "Test this with a flat phone over your bed. Why does it never flip around the screen?",
+      "gap_ms": 110
+    }
+  ]
+}

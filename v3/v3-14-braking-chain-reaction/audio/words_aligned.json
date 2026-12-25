@@ -1,0 +1,979 @@
+{
+  "text": "You lose hours behind 24 cars before four seconds after one tap. Wait, why do jams move back? about twenty four cars spacing evenly around a smooth circular track at identical speed. Car one taps brakes for one second. Human reaction delay forces car two to brake hard. Now a red shockwave crawls backward around the ring, endlessly long after car one speeds away. Zero accidents, one lazy tap. Leave two car lengths gap or stay tight.",
+  "wordCount": 78,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.689,
+      "words": [
+        {
+          "text": "You",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "lose",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "hours",
+          "start": 0.38,
+          "end": 0.61,
+          "beat": "hook"
+        },
+        {
+          "text": "behind",
+          "start": 0.62,
+          "end": 0.93,
+          "beat": "hook"
+        },
+        {
+          "text": "twenty",
+          "start": 0.94,
+          "end": 1.33,
+          "beat": "hook"
+        },
+        {
+          "text": "four",
+          "start": 1.34,
+          "end": 1.89,
+          "beat": "hook"
+        },
+        {
+          "text": "cars",
+          "start": 1.9,
+          "end": 2.29,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.3,
+          "end": 2.69,
+          "beat": "hook"
+        },
+        {
+          "text": "four",
+          "start": 2.7,
+          "end": 2.93,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds",
+          "start": 2.94,
+          "end": 3.33,
+          "beat": "hook"
+        },
+        {
+          "text": "after",
+          "start": 3.34,
+          "end": 3.49,
+          "beat": "hook"
+        },
+        {
+          "text": "one",
+          "start": 3.5,
+          "end": 3.73,
+          "beat": "hook"
+        },
+        {
+          "text": "tap.",
+          "start": 3.74,
+          "end": 4.21,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 4.22,
+          "end": 4.53,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 4.54,
+          "end": 4.69,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 4.7,
+          "end": 4.85,
+          "beat": "hook"
+        },
+        {
+          "text": "jams",
+          "start": 4.86,
+          "end": 5.17,
+          "beat": "hook"
+        },
+        {
+          "text": "move",
+          "start": 5.18,
+          "end": 5.33,
+          "beat": "hook"
+        },
+        {
+          "text": "back?",
+          "start": 5.34,
+          "end": 5.62,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "cruise",
+      "start": 5.769,
+      "end": 10.484,
+      "words": [
+        {
+          "text": "Start",
+          "start": 5.929,
+          "end": 6.069,
+          "beat": "cruise"
+        },
+        {
+          "text": "twenty",
+          "start": 6.089,
+          "end": 6.289,
+          "beat": "cruise"
+        },
+        {
+          "text": "four",
+          "start": 6.329,
+          "end": 6.529,
+          "beat": "cruise"
+        },
+        {
+          "text": "cars",
+          "start": 6.569,
+          "end": 6.849,
+          "beat": "cruise"
+        },
+        {
+          "text": "spacing",
+          "start": 6.889,
+          "end": 7.409,
+          "beat": "cruise"
+        },
+        {
+          "text": "evenly",
+          "start": 7.449,
+          "end": 7.809,
+          "beat": "cruise"
+        },
+        {
+          "text": "around",
+          "start": 7.849,
+          "end": 8.079,
+          "beat": "cruise"
+        },
+        {
+          "text": "a",
+          "start": 8.089,
+          "end": 8.159,
+          "beat": "cruise"
+        },
+        {
+          "text": "smooth",
+          "start": 8.169,
+          "end": 8.449,
+          "beat": "cruise"
+        },
+        {
+          "text": "circular",
+          "start": 8.569,
+          "end": 8.959,
+          "beat": "cruise"
+        },
+        {
+          "text": "track",
+          "start": 8.969,
+          "end": 9.249,
+          "beat": "cruise"
+        },
+        {
+          "text": "at",
+          "start": 9.449,
+          "end": 9.589,
+          "beat": "cruise"
+        },
+        {
+          "text": "identical",
+          "start": 9.609,
+          "end": 9.969,
+          "beat": "cruise"
+        },
+        {
+          "text": "speed.",
+          "start": 10.009,
+          "end": 10.369,
+          "beat": "cruise"
+        }
+      ]
+    },
+    {
+      "id": "one_tap",
+      "start": 10.569,
+      "end": 15.679,
+      "words": [
+        {
+          "text": "Car",
+          "start": 10.569,
+          "end": 10.709,
+          "beat": "one_tap"
+        },
+        {
+          "text": "one",
+          "start": 10.889,
+          "end": 11.029,
+          "beat": "one_tap"
+        },
+        {
+          "text": "taps",
+          "start": 11.209,
+          "end": 11.569,
+          "beat": "one_tap"
+        },
+        {
+          "text": "brakes",
+          "start": 11.609,
+          "end": 11.919,
+          "beat": "one_tap"
+        },
+        {
+          "text": "for",
+          "start": 11.929,
+          "end": 12.069,
+          "beat": "one_tap"
+        },
+        {
+          "text": "one",
+          "start": 12.089,
+          "end": 12.229,
+          "beat": "one_tap"
+        },
+        {
+          "text": "second.",
+          "start": 12.249,
+          "end": 12.609,
+          "beat": "one_tap"
+        },
+        {
+          "text": "Human",
+          "start": 12.649,
+          "end": 12.929,
+          "beat": "one_tap"
+        },
+        {
+          "text": "reaction",
+          "start": 12.969,
+          "end": 13.329,
+          "beat": "one_tap"
+        },
+        {
+          "text": "delay",
+          "start": 13.369,
+          "end": 13.649,
+          "beat": "one_tap"
+        },
+        {
+          "text": "forces",
+          "start": 13.849,
+          "end": 14.129,
+          "beat": "one_tap"
+        },
+        {
+          "text": "car",
+          "start": 14.249,
+          "end": 14.389,
+          "beat": "one_tap"
+        },
+        {
+          "text": "two",
+          "start": 14.569,
+          "end": 14.709,
+          "beat": "one_tap"
+        },
+        {
+          "text": "to",
+          "start": 14.809,
+          "end": 14.949,
+          "beat": "one_tap"
+        },
+        {
+          "text": "brake",
+          "start": 14.969,
+          "end": 15.169,
+          "beat": "one_tap"
+        },
+        {
+          "text": "harder.",
+          "start": 15.209,
+          "end": 15.649,
+          "beat": "one_tap"
+        }
+      ]
+    },
+    {
+      "id": "wave_back",
+      "start": 15.764,
+      "end": 20.809,
+      "words": [
+        {
+          "text": "Now",
+          "start": 15.764,
+          "end": 15.964,
+          "beat": "wave_back"
+        },
+        {
+          "text": "a",
+          "start": 16.004,
+          "end": 16.074,
+          "beat": "wave_back"
+        },
+        {
+          "text": "red",
+          "start": 16.084,
+          "end": 16.224,
+          "beat": "wave_back"
+        },
+        {
+          "text": "shockwave",
+          "start": 16.324,
+          "end": 16.924,
+          "beat": "wave_back"
+        },
+        {
+          "text": "crawls",
+          "start": 17.044,
+          "end": 17.354,
+          "beat": "wave_back"
+        },
+        {
+          "text": "backward",
+          "start": 17.364,
+          "end": 17.644,
+          "beat": "wave_back"
+        },
+        {
+          "text": "around",
+          "start": 17.684,
+          "end": 17.914,
+          "beat": "wave_back"
+        },
+        {
+          "text": "the",
+          "start": 17.924,
+          "end": 17.994,
+          "beat": "wave_back"
+        },
+        {
+          "text": "ring",
+          "start": 18.004,
+          "end": 18.444,
+          "beat": "wave_back"
+        },
+        {
+          "text": "endlessly",
+          "start": 18.484,
+          "end": 18.924,
+          "beat": "wave_back"
+        },
+        {
+          "text": "long",
+          "start": 18.964,
+          "end": 19.104,
+          "beat": "wave_back"
+        },
+        {
+          "text": "after",
+          "start": 19.204,
+          "end": 19.404,
+          "beat": "wave_back"
+        },
+        {
+          "text": "car",
+          "start": 19.524,
+          "end": 19.664,
+          "beat": "wave_back"
+        },
+        {
+          "text": "one",
+          "start": 19.924,
+          "end": 20.064,
+          "beat": "wave_back"
+        },
+        {
+          "text": "speeds",
+          "start": 20.164,
+          "end": 20.364,
+          "beat": "wave_back"
+        },
+        {
+          "text": "away!",
+          "start": 20.484,
+          "end": 20.764,
+          "beat": "wave_back"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 20.894,
+      "end": 24.883,
+      "words": [
+        {
+          "text": "Zero",
+          "start": 20.974,
+          "end": 21.254,
+          "beat": "loop"
+        },
+        {
+          "text": "accidents,",
+          "start": 21.294,
+          "end": 21.844,
+          "beat": "loop"
+        },
+        {
+          "text": "one",
+          "start": 21.854,
+          "end": 21.994,
+          "beat": "loop"
+        },
+        {
+          "text": "lazy",
+          "start": 22.094,
+          "end": 22.374,
+          "beat": "loop"
+        },
+        {
+          "text": "tap.",
+          "start": 22.494,
+          "end": 22.854,
+          "beat": "loop"
+        },
+        {
+          "text": "Leave",
+          "start": 22.894,
+          "end": 23.044,
+          "beat": "loop"
+        },
+        {
+          "text": "two",
+          "start": 23.054,
+          "end": 23.194,
+          "beat": "loop"
+        },
+        {
+          "text": "car",
+          "start": 23.294,
+          "end": 23.434,
+          "beat": "loop"
+        },
+        {
+          "text": "lengths",
+          "start": 23.534,
+          "end": 23.894,
+          "beat": "loop"
+        },
+        {
+          "text": "gap",
+          "start": 23.934,
+          "end": 24.134,
+          "beat": "loop"
+        },
+        {
+          "text": "or",
+          "start": 24.174,
+          "end": 24.314,
+          "beat": "loop"
+        },
+        {
+          "text": "stay",
+          "start": 24.334,
+          "end": 24.484,
+          "beat": "loop"
+        },
+        {
+          "text": "tight?",
+          "start": 24.494,
+          "end": 24.774,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "You",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "lose",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "hours",
+      "start": 0.38,
+      "end": 0.61,
+      "beat": "hook"
+    },
+    {
+      "text": "behind",
+      "start": 0.62,
+      "end": 0.93,
+      "beat": "hook"
+    },
+    {
+      "text": "twenty",
+      "start": 0.94,
+      "end": 1.33,
+      "beat": "hook"
+    },
+    {
+      "text": "four",
+      "start": 1.34,
+      "end": 1.89,
+      "beat": "hook"
+    },
+    {
+      "text": "cars",
+      "start": 1.9,
+      "end": 2.29,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.3,
+      "end": 2.69,
+      "beat": "hook"
+    },
+    {
+      "text": "four",
+      "start": 2.7,
+      "end": 2.93,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds",
+      "start": 2.94,
+      "end": 3.33,
+      "beat": "hook"
+    },
+    {
+      "text": "after",
+      "start": 3.34,
+      "end": 3.49,
+      "beat": "hook"
+    },
+    {
+      "text": "one",
+      "start": 3.5,
+      "end": 3.73,
+      "beat": "hook"
+    },
+    {
+      "text": "tap.",
+      "start": 3.74,
+      "end": 4.21,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 4.22,
+      "end": 4.53,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 4.54,
+      "end": 4.69,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 4.7,
+      "end": 4.85,
+      "beat": "hook"
+    },
+    {
+      "text": "jams",
+      "start": 4.86,
+      "end": 5.17,
+      "beat": "hook"
+    },
+    {
+      "text": "move",
+      "start": 5.18,
+      "end": 5.33,
+      "beat": "hook"
+    },
+    {
+      "text": "back?",
+      "start": 5.34,
+      "end": 5.62,
+      "beat": "hook"
+    },
+    {
+      "text": "Start",
+      "start": 5.929,
+      "end": 6.069,
+      "beat": "cruise"
+    },
+    {
+      "text": "twenty",
+      "start": 6.089,
+      "end": 6.289,
+      "beat": "cruise"
+    },
+    {
+      "text": "four",
+      "start": 6.329,
+      "end": 6.529,
+      "beat": "cruise"
+    },
+    {
+      "text": "cars",
+      "start": 6.569,
+      "end": 6.849,
+      "beat": "cruise"
+    },
+    {
+      "text": "spacing",
+      "start": 6.889,
+      "end": 7.409,
+      "beat": "cruise"
+    },
+    {
+      "text": "evenly",
+      "start": 7.449,
+      "end": 7.809,
+      "beat": "cruise"
+    },
+    {
+      "text": "around",
+      "start": 7.849,
+      "end": 8.079,
+      "beat": "cruise"
+    },
+    {
+      "text": "a",
+      "start": 8.089,
+      "end": 8.159,
+      "beat": "cruise"
+    },
+    {
+      "text": "smooth",
+      "start": 8.169,
+      "end": 8.449,
+      "beat": "cruise"
+    },
+    {
+      "text": "circular",
+      "start": 8.569,
+      "end": 8.959,
+      "beat": "cruise"
+    },
+    {
+      "text": "track",
+      "start": 8.969,
+      "end": 9.249,
+      "beat": "cruise"
+    },
+    {
+      "text": "at",
+      "start": 9.449,
+      "end": 9.589,
+      "beat": "cruise"
+    },
+    {
+      "text": "identical",
+      "start": 9.609,
+      "end": 9.969,
+      "beat": "cruise"
+    },
+    {
+      "text": "speed.",
+      "start": 10.009,
+      "end": 10.369,
+      "beat": "cruise"
+    },
+    {
+      "text": "Car",
+      "start": 10.569,
+      "end": 10.709,
+      "beat": "one_tap"
+    },
+    {
+      "text": "one",
+      "start": 10.889,
+      "end": 11.029,
+      "beat": "one_tap"
+    },
+    {
+      "text": "taps",
+      "start": 11.209,
+      "end": 11.569,
+      "beat": "one_tap"
+    },
+    {
+      "text": "brakes",
+      "start": 11.609,
+      "end": 11.919,
+      "beat": "one_tap"
+    },
+    {
+      "text": "for",
+      "start": 11.929,
+      "end": 12.069,
+      "beat": "one_tap"
+    },
+    {
+      "text": "one",
+      "start": 12.089,
+      "end": 12.229,
+      "beat": "one_tap"
+    },
+    {
+      "text": "second.",
+      "start": 12.249,
+      "end": 12.609,
+      "beat": "one_tap"
+    },
+    {
+      "text": "Human",
+      "start": 12.649,
+      "end": 12.929,
+      "beat": "one_tap"
+    },
+    {
+      "text": "reaction",
+      "start": 12.969,
+      "end": 13.329,
+      "beat": "one_tap"
+    },
+    {
+      "text": "delay",
+      "start": 13.369,
+      "end": 13.649,
+      "beat": "one_tap"
+    },
+    {
+      "text": "forces",
+      "start": 13.849,
+      "end": 14.129,
+      "beat": "one_tap"
+    },
+    {
+      "text": "car",
+      "start": 14.249,
+      "end": 14.389,
+      "beat": "one_tap"
+    },
+    {
+      "text": "two",
+      "start": 14.569,
+      "end": 14.709,
+      "beat": "one_tap"
+    },
+    {
+      "text": "to",
+      "start": 14.809,
+      "end": 14.949,
+      "beat": "one_tap"
+    },
+    {
+      "text": "brake",
+      "start": 14.969,
+      "end": 15.169,
+      "beat": "one_tap"
+    },
+    {
+      "text": "harder.",
+      "start": 15.209,
+      "end": 15.649,
+      "beat": "one_tap"
+    },
+    {
+      "text": "Now",
+      "start": 15.764,
+      "end": 15.964,
+      "beat": "wave_back"
+    },
+    {
+      "text": "a",
+      "start": 16.004,
+      "end": 16.074,
+      "beat": "wave_back"
+    },
+    {
+      "text": "red",
+      "start": 16.084,
+      "end": 16.224,
+      "beat": "wave_back"
+    },
+    {
+      "text": "shockwave",
+      "start": 16.324,
+      "end": 16.924,
+      "beat": "wave_back"
+    },
+    {
+      "text": "crawls",
+      "start": 17.044,
+      "end": 17.354,
+      "beat": "wave_back"
+    },
+    {
+      "text": "backward",
+      "start": 17.364,
+      "end": 17.644,
+      "beat": "wave_back"
+    },
+    {
+      "text": "around",
+      "start": 17.684,
+      "end": 17.914,
+      "beat": "wave_back"
+    },
+    {
+      "text": "the",
+      "start": 17.924,
+      "end": 17.994,
+      "beat": "wave_back"
+    },
+    {
+      "text": "ring",
+      "start": 18.004,
+      "end": 18.444,
+      "beat": "wave_back"
+    },
+    {
+      "text": "endlessly",
+      "start": 18.484,
+      "end": 18.924,
+      "beat": "wave_back"
+    },
+    {
+      "text": "long",
+      "start": 18.964,
+      "end": 19.104,
+      "beat": "wave_back"
+    },
+    {
+      "text": "after",
+      "start": 19.204,
+      "end": 19.404,
+      "beat": "wave_back"
+    },
+    {
+      "text": "car",
+      "start": 19.524,
+      "end": 19.664,
+      "beat": "wave_back"
+    },
+    {
+      "text": "one",
+      "start": 19.924,
+      "end": 20.064,
+      "beat": "wave_back"
+    },
+    {
+      "text": "speeds",
+      "start": 20.164,
+      "end": 20.364,
+      "beat": "wave_back"
+    },
+    {
+      "text": "away!",
+      "start": 20.484,
+      "end": 20.764,
+      "beat": "wave_back"
+    },
+    {
+      "text": "Zero",
+      "start": 20.974,
+      "end": 21.254,
+      "beat": "loop"
+    },
+    {
+      "text": "accidents,",
+      "start": 21.294,
+      "end": 21.844,
+      "beat": "loop"
+    },
+    {
+      "text": "one",
+      "start": 21.854,
+      "end": 21.994,
+      "beat": "loop"
+    },
+    {
+      "text": "lazy",
+      "start": 22.094,
+      "end": 22.374,
+      "beat": "loop"
+    },
+    {
+      "text": "tap.",
+      "start": 22.494,
+      "end": 22.854,
+      "beat": "loop"
+    },
+    {
+      "text": "Leave",
+      "start": 22.894,
+      "end": 23.044,
+      "beat": "loop"
+    },
+    {
+      "text": "two",
+      "start": 23.054,
+      "end": 23.194,
+      "beat": "loop"
+    },
+    {
+      "text": "car",
+      "start": 23.294,
+      "end": 23.434,
+      "beat": "loop"
+    },
+    {
+      "text": "lengths",
+      "start": 23.534,
+      "end": 23.894,
+      "beat": "loop"
+    },
+    {
+      "text": "gap",
+      "start": 23.934,
+      "end": 24.134,
+      "beat": "loop"
+    },
+    {
+      "text": "or",
+      "start": 24.174,
+      "end": 24.314,
+      "beat": "loop"
+    },
+    {
+      "text": "stay",
+      "start": 24.334,
+      "end": 24.484,
+      "beat": "loop"
+    },
+    {
+      "text": "tight?",
+      "start": 24.494,
+      "end": 24.774,
+      "beat": "loop"
+    }
+  ]
+}

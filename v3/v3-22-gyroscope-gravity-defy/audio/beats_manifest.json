@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 25.292,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your motionless wheel slams the table before 1 second\u2014wait, why does 3,000 RPM hover flat?",
+      "spoken": "Your motionless wheel slams the table before one second. Wait, why does three thousand RPM hover flat?",
+      "wav": "v3\\v3-22-gyroscope-gravity-defy\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.746,
+      "dur": 5.606
+    },
+    {
+      "id": "drop_dead",
+      "text": "Balance an unspun gyroscope rim sideways on a sharp steel needle. Gravity flips it straight down.",
+      "spoken": "Balance an unspun gyroscope rim sideways on a sharp steel needle. Gravity flips it straight down.",
+      "wav": "v3\\v3-22-gyroscope-gravity-defy\\audio\\clips\\beat_01.wav",
+      "start": 5.826,
+      "end": 11.154,
+      "dur": 5.329
+    },
+    {
+      "id": "spin_up",
+      "text": "Now crank the rotor up to three thousand RPM and set it on that same pinpoint.",
+      "spoken": "Now crank the rotor up to three thousand RPM and set it on that same pinpoint.",
+      "wav": "v3\\v3-22-gyroscope-gravity-defy\\audio\\clips\\beat_02.wav",
+      "start": 11.239,
+      "end": 15.334,
+      "dur": 4.095
+    },
+    {
+      "id": "precess",
+      "text": "Gravity tries tipping the axle, yet spinning angular momentum redirects the twist ninety degrees sideways!",
+      "spoken": "Gravity tries tipping the axle, yet spinning angular momentum redirects the twist ninety degrees sideways!",
+      "wav": "v3\\v3-22-gyroscope-gravity-defy\\audio\\clips\\beat_03.wav",
+      "start": 15.419,
+      "end": 21.359,
+      "dur": 5.939
+    },
+    {
+      "id": "loop",
+      "text": "Instead of crashing, it orbits flat\u2014what happens when friction slows it down?",
+      "spoken": "Instead of crashing, it orbits flat. What happens when friction slows it down?",
+      "wav": "v3\\v3-22-gyroscope-gravity-defy\\audio\\clips\\beat_04.wav",
+      "start": 21.444,
+      "end": 25.182,
+      "dur": 3.739
+    }
+  ]
+}

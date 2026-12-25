@@ -1,0 +1,979 @@
+{
+  "text": "Your steel hull fails at 400 meters before two seconds. Wait, why does 20 milliseconds crush subs? Dive past sunlight. Every 10 meters adds another full atmosphere squeezing every square in. At 400 meters, 400 tons press every door. Spheres hold strong until one flaw bends. Once hull curvature dimples even one millimeter, ocean weight folds the chamber inward faster than sand. Air compresses brutally. Why does a solid steel bolt survive 10 kilometers deep?",
+  "wordCount": 78,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.907,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "steel",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "hull",
+          "start": 0.38,
+          "end": 0.61,
+          "beat": "hook"
+        },
+        {
+          "text": "fails",
+          "start": 0.62,
+          "end": 1.01,
+          "beat": "hook"
+        },
+        {
+          "text": "at",
+          "start": 1.02,
+          "end": 1.33,
+          "beat": "hook"
+        },
+        {
+          "text": "four",
+          "start": 1.34,
+          "end": 1.49,
+          "beat": "hook"
+        },
+        {
+          "text": "hundred",
+          "start": 1.5,
+          "end": 2.05,
+          "beat": "hook"
+        },
+        {
+          "text": "meters",
+          "start": 2.06,
+          "end": 2.45,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.46,
+          "end": 2.77,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.78,
+          "end": 3.01,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.02,
+          "end": 3.49,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.5,
+          "end": 3.81,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 3.82,
+          "end": 4.05,
+          "beat": "hook"
+        },
+        {
+          "text": "does",
+          "start": 4.06,
+          "end": 4.21,
+          "beat": "hook"
+        },
+        {
+          "text": "twenty",
+          "start": 4.22,
+          "end": 4.53,
+          "beat": "hook"
+        },
+        {
+          "text": "milliseconds",
+          "start": 4.54,
+          "end": 5.17,
+          "beat": "hook"
+        },
+        {
+          "text": "crush",
+          "start": 5.18,
+          "end": 5.41,
+          "beat": "hook"
+        },
+        {
+          "text": "subs?",
+          "start": 5.42,
+          "end": 5.94,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "dive",
+      "start": 5.987,
+      "end": 10.947,
+      "words": [
+        {
+          "text": "Dive",
+          "start": 6.067,
+          "end": 6.347,
+          "beat": "dive"
+        },
+        {
+          "text": "past",
+          "start": 6.387,
+          "end": 6.527,
+          "beat": "dive"
+        },
+        {
+          "text": "sunlight.",
+          "start": 6.627,
+          "end": 7.147,
+          "beat": "dive"
+        },
+        {
+          "text": "Every",
+          "start": 7.187,
+          "end": 7.417,
+          "beat": "dive"
+        },
+        {
+          "text": "ten",
+          "start": 7.427,
+          "end": 7.627,
+          "beat": "dive"
+        },
+        {
+          "text": "meters",
+          "start": 7.667,
+          "end": 7.947,
+          "beat": "dive"
+        },
+        {
+          "text": "adds",
+          "start": 8.067,
+          "end": 8.267,
+          "beat": "dive"
+        },
+        {
+          "text": "another",
+          "start": 8.307,
+          "end": 8.537,
+          "beat": "dive"
+        },
+        {
+          "text": "full",
+          "start": 8.547,
+          "end": 8.827,
+          "beat": "dive"
+        },
+        {
+          "text": "atmosphere",
+          "start": 8.867,
+          "end": 9.387,
+          "beat": "dive"
+        },
+        {
+          "text": "squeezing",
+          "start": 9.427,
+          "end": 10.027,
+          "beat": "dive"
+        },
+        {
+          "text": "every",
+          "start": 10.067,
+          "end": 10.267,
+          "beat": "dive"
+        },
+        {
+          "text": "square",
+          "start": 10.307,
+          "end": 10.537,
+          "beat": "dive"
+        },
+        {
+          "text": "inch.",
+          "start": 10.547,
+          "end": 10.827,
+          "beat": "dive"
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "start": 11.032,
+      "end": 16.604,
+      "words": [
+        {
+          "text": "At",
+          "start": 11.032,
+          "end": 11.082,
+          "beat": "stress"
+        },
+        {
+          "text": "four",
+          "start": 11.032,
+          "end": 11.182,
+          "beat": "stress"
+        },
+        {
+          "text": "hundred",
+          "start": 11.192,
+          "end": 11.742,
+          "beat": "stress"
+        },
+        {
+          "text": "meters,",
+          "start": 11.752,
+          "end": 12.222,
+          "beat": "stress"
+        },
+        {
+          "text": "four",
+          "start": 12.232,
+          "end": 12.782,
+          "beat": "stress"
+        },
+        {
+          "text": "hundred",
+          "start": 12.792,
+          "end": 13.262,
+          "beat": "stress"
+        },
+        {
+          "text": "tons",
+          "start": 13.272,
+          "end": 13.502,
+          "beat": "stress"
+        },
+        {
+          "text": "press",
+          "start": 13.512,
+          "end": 13.742,
+          "beat": "stress"
+        },
+        {
+          "text": "every",
+          "start": 13.752,
+          "end": 13.802,
+          "beat": "stress"
+        },
+        {
+          "text": "door.",
+          "start": 13.752,
+          "end": 14.142,
+          "beat": "stress"
+        },
+        {
+          "text": "Spheres",
+          "start": 14.152,
+          "end": 14.702,
+          "beat": "stress"
+        },
+        {
+          "text": "hold",
+          "start": 14.712,
+          "end": 15.022,
+          "beat": "stress"
+        },
+        {
+          "text": "strong",
+          "start": 15.032,
+          "end": 15.262,
+          "beat": "stress"
+        },
+        {
+          "text": "until",
+          "start": 15.272,
+          "end": 15.582,
+          "beat": "stress"
+        },
+        {
+          "text": "one",
+          "start": 15.592,
+          "end": 15.822,
+          "beat": "stress"
+        },
+        {
+          "text": "flaw",
+          "start": 15.832,
+          "end": 16.142,
+          "beat": "stress"
+        },
+        {
+          "text": "bends.",
+          "start": 16.152,
+          "end": 16.592,
+          "beat": "stress"
+        }
+      ]
+    },
+    {
+      "id": "implode",
+      "start": 16.689,
+      "end": 22.026,
+      "words": [
+        {
+          "text": "Once",
+          "start": 16.689,
+          "end": 16.839,
+          "beat": "implode"
+        },
+        {
+          "text": "hull",
+          "start": 16.849,
+          "end": 17.129,
+          "beat": "implode"
+        },
+        {
+          "text": "curvature",
+          "start": 17.169,
+          "end": 17.529,
+          "beat": "implode"
+        },
+        {
+          "text": "dimples",
+          "start": 17.569,
+          "end": 18.089,
+          "beat": "implode"
+        },
+        {
+          "text": "even",
+          "start": 18.209,
+          "end": 18.349,
+          "beat": "implode"
+        },
+        {
+          "text": "one",
+          "start": 18.369,
+          "end": 18.509,
+          "beat": "implode"
+        },
+        {
+          "text": "millimeter,",
+          "start": 18.529,
+          "end": 19.129,
+          "beat": "implode"
+        },
+        {
+          "text": "ocean",
+          "start": 19.169,
+          "end": 19.559,
+          "beat": "implode"
+        },
+        {
+          "text": "weight",
+          "start": 19.569,
+          "end": 19.849,
+          "beat": "implode"
+        },
+        {
+          "text": "folds",
+          "start": 19.889,
+          "end": 20.279,
+          "beat": "implode"
+        },
+        {
+          "text": "the",
+          "start": 20.289,
+          "end": 20.359,
+          "beat": "implode"
+        },
+        {
+          "text": "chamber",
+          "start": 20.369,
+          "end": 20.729,
+          "beat": "implode"
+        },
+        {
+          "text": "inward",
+          "start": 20.769,
+          "end": 21.049,
+          "beat": "implode"
+        },
+        {
+          "text": "faster",
+          "start": 21.089,
+          "end": 21.399,
+          "beat": "implode"
+        },
+        {
+          "text": "than",
+          "start": 21.409,
+          "end": 21.549,
+          "beat": "implode"
+        },
+        {
+          "text": "sound!",
+          "start": 21.569,
+          "end": 22.009,
+          "beat": "implode"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 22.111,
+      "end": 26.28,
+      "words": [
+        {
+          "text": "Air",
+          "start": 22.191,
+          "end": 22.391,
+          "beat": "loop"
+        },
+        {
+          "text": "compresses",
+          "start": 22.431,
+          "end": 22.791,
+          "beat": "loop"
+        },
+        {
+          "text": "brutally.",
+          "start": 22.831,
+          "end": 23.271,
+          "beat": "loop"
+        },
+        {
+          "text": "Why",
+          "start": 23.311,
+          "end": 23.511,
+          "beat": "loop"
+        },
+        {
+          "text": "does",
+          "start": 23.551,
+          "end": 23.701,
+          "beat": "loop"
+        },
+        {
+          "text": "a",
+          "start": 23.711,
+          "end": 23.781,
+          "beat": "loop"
+        },
+        {
+          "text": "solid",
+          "start": 23.791,
+          "end": 24.021,
+          "beat": "loop"
+        },
+        {
+          "text": "steel",
+          "start": 24.031,
+          "end": 24.311,
+          "beat": "loop"
+        },
+        {
+          "text": "bolt",
+          "start": 24.351,
+          "end": 24.711,
+          "beat": "loop"
+        },
+        {
+          "text": "survive",
+          "start": 24.751,
+          "end": 25.031,
+          "beat": "loop"
+        },
+        {
+          "text": "ten",
+          "start": 25.071,
+          "end": 25.351,
+          "beat": "loop"
+        },
+        {
+          "text": "kilometers",
+          "start": 25.391,
+          "end": 25.861,
+          "beat": "loop"
+        },
+        {
+          "text": "deep?",
+          "start": 25.871,
+          "end": 26.231,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "steel",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "hull",
+      "start": 0.38,
+      "end": 0.61,
+      "beat": "hook"
+    },
+    {
+      "text": "fails",
+      "start": 0.62,
+      "end": 1.01,
+      "beat": "hook"
+    },
+    {
+      "text": "at",
+      "start": 1.02,
+      "end": 1.33,
+      "beat": "hook"
+    },
+    {
+      "text": "four",
+      "start": 1.34,
+      "end": 1.49,
+      "beat": "hook"
+    },
+    {
+      "text": "hundred",
+      "start": 1.5,
+      "end": 2.05,
+      "beat": "hook"
+    },
+    {
+      "text": "meters",
+      "start": 2.06,
+      "end": 2.45,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.46,
+      "end": 2.77,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.78,
+      "end": 3.01,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.02,
+      "end": 3.49,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.5,
+      "end": 3.81,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 3.82,
+      "end": 4.05,
+      "beat": "hook"
+    },
+    {
+      "text": "does",
+      "start": 4.06,
+      "end": 4.21,
+      "beat": "hook"
+    },
+    {
+      "text": "twenty",
+      "start": 4.22,
+      "end": 4.53,
+      "beat": "hook"
+    },
+    {
+      "text": "milliseconds",
+      "start": 4.54,
+      "end": 5.17,
+      "beat": "hook"
+    },
+    {
+      "text": "crush",
+      "start": 5.18,
+      "end": 5.41,
+      "beat": "hook"
+    },
+    {
+      "text": "subs?",
+      "start": 5.42,
+      "end": 5.94,
+      "beat": "hook"
+    },
+    {
+      "text": "Dive",
+      "start": 6.067,
+      "end": 6.347,
+      "beat": "dive"
+    },
+    {
+      "text": "past",
+      "start": 6.387,
+      "end": 6.527,
+      "beat": "dive"
+    },
+    {
+      "text": "sunlight.",
+      "start": 6.627,
+      "end": 7.147,
+      "beat": "dive"
+    },
+    {
+      "text": "Every",
+      "start": 7.187,
+      "end": 7.417,
+      "beat": "dive"
+    },
+    {
+      "text": "ten",
+      "start": 7.427,
+      "end": 7.627,
+      "beat": "dive"
+    },
+    {
+      "text": "meters",
+      "start": 7.667,
+      "end": 7.947,
+      "beat": "dive"
+    },
+    {
+      "text": "adds",
+      "start": 8.067,
+      "end": 8.267,
+      "beat": "dive"
+    },
+    {
+      "text": "another",
+      "start": 8.307,
+      "end": 8.537,
+      "beat": "dive"
+    },
+    {
+      "text": "full",
+      "start": 8.547,
+      "end": 8.827,
+      "beat": "dive"
+    },
+    {
+      "text": "atmosphere",
+      "start": 8.867,
+      "end": 9.387,
+      "beat": "dive"
+    },
+    {
+      "text": "squeezing",
+      "start": 9.427,
+      "end": 10.027,
+      "beat": "dive"
+    },
+    {
+      "text": "every",
+      "start": 10.067,
+      "end": 10.267,
+      "beat": "dive"
+    },
+    {
+      "text": "square",
+      "start": 10.307,
+      "end": 10.537,
+      "beat": "dive"
+    },
+    {
+      "text": "inch.",
+      "start": 10.547,
+      "end": 10.827,
+      "beat": "dive"
+    },
+    {
+      "text": "At",
+      "start": 11.032,
+      "end": 11.082,
+      "beat": "stress"
+    },
+    {
+      "text": "four",
+      "start": 11.032,
+      "end": 11.182,
+      "beat": "stress"
+    },
+    {
+      "text": "hundred",
+      "start": 11.192,
+      "end": 11.742,
+      "beat": "stress"
+    },
+    {
+      "text": "meters,",
+      "start": 11.752,
+      "end": 12.222,
+      "beat": "stress"
+    },
+    {
+      "text": "four",
+      "start": 12.232,
+      "end": 12.782,
+      "beat": "stress"
+    },
+    {
+      "text": "hundred",
+      "start": 12.792,
+      "end": 13.262,
+      "beat": "stress"
+    },
+    {
+      "text": "tons",
+      "start": 13.272,
+      "end": 13.502,
+      "beat": "stress"
+    },
+    {
+      "text": "press",
+      "start": 13.512,
+      "end": 13.742,
+      "beat": "stress"
+    },
+    {
+      "text": "every",
+      "start": 13.752,
+      "end": 13.802,
+      "beat": "stress"
+    },
+    {
+      "text": "door.",
+      "start": 13.752,
+      "end": 14.142,
+      "beat": "stress"
+    },
+    {
+      "text": "Spheres",
+      "start": 14.152,
+      "end": 14.702,
+      "beat": "stress"
+    },
+    {
+      "text": "hold",
+      "start": 14.712,
+      "end": 15.022,
+      "beat": "stress"
+    },
+    {
+      "text": "strong",
+      "start": 15.032,
+      "end": 15.262,
+      "beat": "stress"
+    },
+    {
+      "text": "until",
+      "start": 15.272,
+      "end": 15.582,
+      "beat": "stress"
+    },
+    {
+      "text": "one",
+      "start": 15.592,
+      "end": 15.822,
+      "beat": "stress"
+    },
+    {
+      "text": "flaw",
+      "start": 15.832,
+      "end": 16.142,
+      "beat": "stress"
+    },
+    {
+      "text": "bends.",
+      "start": 16.152,
+      "end": 16.592,
+      "beat": "stress"
+    },
+    {
+      "text": "Once",
+      "start": 16.689,
+      "end": 16.839,
+      "beat": "implode"
+    },
+    {
+      "text": "hull",
+      "start": 16.849,
+      "end": 17.129,
+      "beat": "implode"
+    },
+    {
+      "text": "curvature",
+      "start": 17.169,
+      "end": 17.529,
+      "beat": "implode"
+    },
+    {
+      "text": "dimples",
+      "start": 17.569,
+      "end": 18.089,
+      "beat": "implode"
+    },
+    {
+      "text": "even",
+      "start": 18.209,
+      "end": 18.349,
+      "beat": "implode"
+    },
+    {
+      "text": "one",
+      "start": 18.369,
+      "end": 18.509,
+      "beat": "implode"
+    },
+    {
+      "text": "millimeter,",
+      "start": 18.529,
+      "end": 19.129,
+      "beat": "implode"
+    },
+    {
+      "text": "ocean",
+      "start": 19.169,
+      "end": 19.559,
+      "beat": "implode"
+    },
+    {
+      "text": "weight",
+      "start": 19.569,
+      "end": 19.849,
+      "beat": "implode"
+    },
+    {
+      "text": "folds",
+      "start": 19.889,
+      "end": 20.279,
+      "beat": "implode"
+    },
+    {
+      "text": "the",
+      "start": 20.289,
+      "end": 20.359,
+      "beat": "implode"
+    },
+    {
+      "text": "chamber",
+      "start": 20.369,
+      "end": 20.729,
+      "beat": "implode"
+    },
+    {
+      "text": "inward",
+      "start": 20.769,
+      "end": 21.049,
+      "beat": "implode"
+    },
+    {
+      "text": "faster",
+      "start": 21.089,
+      "end": 21.399,
+      "beat": "implode"
+    },
+    {
+      "text": "than",
+      "start": 21.409,
+      "end": 21.549,
+      "beat": "implode"
+    },
+    {
+      "text": "sound!",
+      "start": 21.569,
+      "end": 22.009,
+      "beat": "implode"
+    },
+    {
+      "text": "Air",
+      "start": 22.191,
+      "end": 22.391,
+      "beat": "loop"
+    },
+    {
+      "text": "compresses",
+      "start": 22.431,
+      "end": 22.791,
+      "beat": "loop"
+    },
+    {
+      "text": "brutally.",
+      "start": 22.831,
+      "end": 23.271,
+      "beat": "loop"
+    },
+    {
+      "text": "Why",
+      "start": 23.311,
+      "end": 23.511,
+      "beat": "loop"
+    },
+    {
+      "text": "does",
+      "start": 23.551,
+      "end": 23.701,
+      "beat": "loop"
+    },
+    {
+      "text": "a",
+      "start": 23.711,
+      "end": 23.781,
+      "beat": "loop"
+    },
+    {
+      "text": "solid",
+      "start": 23.791,
+      "end": 24.021,
+      "beat": "loop"
+    },
+    {
+      "text": "steel",
+      "start": 24.031,
+      "end": 24.311,
+      "beat": "loop"
+    },
+    {
+      "text": "bolt",
+      "start": 24.351,
+      "end": 24.711,
+      "beat": "loop"
+    },
+    {
+      "text": "survive",
+      "start": 24.751,
+      "end": 25.031,
+      "beat": "loop"
+    },
+    {
+      "text": "ten",
+      "start": 25.071,
+      "end": 25.351,
+      "beat": "loop"
+    },
+    {
+      "text": "kilometers",
+      "start": 25.391,
+      "end": 25.861,
+      "beat": "loop"
+    },
+    {
+      "text": "deep?",
+      "start": 25.871,
+      "end": 26.231,
+      "beat": "loop"
+    }
+  ]
+}

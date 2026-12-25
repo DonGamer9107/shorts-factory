@@ -1,0 +1,41 @@
+{
+  "slug": "v3-14-braking-chain-reaction",
+  "engine": "v3",
+  "title": "1-Sec Brake Traps 24 Cars! #shorts",
+  "thumb": "PHANTOM JAM WAVE",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 134,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You lose hours behind 24 cars before 4 seconds after one tap\u2014wait, why do jams move back?",
+      "spoken": "You lose hours behind twenty four cars before four seconds after one tap. Wait, why do jams move back?",
+      "gap_ms": 80
+    },
+    {
+      "id": "cruise",
+      "text": "Start twenty-four cars spacing evenly around a smooth circular track at identical speed.",
+      "spoken": "Start twenty four cars spacing evenly around a smooth circular track at identical speed.",
+      "gap_ms": 85
+    },
+    {
+      "id": "one_tap",
+      "text": "Car one taps brakes for one second. Human reaction delay forces car two to brake harder.",
+      "spoken": "Car one taps brakes for one second. Human reaction delay forces car two to brake harder.",
+      "gap_ms": 85
+    },
+    {
+      "id": "wave_back",
+      "text": "Now a red shockwave crawls backward around the ring endlessly long after car one speeds away!",
+      "spoken": "Now a red shockwave crawls backward around the ring endlessly long after car one speeds away!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Zero accidents, one lazy tap\u2014leave two car lengths gap or stay tight?",
+      "spoken": "Zero accidents, one lazy tap. Leave two car lengths gap or stay tight?",
+      "gap_ms": 110
+    }
+  ]
+}

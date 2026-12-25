@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 23.337,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes fail this 1-burn space chase bet before 2 seconds\u2014wait, why do rockets brake?",
+      "spoken": "Your eyes fail this one burn space chase bet before two seconds. Wait, why do rockets brake?",
+      "wav": "v3\\v3-08-orbital-chase-paradox\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.051,
+      "dur": 4.911
+    },
+    {
+      "id": "boost_wrong",
+      "text": "Fire thrusters forward straight toward the space station ahead. Extra energy boosts you into a higher orbit.",
+      "spoken": "Fire thrusters forward straight toward the space station ahead. Extra energy boosts you into a higher orbit.",
+      "wav": "v3\\v3-08-orbital-chase-paradox\\audio\\clips\\beat_01.wav",
+      "start": 5.131,
+      "end": 10.572,
+      "dur": 5.441
+    },
+    {
+      "id": "higher_slower",
+      "text": "Higher orbits move physically slower, so speeding up actually drops you farther behind!",
+      "spoken": "Higher orbits move physically slower, so speeding up actually drops you farther behind!",
+      "wav": "v3\\v3-08-orbital-chase-paradox\\audio\\clips\\beat_02.wav",
+      "start": 10.657,
+      "end": 14.973,
+      "dur": 4.315
+    },
+    {
+      "id": "brake_catch",
+      "text": "Now fire retro-brakes backward. You dip lower, move faster, and climb right up to dock.",
+      "spoken": "Now fire retro brakes backward. You dip lower, move faster, and climb right up to dock.",
+      "wav": "v3\\v3-08-orbital-chase-paradox\\audio\\clips\\beat_03.wav",
+      "start": 15.058,
+      "end": 19.555,
+      "dur": 4.497
+    },
+    {
+      "id": "loop",
+      "text": "Every space capsule docks backward\u2014would you have hit forward thrust first?",
+      "spoken": "Every space capsule docks backward. Would you have hit forward thrust first?",
+      "wav": "v3\\v3-08-orbital-chase-paradox\\audio\\clips\\beat_04.wav",
+      "start": 19.64,
+      "end": 23.227,
+      "dur": 3.587
+    }
+  ]
+}

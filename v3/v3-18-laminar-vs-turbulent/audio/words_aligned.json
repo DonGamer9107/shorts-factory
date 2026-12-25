@@ -1,0 +1,943 @@
+{
+  "text": "Your eyes swear five liters of water froze solid before two seconds. Wait, why look motionless? Pape a square across a calm rubber balloon and poke cleanly inside. Smooth layers glide silently. Every watersheet travels along the exact same parallel path with zero cross-mixing and Now tap the nozzle tip once. Parallel layers shatter instantly into roaring, churning silver chaos. Notice no camera shutter trick. Did frame one look solid glass to you?",
+  "wordCount": 75,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.217,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.29,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.3,
+          "end": 0.53,
+          "beat": "hook"
+        },
+        {
+          "text": "swear",
+          "start": 0.54,
+          "end": 0.98,
+          "beat": "hook"
+        },
+        {
+          "text": "five",
+          "start": 1.02,
+          "end": 1.22,
+          "beat": "hook"
+        },
+        {
+          "text": "liters",
+          "start": 1.26,
+          "end": 1.57,
+          "beat": "hook"
+        },
+        {
+          "text": "of",
+          "start": 1.58,
+          "end": 1.65,
+          "beat": "hook"
+        },
+        {
+          "text": "water",
+          "start": 1.66,
+          "end": 1.86,
+          "beat": "hook"
+        },
+        {
+          "text": "froze",
+          "start": 1.9,
+          "end": 2.34,
+          "beat": "hook"
+        },
+        {
+          "text": "solid",
+          "start": 2.38,
+          "end": 2.74,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.78,
+          "end": 3.06,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 3.1,
+          "end": 3.24,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.26,
+          "end": 3.7,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 3.74,
+          "end": 4.1,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 4.14,
+          "end": 4.34,
+          "beat": "hook"
+        },
+        {
+          "text": "look",
+          "start": 4.38,
+          "end": 4.52,
+          "beat": "hook"
+        },
+        {
+          "text": "motionless?",
+          "start": 4.62,
+          "end": 5.22,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "laminar",
+      "start": 5.297,
+      "end": 10.538,
+      "words": [
+        {
+          "text": "Tape",
+          "start": 5.377,
+          "end": 5.577,
+          "beat": "laminar"
+        },
+        {
+          "text": "a",
+          "start": 5.617,
+          "end": 5.687,
+          "beat": "laminar"
+        },
+        {
+          "text": "square",
+          "start": 5.697,
+          "end": 5.977,
+          "beat": "laminar"
+        },
+        {
+          "text": "across",
+          "start": 6.017,
+          "end": 6.167,
+          "beat": "laminar"
+        },
+        {
+          "text": "a",
+          "start": 6.177,
+          "end": 6.247,
+          "beat": "laminar"
+        },
+        {
+          "text": "calm",
+          "start": 6.257,
+          "end": 6.537,
+          "beat": "laminar"
+        },
+        {
+          "text": "rubber",
+          "start": 6.577,
+          "end": 6.857,
+          "beat": "laminar"
+        },
+        {
+          "text": "balloon",
+          "start": 6.897,
+          "end": 7.257,
+          "beat": "laminar"
+        },
+        {
+          "text": "and",
+          "start": 7.297,
+          "end": 7.437,
+          "beat": "laminar"
+        },
+        {
+          "text": "poke",
+          "start": 7.457,
+          "end": 7.737,
+          "beat": "laminar"
+        },
+        {
+          "text": "cleanly",
+          "start": 7.857,
+          "end": 8.217,
+          "beat": "laminar"
+        },
+        {
+          "text": "inside.",
+          "start": 8.257,
+          "end": 8.697,
+          "beat": "laminar"
+        },
+        {
+          "text": "Smooth",
+          "start": 8.817,
+          "end": 9.097,
+          "beat": "laminar"
+        },
+        {
+          "text": "layers",
+          "start": 9.137,
+          "end": 9.497,
+          "beat": "laminar"
+        },
+        {
+          "text": "glide",
+          "start": 9.537,
+          "end": 9.897,
+          "beat": "laminar"
+        },
+        {
+          "text": "silently.",
+          "start": 9.937,
+          "end": 10.457,
+          "beat": "laminar"
+        }
+      ]
+    },
+    {
+      "id": "layers",
+      "start": 10.623,
+      "end": 15.363,
+      "words": [
+        {
+          "text": "Every",
+          "start": 10.623,
+          "end": 10.673,
+          "beat": "layers"
+        },
+        {
+          "text": "water",
+          "start": 10.623,
+          "end": 10.853,
+          "beat": "layers"
+        },
+        {
+          "text": "sheet",
+          "start": 10.863,
+          "end": 11.493,
+          "beat": "layers"
+        },
+        {
+          "text": "travels",
+          "start": 11.503,
+          "end": 11.893,
+          "beat": "layers"
+        },
+        {
+          "text": "along",
+          "start": 11.903,
+          "end": 12.213,
+          "beat": "layers"
+        },
+        {
+          "text": "the",
+          "start": 12.223,
+          "end": 12.293,
+          "beat": "layers"
+        },
+        {
+          "text": "exact",
+          "start": 12.303,
+          "end": 12.613,
+          "beat": "layers"
+        },
+        {
+          "text": "same",
+          "start": 12.623,
+          "end": 12.673,
+          "beat": "layers"
+        },
+        {
+          "text": "parallel",
+          "start": 12.623,
+          "end": 12.933,
+          "beat": "layers"
+        },
+        {
+          "text": "path",
+          "start": 12.943,
+          "end": 13.413,
+          "beat": "layers"
+        },
+        {
+          "text": "with",
+          "start": 13.423,
+          "end": 13.893,
+          "beat": "layers"
+        },
+        {
+          "text": "zero",
+          "start": 13.903,
+          "end": 14.053,
+          "beat": "layers"
+        },
+        {
+          "text": "cross",
+          "start": 14.063,
+          "end": 14.293,
+          "beat": "layers"
+        },
+        {
+          "text": "mixing",
+          "start": 14.303,
+          "end": 14.933,
+          "beat": "layers"
+        },
+        {
+          "text": "eddies.",
+          "start": 14.943,
+          "end": 15.083,
+          "beat": "layers"
+        }
+      ]
+    },
+    {
+      "id": "flick",
+      "start": 15.448,
+      "end": 20.968,
+      "words": [
+        {
+          "text": "Now",
+          "start": 15.448,
+          "end": 15.648,
+          "beat": "flick"
+        },
+        {
+          "text": "tap",
+          "start": 15.688,
+          "end": 15.828,
+          "beat": "flick"
+        },
+        {
+          "text": "the",
+          "start": 15.928,
+          "end": 15.998,
+          "beat": "flick"
+        },
+        {
+          "text": "nozzle",
+          "start": 16.008,
+          "end": 16.448,
+          "beat": "flick"
+        },
+        {
+          "text": "tip",
+          "start": 16.488,
+          "end": 16.628,
+          "beat": "flick"
+        },
+        {
+          "text": "once.",
+          "start": 16.728,
+          "end": 17.088,
+          "beat": "flick"
+        },
+        {
+          "text": "Parallel",
+          "start": 17.128,
+          "end": 17.568,
+          "beat": "flick"
+        },
+        {
+          "text": "layers",
+          "start": 17.608,
+          "end": 17.968,
+          "beat": "flick"
+        },
+        {
+          "text": "shatter",
+          "start": 18.008,
+          "end": 18.448,
+          "beat": "flick"
+        },
+        {
+          "text": "instantly",
+          "start": 18.488,
+          "end": 18.848,
+          "beat": "flick"
+        },
+        {
+          "text": "into",
+          "start": 18.888,
+          "end": 19.028,
+          "beat": "flick"
+        },
+        {
+          "text": "roaring,",
+          "start": 19.128,
+          "end": 19.648,
+          "beat": "flick"
+        },
+        {
+          "text": "churning",
+          "start": 19.688,
+          "end": 20.048,
+          "beat": "flick"
+        },
+        {
+          "text": "silver",
+          "start": 20.088,
+          "end": 20.368,
+          "beat": "flick"
+        },
+        {
+          "text": "chaos!",
+          "start": 20.488,
+          "end": 20.928,
+          "beat": "flick"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 21.053,
+      "end": 24.54,
+      "words": [
+        {
+          "text": "Notice",
+          "start": 21.053,
+          "end": 21.413,
+          "beat": "loop"
+        },
+        {
+          "text": "no",
+          "start": 21.453,
+          "end": 21.593,
+          "beat": "loop"
+        },
+        {
+          "text": "camera",
+          "start": 21.613,
+          "end": 21.813,
+          "beat": "loop"
+        },
+        {
+          "text": "shutter",
+          "start": 21.933,
+          "end": 22.243,
+          "beat": "loop"
+        },
+        {
+          "text": "trick.",
+          "start": 22.253,
+          "end": 22.563,
+          "beat": "loop"
+        },
+        {
+          "text": "Did",
+          "start": 22.573,
+          "end": 22.773,
+          "beat": "loop"
+        },
+        {
+          "text": "frame",
+          "start": 22.813,
+          "end": 23.093,
+          "beat": "loop"
+        },
+        {
+          "text": "one",
+          "start": 23.133,
+          "end": 23.273,
+          "beat": "loop"
+        },
+        {
+          "text": "look",
+          "start": 23.373,
+          "end": 23.513,
+          "beat": "loop"
+        },
+        {
+          "text": "solid",
+          "start": 23.613,
+          "end": 23.893,
+          "beat": "loop"
+        },
+        {
+          "text": "glass",
+          "start": 23.933,
+          "end": 24.133,
+          "beat": "loop"
+        },
+        {
+          "text": "to",
+          "start": 24.173,
+          "end": 24.243,
+          "beat": "loop"
+        },
+        {
+          "text": "you?",
+          "start": 24.253,
+          "end": 24.533,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.29,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.3,
+      "end": 0.53,
+      "beat": "hook"
+    },
+    {
+      "text": "swear",
+      "start": 0.54,
+      "end": 0.98,
+      "beat": "hook"
+    },
+    {
+      "text": "five",
+      "start": 1.02,
+      "end": 1.22,
+      "beat": "hook"
+    },
+    {
+      "text": "liters",
+      "start": 1.26,
+      "end": 1.57,
+      "beat": "hook"
+    },
+    {
+      "text": "of",
+      "start": 1.58,
+      "end": 1.65,
+      "beat": "hook"
+    },
+    {
+      "text": "water",
+      "start": 1.66,
+      "end": 1.86,
+      "beat": "hook"
+    },
+    {
+      "text": "froze",
+      "start": 1.9,
+      "end": 2.34,
+      "beat": "hook"
+    },
+    {
+      "text": "solid",
+      "start": 2.38,
+      "end": 2.74,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.78,
+      "end": 3.06,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 3.1,
+      "end": 3.24,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.26,
+      "end": 3.7,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 3.74,
+      "end": 4.1,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 4.14,
+      "end": 4.34,
+      "beat": "hook"
+    },
+    {
+      "text": "look",
+      "start": 4.38,
+      "end": 4.52,
+      "beat": "hook"
+    },
+    {
+      "text": "motionless?",
+      "start": 4.62,
+      "end": 5.22,
+      "beat": "hook"
+    },
+    {
+      "text": "Tape",
+      "start": 5.377,
+      "end": 5.577,
+      "beat": "laminar"
+    },
+    {
+      "text": "a",
+      "start": 5.617,
+      "end": 5.687,
+      "beat": "laminar"
+    },
+    {
+      "text": "square",
+      "start": 5.697,
+      "end": 5.977,
+      "beat": "laminar"
+    },
+    {
+      "text": "across",
+      "start": 6.017,
+      "end": 6.167,
+      "beat": "laminar"
+    },
+    {
+      "text": "a",
+      "start": 6.177,
+      "end": 6.247,
+      "beat": "laminar"
+    },
+    {
+      "text": "calm",
+      "start": 6.257,
+      "end": 6.537,
+      "beat": "laminar"
+    },
+    {
+      "text": "rubber",
+      "start": 6.577,
+      "end": 6.857,
+      "beat": "laminar"
+    },
+    {
+      "text": "balloon",
+      "start": 6.897,
+      "end": 7.257,
+      "beat": "laminar"
+    },
+    {
+      "text": "and",
+      "start": 7.297,
+      "end": 7.437,
+      "beat": "laminar"
+    },
+    {
+      "text": "poke",
+      "start": 7.457,
+      "end": 7.737,
+      "beat": "laminar"
+    },
+    {
+      "text": "cleanly",
+      "start": 7.857,
+      "end": 8.217,
+      "beat": "laminar"
+    },
+    {
+      "text": "inside.",
+      "start": 8.257,
+      "end": 8.697,
+      "beat": "laminar"
+    },
+    {
+      "text": "Smooth",
+      "start": 8.817,
+      "end": 9.097,
+      "beat": "laminar"
+    },
+    {
+      "text": "layers",
+      "start": 9.137,
+      "end": 9.497,
+      "beat": "laminar"
+    },
+    {
+      "text": "glide",
+      "start": 9.537,
+      "end": 9.897,
+      "beat": "laminar"
+    },
+    {
+      "text": "silently.",
+      "start": 9.937,
+      "end": 10.457,
+      "beat": "laminar"
+    },
+    {
+      "text": "Every",
+      "start": 10.623,
+      "end": 10.673,
+      "beat": "layers"
+    },
+    {
+      "text": "water",
+      "start": 10.623,
+      "end": 10.853,
+      "beat": "layers"
+    },
+    {
+      "text": "sheet",
+      "start": 10.863,
+      "end": 11.493,
+      "beat": "layers"
+    },
+    {
+      "text": "travels",
+      "start": 11.503,
+      "end": 11.893,
+      "beat": "layers"
+    },
+    {
+      "text": "along",
+      "start": 11.903,
+      "end": 12.213,
+      "beat": "layers"
+    },
+    {
+      "text": "the",
+      "start": 12.223,
+      "end": 12.293,
+      "beat": "layers"
+    },
+    {
+      "text": "exact",
+      "start": 12.303,
+      "end": 12.613,
+      "beat": "layers"
+    },
+    {
+      "text": "same",
+      "start": 12.623,
+      "end": 12.673,
+      "beat": "layers"
+    },
+    {
+      "text": "parallel",
+      "start": 12.623,
+      "end": 12.933,
+      "beat": "layers"
+    },
+    {
+      "text": "path",
+      "start": 12.943,
+      "end": 13.413,
+      "beat": "layers"
+    },
+    {
+      "text": "with",
+      "start": 13.423,
+      "end": 13.893,
+      "beat": "layers"
+    },
+    {
+      "text": "zero",
+      "start": 13.903,
+      "end": 14.053,
+      "beat": "layers"
+    },
+    {
+      "text": "cross",
+      "start": 14.063,
+      "end": 14.293,
+      "beat": "layers"
+    },
+    {
+      "text": "mixing",
+      "start": 14.303,
+      "end": 14.933,
+      "beat": "layers"
+    },
+    {
+      "text": "eddies.",
+      "start": 14.943,
+      "end": 15.083,
+      "beat": "layers"
+    },
+    {
+      "text": "Now",
+      "start": 15.448,
+      "end": 15.648,
+      "beat": "flick"
+    },
+    {
+      "text": "tap",
+      "start": 15.688,
+      "end": 15.828,
+      "beat": "flick"
+    },
+    {
+      "text": "the",
+      "start": 15.928,
+      "end": 15.998,
+      "beat": "flick"
+    },
+    {
+      "text": "nozzle",
+      "start": 16.008,
+      "end": 16.448,
+      "beat": "flick"
+    },
+    {
+      "text": "tip",
+      "start": 16.488,
+      "end": 16.628,
+      "beat": "flick"
+    },
+    {
+      "text": "once.",
+      "start": 16.728,
+      "end": 17.088,
+      "beat": "flick"
+    },
+    {
+      "text": "Parallel",
+      "start": 17.128,
+      "end": 17.568,
+      "beat": "flick"
+    },
+    {
+      "text": "layers",
+      "start": 17.608,
+      "end": 17.968,
+      "beat": "flick"
+    },
+    {
+      "text": "shatter",
+      "start": 18.008,
+      "end": 18.448,
+      "beat": "flick"
+    },
+    {
+      "text": "instantly",
+      "start": 18.488,
+      "end": 18.848,
+      "beat": "flick"
+    },
+    {
+      "text": "into",
+      "start": 18.888,
+      "end": 19.028,
+      "beat": "flick"
+    },
+    {
+      "text": "roaring,",
+      "start": 19.128,
+      "end": 19.648,
+      "beat": "flick"
+    },
+    {
+      "text": "churning",
+      "start": 19.688,
+      "end": 20.048,
+      "beat": "flick"
+    },
+    {
+      "text": "silver",
+      "start": 20.088,
+      "end": 20.368,
+      "beat": "flick"
+    },
+    {
+      "text": "chaos!",
+      "start": 20.488,
+      "end": 20.928,
+      "beat": "flick"
+    },
+    {
+      "text": "Notice",
+      "start": 21.053,
+      "end": 21.413,
+      "beat": "loop"
+    },
+    {
+      "text": "no",
+      "start": 21.453,
+      "end": 21.593,
+      "beat": "loop"
+    },
+    {
+      "text": "camera",
+      "start": 21.613,
+      "end": 21.813,
+      "beat": "loop"
+    },
+    {
+      "text": "shutter",
+      "start": 21.933,
+      "end": 22.243,
+      "beat": "loop"
+    },
+    {
+      "text": "trick.",
+      "start": 22.253,
+      "end": 22.563,
+      "beat": "loop"
+    },
+    {
+      "text": "Did",
+      "start": 22.573,
+      "end": 22.773,
+      "beat": "loop"
+    },
+    {
+      "text": "frame",
+      "start": 22.813,
+      "end": 23.093,
+      "beat": "loop"
+    },
+    {
+      "text": "one",
+      "start": 23.133,
+      "end": 23.273,
+      "beat": "loop"
+    },
+    {
+      "text": "look",
+      "start": 23.373,
+      "end": 23.513,
+      "beat": "loop"
+    },
+    {
+      "text": "solid",
+      "start": 23.613,
+      "end": 23.893,
+      "beat": "loop"
+    },
+    {
+      "text": "glass",
+      "start": 23.933,
+      "end": 24.133,
+      "beat": "loop"
+    },
+    {
+      "text": "to",
+      "start": 24.173,
+      "end": 24.243,
+      "beat": "loop"
+    },
+    {
+      "text": "you?",
+      "start": 24.253,
+      "end": 24.533,
+      "beat": "loop"
+    }
+  ]
+}
