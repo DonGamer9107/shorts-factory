@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-26T06:41:06Z",
-  "generated_at_ist": "2026-12-26 12:11:06 IST",
+  "generated_at_utc": "2026-12-26T06:41:27Z",
+  "generated_at_ist": "2026-12-26 12:11:27 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -2346,6 +2346,15 @@
   ],
   "commits": [
     {
+      "sha": "d4ef33064bb109ed52e81352b2c5570a8f6e3f0b",
+      "short_sha": "d4ef330",
+      "date_iso": "2026-12-26T12:11:10+05:30",
+      "date_ist": "2026-12-26 12:11:10 IST",
+      "author": "DonGamer9107",
+      "subject": "feat(v4): produce 8 Roblox-style 3D test Shorts (v4-01..v4-08) [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d4ef33064bb109ed52e81352b2c5570a8f6e3f0b"
+    },
+    {
       "sha": "1b190ce45e71c9c32cb33578c635110955d99276",
       "short_sha": "1b190ce",
       "date_iso": "2026-12-26T10:56:24+05:30",
@@ -2560,18 +2569,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/18faead510afd82d9d2cd9dc24206ea2bb1a3487"
-    },
-    {
-      "sha": "7a29ddad4f5b90ca4a122dcf50a71c14b737e7c8",
-      "short_sha": "7a29dda",
-      "date_iso": "2026-12-22T19:42:23Z",
-      "date_ist": "2026-12-23 01:12:23 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/7a29ddad4f5b90ca4a122dcf50a71c14b737e7c8"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-26T12:11:10+05:30",
+      "timestamp_ist": "2026-12-26 12:11:10 IST",
+      "title": "feat(v4): produce 8 Roblox-style 3D test Shorts (v4-01..v4-08) [skip ci]",
+      "detail": "d4ef330 · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d4ef33064bb109ed52e81352b2c5570a8f6e3f0b"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-26T10:56:24+05:30",
@@ -2675,14 +2683,6 @@
       "title": "feat(v2): add Three.js 3D physics and ray-optics Shorts engine plus 2 QA-verified pilots [skip ci]",
       "detail": "a400fb8 · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/a400fb8c5dd6d6bf6c356f2631f468fbeda04cd7"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-24T15:29:15+05:30",
-      "timestamp_ist": "2026-12-24 15:29:15 IST",
-      "title": "chore: pause V1 2D crons ahead of V2 3D simulation pivot [skip ci]",
-      "detail": "d6c806f · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d6c806f2235bb0d20359d75768f0776007b3e321"
     },
     {
       "kind": "commit",
