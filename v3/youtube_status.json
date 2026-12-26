@@ -1,0 +1,32 @@
+{
+  "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+  "source": "creator_confirmed",
+  "note": "Creator confirmed all ready V2/V3 Shorts are uploaded and scheduled on YouTube.",
+  "episodes": {
+    "v2-01-fastest-ramp-race": { "status": "published", "youtube_id": "vzaG9hbDaHc", "confirmed_at_ist": "2026-12-24T19:30:00+05:30" },
+    "v2-02-light-heart-caustics": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-01-light-stick-paradox": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-02-googol-gearbox": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-03-straight-pipeline-snap": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-04-cantilever-block-overhang": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-05-magnus-basketball-dam": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-06-earth-tunnel-42min": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-07-train-cone-wheel-secret": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-08-orbital-chase-paradox": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-09-siphon-vacuum-ceiling": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-10-tennis-racket-flip": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-11-pendulum-wave-sync": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-12-prince-ruperts-drop": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-13-chain-fountain-mould": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-14-braking-chain-reaction": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-15-resonance-wine-glass": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-16-bernoulli-ball-levitation": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-17-bridge-arch-vs-beam": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-18-laminar-vs-turbulent": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-19-galton-bell-curve": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-20-double-pendulum-chaos": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-21-submarine-crushing-depth": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-22-gyroscope-gravity-defy": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" },
+    "v3-23-sound-barrier-mach-cone": { "status": "scheduled_youtube", "confirmed_at_ist": "2026-12-26T10:05:44+05:30" }
+  }
+}

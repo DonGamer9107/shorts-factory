@@ -303,8 +303,29 @@
     </section>
 
     <div class="workspace">
-      <!-- LEFT COLUMN: Episode Slate & Publishing Rundown -->
-      <section class="panel" aria-label="Episode Slate and Updates">
+      <!-- LEFT COLUMN: Cinema 3D Fleet + V1 Episode Slate -->
+      <div>
+        <section class="panel" aria-label="Cinema 3D Series (V2 and V3)">
+          <div class="panel-head">
+            <h2 class="panel-title">Cinema 3D Series (V2 + V3 Physics &amp; Engineering)</h2>
+            <span id="cinemaSummaryBadge" class="badge queued">--</span>
+          </div>
+          <div class="table-wrap" style="max-height:430px;overflow-y:auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Series</th>
+                  <th>Title &amp; Voice</th>
+                  <th>YouTube State</th>
+                  <th>QA Proof</th>
+                </tr>
+              </thead>
+              <tbody id="cinemaTbody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel" aria-label="Episode Slate and Updates">
         <div class="panel-head">
           <h2 class="panel-title">Daily Publishing Slate &amp; Asset Verification</h2>
           <div class="tabs" role="tablist" aria-label="View mode">
@@ -358,6 +379,7 @@
 
         <div id="calView" class="cal-wrap"></div>
       </section>
+      </div>
 
       <!-- RIGHT RAIL: Automations, Zapier, Live Updates & Roadmap -->
       <aside>
@@ -663,8 +685,8 @@
           ? `Runway through ${s.ready_runway_end_ist.slice(0, 10)}`
           : 'Auto-producer maintains 8-slot buffer';
 
-        el('kpiTotal').textContent = `${s.total_episodes ?? 0} Episodes`;
-        el('kpiHorizonSub').textContent = `${(s.published ?? 0) + (s.queued_to_zapier ?? 0) + (s.scheduled_youtube ?? 0)} live/scheduled · ${s.ready ?? 0} ready · ${s.planned ?? 0} planned`;
+        el('kpiTotal').textContent = `${(s.cinema_3d_total ?? 0) + (s.total_episodes ?? 0)} Total (${s.cinema_3d_total ?? 0} 3D)`;
+        el('kpiHorizonSub').textContent = `3D: ${s.cinema_3d_published ?? 0} live + ${s.cinema_3d_scheduled ?? 0} YT scheduled · V1: ${(s.published ?? 0) + (s.queued_to_zapier ?? 0) + (s.scheduled_youtube ?? 0)}/${s.total_episodes ?? 0}`;
 
         const zRuns = (d.zapier && d.zapier.runs) || [];
         const activeZ = zRuns[0];
@@ -913,12 +935,47 @@
         el('drawerBackdrop').classList.remove('open');
       }
 
+      function renderCinema3D(d) {
+        const pilots = d.cinema_3d_pilots || [];
+        const pubCount = pilots.filter(p => p.status === 'published').length;
+        const schedCount = pilots.filter(p => p.status === 'scheduled_youtube').length;
+        const badgeEl = el('cinemaSummaryBadge');
+        if (badgeEl) {
+          badgeEl.textContent = `${pilots.length} Shorts · ${pubCount} Live · ${schedCount} Scheduled (YT)`;
+        }
+        const tbody = el('cinemaTbody');
+        if (!tbody) return;
+        tbody.innerHTML = pilots.map(p => {
+          const stBadge = p.status === 'published'
+            ? (p.youtube_url ? `<a class="badge queued" href="${esc(p.youtube_url)}" target="_blank" rel="noopener">&#9679; Published (YT)</a>` : '<span class="badge queued">&#9679; Published</span>')
+            : (p.status === 'scheduled_youtube'
+              ? '<span class="badge queued">&#9679; Scheduled (YT)</span>'
+              : '<span class="badge ready">&#9675; QA Ready</span>');
+          const qa = p.qa;
+          const qaCell = qa
+            ? `<span class="mono" style="font-size:0.79rem;">${esc(qa.duration_s)}s · ${esc(qa.loudness?.lufs || '-14')} LUFS · ${esc(qa.exposure?.frames_glare_yhigh_ge_245 ?? 0)} glare</span>`
+            : '<span class="muted">Pending QA</span>';
+          return `
+            <tr style="cursor:default;">
+              <td class="mono" style="white-space:nowrap;"><span class="badge ${p.generation === 'V3' ? 'hero' : 'ready'}">${esc(p.generation)}</span></td>
+              <td>
+                <span class="ep-title">${esc(p.title || p.slug)}</span>
+                <span class="ep-sub mono">${esc(p.slug)} · ${esc(p.voice || 'kokoro')} · ${esc(p.bpm || '--')} BPM</span>
+              </td>
+              <td>${stBadge}</td>
+              <td>${qaCell}</td>
+            </tr>
+          `;
+        }).join('');
+      }
+
       function render() {
         if (!state.data) {
           setBanner('No dashboard data loaded yet. Run `python scripts/build_dashboard.py` or click Sync Live Updates.', true);
           return;
         }
         renderKpis(state.data);
+        renderCinema3D(state.data);
         renderEpisodes(state.data);
         renderRightRail(state.data);
       }

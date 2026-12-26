@@ -315,7 +315,13 @@ def build_snapshot(fetch_github=True):
         })
     updates_feed.sort(key=lambda x: x.get('timestamp', ''), reverse=True)
 
-    # Index V2/V3 Three.js + UnrealBloom Cinema 3D pilots
+    # Index V2/V3 Three.js + UnrealBloom Cinema 3D pilots (preserving CI-missing QA from previous snapshot)
+    yt_pilots_doc = read_json(ROOT / 'v3' / 'youtube_status.json', {})
+    yt_pilots_map = yt_pilots_doc.get('episodes', {}) if isinstance(yt_pilots_doc, dict) else {}
+    prev_pilots_by_slug = {
+        p['slug']: p for p in prev_snap.get('cinema_3d_pilots', [])
+        if isinstance(p, dict) and p.get('slug')
+    }
     cinema_pilots = []
     for gen in ('v3', 'v2'):
         gdir = ROOT / gen
@@ -327,6 +333,22 @@ def build_snapshot(fetch_github=True):
                 continue
             bcfg = read_json(bfile, {})
             qa_local = read_json(DIST_DIR / gen / f'{ep_d.name}_qa.json', None)
+            prev_p = prev_pilots_by_slug.get(ep_d.name, {})
+            raw_qa = qa_local if (isinstance(qa_local, dict) and 'passed' in qa_local) else prev_p.get('qa')
+            compact_qa = None
+            if isinstance(raw_qa, dict) and 'passed' in raw_qa:
+                compact_qa = {
+                    'bytes': raw_qa.get('bytes'),
+                    'duration_s': raw_qa.get('duration_s'),
+                    'resolution': raw_qa.get('resolution'),
+                    'fps': raw_qa.get('fps'),
+                    'loudness': raw_qa.get('loudness'),
+                    'exposure': raw_qa.get('exposure'),
+                    'passed': raw_qa.get('passed'),
+                }
+            yt_info = yt_pilots_map.get(ep_d.name, {})
+            yt_id = yt_info.get('youtube_id') or prev_p.get('youtube_id')
+            p_status = yt_info.get('status') or prev_p.get('status') or ('qa_ready' if compact_qa else 'built')
             cinema_pilots.append({
                 'generation': gen.upper(),
                 'slug': ep_d.name,
@@ -334,8 +356,15 @@ def build_snapshot(fetch_github=True):
                 'thumb': bcfg.get('thumb'),
                 'voice': bcfg.get('voice'),
                 'bpm': bcfg.get('bpm'),
-                'qa': qa_local if isinstance(qa_local, dict) and 'passed' in qa_local else None,
+                'status': p_status,
+                'confirmed_at_ist': yt_info.get('confirmed_at_ist') or prev_p.get('confirmed_at_ist'),
+                'youtube_id': yt_id,
+                'youtube_url': f'https://www.youtube.com/shorts/{yt_id}' if yt_id else None,
+                'qa': compact_qa,
             })
+
+    cinema_published = sum(1 for p in cinema_pilots if p.get('status') == 'published')
+    cinema_scheduled = sum(1 for p in cinema_pilots if p.get('status') == 'scheduled_youtube')
 
     snapshot = {
         'schema_version': 1,
@@ -354,6 +383,9 @@ def build_snapshot(fetch_github=True):
             'scheduled_youtube': counts['scheduled_youtube'],
             'ready': counts['ready'],
             'planned': counts['planned'],
+            'cinema_3d_total': len(cinema_pilots),
+            'cinema_3d_published': cinema_published,
+            'cinema_3d_scheduled': cinema_scheduled,
             'released_on_github': released_count,
             'heygen_hero_count': sum(1 for e in episodes_out if e['heygen_hero']),
             'ready_runway_end_ist': max(ready_dates) if ready_dates else None,

@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-26T01:52:45Z",
-  "generated_at_ist": "2026-12-26 07:22:45 IST",
+  "generated_at_utc": "2026-12-26T04:38:40Z",
+  "generated_at_ist": "2026-12-26 10:08:40 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -15,7 +15,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "PUSH vs PHOTON",
       "voice": "am_michael",
       "bpm": 138,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 10953107,
+        "duration_s": 24.1,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.16",
+          "tp_dbtp": "-1.96",
+          "lra": "1.80"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 27.19,
+          "luma_min": 20.0,
+          "luma_max": 36.27,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -24,7 +46,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "SPINS FOREVER?",
       "voice": "am_onyx",
       "bpm": 134,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 11632444,
+        "duration_s": 24.15,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.28",
+          "tp_dbtp": "-1.96",
+          "lra": "3.00"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 46.89,
+          "luma_min": 42.46,
+          "luma_max": 56.16,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -33,7 +77,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "BENT STEEL WINS?",
       "voice": "am_michael",
       "bpm": 132,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 7696254,
+        "duration_s": 25.59,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.15",
+          "tp_dbtp": "-1.95",
+          "lra": "2.00"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 133.26,
+          "luma_min": 131.28,
+          "luma_max": 135.91,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -42,7 +108,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "HANGING OVER AIR",
       "voice": "am_michael",
       "bpm": 134,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 7064010,
+        "duration_s": 24.53,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.22",
+          "tp_dbtp": "-1.93",
+          "lra": "2.20"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 50.33,
+          "luma_min": 47.45,
+          "luma_max": 55.45,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -51,7 +139,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "MAGNUS FLIGHT!",
       "voice": "am_onyx",
       "bpm": 138,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 13216512,
+        "duration_s": 26.92,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.12",
+          "tp_dbtp": "-1.94",
+          "lra": "1.10"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 107.44,
+          "luma_min": 100.41,
+          "luma_max": 122.74,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -60,7 +170,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "CORE TO POLE",
       "voice": "am_michael",
       "bpm": 136,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 15207679,
+        "duration_s": 24.83,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.20",
+          "tp_dbtp": "-1.93",
+          "lra": "2.70"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 63.73,
+          "luma_min": 51.09,
+          "luma_max": 93.85,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -69,7 +201,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "CONE vs FLAT",
       "voice": "am_onyx",
       "bpm": 132,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 17185049,
+        "duration_s": 26.26,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.16",
+          "tp_dbtp": "-1.94",
+          "lra": "1.20"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 102.3,
+          "luma_min": 91.13,
+          "luma_max": 109.68,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -78,7 +232,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "BRAKE TO CATCH!",
       "voice": "am_michael",
       "bpm": 136,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 10314725,
+        "duration_s": 24.067,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.20",
+          "tp_dbtp": "-1.87",
+          "lra": "1.80"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 17.79,
+          "luma_min": 14.43,
+          "luma_max": 22.6,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -87,7 +263,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "BOILS IN TUBE!",
       "voice": "am_onyx",
       "bpm": 132,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 11499453,
+        "duration_s": 26.2,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.18",
+          "tp_dbtp": "-1.97",
+          "lra": "2.00"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 82.43,
+          "luma_min": 69.11,
+          "luma_max": 89.72,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -96,7 +294,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "UNSTABLE AXIS",
       "voice": "am_michael",
       "bpm": 138,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 18522277,
+        "duration_s": 26.63,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.14",
+          "tp_dbtp": "-1.90",
+          "lra": "1.80"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 86.89,
+          "luma_min": 79.49,
+          "luma_max": 96.85,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -105,7 +325,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "ORDER FROM WAVE",
       "voice": "am_onyx",
       "bpm": 134,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 22383051,
+        "duration_s": 26.133,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.11",
+          "tp_dbtp": "-1.94",
+          "lra": "2.10"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 61.89,
+          "luma_min": 51.64,
+          "luma_max": 70.1,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -114,7 +356,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "BULLETPROOF HEAD?",
       "voice": "am_michael",
       "bpm": 138,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 16532753,
+        "duration_s": 26.89,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.15",
+          "tp_dbtp": "-1.92",
+          "lra": "1.50"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 64.99,
+          "luma_min": 53.2,
+          "luma_max": 86.75,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -123,7 +387,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "RISES ABOVE RIM!",
       "voice": "am_onyx",
       "bpm": 134,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 14110626,
+        "duration_s": 25.56,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.20",
+          "tp_dbtp": "-1.90",
+          "lra": "1.80"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 132.24,
+          "luma_min": 128.04,
+          "luma_max": 134.75,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -132,7 +418,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "PHANTOM JAM WAVE",
       "voice": "am_michael",
       "bpm": 134,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 20973765,
+        "duration_s": 25.73,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.11",
+          "tp_dbtp": "-1.94",
+          "lra": "1.50"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 31.74,
+          "luma_min": 28.96,
+          "luma_max": 35.21,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -141,7 +449,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "PITCH OVER VOLUME",
       "voice": "am_onyx",
       "bpm": 136,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 22390410,
+        "duration_s": 27.4,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.23",
+          "tp_dbtp": "-1.87",
+          "lra": "1.50"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 46.38,
+          "luma_min": 34.2,
+          "luma_max": 66.82,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -150,7 +480,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "CURVED AIR LOCK",
       "voice": "am_michael",
       "bpm": 134,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 14513052,
+        "duration_s": 26.85,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.22",
+          "tp_dbtp": "-1.85",
+          "lra": "1.70"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 37.78,
+          "luma_min": 36.23,
+          "luma_max": 39.65,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -159,7 +511,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "NO GLUE NEEDED!",
       "voice": "am_onyx",
       "bpm": 130,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 13703794,
+        "duration_s": 27.06,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.10",
+          "tp_dbtp": "-1.86",
+          "lra": "1.60"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 128.69,
+          "luma_min": 126.48,
+          "luma_max": 131.33,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -168,7 +542,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "LIQUID OR GLASS?",
       "voice": "am_michael",
       "bpm": 130,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 8317605,
+        "duration_s": 25.39,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.05",
+          "tp_dbtp": "-1.93",
+          "lra": "1.50"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 41.35,
+          "luma_min": 36.82,
+          "luma_max": 47.05,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -177,7 +573,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "100% CHANCE MATH?",
       "voice": "am_onyx",
       "bpm": 134,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 15631166,
+        "duration_s": 25.767,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.10",
+          "tp_dbtp": "-1.95",
+          "lra": "1.80"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 68.14,
+          "luma_min": 51.19,
+          "luma_max": 88.32,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -186,7 +604,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "TWIN ARMS SPLIT",
       "voice": "am_michael",
       "bpm": 136,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 19720443,
+        "duration_s": 27.96,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.11",
+          "tp_dbtp": "-1.85",
+          "lra": "1.60"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 53.02,
+          "luma_min": 38.1,
+          "luma_max": 63.15,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -195,7 +635,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "ZERO SECOND SNAP",
       "voice": "am_onyx",
       "bpm": 138,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 15538874,
+        "duration_s": 27.13,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.27",
+          "tp_dbtp": "-1.88",
+          "lra": "2.70"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 94.05,
+          "luma_min": 52.62,
+          "luma_max": 162.87,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -204,7 +666,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "HOW NO FALL?",
       "voice": "am_michael",
       "bpm": 134,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 9733999,
+        "duration_s": 26.03,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.15",
+          "tp_dbtp": "-1.98",
+          "lra": "1.30"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 45.7,
+          "luma_min": 43.23,
+          "luma_max": 49.93,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V3",
@@ -213,7 +697,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "SHOCKWAVE CONE",
       "voice": "am_onyx",
       "bpm": 138,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 22185011,
+        "duration_s": 24.8,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.27",
+          "tp_dbtp": "-1.90",
+          "lra": "3.20"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 168.58,
+          "luma_min": 161.88,
+          "luma_max": 174.62,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V2",
@@ -222,7 +728,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "CURVE vs STRAIGHT",
       "voice": "am_michael",
       "bpm": 134,
-      "qa": null
+      "status": "published",
+      "confirmed_at_ist": "2026-12-24T19:30:00+05:30",
+      "youtube_id": "vzaG9hbDaHc",
+      "youtube_url": "https://www.youtube.com/shorts/vzaG9hbDaHc",
+      "qa": {
+        "bytes": 9853358,
+        "duration_s": 23.99,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.10",
+          "tp_dbtp": "-1.91",
+          "lra": "1.90"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 36.66,
+          "luma_min": 33.17,
+          "luma_max": 38.84,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     },
     {
       "generation": "V2",
@@ -231,7 +759,29 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "thumb": "1 BEAM = WHAT?",
       "voice": "am_onyx",
       "bpm": 130,
-      "qa": null
+      "status": "scheduled_youtube",
+      "confirmed_at_ist": "2026-12-26T10:05:44+05:30",
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 40654108,
+        "duration_s": 24.967,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.28",
+          "tp_dbtp": "-1.91",
+          "lra": "3.60"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 39.21,
+          "luma_min": 23.47,
+          "luma_max": 58.02,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
     }
   ],
   "summary": {
@@ -241,14 +791,17 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     "scheduled_youtube": 2,
     "ready": 9,
     "planned": 45,
+    "cinema_3d_total": 25,
+    "cinema_3d_published": 1,
+    "cinema_3d_scheduled": 24,
     "released_on_github": 17,
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep10",
-      "slug": "ep10-real-csv-15min-leak",
-      "title": "15 Minutes a Day = 91+ Hours Gone Every Year (Real CSV Proof)",
-      "publish_at_ist": "2026-12-26T07:30:00+05:30",
+      "id": "ep11",
+      "slug": "ep11-phone-battery-swell",
+      "title": "Why Do Phone Batteries Swell Up Like Pillows? (Safety Science)",
+      "publish_at_ist": "2026-12-26T19:30:00+05:30",
       "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
@@ -269,12 +822,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
         "id": 51880162267,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
-        "status": "in_progress",
-        "conclusion": null,
+        "status": "completed",
+        "conclusion": "success",
         "event": "schedule",
         "created_at": "2026-12-26T01:52:30Z",
         "created_at_ist": "2026-12-26 07:22:30 IST",
-        "updated_at_ist": "2026-12-26 07:22:38 IST",
+        "updated_at_ist": "2026-12-26 07:22:51 IST",
         "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51880162267"
       }
     },
@@ -487,12 +1040,12 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "id": 51880162267,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "event": "schedule",
       "created_at": "2026-12-26T01:52:30Z",
       "created_at_ist": "2026-12-26 07:22:30 IST",
-      "updated_at_ist": "2026-12-26 07:22:38 IST",
+      "updated_at_ist": "2026-12-26 07:22:51 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51880162267"
     },
     {
@@ -1297,6 +1850,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "135a8c6e8261ba9e10538c01af6fcb2f73f5bce9",
+      "short_sha": "135a8c6",
+      "date_iso": "2026-12-26T01:52:47Z",
+      "date_ist": "2026-12-26 07:22:47 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/135a8c6e8261ba9e10538c01af6fcb2f73f5bce9"
+    },
+    {
       "sha": "49970cda21694dadfc034420f2fefa776c7d4add",
       "short_sha": "49970cd",
       "date_iso": "2026-12-25T21:43:07Z",
@@ -1511,18 +2073,17 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "DonGamer9107",
       "subject": "chore(schedule): align 12h slots after Dec 22 live drops, preserve cached releases [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/4b0447dd741ceaae47850563c7433752a61b6568"
-    },
-    {
-      "sha": "bfa7f522f496d1c98ad1efb73ab7ea1a075d3740",
-      "short_sha": "bfa7f52",
-      "date_iso": "2026-12-22T12:13:28Z",
-      "date_ist": "2026-12-22 17:43:28 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/bfa7f522f496d1c98ad1efb73ab7ea1a075d3740"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-26T01:52:47Z",
+      "timestamp_ist": "2026-12-26 07:22:47 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "135a8c6 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/135a8c6e8261ba9e10538c01af6fcb2f73f5bce9"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-25T21:43:07Z",
@@ -1642,14 +2203,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "3357964 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/335796424f7d0babe9a8275fc66e7ce7afcc47b9"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-23T19:14:19Z",
-      "timestamp_ist": "2026-12-24 00:44:19 IST",
-      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "detail": "9840fff · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/9840fff9da734b379d9e6dbbe643fe5c8858faf7"
     },
     {
       "kind": "release",
