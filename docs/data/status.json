@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-26T07:53:29Z",
-  "generated_at_ist": "2026-12-26 13:23:29 IST",
+  "generated_at_utc": "2026-12-26T14:30:04Z",
+  "generated_at_ist": "2026-12-26 20:00:04 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1294,10 +1294,10 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep11",
-      "slug": "ep11-phone-battery-swell",
-      "title": "Why Do Phone Batteries Swell Up Like Pillows? (Safety Science)",
-      "publish_at_ist": "2026-12-26T19:30:00+05:30",
+      "id": "ep12",
+      "slug": "ep12-papa-ki-purani-cycle",
+      "title": "Special Story: Dad's Rusty Old Bicycle vs The Brand-New Car",
+      "publish_at_ist": "2026-12-27T07:30:00+05:30",
       "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
@@ -1315,16 +1315,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 51918144955,
+        "id": 51961389498,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-26T07:53:18Z",
-        "created_at_ist": "2026-12-26 13:23:18 IST",
-        "updated_at_ist": "2026-12-26 13:23:25 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51918144955"
+        "created_at": "2026-12-26T14:29:53Z",
+        "created_at_ist": "2026-12-26 19:59:53 IST",
+        "updated_at_ist": "2026-12-26 20:00:00 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51961389498"
       }
     },
     {
@@ -1533,15 +1533,27 @@
   },
   "workflows": [
     {
-      "id": 51918144955,
+      "id": 51961389498,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-26T14:29:53Z",
+      "created_at_ist": "2026-12-26 19:59:53 IST",
+      "updated_at_ist": "2026-12-26 20:00:00 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51961389498"
+    },
+    {
+      "id": 51918144955,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-26T07:53:18Z",
       "created_at_ist": "2026-12-26 13:23:18 IST",
-      "updated_at_ist": "2026-12-26 13:23:25 IST",
+      "updated_at_ist": "2026-12-26 13:23:35 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51918144955"
     },
     {
@@ -1699,18 +1711,6 @@
       "created_at_ist": "2026-12-24 00:42:07 IST",
       "updated_at_ist": "2026-12-24 00:44:26 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51415763038"
-    },
-    {
-      "id": 51411555387,
-      "name": "Auto-Produce Next Shorts Buffer",
-      "file": "auto-produce-episodes.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-23T18:51:16Z",
-      "created_at_ist": "2026-12-24 00:21:16 IST",
-      "updated_at_ist": "2026-12-24 00:22:07 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51411555387"
     }
   ],
   "releases": [
@@ -2346,6 +2346,15 @@
   ],
   "commits": [
     {
+      "sha": "86be4a5d1832cc7bded6dc3574266fda300e65b8",
+      "short_sha": "86be4a5",
+      "date_iso": "2026-12-26T07:53:30Z",
+      "date_ist": "2026-12-26 13:23:30 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/86be4a5d1832cc7bded6dc3574266fda300e65b8"
+    },
+    {
       "sha": "985175c6f3bc6dcb72436961bb1a92de60dc2075",
       "short_sha": "985175c",
       "date_iso": "2026-12-26T12:11:30+05:30",
@@ -2560,15 +2569,6 @@
       "author": "shorts-factory-bot",
       "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/51b15924820c3b04993dd3126df05a67dafa2a45"
-    },
-    {
-      "sha": "ce366407c48e9a75d812493472a8765ae57b7bd2",
-      "short_sha": "ce36640",
-      "date_iso": "2026-12-23T04:51:42Z",
-      "date_ist": "2026-12-23 10:21:42 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/ce366407c48e9a75d812493472a8765ae57b7bd2"
     }
   ],
   "updates_feed": [
@@ -2611,6 +2611,14 @@
       "title": "chore(dashboard): show 25 Cinema 3D Shorts as live/scheduled on YouTube [skip ci]",
       "detail": "626a5d0 · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/626a5d0d31174a9f85a41fbca72d4e76fa934e0c"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-26T07:53:30Z",
+      "timestamp_ist": "2026-12-26 13:23:30 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "86be4a5 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/86be4a5d1832cc7bded6dc3574266fda300e65b8"
     },
     {
       "kind": "commit",
@@ -2683,14 +2691,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "6348ba6 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/6348ba6f7008a32af99f7630b0c9f4e2bbc83bdd"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-24T10:59:50Z",
-      "timestamp_ist": "2026-12-24 16:29:50 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "45848b1 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/45848b108b21d148261dc60684d1c9d754a90240"
     },
     {
       "kind": "release",
