@@ -1,0 +1,46 @@
+{
+  "slug": "v3-27-tuned-mass-damper-skyscraper",
+  "engine": "v3",
+  "title": "1 Ball Saves 101 Floors! #shorts",
+  "thumb": "730-TON SWING",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 134,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for tomorrow"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your 101-floor tower fails in 3 seconds\u2014wait, why does 1 hanging steel ball stop collapse before failure?",
+      "spoken": "Your hundred one floor tower fails in three seconds. Wait, why does one hanging steel ball stop collapse before failure?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Unlock seismic waves under a solid glass tower. With zero damper, top floors whip sideways three meters.",
+      "spoken": "Unlock seismic waves under a solid glass tower. With zero damper, top floors whip sideways three meters.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Now unlock Taipei's seven-hundred-thirty-ton golden sphere inside the eighty-eighth floor ceiling.",
+      "spoken": "Now unlock Taipei's seven hundred thirty ton golden sphere inside the eighty eighth floor ceiling.",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Steel pistons force the sphere half a beat backward, stealing violent sway right into heat.",
+      "spoken": "Steel pistons force the sphere half a beat backward, stealing violent sway right into heat.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Tap the glowing damper target, comment Yes or No if you'd live inside it, and subscribe for daily builds!",
+      "spoken": "Tap the glowing damper target, comment Yes or No if you'd live inside it, and subscribe for daily builds!",
+      "gap_ms": 110
+    }
+  ]
+}

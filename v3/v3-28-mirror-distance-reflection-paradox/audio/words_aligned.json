@@ -1,0 +1,1027 @@
+{
+  "text": "Your eyes fail this 5-meter mirror bet before two seconds. Why do shoes never appear? Stand one meter facing a waist high wall mirror, seeing zero knees. Step backward five meters away. Trace laser reflection angles straight to your pupil. Both mirror top and bottom slice exact midpoints. distance cancels out mathematically, locking your exact visible body height to twice the glass size forever. Double tap the mirror line if your guest shoes show up. Comment your height rule and subscribe.",
+  "wordCount": 82,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 4.638,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.22,
+          "end": 0.27,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.22,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "fail",
+          "start": 0.38,
+          "end": 0.61,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 0.62,
+          "end": 0.93,
+          "beat": "hook"
+        },
+        {
+          "text": "five",
+          "start": 0.94,
+          "end": 1.09,
+          "beat": "hook"
+        },
+        {
+          "text": "meter",
+          "start": 1.1,
+          "end": 1.73,
+          "beat": "hook"
+        },
+        {
+          "text": "mirror",
+          "start": 1.74,
+          "end": 2.13,
+          "beat": "hook"
+        },
+        {
+          "text": "bet",
+          "start": 2.14,
+          "end": 2.45,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.46,
+          "end": 2.69,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.7,
+          "end": 2.93,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 2.94,
+          "end": 3.33,
+          "beat": "hook"
+        },
+        {
+          "text": "Why",
+          "start": 3.34,
+          "end": 3.57,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 3.58,
+          "end": 3.73,
+          "beat": "hook"
+        },
+        {
+          "text": "shoes",
+          "start": 3.74,
+          "end": 4.05,
+          "beat": "hook"
+        },
+        {
+          "text": "never",
+          "start": 4.06,
+          "end": 4.21,
+          "beat": "hook"
+        },
+        {
+          "text": "appear?",
+          "start": 4.22,
+          "end": 4.58,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "start": 4.718,
+      "end": 10.138,
+      "words": [
+        {
+          "text": "Stand",
+          "start": 4.798,
+          "end": 4.998,
+          "beat": "setup"
+        },
+        {
+          "text": "one",
+          "start": 5.038,
+          "end": 5.178,
+          "beat": "setup"
+        },
+        {
+          "text": "meter",
+          "start": 5.278,
+          "end": 5.478,
+          "beat": "setup"
+        },
+        {
+          "text": "facing",
+          "start": 5.518,
+          "end": 5.798,
+          "beat": "setup"
+        },
+        {
+          "text": "a",
+          "start": 5.838,
+          "end": 5.908,
+          "beat": "setup"
+        },
+        {
+          "text": "waist",
+          "start": 5.918,
+          "end": 6.198,
+          "beat": "setup"
+        },
+        {
+          "text": "high",
+          "start": 6.318,
+          "end": 6.518,
+          "beat": "setup"
+        },
+        {
+          "text": "wall",
+          "start": 6.558,
+          "end": 6.838,
+          "beat": "setup"
+        },
+        {
+          "text": "mirror",
+          "start": 6.878,
+          "end": 7.268,
+          "beat": "setup"
+        },
+        {
+          "text": "seeing",
+          "start": 7.278,
+          "end": 7.558,
+          "beat": "setup"
+        },
+        {
+          "text": "zero",
+          "start": 7.598,
+          "end": 7.878,
+          "beat": "setup"
+        },
+        {
+          "text": "knees.",
+          "start": 7.918,
+          "end": 8.438,
+          "beat": "setup"
+        },
+        {
+          "text": "Step",
+          "start": 8.478,
+          "end": 8.758,
+          "beat": "setup"
+        },
+        {
+          "text": "backward",
+          "start": 8.798,
+          "end": 9.078,
+          "beat": "setup"
+        },
+        {
+          "text": "five",
+          "start": 9.198,
+          "end": 9.398,
+          "beat": "setup"
+        },
+        {
+          "text": "meters",
+          "start": 9.438,
+          "end": 9.638,
+          "beat": "setup"
+        },
+        {
+          "text": "away.",
+          "start": 9.758,
+          "end": 10.038,
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "start": 10.223,
+      "end": 15.813,
+      "words": [
+        {
+          "text": "Trace",
+          "start": 10.303,
+          "end": 10.613,
+          "beat": "twist"
+        },
+        {
+          "text": "laser",
+          "start": 10.623,
+          "end": 10.903,
+          "beat": "twist"
+        },
+        {
+          "text": "reflection",
+          "start": 11.023,
+          "end": 11.383,
+          "beat": "twist"
+        },
+        {
+          "text": "angles",
+          "start": 11.503,
+          "end": 11.863,
+          "beat": "twist"
+        },
+        {
+          "text": "straight",
+          "start": 11.983,
+          "end": 12.183,
+          "beat": "twist"
+        },
+        {
+          "text": "to",
+          "start": 12.223,
+          "end": 12.293,
+          "beat": "twist"
+        },
+        {
+          "text": "your",
+          "start": 12.303,
+          "end": 12.373,
+          "beat": "twist"
+        },
+        {
+          "text": "pupils.",
+          "start": 12.383,
+          "end": 12.823,
+          "beat": "twist"
+        },
+        {
+          "text": "Both",
+          "start": 12.863,
+          "end": 13.063,
+          "beat": "twist"
+        },
+        {
+          "text": "mirror",
+          "start": 13.103,
+          "end": 13.463,
+          "beat": "twist"
+        },
+        {
+          "text": "top",
+          "start": 13.583,
+          "end": 13.783,
+          "beat": "twist"
+        },
+        {
+          "text": "and",
+          "start": 13.823,
+          "end": 13.963,
+          "beat": "twist"
+        },
+        {
+          "text": "bottom",
+          "start": 13.983,
+          "end": 14.343,
+          "beat": "twist"
+        },
+        {
+          "text": "slice",
+          "start": 14.383,
+          "end": 14.743,
+          "beat": "twist"
+        },
+        {
+          "text": "exact",
+          "start": 14.943,
+          "end": 15.143,
+          "beat": "twist"
+        },
+        {
+          "text": "midpoints!",
+          "start": 15.183,
+          "end": 15.783,
+          "beat": "twist"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 15.898,
+      "end": 21.668,
+      "words": [
+        {
+          "text": "Distance",
+          "start": 16.058,
+          "end": 16.418,
+          "beat": "payoff"
+        },
+        {
+          "text": "cancels",
+          "start": 16.458,
+          "end": 16.848,
+          "beat": "payoff"
+        },
+        {
+          "text": "out",
+          "start": 16.858,
+          "end": 16.998,
+          "beat": "payoff"
+        },
+        {
+          "text": "mathematically,",
+          "start": 17.098,
+          "end": 17.778,
+          "beat": "payoff"
+        },
+        {
+          "text": "locking",
+          "start": 17.898,
+          "end": 18.288,
+          "beat": "payoff"
+        },
+        {
+          "text": "your",
+          "start": 18.298,
+          "end": 18.438,
+          "beat": "payoff"
+        },
+        {
+          "text": "exact",
+          "start": 18.538,
+          "end": 18.818,
+          "beat": "payoff"
+        },
+        {
+          "text": "visible",
+          "start": 18.858,
+          "end": 19.248,
+          "beat": "payoff"
+        },
+        {
+          "text": "body",
+          "start": 19.258,
+          "end": 19.618,
+          "beat": "payoff"
+        },
+        {
+          "text": "height",
+          "start": 19.658,
+          "end": 19.938,
+          "beat": "payoff"
+        },
+        {
+          "text": "to",
+          "start": 19.978,
+          "end": 20.118,
+          "beat": "payoff"
+        },
+        {
+          "text": "twice",
+          "start": 20.138,
+          "end": 20.418,
+          "beat": "payoff"
+        },
+        {
+          "text": "the",
+          "start": 20.458,
+          "end": 20.528,
+          "beat": "payoff"
+        },
+        {
+          "text": "glass",
+          "start": 20.538,
+          "end": 20.898,
+          "beat": "payoff"
+        },
+        {
+          "text": "size",
+          "start": 20.938,
+          "end": 21.218,
+          "beat": "payoff"
+        },
+        {
+          "text": "forever.",
+          "start": 21.258,
+          "end": 21.618,
+          "beat": "payoff"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 21.753,
+      "end": 25.861,
+      "words": [
+        {
+          "text": "Double",
+          "start": 21.753,
+          "end": 22.033,
+          "beat": "loop"
+        },
+        {
+          "text": "tap",
+          "start": 22.073,
+          "end": 22.213,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 22.313,
+          "end": 22.383,
+          "beat": "loop"
+        },
+        {
+          "text": "mirror",
+          "start": 22.393,
+          "end": 22.593,
+          "beat": "loop"
+        },
+        {
+          "text": "line",
+          "start": 22.713,
+          "end": 22.913,
+          "beat": "loop"
+        },
+        {
+          "text": "if",
+          "start": 22.953,
+          "end": 23.023,
+          "beat": "loop"
+        },
+        {
+          "text": "you",
+          "start": 23.033,
+          "end": 23.173,
+          "beat": "loop"
+        },
+        {
+          "text": "guessed",
+          "start": 23.193,
+          "end": 23.393,
+          "beat": "loop"
+        },
+        {
+          "text": "shoes",
+          "start": 23.513,
+          "end": 23.793,
+          "beat": "loop"
+        },
+        {
+          "text": "show",
+          "start": 23.833,
+          "end": 23.983,
+          "beat": "loop"
+        },
+        {
+          "text": "up,",
+          "start": 23.993,
+          "end": 24.193,
+          "beat": "loop"
+        },
+        {
+          "text": "comment",
+          "start": 24.233,
+          "end": 24.513,
+          "beat": "loop"
+        },
+        {
+          "text": "your",
+          "start": 24.553,
+          "end": 24.623,
+          "beat": "loop"
+        },
+        {
+          "text": "height",
+          "start": 24.633,
+          "end": 24.993,
+          "beat": "loop"
+        },
+        {
+          "text": "rule,",
+          "start": 25.033,
+          "end": 25.233,
+          "beat": "loop"
+        },
+        {
+          "text": "and",
+          "start": 25.273,
+          "end": 25.413,
+          "beat": "loop"
+        },
+        {
+          "text": "subscribe!",
+          "start": 25.433,
+          "end": 25.873,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.22,
+      "end": 0.27,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.22,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "fail",
+      "start": 0.38,
+      "end": 0.61,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 0.62,
+      "end": 0.93,
+      "beat": "hook"
+    },
+    {
+      "text": "five",
+      "start": 0.94,
+      "end": 1.09,
+      "beat": "hook"
+    },
+    {
+      "text": "meter",
+      "start": 1.1,
+      "end": 1.73,
+      "beat": "hook"
+    },
+    {
+      "text": "mirror",
+      "start": 1.74,
+      "end": 2.13,
+      "beat": "hook"
+    },
+    {
+      "text": "bet",
+      "start": 2.14,
+      "end": 2.45,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.46,
+      "end": 2.69,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.7,
+      "end": 2.93,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 2.94,
+      "end": 3.33,
+      "beat": "hook"
+    },
+    {
+      "text": "Why",
+      "start": 3.34,
+      "end": 3.57,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 3.58,
+      "end": 3.73,
+      "beat": "hook"
+    },
+    {
+      "text": "shoes",
+      "start": 3.74,
+      "end": 4.05,
+      "beat": "hook"
+    },
+    {
+      "text": "never",
+      "start": 4.06,
+      "end": 4.21,
+      "beat": "hook"
+    },
+    {
+      "text": "appear?",
+      "start": 4.22,
+      "end": 4.58,
+      "beat": "hook"
+    },
+    {
+      "text": "Stand",
+      "start": 4.798,
+      "end": 4.998,
+      "beat": "setup"
+    },
+    {
+      "text": "one",
+      "start": 5.038,
+      "end": 5.178,
+      "beat": "setup"
+    },
+    {
+      "text": "meter",
+      "start": 5.278,
+      "end": 5.478,
+      "beat": "setup"
+    },
+    {
+      "text": "facing",
+      "start": 5.518,
+      "end": 5.798,
+      "beat": "setup"
+    },
+    {
+      "text": "a",
+      "start": 5.838,
+      "end": 5.908,
+      "beat": "setup"
+    },
+    {
+      "text": "waist",
+      "start": 5.918,
+      "end": 6.198,
+      "beat": "setup"
+    },
+    {
+      "text": "high",
+      "start": 6.318,
+      "end": 6.518,
+      "beat": "setup"
+    },
+    {
+      "text": "wall",
+      "start": 6.558,
+      "end": 6.838,
+      "beat": "setup"
+    },
+    {
+      "text": "mirror",
+      "start": 6.878,
+      "end": 7.268,
+      "beat": "setup"
+    },
+    {
+      "text": "seeing",
+      "start": 7.278,
+      "end": 7.558,
+      "beat": "setup"
+    },
+    {
+      "text": "zero",
+      "start": 7.598,
+      "end": 7.878,
+      "beat": "setup"
+    },
+    {
+      "text": "knees.",
+      "start": 7.918,
+      "end": 8.438,
+      "beat": "setup"
+    },
+    {
+      "text": "Step",
+      "start": 8.478,
+      "end": 8.758,
+      "beat": "setup"
+    },
+    {
+      "text": "backward",
+      "start": 8.798,
+      "end": 9.078,
+      "beat": "setup"
+    },
+    {
+      "text": "five",
+      "start": 9.198,
+      "end": 9.398,
+      "beat": "setup"
+    },
+    {
+      "text": "meters",
+      "start": 9.438,
+      "end": 9.638,
+      "beat": "setup"
+    },
+    {
+      "text": "away.",
+      "start": 9.758,
+      "end": 10.038,
+      "beat": "setup"
+    },
+    {
+      "text": "Trace",
+      "start": 10.303,
+      "end": 10.613,
+      "beat": "twist"
+    },
+    {
+      "text": "laser",
+      "start": 10.623,
+      "end": 10.903,
+      "beat": "twist"
+    },
+    {
+      "text": "reflection",
+      "start": 11.023,
+      "end": 11.383,
+      "beat": "twist"
+    },
+    {
+      "text": "angles",
+      "start": 11.503,
+      "end": 11.863,
+      "beat": "twist"
+    },
+    {
+      "text": "straight",
+      "start": 11.983,
+      "end": 12.183,
+      "beat": "twist"
+    },
+    {
+      "text": "to",
+      "start": 12.223,
+      "end": 12.293,
+      "beat": "twist"
+    },
+    {
+      "text": "your",
+      "start": 12.303,
+      "end": 12.373,
+      "beat": "twist"
+    },
+    {
+      "text": "pupils.",
+      "start": 12.383,
+      "end": 12.823,
+      "beat": "twist"
+    },
+    {
+      "text": "Both",
+      "start": 12.863,
+      "end": 13.063,
+      "beat": "twist"
+    },
+    {
+      "text": "mirror",
+      "start": 13.103,
+      "end": 13.463,
+      "beat": "twist"
+    },
+    {
+      "text": "top",
+      "start": 13.583,
+      "end": 13.783,
+      "beat": "twist"
+    },
+    {
+      "text": "and",
+      "start": 13.823,
+      "end": 13.963,
+      "beat": "twist"
+    },
+    {
+      "text": "bottom",
+      "start": 13.983,
+      "end": 14.343,
+      "beat": "twist"
+    },
+    {
+      "text": "slice",
+      "start": 14.383,
+      "end": 14.743,
+      "beat": "twist"
+    },
+    {
+      "text": "exact",
+      "start": 14.943,
+      "end": 15.143,
+      "beat": "twist"
+    },
+    {
+      "text": "midpoints!",
+      "start": 15.183,
+      "end": 15.783,
+      "beat": "twist"
+    },
+    {
+      "text": "Distance",
+      "start": 16.058,
+      "end": 16.418,
+      "beat": "payoff"
+    },
+    {
+      "text": "cancels",
+      "start": 16.458,
+      "end": 16.848,
+      "beat": "payoff"
+    },
+    {
+      "text": "out",
+      "start": 16.858,
+      "end": 16.998,
+      "beat": "payoff"
+    },
+    {
+      "text": "mathematically,",
+      "start": 17.098,
+      "end": 17.778,
+      "beat": "payoff"
+    },
+    {
+      "text": "locking",
+      "start": 17.898,
+      "end": 18.288,
+      "beat": "payoff"
+    },
+    {
+      "text": "your",
+      "start": 18.298,
+      "end": 18.438,
+      "beat": "payoff"
+    },
+    {
+      "text": "exact",
+      "start": 18.538,
+      "end": 18.818,
+      "beat": "payoff"
+    },
+    {
+      "text": "visible",
+      "start": 18.858,
+      "end": 19.248,
+      "beat": "payoff"
+    },
+    {
+      "text": "body",
+      "start": 19.258,
+      "end": 19.618,
+      "beat": "payoff"
+    },
+    {
+      "text": "height",
+      "start": 19.658,
+      "end": 19.938,
+      "beat": "payoff"
+    },
+    {
+      "text": "to",
+      "start": 19.978,
+      "end": 20.118,
+      "beat": "payoff"
+    },
+    {
+      "text": "twice",
+      "start": 20.138,
+      "end": 20.418,
+      "beat": "payoff"
+    },
+    {
+      "text": "the",
+      "start": 20.458,
+      "end": 20.528,
+      "beat": "payoff"
+    },
+    {
+      "text": "glass",
+      "start": 20.538,
+      "end": 20.898,
+      "beat": "payoff"
+    },
+    {
+      "text": "size",
+      "start": 20.938,
+      "end": 21.218,
+      "beat": "payoff"
+    },
+    {
+      "text": "forever.",
+      "start": 21.258,
+      "end": 21.618,
+      "beat": "payoff"
+    },
+    {
+      "text": "Double",
+      "start": 21.753,
+      "end": 22.033,
+      "beat": "loop"
+    },
+    {
+      "text": "tap",
+      "start": 22.073,
+      "end": 22.213,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 22.313,
+      "end": 22.383,
+      "beat": "loop"
+    },
+    {
+      "text": "mirror",
+      "start": 22.393,
+      "end": 22.593,
+      "beat": "loop"
+    },
+    {
+      "text": "line",
+      "start": 22.713,
+      "end": 22.913,
+      "beat": "loop"
+    },
+    {
+      "text": "if",
+      "start": 22.953,
+      "end": 23.023,
+      "beat": "loop"
+    },
+    {
+      "text": "you",
+      "start": 23.033,
+      "end": 23.173,
+      "beat": "loop"
+    },
+    {
+      "text": "guessed",
+      "start": 23.193,
+      "end": 23.393,
+      "beat": "loop"
+    },
+    {
+      "text": "shoes",
+      "start": 23.513,
+      "end": 23.793,
+      "beat": "loop"
+    },
+    {
+      "text": "show",
+      "start": 23.833,
+      "end": 23.983,
+      "beat": "loop"
+    },
+    {
+      "text": "up,",
+      "start": 23.993,
+      "end": 24.193,
+      "beat": "loop"
+    },
+    {
+      "text": "comment",
+      "start": 24.233,
+      "end": 24.513,
+      "beat": "loop"
+    },
+    {
+      "text": "your",
+      "start": 24.553,
+      "end": 24.623,
+      "beat": "loop"
+    },
+    {
+      "text": "height",
+      "start": 24.633,
+      "end": 24.993,
+      "beat": "loop"
+    },
+    {
+      "text": "rule,",
+      "start": 25.033,
+      "end": 25.233,
+      "beat": "loop"
+    },
+    {
+      "text": "and",
+      "start": 25.273,
+      "end": 25.413,
+      "beat": "loop"
+    },
+    {
+      "text": "subscribe!",
+      "start": 25.433,
+      "end": 25.873,
+      "beat": "loop"
+    }
+  ]
+}

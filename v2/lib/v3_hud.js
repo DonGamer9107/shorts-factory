@@ -338,6 +338,139 @@ window.V3Hud = (function () {
     ctx.restore();
   }
 
+  // Interactive mind-game target reticle (stays clear of caption band 1235..1410)
+  function drawTargetReticle(stage, t, cfg) {
+    const start = cfg.start || 0;
+    const end = cfg.end || 99;
+    if (t < start || t > end) return;
+    const { ctx, claim } = stage;
+    const fadeIn = easeOutCubic((t - start) / 0.25);
+    const fadeOut = t > end - 0.25 ? 1 - easeOutCubic((t - (end - 0.25)) / 0.25) : 1;
+    const alpha = clamp(Math.min(fadeIn, fadeOut), 0, 1);
+    if (alpha <= 0.02) return;
+
+    const cx = cfg.x || 500;
+    let cy = cfg.y || 920;
+    if (cy > 1190 && cy < 1425) cy = 1140;
+    const accent = cfg.accent || '#F43F5E';
+    const label = cfg.label || 'DOUBLE-TAP TARGET';
+    const pulse = 1 + 0.08 * Math.sin(t * 14);
+    const rOuter = (cfg.radius || 54) * pulse;
+
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.strokeStyle = accent;
+    ctx.lineWidth = 4;
+    ctx.setLineDash([14, 10]);
+    ctx.lineDashOffset = -t * 48;
+    ctx.beginPath();
+    ctx.arc(cx, cy, rOuter, 0, Math.PI * 2);
+    ctx.stroke();
+
+    ctx.setLineDash([]);
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.arc(cx, cy, rOuter * 0.45, 0, Math.PI * 2);
+    ctx.stroke();
+
+    ctx.fillStyle = accent;
+    ctx.beginPath();
+    ctx.arc(cx, cy, 6, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Crosshair ticks
+    const tick = 14;
+    for (let k = 0; k < 4; k++) {
+      const ang = (k * Math.PI) / 2;
+      ctx.beginPath();
+      ctx.moveTo(cx + Math.cos(ang) * (rOuter - 8), cy + Math.sin(ang) * (rOuter - 8));
+      ctx.lineTo(cx + Math.cos(ang) * (rOuter + tick), cy + Math.sin(ang) * (rOuter + tick));
+      ctx.stroke();
+    }
+
+    ctx.font = `900 28px ${FONT_MAIN}`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    const ly = clamp(cy - rOuter - 28, 220, 1185);
+    const lw = ctx.measureText(label).width;
+    drawStrokedText(ctx, label, cx, ly, '#F8FAFC', '#04070D', 10);
+    claim(cfg.id || 'target-reticle', 'text', cx - lw * 0.5 - 10, ly - 20, lw + 20, 40);
+    ctx.restore();
+  }
+
+  // Broadcast-safe interactive Like / Comment / Subscribe cue pill during outro loop
+  function drawEndAskPill(stage, t, cfg) {
+    const start = cfg.start || 0;
+    const end = cfg.end || 999;
+    if (t < start || t > end) return;
+    const { ctx, claim } = stage;
+    const u = easeOutBack((t - start) / 0.28);
+    const alpha = clamp(easeOutCubic((t - start) / 0.18), 0, 1);
+    if (alpha <= 0.02) return;
+
+    const cx = cfg.cx || 490;
+    const cy = cfg.cy || 1445; // Safely below y=1320 captions & above y=1580 Shorts bar
+    const parts = [
+      { txt: cfg.likeText || 'DOUBLE-TAP LIKE', col: '#F43F5E' },
+      { txt: cfg.commentText || 'COMMENT A / B', col: '#38BDF8' },
+      { txt: cfg.subText || 'SUB FOR NEXT', col: '#F2D450' },
+    ];
+
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.font = `900 25px ${FONT_MAIN}`;
+    const padX = 18;
+    const gap = 12;
+    const widths = parts.map((p) => ctx.measureText(p.txt).width + padX * 2);
+    const totalW = widths.reduce((a, b) => a + b, 0) + gap * (parts.length - 1);
+    const scale = clamp(0.86 + 0.14 * u, 0.85, 1.05);
+
+    ctx.translate(cx, cy);
+    ctx.scale(scale, scale);
+
+    let cursorX = -totalW * 0.5;
+    for (let i = 0; i < parts.length; i++) {
+      const pw = widths[i];
+      const ph = 46;
+      ctx.fillStyle = 'rgba(7, 11, 20, 0.82)';
+      roundRectPath(ctx, cursorX, -ph * 0.5, pw, ph, 23);
+      ctx.fill();
+      ctx.strokeStyle = parts[i].col;
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
+
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = parts[i].col;
+      ctx.fillText(parts[i].txt, cursorX + pw * 0.5, 1);
+      cursorX += pw + gap;
+    }
+
+    const hitW = Math.min(860, totalW * scale + 12);
+    claim(cfg.id || 'end-ask-pill', 'text', cx - hitW * 0.5, cy - 28, hitW, 56);
+    ctx.restore();
+  }
+
+  // Non-glare expanding impact shock ring on climax beat
+  function drawImpactRing(stage, t, tHit, cfg) {
+    const dt = t - tHit;
+    if (dt < 0 || dt > 0.65) return;
+    const u = dt / 0.65;
+    const { ctx } = stage;
+    const cx = (cfg && cfg.x) || 540;
+    const cy = (cfg && cfg.y) || 920;
+    const r = ((cfg && cfg.r0) || 40) + easeOutCubic(u) * ((cfg && cfg.rMax) || 420);
+    const alpha = (1 - u) * 0.62;
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.strokeStyle = (cfg && cfg.color) || '#38BDF8';
+    ctx.lineWidth = 8 * (1 - u * 0.7);
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.restore();
+  }
+
   return {
     createCinemaStage,
     buildCaptionPhrases,
@@ -346,6 +479,9 @@ window.V3Hud = (function () {
     drawKineticCaptions,
     drawCleanPin,
     drawCornerReadout,
+    drawTargetReticle,
+    drawEndAskPill,
+    drawImpactRing,
     projectToScreen,
     clamp,
     easeOutCubic,

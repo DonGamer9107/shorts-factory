@@ -1,0 +1,46 @@
+{
+  "slug": "v3-26-bicycle-countersteer-left-turn-right",
+  "engine": "v3",
+  "title": "Turn RIGHT? 40km/h Bike Steers LEFT!",
+  "thumb": "COUNTER-STEER TRAP",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 138,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for tomorrow"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your instinct fails this 40-km/h bike bet before 2 seconds\u2014why steer left before turning right?",
+      "spoken": "Your instinct fails this forty kilometer per hour bike bet before two seconds. Why steer left before turning right?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Watch from directly overhead at twenty miles per hour: try forcing bars right toward the clear lane.",
+      "spoken": "Watch from directly overhead at twenty miles per hour: try forcing bars right toward the clear lane.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Tire contact sweeps right under you, hurling your upper body violently left toward impact!",
+      "spoken": "Tire contact sweeps right under you, hurling your upper body violently left toward impact!",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Flick the bars left for zero point two seconds first\u2014tires dodge left, tipping you right into the curve.",
+      "spoken": "Flick the bars left for zero point two seconds first. Tires dodge left, tipping you right into the curve.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap if your brain missed that trick, comment Left or Right, and subscribe for tomorrow's test!",
+      "spoken": "Double tap if your brain missed that trick, comment Left or Right, and subscribe for tomorrow's test!",
+      "gap_ms": 110
+    }
+  ]
+}

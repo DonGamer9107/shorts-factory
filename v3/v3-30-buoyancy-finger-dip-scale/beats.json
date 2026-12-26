@@ -1,0 +1,46 @@
+{
+  "slug": "v3-30-buoyancy-finger-dip-scale",
+  "engine": "v3",
+  "title": "1 Finger Dip: 500g Scale JUMPS! #shorts",
+  "thumb": "NO GLASS TOUCH!",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 134,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for tomorrow"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your gut loses this 500-gram water bet before 2 seconds\u2014why jump when you never touch glass?",
+      "spoken": "Your gut loses this five hundred gram water bet before two seconds. Why jump when you never touch glass?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Balance five hundred grams of glowing cyan water on a digital sensor. Hover steel fingers right above.",
+      "spoken": "Balance five hundred grams of glowing cyan water on a digital sensor. Hover steel fingers right above.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Dip only your fingertip into the open liquid without brushing glass or floor once.",
+      "spoken": "Dip only your fingertip into the open liquid without brushing glass or floor once.",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Water pushes upward with buoyant force, so equal reaction shoves the scale down plus forty-five grams!",
+      "spoken": "Water pushes upward with buoyant force, so equal reaction shoves the scale down plus forty five grams!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the jumping digits if that shocked you, comment the exact reason, and subscribe for tomorrow!",
+      "spoken": "Double tap the jumping digits if that shocked you, comment the exact reason, and subscribe for tomorrow!",
+      "gap_ms": 110
+    }
+  ]
+}

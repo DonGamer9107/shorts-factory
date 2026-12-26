@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 26.701,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your instinct fails this 40-km/h bike bet before 2 seconds\u2014why steer left before turning right?",
+      "spoken": "Your instinct fails this forty kilometer per hour bike bet before two seconds. Why steer left before turning right?",
+      "wav": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.955,
+      "dur": 5.815
+    },
+    {
+      "id": "setup",
+      "text": "Watch from directly overhead at twenty miles per hour: try forcing bars right toward the clear lane.",
+      "spoken": "Watch from directly overhead at twenty miles per hour: try forcing bars right toward the clear lane.",
+      "wav": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\clips\\beat_01.wav",
+      "start": 6.035,
+      "end": 11.371,
+      "dur": 5.336
+    },
+    {
+      "id": "twist",
+      "text": "Tire contact sweeps right under you, hurling your upper body violently left toward impact!",
+      "spoken": "Tire contact sweeps right under you, hurling your upper body violently left toward impact!",
+      "wav": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\clips\\beat_02.wav",
+      "start": 11.456,
+      "end": 16.096,
+      "dur": 4.64
+    },
+    {
+      "id": "payoff",
+      "text": "Flick the bars left for zero point two seconds first\u2014tires dodge left, tipping you right into the curve.",
+      "spoken": "Flick the bars left for zero point two seconds first. Tires dodge left, tipping you right into the curve.",
+      "wav": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\clips\\beat_03.wav",
+      "start": 16.181,
+      "end": 21.703,
+      "dur": 5.522
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap if your brain missed that trick, comment Left or Right, and subscribe for tomorrow's test!",
+      "spoken": "Double tap if your brain missed that trick, comment Left or Right, and subscribe for tomorrow's test!",
+      "wav": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\clips\\beat_04.wav",
+      "start": 21.788,
+      "end": 26.591,
+      "dur": 4.803
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "v3-25-walk-vs-run-in-rain",
+  "engine": "v3",
+  "title": "Walk vs 20km/h Sprint in RAIN! #shorts",
+  "thumb": "STAY 3x DRIER!",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 136,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for tomorrow"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose this 20-meter rain bet before 2 seconds\u2014why does running fail to get wetter?",
+      "spoken": "Your eyes lose this twenty meter rain bet before two seconds. Why does running fail to get wetter?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Aim two glass wind tunnels straight through falling drops: one walking slow, one sprinting full speed.",
+      "spoken": "Aim two glass wind tunnels straight through falling drops: one walking slow, one sprinting full speed.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Freeze both paths mid-alley! Front chest drops stay equal\u2014only roof rain adds up over time.",
+      "spoken": "Freeze both paths mid alley! Front chest drops stay equal. Only roof rain adds up over time.",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Running slashes head-rain exposure by sixty-five percent before the awning saves you.",
+      "spoken": "Running slashes head rain exposure by sixty five percent before the awning saves you.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the dry shield now, comment Walk or Sprint, and subscribe before tomorrow's rainstorm!",
+      "spoken": "Double tap the dry shield now, comment Walk or Sprint, and subscribe before tomorrow's rainstorm!",
+      "gap_ms": 110
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 27.18,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your gut loses $100 on this 3-roller ramp bet before 2 seconds\u2014wait, which shape wins?",
+      "spoken": "Your gut loses one hundred dollars on this three roller ramp bet before two seconds. Wait, which shape wins?",
+      "wav": "v3\\v3-24-rolling-sphere-vs-cylinder\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.646,
+      "dur": 5.506
+    },
+    {
+      "id": "setup",
+      "text": "Same mass, same radius, released side by side: solid metal, hollow ring, and liquid-filled steel cylinder.",
+      "spoken": "Same mass, same radius, released side by side: solid metal, hollow ring, and liquid filled steel cylinder.",
+      "wav": "v3\\v3-24-rolling-sphere-vs-cylinder\\audio\\clips\\beat_01.wav",
+      "start": 5.726,
+      "end": 11.616,
+      "dur": 5.89
+    },
+    {
+      "id": "twist",
+      "text": "Spot the winner right at halfway\u2014every outer ring steals energy just to spin!",
+      "spoken": "Spot the winner right at halfway. Every outer ring steals energy just to spin!",
+      "wav": "v3\\v3-24-rolling-sphere-vs-cylinder\\audio\\clips\\beat_02.wav",
+      "start": 11.701,
+      "end": 15.412,
+      "dur": 3.711
+    },
+    {
+      "id": "payoff",
+      "text": "Fluid slides first, solid beats hollow easily, leaving the heavy rim dead last down every ramp.",
+      "spoken": "Fluid slides first, solid beats hollow easily, leaving the heavy rim dead last down every ramp.",
+      "wav": "v3\\v3-24-rolling-sphere-vs-cylinder\\audio\\clips\\beat_03.wav",
+      "start": 15.497,
+      "end": 20.89,
+      "dur": 5.393
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the winning cylinder if it fooled you, comment Gold, Cyan, or Silver, and subscribe for tomorrow's race!",
+      "spoken": "Double tap the winning cylinder if it fooled you, comment Gold, Cyan, or Silver, and subscribe for tomorrow's race!",
+      "wav": "v3\\v3-24-rolling-sphere-vs-cylinder\\audio\\clips\\beat_04.wav",
+      "start": 20.975,
+      "end": 27.07,
+      "dur": 6.096
+    }
+  ]
+}

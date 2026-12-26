@@ -1,0 +1,11 @@
+[
+  { "key": "whoosh", "at": 3.60, "gain": 0.20, "lp": 4800, "trim": 0.55 },
+  { "key": "bass_drop", "at": 5.80, "gain": 0.28, "lp": 3600, "trim": 0.90 },
+  { "key": "whoosh", "at": 7.40, "gain": 0.20, "lp": 4800, "trim": 0.55 },
+  { "key": "metal_snap", "at": 11.23, "gain": 0.24, "lp": 5400, "trim": 0.42 },
+  { "key": "target_lock", "at": 12.00, "gain": 0.22, "lp": 5800, "trim": 0.45 },
+  { "key": "whoosh", "at": 15.87, "gain": 0.20, "lp": 4800, "trim": 0.55 },
+  { "key": "cinema_boom", "at": 17.55, "gain": 0.28, "lp": 3800, "trim": 1.00 },
+  { "key": "impact_lock", "at": 17.68, "gain": 0.24, "lp": 5600, "trim": 0.70 },
+  { "key": "whoosh", "at": 20.03, "gain": 0.20, "lp": 4800, "trim": 0.55 }
+]

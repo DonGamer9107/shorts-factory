@@ -1,0 +1,52 @@
+{
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "totalVoDur": 23.679,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose this 20-meter rain bet before 2 seconds\u2014why does running fail to get wetter?",
+      "spoken": "Your eyes lose this twenty meter rain bet before two seconds. Why does running fail to get wetter?",
+      "wav": "v3\\v3-25-walk-vs-run-in-rain\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 4.56,
+      "dur": 4.42
+    },
+    {
+      "id": "setup",
+      "text": "Aim two glass wind tunnels straight through falling drops: one walking slow, one sprinting full speed.",
+      "spoken": "Aim two glass wind tunnels straight through falling drops: one walking slow, one sprinting full speed.",
+      "wav": "v3\\v3-25-walk-vs-run-in-rain\\audio\\clips\\beat_01.wav",
+      "start": 4.64,
+      "end": 9.391,
+      "dur": 4.75
+    },
+    {
+      "id": "twist",
+      "text": "Freeze both paths mid-alley! Front chest drops stay equal\u2014only roof rain adds up over time.",
+      "spoken": "Freeze both paths mid alley! Front chest drops stay equal. Only roof rain adds up over time.",
+      "wav": "v3\\v3-25-walk-vs-run-in-rain\\audio\\clips\\beat_02.wav",
+      "start": 9.476,
+      "end": 14.112,
+      "dur": 4.636
+    },
+    {
+      "id": "payoff",
+      "text": "Running slashes head-rain exposure by sixty-five percent before the awning saves you.",
+      "spoken": "Running slashes head rain exposure by sixty five percent before the awning saves you.",
+      "wav": "v3\\v3-25-walk-vs-run-in-rain\\audio\\clips\\beat_03.wav",
+      "start": 14.197,
+      "end": 18.528,
+      "dur": 4.331
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the dry shield now, comment Walk or Sprint, and subscribe before tomorrow's rainstorm!",
+      "spoken": "Double tap the dry shield now, comment Walk or Sprint, and subscribe before tomorrow's rainstorm!",
+      "wav": "v3\\v3-25-walk-vs-run-in-rain\\audio\\clips\\beat_04.wav",
+      "start": 18.613,
+      "end": 23.569,
+      "dur": 4.957
+    }
+  ]
+}

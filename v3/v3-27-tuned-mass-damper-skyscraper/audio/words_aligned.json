@@ -1,0 +1,1075 @@
+{
+  "text": "Your hundred one floor tower fails in three seconds Wait, why does one hanging steel ball stop collapse before failure? Unlock seismic waves under a solid glass tower, with zero damper, top floors whip sideways three meters. Now unlock Taipei's 730 ton golden sphere inside the 88 floor ceiling. Steel pistons force the sphere half a beat backward, stealing violent sway right into heat. Tap the glowing damper target, comment yes or no if you'd live inside it, and subscribe for daily builds.",
+  "wordCount": 86,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.685,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.29,
+          "beat": "hook"
+        },
+        {
+          "text": "hundred",
+          "start": 0.3,
+          "end": 0.5,
+          "beat": "hook"
+        },
+        {
+          "text": "one",
+          "start": 0.54,
+          "end": 0.68,
+          "beat": "hook"
+        },
+        {
+          "text": "floor",
+          "start": 0.78,
+          "end": 1.01,
+          "beat": "hook"
+        },
+        {
+          "text": "tower",
+          "start": 1.02,
+          "end": 1.3,
+          "beat": "hook"
+        },
+        {
+          "text": "fails",
+          "start": 1.42,
+          "end": 1.7,
+          "beat": "hook"
+        },
+        {
+          "text": "in",
+          "start": 1.74,
+          "end": 1.81,
+          "beat": "hook"
+        },
+        {
+          "text": "three",
+          "start": 1.82,
+          "end": 2.02,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 2.06,
+          "end": 2.42,
+          "beat": "hook"
+        },
+        {
+          "text": "Wait,",
+          "start": 2.46,
+          "end": 2.77,
+          "beat": "hook"
+        },
+        {
+          "text": "why",
+          "start": 2.78,
+          "end": 2.93,
+          "beat": "hook"
+        },
+        {
+          "text": "does",
+          "start": 2.94,
+          "end": 3.14,
+          "beat": "hook"
+        },
+        {
+          "text": "one",
+          "start": 3.18,
+          "end": 3.32,
+          "beat": "hook"
+        },
+        {
+          "text": "hanging",
+          "start": 3.34,
+          "end": 3.62,
+          "beat": "hook"
+        },
+        {
+          "text": "steel",
+          "start": 3.66,
+          "end": 3.94,
+          "beat": "hook"
+        },
+        {
+          "text": "ball",
+          "start": 3.98,
+          "end": 4.18,
+          "beat": "hook"
+        },
+        {
+          "text": "stop",
+          "start": 4.22,
+          "end": 4.36,
+          "beat": "hook"
+        },
+        {
+          "text": "collapse",
+          "start": 4.62,
+          "end": 4.98,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 5.02,
+          "end": 5.25,
+          "beat": "hook"
+        },
+        {
+          "text": "failure?",
+          "start": 5.26,
+          "end": 5.7,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "start": 5.765,
+      "end": 11.14,
+      "words": [
+        {
+          "text": "Unlock",
+          "start": 5.765,
+          "end": 6.205,
+          "beat": "setup"
+        },
+        {
+          "text": "seismic",
+          "start": 6.245,
+          "end": 6.605,
+          "beat": "setup"
+        },
+        {
+          "text": "waves",
+          "start": 6.645,
+          "end": 6.955,
+          "beat": "setup"
+        },
+        {
+          "text": "under",
+          "start": 6.965,
+          "end": 7.105,
+          "beat": "setup"
+        },
+        {
+          "text": "a",
+          "start": 7.205,
+          "end": 7.275,
+          "beat": "setup"
+        },
+        {
+          "text": "solid",
+          "start": 7.285,
+          "end": 7.565,
+          "beat": "setup"
+        },
+        {
+          "text": "glass",
+          "start": 7.605,
+          "end": 7.835,
+          "beat": "setup"
+        },
+        {
+          "text": "tower.",
+          "start": 7.845,
+          "end": 8.285,
+          "beat": "setup"
+        },
+        {
+          "text": "With",
+          "start": 8.325,
+          "end": 8.465,
+          "beat": "setup"
+        },
+        {
+          "text": "zero",
+          "start": 8.485,
+          "end": 8.685,
+          "beat": "setup"
+        },
+        {
+          "text": "damper,",
+          "start": 8.725,
+          "end": 9.275,
+          "beat": "setup"
+        },
+        {
+          "text": "top",
+          "start": 9.285,
+          "end": 9.485,
+          "beat": "setup"
+        },
+        {
+          "text": "floors",
+          "start": 9.525,
+          "end": 9.835,
+          "beat": "setup"
+        },
+        {
+          "text": "whip",
+          "start": 9.845,
+          "end": 10.125,
+          "beat": "setup"
+        },
+        {
+          "text": "sideways",
+          "start": 10.245,
+          "end": 10.605,
+          "beat": "setup"
+        },
+        {
+          "text": "three",
+          "start": 10.645,
+          "end": 10.845,
+          "beat": "setup"
+        },
+        {
+          "text": "meters.",
+          "start": 10.885,
+          "end": 11.165,
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "start": 11.225,
+      "end": 15.788,
+      "words": [
+        {
+          "text": "Now",
+          "start": 11.225,
+          "end": 11.275,
+          "beat": "twist"
+        },
+        {
+          "text": "unlock",
+          "start": 11.225,
+          "end": 11.375,
+          "beat": "twist"
+        },
+        {
+          "text": "Taipei's",
+          "start": 11.385,
+          "end": 11.695,
+          "beat": "twist"
+        },
+        {
+          "text": "seven",
+          "start": 11.705,
+          "end": 12.495,
+          "beat": "twist"
+        },
+        {
+          "text": "hundred",
+          "start": 12.505,
+          "end": 13.105,
+          "beat": "twist"
+        },
+        {
+          "text": "thirty",
+          "start": 13.145,
+          "end": 13.195,
+          "beat": "twist"
+        },
+        {
+          "text": "ton",
+          "start": 13.145,
+          "end": 13.375,
+          "beat": "twist"
+        },
+        {
+          "text": "golden",
+          "start": 13.385,
+          "end": 13.695,
+          "beat": "twist"
+        },
+        {
+          "text": "sphere",
+          "start": 13.705,
+          "end": 14.175,
+          "beat": "twist"
+        },
+        {
+          "text": "inside",
+          "start": 14.185,
+          "end": 14.415,
+          "beat": "twist"
+        },
+        {
+          "text": "the",
+          "start": 14.425,
+          "end": 14.475,
+          "beat": "twist"
+        },
+        {
+          "text": "eighty",
+          "start": 14.425,
+          "end": 14.575,
+          "beat": "twist"
+        },
+        {
+          "text": "eighth",
+          "start": 14.585,
+          "end": 15.055,
+          "beat": "twist"
+        },
+        {
+          "text": "floor",
+          "start": 15.065,
+          "end": 15.375,
+          "beat": "twist"
+        },
+        {
+          "text": "ceiling.",
+          "start": 15.385,
+          "end": 15.745,
+          "beat": "twist"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 15.873,
+      "end": 19.944,
+      "words": [
+        {
+          "text": "Steel",
+          "start": 15.953,
+          "end": 16.153,
+          "beat": "payoff"
+        },
+        {
+          "text": "pistons",
+          "start": 16.193,
+          "end": 16.503,
+          "beat": "payoff"
+        },
+        {
+          "text": "force",
+          "start": 16.513,
+          "end": 16.713,
+          "beat": "payoff"
+        },
+        {
+          "text": "the",
+          "start": 16.753,
+          "end": 16.823,
+          "beat": "payoff"
+        },
+        {
+          "text": "sphere",
+          "start": 16.833,
+          "end": 17.113,
+          "beat": "payoff"
+        },
+        {
+          "text": "half",
+          "start": 17.153,
+          "end": 17.353,
+          "beat": "payoff"
+        },
+        {
+          "text": "a",
+          "start": 17.393,
+          "end": 17.463,
+          "beat": "payoff"
+        },
+        {
+          "text": "beat",
+          "start": 17.473,
+          "end": 17.673,
+          "beat": "payoff"
+        },
+        {
+          "text": "backward,",
+          "start": 17.713,
+          "end": 18.103,
+          "beat": "payoff"
+        },
+        {
+          "text": "stealing",
+          "start": 18.113,
+          "end": 18.553,
+          "beat": "payoff"
+        },
+        {
+          "text": "violent",
+          "start": 18.593,
+          "end": 18.873,
+          "beat": "payoff"
+        },
+        {
+          "text": "sway",
+          "start": 18.913,
+          "end": 19.193,
+          "beat": "payoff"
+        },
+        {
+          "text": "right",
+          "start": 19.233,
+          "end": 19.303,
+          "beat": "payoff"
+        },
+        {
+          "text": "into",
+          "start": 19.313,
+          "end": 19.453,
+          "beat": "payoff"
+        },
+        {
+          "text": "heat.",
+          "start": 19.553,
+          "end": 19.833,
+          "beat": "payoff"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 20.029,
+      "end": 24.811,
+      "words": [
+        {
+          "text": "Tap",
+          "start": 20.029,
+          "end": 20.309,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 20.349,
+          "end": 20.419,
+          "beat": "loop"
+        },
+        {
+          "text": "glowing",
+          "start": 20.429,
+          "end": 20.659,
+          "beat": "loop"
+        },
+        {
+          "text": "damper",
+          "start": 20.669,
+          "end": 21.029,
+          "beat": "loop"
+        },
+        {
+          "text": "target,",
+          "start": 21.149,
+          "end": 21.509,
+          "beat": "loop"
+        },
+        {
+          "text": "comment",
+          "start": 21.549,
+          "end": 21.749,
+          "beat": "loop"
+        },
+        {
+          "text": "Yes",
+          "start": 21.789,
+          "end": 21.989,
+          "beat": "loop"
+        },
+        {
+          "text": "or",
+          "start": 22.029,
+          "end": 22.169,
+          "beat": "loop"
+        },
+        {
+          "text": "No",
+          "start": 22.189,
+          "end": 22.329,
+          "beat": "loop"
+        },
+        {
+          "text": "if",
+          "start": 22.349,
+          "end": 22.419,
+          "beat": "loop"
+        },
+        {
+          "text": "you'd",
+          "start": 22.429,
+          "end": 22.659,
+          "beat": "loop"
+        },
+        {
+          "text": "live",
+          "start": 22.669,
+          "end": 22.949,
+          "beat": "loop"
+        },
+        {
+          "text": "inside",
+          "start": 22.989,
+          "end": 23.189,
+          "beat": "loop"
+        },
+        {
+          "text": "it,",
+          "start": 23.229,
+          "end": 23.459,
+          "beat": "loop"
+        },
+        {
+          "text": "and",
+          "start": 23.469,
+          "end": 23.609,
+          "beat": "loop"
+        },
+        {
+          "text": "subscribe",
+          "start": 23.629,
+          "end": 23.939,
+          "beat": "loop"
+        },
+        {
+          "text": "for",
+          "start": 23.949,
+          "end": 24.089,
+          "beat": "loop"
+        },
+        {
+          "text": "daily",
+          "start": 24.109,
+          "end": 24.309,
+          "beat": "loop"
+        },
+        {
+          "text": "builds!",
+          "start": 24.349,
+          "end": 24.789,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.29,
+      "beat": "hook"
+    },
+    {
+      "text": "hundred",
+      "start": 0.3,
+      "end": 0.5,
+      "beat": "hook"
+    },
+    {
+      "text": "one",
+      "start": 0.54,
+      "end": 0.68,
+      "beat": "hook"
+    },
+    {
+      "text": "floor",
+      "start": 0.78,
+      "end": 1.01,
+      "beat": "hook"
+    },
+    {
+      "text": "tower",
+      "start": 1.02,
+      "end": 1.3,
+      "beat": "hook"
+    },
+    {
+      "text": "fails",
+      "start": 1.42,
+      "end": 1.7,
+      "beat": "hook"
+    },
+    {
+      "text": "in",
+      "start": 1.74,
+      "end": 1.81,
+      "beat": "hook"
+    },
+    {
+      "text": "three",
+      "start": 1.82,
+      "end": 2.02,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 2.06,
+      "end": 2.42,
+      "beat": "hook"
+    },
+    {
+      "text": "Wait,",
+      "start": 2.46,
+      "end": 2.77,
+      "beat": "hook"
+    },
+    {
+      "text": "why",
+      "start": 2.78,
+      "end": 2.93,
+      "beat": "hook"
+    },
+    {
+      "text": "does",
+      "start": 2.94,
+      "end": 3.14,
+      "beat": "hook"
+    },
+    {
+      "text": "one",
+      "start": 3.18,
+      "end": 3.32,
+      "beat": "hook"
+    },
+    {
+      "text": "hanging",
+      "start": 3.34,
+      "end": 3.62,
+      "beat": "hook"
+    },
+    {
+      "text": "steel",
+      "start": 3.66,
+      "end": 3.94,
+      "beat": "hook"
+    },
+    {
+      "text": "ball",
+      "start": 3.98,
+      "end": 4.18,
+      "beat": "hook"
+    },
+    {
+      "text": "stop",
+      "start": 4.22,
+      "end": 4.36,
+      "beat": "hook"
+    },
+    {
+      "text": "collapse",
+      "start": 4.62,
+      "end": 4.98,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 5.02,
+      "end": 5.25,
+      "beat": "hook"
+    },
+    {
+      "text": "failure?",
+      "start": 5.26,
+      "end": 5.7,
+      "beat": "hook"
+    },
+    {
+      "text": "Unlock",
+      "start": 5.765,
+      "end": 6.205,
+      "beat": "setup"
+    },
+    {
+      "text": "seismic",
+      "start": 6.245,
+      "end": 6.605,
+      "beat": "setup"
+    },
+    {
+      "text": "waves",
+      "start": 6.645,
+      "end": 6.955,
+      "beat": "setup"
+    },
+    {
+      "text": "under",
+      "start": 6.965,
+      "end": 7.105,
+      "beat": "setup"
+    },
+    {
+      "text": "a",
+      "start": 7.205,
+      "end": 7.275,
+      "beat": "setup"
+    },
+    {
+      "text": "solid",
+      "start": 7.285,
+      "end": 7.565,
+      "beat": "setup"
+    },
+    {
+      "text": "glass",
+      "start": 7.605,
+      "end": 7.835,
+      "beat": "setup"
+    },
+    {
+      "text": "tower.",
+      "start": 7.845,
+      "end": 8.285,
+      "beat": "setup"
+    },
+    {
+      "text": "With",
+      "start": 8.325,
+      "end": 8.465,
+      "beat": "setup"
+    },
+    {
+      "text": "zero",
+      "start": 8.485,
+      "end": 8.685,
+      "beat": "setup"
+    },
+    {
+      "text": "damper,",
+      "start": 8.725,
+      "end": 9.275,
+      "beat": "setup"
+    },
+    {
+      "text": "top",
+      "start": 9.285,
+      "end": 9.485,
+      "beat": "setup"
+    },
+    {
+      "text": "floors",
+      "start": 9.525,
+      "end": 9.835,
+      "beat": "setup"
+    },
+    {
+      "text": "whip",
+      "start": 9.845,
+      "end": 10.125,
+      "beat": "setup"
+    },
+    {
+      "text": "sideways",
+      "start": 10.245,
+      "end": 10.605,
+      "beat": "setup"
+    },
+    {
+      "text": "three",
+      "start": 10.645,
+      "end": 10.845,
+      "beat": "setup"
+    },
+    {
+      "text": "meters.",
+      "start": 10.885,
+      "end": 11.165,
+      "beat": "setup"
+    },
+    {
+      "text": "Now",
+      "start": 11.225,
+      "end": 11.275,
+      "beat": "twist"
+    },
+    {
+      "text": "unlock",
+      "start": 11.225,
+      "end": 11.375,
+      "beat": "twist"
+    },
+    {
+      "text": "Taipei's",
+      "start": 11.385,
+      "end": 11.695,
+      "beat": "twist"
+    },
+    {
+      "text": "seven",
+      "start": 11.705,
+      "end": 12.495,
+      "beat": "twist"
+    },
+    {
+      "text": "hundred",
+      "start": 12.505,
+      "end": 13.105,
+      "beat": "twist"
+    },
+    {
+      "text": "thirty",
+      "start": 13.145,
+      "end": 13.195,
+      "beat": "twist"
+    },
+    {
+      "text": "ton",
+      "start": 13.145,
+      "end": 13.375,
+      "beat": "twist"
+    },
+    {
+      "text": "golden",
+      "start": 13.385,
+      "end": 13.695,
+      "beat": "twist"
+    },
+    {
+      "text": "sphere",
+      "start": 13.705,
+      "end": 14.175,
+      "beat": "twist"
+    },
+    {
+      "text": "inside",
+      "start": 14.185,
+      "end": 14.415,
+      "beat": "twist"
+    },
+    {
+      "text": "the",
+      "start": 14.425,
+      "end": 14.475,
+      "beat": "twist"
+    },
+    {
+      "text": "eighty",
+      "start": 14.425,
+      "end": 14.575,
+      "beat": "twist"
+    },
+    {
+      "text": "eighth",
+      "start": 14.585,
+      "end": 15.055,
+      "beat": "twist"
+    },
+    {
+      "text": "floor",
+      "start": 15.065,
+      "end": 15.375,
+      "beat": "twist"
+    },
+    {
+      "text": "ceiling.",
+      "start": 15.385,
+      "end": 15.745,
+      "beat": "twist"
+    },
+    {
+      "text": "Steel",
+      "start": 15.953,
+      "end": 16.153,
+      "beat": "payoff"
+    },
+    {
+      "text": "pistons",
+      "start": 16.193,
+      "end": 16.503,
+      "beat": "payoff"
+    },
+    {
+      "text": "force",
+      "start": 16.513,
+      "end": 16.713,
+      "beat": "payoff"
+    },
+    {
+      "text": "the",
+      "start": 16.753,
+      "end": 16.823,
+      "beat": "payoff"
+    },
+    {
+      "text": "sphere",
+      "start": 16.833,
+      "end": 17.113,
+      "beat": "payoff"
+    },
+    {
+      "text": "half",
+      "start": 17.153,
+      "end": 17.353,
+      "beat": "payoff"
+    },
+    {
+      "text": "a",
+      "start": 17.393,
+      "end": 17.463,
+      "beat": "payoff"
+    },
+    {
+      "text": "beat",
+      "start": 17.473,
+      "end": 17.673,
+      "beat": "payoff"
+    },
+    {
+      "text": "backward,",
+      "start": 17.713,
+      "end": 18.103,
+      "beat": "payoff"
+    },
+    {
+      "text": "stealing",
+      "start": 18.113,
+      "end": 18.553,
+      "beat": "payoff"
+    },
+    {
+      "text": "violent",
+      "start": 18.593,
+      "end": 18.873,
+      "beat": "payoff"
+    },
+    {
+      "text": "sway",
+      "start": 18.913,
+      "end": 19.193,
+      "beat": "payoff"
+    },
+    {
+      "text": "right",
+      "start": 19.233,
+      "end": 19.303,
+      "beat": "payoff"
+    },
+    {
+      "text": "into",
+      "start": 19.313,
+      "end": 19.453,
+      "beat": "payoff"
+    },
+    {
+      "text": "heat.",
+      "start": 19.553,
+      "end": 19.833,
+      "beat": "payoff"
+    },
+    {
+      "text": "Tap",
+      "start": 20.029,
+      "end": 20.309,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 20.349,
+      "end": 20.419,
+      "beat": "loop"
+    },
+    {
+      "text": "glowing",
+      "start": 20.429,
+      "end": 20.659,
+      "beat": "loop"
+    },
+    {
+      "text": "damper",
+      "start": 20.669,
+      "end": 21.029,
+      "beat": "loop"
+    },
+    {
+      "text": "target,",
+      "start": 21.149,
+      "end": 21.509,
+      "beat": "loop"
+    },
+    {
+      "text": "comment",
+      "start": 21.549,
+      "end": 21.749,
+      "beat": "loop"
+    },
+    {
+      "text": "Yes",
+      "start": 21.789,
+      "end": 21.989,
+      "beat": "loop"
+    },
+    {
+      "text": "or",
+      "start": 22.029,
+      "end": 22.169,
+      "beat": "loop"
+    },
+    {
+      "text": "No",
+      "start": 22.189,
+      "end": 22.329,
+      "beat": "loop"
+    },
+    {
+      "text": "if",
+      "start": 22.349,
+      "end": 22.419,
+      "beat": "loop"
+    },
+    {
+      "text": "you'd",
+      "start": 22.429,
+      "end": 22.659,
+      "beat": "loop"
+    },
+    {
+      "text": "live",
+      "start": 22.669,
+      "end": 22.949,
+      "beat": "loop"
+    },
+    {
+      "text": "inside",
+      "start": 22.989,
+      "end": 23.189,
+      "beat": "loop"
+    },
+    {
+      "text": "it,",
+      "start": 23.229,
+      "end": 23.459,
+      "beat": "loop"
+    },
+    {
+      "text": "and",
+      "start": 23.469,
+      "end": 23.609,
+      "beat": "loop"
+    },
+    {
+      "text": "subscribe",
+      "start": 23.629,
+      "end": 23.939,
+      "beat": "loop"
+    },
+    {
+      "text": "for",
+      "start": 23.949,
+      "end": 24.089,
+      "beat": "loop"
+    },
+    {
+      "text": "daily",
+      "start": 24.109,
+      "end": 24.309,
+      "beat": "loop"
+    },
+    {
+      "text": "builds!",
+      "start": 24.349,
+      "end": 24.789,
+      "beat": "loop"
+    }
+  ]
+}

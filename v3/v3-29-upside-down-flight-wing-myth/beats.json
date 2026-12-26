@@ -1,0 +1,46 @@
+{
+  "slug": "v3-29-upside-down-flight-wing-myth",
+  "engine": "v3",
+  "title": "Jets Fly 180-Deg INVERTED: Why? #shorts",
+  "thumb": "WING MYTH BUSTED",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 138,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for tomorrow"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes fail this 180-degree wing bet before 2 seconds\u2014why do inverted jets never lose lift?",
+      "spoken": "Your eyes fail this hundred eighty degree wing bet before two seconds. Why do inverted jets never lose lift?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Flip an aerobatic wing completely upside down inside a laser wind tunnel. Curved lift pushes downward!",
+      "spoken": "Flip an aerobatic wing completely upside down inside a laser wind tunnel. Curved lift pushes downward!",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Now pitch the nose upward eight degrees. Watch bottom air collide and deflect sharply down!",
+      "spoken": "Now pitch the nose upward eight degrees. Watch bottom air collide and deflect sharply down!",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Even a flat barn door punches air downward to climb\u2014curvature just reduces drag.",
+      "spoken": "Even a flat barn door punches air downward to climb. Curvature just reduces drag.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the glowing lift arrow, comment if school taught you differently, and subscribe for more physics!",
+      "spoken": "Double tap the glowing lift arrow, comment if school taught you differently, and subscribe for more physics!",
+      "gap_ms": 110
+    }
+  ]
+}

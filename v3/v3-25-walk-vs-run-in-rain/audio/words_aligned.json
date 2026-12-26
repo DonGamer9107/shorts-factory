@@ -1,0 +1,1003 @@
+{
+  "text": "Your eyes lose this 20 meter rain bet for two seconds. Why does running fail to get wetter? Name two glass wind tunnels straight through falling drops, one walking slow, one sprinting full speed. Breeze both paths mid-alle. Front chest drop stay equal. Only roof rain adds up over time. Running slashes head rain exposure by 65% before the awning saves you. Double tap the dry shield now, comment, walk, or sprint, and subscribe before tomorrow's rainstorm.",
+  "wordCount": 80,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 4.56,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.34,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.38,
+          "end": 0.61,
+          "beat": "hook"
+        },
+        {
+          "text": "lose",
+          "start": 0.62,
+          "end": 0.85,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 0.86,
+          "end": 1,
+          "beat": "hook"
+        },
+        {
+          "text": "twenty",
+          "start": 1.02,
+          "end": 1.3,
+          "beat": "hook"
+        },
+        {
+          "text": "meter",
+          "start": 1.34,
+          "end": 1.62,
+          "beat": "hook"
+        },
+        {
+          "text": "rain",
+          "start": 1.66,
+          "end": 1.86,
+          "beat": "hook"
+        },
+        {
+          "text": "bet",
+          "start": 1.9,
+          "end": 2.04,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.3,
+          "end": 2.44,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.46,
+          "end": 2.6,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 2.62,
+          "end": 2.98,
+          "beat": "hook"
+        },
+        {
+          "text": "Why",
+          "start": 3.02,
+          "end": 3.22,
+          "beat": "hook"
+        },
+        {
+          "text": "does",
+          "start": 3.26,
+          "end": 3.41,
+          "beat": "hook"
+        },
+        {
+          "text": "running",
+          "start": 3.42,
+          "end": 3.7,
+          "beat": "hook"
+        },
+        {
+          "text": "fail",
+          "start": 3.74,
+          "end": 3.94,
+          "beat": "hook"
+        },
+        {
+          "text": "to",
+          "start": 3.98,
+          "end": 4.05,
+          "beat": "hook"
+        },
+        {
+          "text": "get",
+          "start": 4.06,
+          "end": 4.13,
+          "beat": "hook"
+        },
+        {
+          "text": "wetter?",
+          "start": 4.14,
+          "end": 4.58,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "start": 4.64,
+      "end": 9.391,
+      "words": [
+        {
+          "text": "Aim",
+          "start": 4.64,
+          "end": 4.84,
+          "beat": "setup"
+        },
+        {
+          "text": "two",
+          "start": 4.96,
+          "end": 5.1,
+          "beat": "setup"
+        },
+        {
+          "text": "glass",
+          "start": 5.12,
+          "end": 5.32,
+          "beat": "setup"
+        },
+        {
+          "text": "wind",
+          "start": 5.36,
+          "end": 5.56,
+          "beat": "setup"
+        },
+        {
+          "text": "tunnels",
+          "start": 5.6,
+          "end": 5.88,
+          "beat": "setup"
+        },
+        {
+          "text": "straight",
+          "start": 6,
+          "end": 6.2,
+          "beat": "setup"
+        },
+        {
+          "text": "through",
+          "start": 6.24,
+          "end": 6.39,
+          "beat": "setup"
+        },
+        {
+          "text": "falling",
+          "start": 6.4,
+          "end": 6.71,
+          "beat": "setup"
+        },
+        {
+          "text": "drops:",
+          "start": 6.72,
+          "end": 7.16,
+          "beat": "setup"
+        },
+        {
+          "text": "one",
+          "start": 7.2,
+          "end": 7.34,
+          "beat": "setup"
+        },
+        {
+          "text": "walking",
+          "start": 7.44,
+          "end": 7.72,
+          "beat": "setup"
+        },
+        {
+          "text": "slow,",
+          "start": 7.76,
+          "end": 8.07,
+          "beat": "setup"
+        },
+        {
+          "text": "one",
+          "start": 8.08,
+          "end": 8.22,
+          "beat": "setup"
+        },
+        {
+          "text": "sprinting",
+          "start": 8.32,
+          "end": 8.76,
+          "beat": "setup"
+        },
+        {
+          "text": "full",
+          "start": 8.8,
+          "end": 9,
+          "beat": "setup"
+        },
+        {
+          "text": "speed.",
+          "start": 9.04,
+          "end": 9.4,
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "start": 9.476,
+      "end": 14.112,
+      "words": [
+        {
+          "text": "Freeze",
+          "start": 9.476,
+          "end": 9.526,
+          "beat": "twist"
+        },
+        {
+          "text": "both",
+          "start": 9.476,
+          "end": 9.866,
+          "beat": "twist"
+        },
+        {
+          "text": "paths",
+          "start": 9.876,
+          "end": 10.026,
+          "beat": "twist"
+        },
+        {
+          "text": "mid",
+          "start": 10.036,
+          "end": 10.266,
+          "beat": "twist"
+        },
+        {
+          "text": "alley!",
+          "start": 10.276,
+          "end": 10.826,
+          "beat": "twist"
+        },
+        {
+          "text": "Front",
+          "start": 10.836,
+          "end": 11.066,
+          "beat": "twist"
+        },
+        {
+          "text": "chest",
+          "start": 11.076,
+          "end": 11.386,
+          "beat": "twist"
+        },
+        {
+          "text": "drops",
+          "start": 11.396,
+          "end": 11.706,
+          "beat": "twist"
+        },
+        {
+          "text": "stay",
+          "start": 11.716,
+          "end": 11.946,
+          "beat": "twist"
+        },
+        {
+          "text": "equal.",
+          "start": 11.956,
+          "end": 12.346,
+          "beat": "twist"
+        },
+        {
+          "text": "Only",
+          "start": 12.356,
+          "end": 12.506,
+          "beat": "twist"
+        },
+        {
+          "text": "roof",
+          "start": 12.516,
+          "end": 12.906,
+          "beat": "twist"
+        },
+        {
+          "text": "rain",
+          "start": 12.916,
+          "end": 13.226,
+          "beat": "twist"
+        },
+        {
+          "text": "adds",
+          "start": 13.236,
+          "end": 13.466,
+          "beat": "twist"
+        },
+        {
+          "text": "up",
+          "start": 13.476,
+          "end": 13.626,
+          "beat": "twist"
+        },
+        {
+          "text": "over",
+          "start": 13.636,
+          "end": 13.786,
+          "beat": "twist"
+        },
+        {
+          "text": "time.",
+          "start": 13.796,
+          "end": 14.076,
+          "beat": "twist"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 14.197,
+      "end": 18.528,
+      "words": [
+        {
+          "text": "Running",
+          "start": 14.197,
+          "end": 14.247,
+          "beat": "payoff"
+        },
+        {
+          "text": "slashes",
+          "start": 14.197,
+          "end": 14.587,
+          "beat": "payoff"
+        },
+        {
+          "text": "head",
+          "start": 14.597,
+          "end": 14.987,
+          "beat": "payoff"
+        },
+        {
+          "text": "rain",
+          "start": 14.997,
+          "end": 15.227,
+          "beat": "payoff"
+        },
+        {
+          "text": "exposure",
+          "start": 15.237,
+          "end": 15.547,
+          "beat": "payoff"
+        },
+        {
+          "text": "by",
+          "start": 15.557,
+          "end": 16.107,
+          "beat": "payoff"
+        },
+        {
+          "text": "sixty",
+          "start": 16.117,
+          "end": 16.257,
+          "beat": "payoff"
+        },
+        {
+          "text": "five",
+          "start": 16.277,
+          "end": 16.327,
+          "beat": "payoff"
+        },
+        {
+          "text": "percent",
+          "start": 16.277,
+          "end": 17.227,
+          "beat": "payoff"
+        },
+        {
+          "text": "before",
+          "start": 17.237,
+          "end": 17.467,
+          "beat": "payoff"
+        },
+        {
+          "text": "the",
+          "start": 17.477,
+          "end": 17.627,
+          "beat": "payoff"
+        },
+        {
+          "text": "awning",
+          "start": 17.637,
+          "end": 18.107,
+          "beat": "payoff"
+        },
+        {
+          "text": "saves",
+          "start": 18.117,
+          "end": 18.347,
+          "beat": "payoff"
+        },
+        {
+          "text": "you.",
+          "start": 18.357,
+          "end": 18.557,
+          "beat": "payoff"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 18.613,
+      "end": 23.569,
+      "words": [
+        {
+          "text": "Double",
+          "start": 18.613,
+          "end": 18.893,
+          "beat": "loop"
+        },
+        {
+          "text": "tap",
+          "start": 18.933,
+          "end": 19.073,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 19.173,
+          "end": 19.243,
+          "beat": "loop"
+        },
+        {
+          "text": "dry",
+          "start": 19.253,
+          "end": 19.533,
+          "beat": "loop"
+        },
+        {
+          "text": "shield",
+          "start": 19.573,
+          "end": 19.933,
+          "beat": "loop"
+        },
+        {
+          "text": "now,",
+          "start": 19.973,
+          "end": 20.173,
+          "beat": "loop"
+        },
+        {
+          "text": "comment",
+          "start": 20.213,
+          "end": 20.603,
+          "beat": "loop"
+        },
+        {
+          "text": "Walk",
+          "start": 20.613,
+          "end": 20.923,
+          "beat": "loop"
+        },
+        {
+          "text": "or",
+          "start": 20.933,
+          "end": 21.073,
+          "beat": "loop"
+        },
+        {
+          "text": "Sprint,",
+          "start": 21.093,
+          "end": 21.483,
+          "beat": "loop"
+        },
+        {
+          "text": "and",
+          "start": 21.493,
+          "end": 21.633,
+          "beat": "loop"
+        },
+        {
+          "text": "subscribe",
+          "start": 21.653,
+          "end": 22.093,
+          "beat": "loop"
+        },
+        {
+          "text": "before",
+          "start": 22.133,
+          "end": 22.443,
+          "beat": "loop"
+        },
+        {
+          "text": "tomorrow's",
+          "start": 22.453,
+          "end": 22.923,
+          "beat": "loop"
+        },
+        {
+          "text": "rainstorm!",
+          "start": 22.933,
+          "end": 23.533,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.34,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.38,
+      "end": 0.61,
+      "beat": "hook"
+    },
+    {
+      "text": "lose",
+      "start": 0.62,
+      "end": 0.85,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 0.86,
+      "end": 1,
+      "beat": "hook"
+    },
+    {
+      "text": "twenty",
+      "start": 1.02,
+      "end": 1.3,
+      "beat": "hook"
+    },
+    {
+      "text": "meter",
+      "start": 1.34,
+      "end": 1.62,
+      "beat": "hook"
+    },
+    {
+      "text": "rain",
+      "start": 1.66,
+      "end": 1.86,
+      "beat": "hook"
+    },
+    {
+      "text": "bet",
+      "start": 1.9,
+      "end": 2.04,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.3,
+      "end": 2.44,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.46,
+      "end": 2.6,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 2.62,
+      "end": 2.98,
+      "beat": "hook"
+    },
+    {
+      "text": "Why",
+      "start": 3.02,
+      "end": 3.22,
+      "beat": "hook"
+    },
+    {
+      "text": "does",
+      "start": 3.26,
+      "end": 3.41,
+      "beat": "hook"
+    },
+    {
+      "text": "running",
+      "start": 3.42,
+      "end": 3.7,
+      "beat": "hook"
+    },
+    {
+      "text": "fail",
+      "start": 3.74,
+      "end": 3.94,
+      "beat": "hook"
+    },
+    {
+      "text": "to",
+      "start": 3.98,
+      "end": 4.05,
+      "beat": "hook"
+    },
+    {
+      "text": "get",
+      "start": 4.06,
+      "end": 4.13,
+      "beat": "hook"
+    },
+    {
+      "text": "wetter?",
+      "start": 4.14,
+      "end": 4.58,
+      "beat": "hook"
+    },
+    {
+      "text": "Aim",
+      "start": 4.64,
+      "end": 4.84,
+      "beat": "setup"
+    },
+    {
+      "text": "two",
+      "start": 4.96,
+      "end": 5.1,
+      "beat": "setup"
+    },
+    {
+      "text": "glass",
+      "start": 5.12,
+      "end": 5.32,
+      "beat": "setup"
+    },
+    {
+      "text": "wind",
+      "start": 5.36,
+      "end": 5.56,
+      "beat": "setup"
+    },
+    {
+      "text": "tunnels",
+      "start": 5.6,
+      "end": 5.88,
+      "beat": "setup"
+    },
+    {
+      "text": "straight",
+      "start": 6,
+      "end": 6.2,
+      "beat": "setup"
+    },
+    {
+      "text": "through",
+      "start": 6.24,
+      "end": 6.39,
+      "beat": "setup"
+    },
+    {
+      "text": "falling",
+      "start": 6.4,
+      "end": 6.71,
+      "beat": "setup"
+    },
+    {
+      "text": "drops:",
+      "start": 6.72,
+      "end": 7.16,
+      "beat": "setup"
+    },
+    {
+      "text": "one",
+      "start": 7.2,
+      "end": 7.34,
+      "beat": "setup"
+    },
+    {
+      "text": "walking",
+      "start": 7.44,
+      "end": 7.72,
+      "beat": "setup"
+    },
+    {
+      "text": "slow,",
+      "start": 7.76,
+      "end": 8.07,
+      "beat": "setup"
+    },
+    {
+      "text": "one",
+      "start": 8.08,
+      "end": 8.22,
+      "beat": "setup"
+    },
+    {
+      "text": "sprinting",
+      "start": 8.32,
+      "end": 8.76,
+      "beat": "setup"
+    },
+    {
+      "text": "full",
+      "start": 8.8,
+      "end": 9,
+      "beat": "setup"
+    },
+    {
+      "text": "speed.",
+      "start": 9.04,
+      "end": 9.4,
+      "beat": "setup"
+    },
+    {
+      "text": "Freeze",
+      "start": 9.476,
+      "end": 9.526,
+      "beat": "twist"
+    },
+    {
+      "text": "both",
+      "start": 9.476,
+      "end": 9.866,
+      "beat": "twist"
+    },
+    {
+      "text": "paths",
+      "start": 9.876,
+      "end": 10.026,
+      "beat": "twist"
+    },
+    {
+      "text": "mid",
+      "start": 10.036,
+      "end": 10.266,
+      "beat": "twist"
+    },
+    {
+      "text": "alley!",
+      "start": 10.276,
+      "end": 10.826,
+      "beat": "twist"
+    },
+    {
+      "text": "Front",
+      "start": 10.836,
+      "end": 11.066,
+      "beat": "twist"
+    },
+    {
+      "text": "chest",
+      "start": 11.076,
+      "end": 11.386,
+      "beat": "twist"
+    },
+    {
+      "text": "drops",
+      "start": 11.396,
+      "end": 11.706,
+      "beat": "twist"
+    },
+    {
+      "text": "stay",
+      "start": 11.716,
+      "end": 11.946,
+      "beat": "twist"
+    },
+    {
+      "text": "equal.",
+      "start": 11.956,
+      "end": 12.346,
+      "beat": "twist"
+    },
+    {
+      "text": "Only",
+      "start": 12.356,
+      "end": 12.506,
+      "beat": "twist"
+    },
+    {
+      "text": "roof",
+      "start": 12.516,
+      "end": 12.906,
+      "beat": "twist"
+    },
+    {
+      "text": "rain",
+      "start": 12.916,
+      "end": 13.226,
+      "beat": "twist"
+    },
+    {
+      "text": "adds",
+      "start": 13.236,
+      "end": 13.466,
+      "beat": "twist"
+    },
+    {
+      "text": "up",
+      "start": 13.476,
+      "end": 13.626,
+      "beat": "twist"
+    },
+    {
+      "text": "over",
+      "start": 13.636,
+      "end": 13.786,
+      "beat": "twist"
+    },
+    {
+      "text": "time.",
+      "start": 13.796,
+      "end": 14.076,
+      "beat": "twist"
+    },
+    {
+      "text": "Running",
+      "start": 14.197,
+      "end": 14.247,
+      "beat": "payoff"
+    },
+    {
+      "text": "slashes",
+      "start": 14.197,
+      "end": 14.587,
+      "beat": "payoff"
+    },
+    {
+      "text": "head",
+      "start": 14.597,
+      "end": 14.987,
+      "beat": "payoff"
+    },
+    {
+      "text": "rain",
+      "start": 14.997,
+      "end": 15.227,
+      "beat": "payoff"
+    },
+    {
+      "text": "exposure",
+      "start": 15.237,
+      "end": 15.547,
+      "beat": "payoff"
+    },
+    {
+      "text": "by",
+      "start": 15.557,
+      "end": 16.107,
+      "beat": "payoff"
+    },
+    {
+      "text": "sixty",
+      "start": 16.117,
+      "end": 16.257,
+      "beat": "payoff"
+    },
+    {
+      "text": "five",
+      "start": 16.277,
+      "end": 16.327,
+      "beat": "payoff"
+    },
+    {
+      "text": "percent",
+      "start": 16.277,
+      "end": 17.227,
+      "beat": "payoff"
+    },
+    {
+      "text": "before",
+      "start": 17.237,
+      "end": 17.467,
+      "beat": "payoff"
+    },
+    {
+      "text": "the",
+      "start": 17.477,
+      "end": 17.627,
+      "beat": "payoff"
+    },
+    {
+      "text": "awning",
+      "start": 17.637,
+      "end": 18.107,
+      "beat": "payoff"
+    },
+    {
+      "text": "saves",
+      "start": 18.117,
+      "end": 18.347,
+      "beat": "payoff"
+    },
+    {
+      "text": "you.",
+      "start": 18.357,
+      "end": 18.557,
+      "beat": "payoff"
+    },
+    {
+      "text": "Double",
+      "start": 18.613,
+      "end": 18.893,
+      "beat": "loop"
+    },
+    {
+      "text": "tap",
+      "start": 18.933,
+      "end": 19.073,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 19.173,
+      "end": 19.243,
+      "beat": "loop"
+    },
+    {
+      "text": "dry",
+      "start": 19.253,
+      "end": 19.533,
+      "beat": "loop"
+    },
+    {
+      "text": "shield",
+      "start": 19.573,
+      "end": 19.933,
+      "beat": "loop"
+    },
+    {
+      "text": "now,",
+      "start": 19.973,
+      "end": 20.173,
+      "beat": "loop"
+    },
+    {
+      "text": "comment",
+      "start": 20.213,
+      "end": 20.603,
+      "beat": "loop"
+    },
+    {
+      "text": "Walk",
+      "start": 20.613,
+      "end": 20.923,
+      "beat": "loop"
+    },
+    {
+      "text": "or",
+      "start": 20.933,
+      "end": 21.073,
+      "beat": "loop"
+    },
+    {
+      "text": "Sprint,",
+      "start": 21.093,
+      "end": 21.483,
+      "beat": "loop"
+    },
+    {
+      "text": "and",
+      "start": 21.493,
+      "end": 21.633,
+      "beat": "loop"
+    },
+    {
+      "text": "subscribe",
+      "start": 21.653,
+      "end": 22.093,
+      "beat": "loop"
+    },
+    {
+      "text": "before",
+      "start": 22.133,
+      "end": 22.443,
+      "beat": "loop"
+    },
+    {
+      "text": "tomorrow's",
+      "start": 22.453,
+      "end": 22.923,
+      "beat": "loop"
+    },
+    {
+      "text": "rainstorm!",
+      "start": 22.933,
+      "end": 23.533,
+      "beat": "loop"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "totalVoDur": 24.931,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your gut fails this 300,000-km wire bet before 2 seconds\u2014why does the bulb glow instantly?",
+      "spoken": "Your gut fails this three hundred thousand kilometer wire bet before two seconds. Wait, why does the bulb glow?",
+      "wav": "v3\\v3-31-light-switch-poynting-energy-field\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.236,
+      "dur": 5.096
+    },
+    {
+      "id": "setup",
+      "text": "Stretch twin copper cables out past Earth orbit and loop back to a bulb one meter away.",
+      "spoken": "Stretch twin copper cables out past Earth orbit and loop back to a bulb one meter away.",
+      "wav": "v3\\v3-31-light-switch-poynting-energy-field\\audio\\clips\\beat_01.wav",
+      "start": 5.316,
+      "end": 9.573,
+      "dur": 4.257
+    },
+    {
+      "id": "twist",
+      "text": "Snap the switch closed! Inside copper, electrons crawl slower than snails\u2014waiting years to arrive.",
+      "spoken": "Snap the switch closed! Inside copper, electrons crawl slower than snails, waiting years to arrive.",
+      "wav": "v3\\v3-31-light-switch-poynting-energy-field\\audio\\clips\\beat_02.wav",
+      "start": 9.658,
+      "end": 14.653,
+      "dur": 4.995
+    },
+    {
+      "id": "payoff",
+      "text": "Invisible electromagnetic field waves jump across the one-meter air gap directly in three nanoseconds!",
+      "spoken": "Invisible electromagnetic field waves jump across the one meter air gap directly in three nanoseconds!",
+      "wav": "v3\\v3-31-light-switch-poynting-energy-field\\audio\\clips\\beat_03.wav",
+      "start": 14.738,
+      "end": 19.944,
+      "dur": 5.207
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the energy wave dot, comment One Second or Three Nanoseconds, and subscribe right now!",
+      "spoken": "Double tap the energy wave dot, comment One Second or Three Nanoseconds, and subscribe right now!",
+      "wav": "v3\\v3-31-light-switch-poynting-energy-field\\audio\\clips\\beat_04.wav",
+      "start": 20.029,
+      "end": 24.821,
+      "dur": 4.792
+    }
+  ]
+}

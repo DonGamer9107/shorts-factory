@@ -1,0 +1,46 @@
+{
+  "slug": "v3-31-light-switch-poynting-energy-field",
+  "engine": "v3",
+  "title": "300,000km Wire: 3ns LIGHT?! #shorts",
+  "thumb": "1-SECOND BULB LIE",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 138,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for tomorrow"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your gut fails this 300,000-km wire bet before 2 seconds\u2014why does the bulb glow instantly?",
+      "spoken": "Your gut fails this three hundred thousand kilometer wire bet before two seconds. Wait, why does the bulb glow?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Stretch twin copper cables out past Earth orbit and loop back to a bulb one meter away.",
+      "spoken": "Stretch twin copper cables out past Earth orbit and loop back to a bulb one meter away.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Snap the switch closed! Inside copper, electrons crawl slower than snails\u2014waiting years to arrive.",
+      "spoken": "Snap the switch closed! Inside copper, electrons crawl slower than snails, waiting years to arrive.",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Invisible electromagnetic field waves jump across the one-meter air gap directly in three nanoseconds!",
+      "spoken": "Invisible electromagnetic field waves jump across the one meter air gap directly in three nanoseconds!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the energy wave dot, comment One Second or Three Nanoseconds, and subscribe right now!",
+      "spoken": "Double tap the energy wave dot, comment One Second or Three Nanoseconds, and subscribe right now!",
+      "gap_ms": 110
+    }
+  ]
+}

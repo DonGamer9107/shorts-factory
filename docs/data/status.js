@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-26T04:38:40Z",
-  "generated_at_ist": "2026-12-26 10:08:40 IST",
+  "generated_at_utc": "2026-12-26T05:26:03Z",
+  "generated_at_ist": "2026-12-26 10:56:03 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -722,6 +722,254 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       }
     },
     {
+      "generation": "V3",
+      "slug": "v3-24-rolling-sphere-vs-cylinder",
+      "title": "3 Same-Weight Rollers: WHO Wins? #shorts",
+      "thumb": "SOLID vs HOLLOW!",
+      "voice": "am_michael",
+      "bpm": 138,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 16642913,
+        "duration_s": 27.92,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.18",
+          "tp_dbtp": "-1.95",
+          "lra": "1.80"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 57.7,
+          "luma_min": 50.86,
+          "luma_max": 63.83,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-25-walk-vs-run-in-rain",
+      "title": "Walk vs 20km/h Sprint in RAIN! #shorts",
+      "thumb": "STAY 3x DRIER!",
+      "voice": "am_onyx",
+      "bpm": 136,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 17369365,
+        "duration_s": 24.42,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.33",
+          "tp_dbtp": "-1.83",
+          "lra": "3.90"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 82.98,
+          "luma_min": 77.63,
+          "luma_max": 86.74,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-26-bicycle-countersteer-left-turn-right",
+      "title": "Turn RIGHT? 40km/h Bike Steers LEFT!",
+      "thumb": "COUNTER-STEER TRAP",
+      "voice": "am_michael",
+      "bpm": 138,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 13385758,
+        "duration_s": 27.433,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.13",
+          "tp_dbtp": "-1.88",
+          "lra": "1.70"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 108.65,
+          "luma_min": 82.48,
+          "luma_max": 127.93,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-27-tuned-mass-damper-skyscraper",
+      "title": "1 Ball Saves 101 Floors! #shorts",
+      "thumb": "730-TON SWING",
+      "voice": "am_onyx",
+      "bpm": 134,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 18713288,
+        "duration_s": 25.66,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.38",
+          "tp_dbtp": "-1.98",
+          "lra": "3.00"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 77.08,
+          "luma_min": 52.88,
+          "luma_max": 145.09,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-28-mirror-distance-reflection-paradox",
+      "title": "Step 5m Back from MIRROR: 0% More?! #shorts",
+      "thumb": "OPTICS TRICK!",
+      "voice": "am_michael",
+      "bpm": 134,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 9733763,
+        "duration_s": 26.7,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.23",
+          "tp_dbtp": "-1.96",
+          "lra": "1.90"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 36.07,
+          "luma_min": 27.45,
+          "luma_max": 49.98,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-29-upside-down-flight-wing-myth",
+      "title": "Jets Fly 180-Deg INVERTED: Why? #shorts",
+      "thumb": "WING MYTH BUSTED",
+      "voice": "am_onyx",
+      "bpm": 138,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 17495165,
+        "duration_s": 24.73,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.39",
+          "tp_dbtp": "-1.92",
+          "lra": "4.80"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 58.5,
+          "luma_min": 48.41,
+          "luma_max": 71.11,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-30-buoyancy-finger-dip-scale",
+      "title": "1 Finger Dip: 500g Scale JUMPS! #shorts",
+      "thumb": "NO GLASS TOUCH!",
+      "voice": "am_michael",
+      "bpm": 134,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 13397095,
+        "duration_s": 27.75,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-15.86",
+          "tp_dbtp": "-3.61",
+          "lra": "1.20"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 75.57,
+          "luma_min": 60.66,
+          "luma_max": 95.47,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V3",
+      "slug": "v3-31-light-switch-poynting-energy-field",
+      "title": "300,000km Wire: 3ns LIGHT?! #shorts",
+      "thumb": "1-SECOND BULB LIE",
+      "voice": "am_onyx",
+      "bpm": 138,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 15727110,
+        "duration_s": 25.667,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.34",
+          "tp_dbtp": "-1.85",
+          "lra": "3.20"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 39.0,
+          "luma_min": 22.26,
+          "luma_max": 56.07,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
       "generation": "V2",
       "slug": "v2-01-fastest-ramp-race",
       "title": "Why the 3D Shortest Path LOSES! #shorts",
@@ -791,7 +1039,7 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     "scheduled_youtube": 2,
     "ready": 9,
     "planned": 45,
-    "cinema_3d_total": 25,
+    "cinema_3d_total": 33,
     "cinema_3d_published": 1,
     "cinema_3d_scheduled": 24,
     "released_on_github": 17,
@@ -1850,6 +2098,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "626a5d0d31174a9f85a41fbca72d4e76fa934e0c",
+      "short_sha": "626a5d0",
+      "date_iso": "2026-12-26T10:09:51+05:30",
+      "date_ist": "2026-12-26 10:09:51 IST",
+      "author": "DonGamer9107",
+      "subject": "chore(dashboard): show 25 Cinema 3D Shorts as live/scheduled on YouTube [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/626a5d0d31174a9f85a41fbca72d4e76fa934e0c"
+    },
+    {
       "sha": "135a8c6e8261ba9e10538c01af6fcb2f73f5bce9",
       "short_sha": "135a8c6",
       "date_iso": "2026-12-26T01:52:47Z",
@@ -2064,18 +2321,17 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "shorts-factory-bot",
       "subject": "chore(episodes): auto-produce verified Shorts buffer [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/a5d0c9e76c014e57acd768282b1d34359e5383e2"
-    },
-    {
-      "sha": "4b0447dd741ceaae47850563c7433752a61b6568",
-      "short_sha": "4b0447d",
-      "date_iso": "2026-12-22T22:03:15+05:30",
-      "date_ist": "2026-12-22 22:03:15 IST",
-      "author": "DonGamer9107",
-      "subject": "chore(schedule): align 12h slots after Dec 22 live drops, preserve cached releases [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/4b0447dd741ceaae47850563c7433752a61b6568"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-26T10:09:51+05:30",
+      "timestamp_ist": "2026-12-26 10:09:51 IST",
+      "title": "chore(dashboard): show 25 Cinema 3D Shorts as live/scheduled on YouTube [skip ci]",
+      "detail": "626a5d0 · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/626a5d0d31174a9f85a41fbca72d4e76fa934e0c"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-26T01:52:47Z",
@@ -2195,14 +2451,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "35fc8ce · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/35fc8cef26540857d25a6d37c552590af253443a"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-23T23:35:07Z",
-      "timestamp_ist": "2026-12-24 05:05:07 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "3357964 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/335796424f7d0babe9a8275fc66e7ce7afcc47b9"
     },
     {
       "kind": "release",

@@ -1,0 +1,46 @@
+{
+  "slug": "v3-28-mirror-distance-reflection-paradox",
+  "engine": "v3",
+  "title": "Step 5m Back from MIRROR: 0% More?! #shorts",
+  "thumb": "OPTICS TRICK!",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 134,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for tomorrow"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes fail this 5-meter mirror bet before 2 seconds\u2014why do shoes NEVER appear?",
+      "spoken": "Your eyes fail this five meter mirror bet before two seconds. Why do shoes never appear?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Stand one meter facing a waist-high wall mirror seeing zero knees\u2014step backward five meters away.",
+      "spoken": "Stand one meter facing a waist high wall mirror seeing zero knees. Step backward five meters away.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Trace laser reflection angles straight to your pupils. Both mirror top and bottom slice exact midpoints!",
+      "spoken": "Trace laser reflection angles straight to your pupils. Both mirror top and bottom slice exact midpoints!",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Distance cancels out mathematically, locking your exact visible body height to twice the glass size forever.",
+      "spoken": "Distance cancels out mathematically, locking your exact visible body height to twice the glass size forever.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the mirror line if you guessed shoes show up, comment your height rule, and subscribe!",
+      "spoken": "Double tap the mirror line if you guessed shoes show up, comment your height rule, and subscribe!",
+      "gap_ms": 110
+    }
+  ]
+}

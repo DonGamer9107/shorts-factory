@@ -299,6 +299,27 @@ def synth_sfx_library(sfx_dir):
     write_stereo_wav(p, zip_s * 0.82, zip_s * 0.72)
     paths["photon_zip"] = str(p)
 
+    # 9. Dual-tone interactive target lock chirp (for tap reticle cue)
+    d = 0.28
+    dt = np.arange(int(d * SR)) / SR
+    b1 = np.sin(2 * np.pi * 880.0 * dt) * np.exp(-dt * 28.0) * (dt < 0.11)
+    dt2 = np.maximum(0.0, dt - 0.095)
+    b2 = np.sin(2 * np.pi * 1318.5 * dt2) * np.exp(-dt2 * 26.0) * (dt >= 0.095)
+    lock_s = (b1 * 0.55 + b2 * 0.72)
+    p = sfx_dir / "sfx_target_lock.wav"
+    write_stereo_wav(p, lock_s * 0.8, lock_s * 0.75)
+    paths["target_lock"] = str(p)
+
+    # 10. Clean low sub-bass drop (twist punch-in accent, zero clipping)
+    d = 0.65
+    dt = np.arange(int(d * SR)) / SR
+    df = 140.0 * np.exp(-dt * 6.5) + 42.0
+    dph = 2.0 * np.pi * np.cumsum(df) / SR
+    drop_s = np.sin(dph) * np.minimum(1.0, dt / 0.008) * np.exp(-dt * 4.2) * 0.78
+    p = sfx_dir / "sfx_bass_drop.wav"
+    write_stereo_wav(p, drop_s, drop_s)
+    paths["bass_drop"] = str(p)
+
     return paths
 
 

@@ -1,0 +1,22 @@
+{
+  "vo_wav": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\vo_raw.wav",
+  "words_json": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\words_aligned.json",
+  "beats_json": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\beats_manifest.json",
+  "bgm1": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\bgm_pulse.wav",
+  "bgm2": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\bgm_reveal.wav",
+  "sfx": {
+    "gate_latch": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\sfx\\sfx_gate_latch.wav",
+    "whoosh": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\sfx\\sfx_whoosh.wav",
+    "glass_ping": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\sfx\\sfx_glass_ping.wav",
+    "impact_lock": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\sfx\\sfx_impact_lock.wav",
+    "cinema_boom": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\sfx\\sfx_cinema_boom.wav",
+    "metal_snap": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\sfx\\sfx_metal_snap.wav",
+    "mech_whir": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\sfx\\sfx_mech_whir.wav",
+    "photon_zip": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\sfx\\sfx_photon_zip.wav",
+    "target_lock": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\sfx\\sfx_target_lock.wav",
+    "bass_drop": "v3\\v3-26-bicycle-countersteer-left-turn-right\\audio\\sfx\\sfx_bass_drop.wav"
+  },
+  "vo_end": 26.591,
+  "recommended_dur": 27.44,
+  "recommended_switch": 13.17
+}

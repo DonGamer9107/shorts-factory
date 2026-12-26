@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 27.012,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your gut loses this 500-gram water bet before 2 seconds\u2014why jump when you never touch glass?",
+      "spoken": "Your gut loses this five hundred gram water bet before two seconds. Why jump when you never touch glass?",
+      "wav": "v3\\v3-30-buoyancy-finger-dip-scale\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.612,
+      "dur": 5.472
+    },
+    {
+      "id": "setup",
+      "text": "Balance five hundred grams of glowing cyan water on a digital sensor. Hover steel fingers right above.",
+      "spoken": "Balance five hundred grams of glowing cyan water on a digital sensor. Hover steel fingers right above.",
+      "wav": "v3\\v3-30-buoyancy-finger-dip-scale\\audio\\clips\\beat_01.wav",
+      "start": 5.692,
+      "end": 11.374,
+      "dur": 5.681
+    },
+    {
+      "id": "twist",
+      "text": "Dip only your fingertip into the open liquid without brushing glass or floor once.",
+      "spoken": "Dip only your fingertip into the open liquid without brushing glass or floor once.",
+      "wav": "v3\\v3-30-buoyancy-finger-dip-scale\\audio\\clips\\beat_02.wav",
+      "start": 11.459,
+      "end": 15.939,
+      "dur": 4.48
+    },
+    {
+      "id": "payoff",
+      "text": "Water pushes upward with buoyant force, so equal reaction shoves the scale down plus forty-five grams!",
+      "spoken": "Water pushes upward with buoyant force, so equal reaction shoves the scale down plus forty five grams!",
+      "wav": "v3\\v3-30-buoyancy-finger-dip-scale\\audio\\clips\\beat_03.wav",
+      "start": 16.024,
+      "end": 21.549,
+      "dur": 5.526
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the jumping digits if that shocked you, comment the exact reason, and subscribe for tomorrow!",
+      "spoken": "Double tap the jumping digits if that shocked you, comment the exact reason, and subscribe for tomorrow!",
+      "wav": "v3\\v3-30-buoyancy-finger-dip-scale\\audio\\clips\\beat_04.wav",
+      "start": 21.634,
+      "end": 26.902,
+      "dur": 5.267
+    }
+  ]
+}

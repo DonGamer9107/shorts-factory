@@ -1,0 +1,1075 @@
+{
+  "text": "Your instinct fails this 40 kilometer per hour bike bet before two seconds. Why steer left before turning right? Watch from directly overhead at 20 miles per hour. Try forcing bars right toward the clear lane. Higher contact sweeps right under you, curling your upper body violently left toward impact. Click the bars left for 0.2 seconds first. Tires dodge left, tipping you right into the curve. Double tap if your brain missed that trick. Comment left or right, and subscribe for tomorrow's test.",
+  "wordCount": 86,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.955,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.34,
+          "beat": "hook"
+        },
+        {
+          "text": "instinct",
+          "start": 0.38,
+          "end": 0.74,
+          "beat": "hook"
+        },
+        {
+          "text": "fails",
+          "start": 0.78,
+          "end": 1.06,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 1.1,
+          "end": 1.24,
+          "beat": "hook"
+        },
+        {
+          "text": "forty",
+          "start": 1.34,
+          "end": 1.7,
+          "beat": "hook"
+        },
+        {
+          "text": "kilometer",
+          "start": 1.74,
+          "end": 2.18,
+          "beat": "hook"
+        },
+        {
+          "text": "per",
+          "start": 2.3,
+          "end": 2.44,
+          "beat": "hook"
+        },
+        {
+          "text": "hour",
+          "start": 2.46,
+          "end": 2.66,
+          "beat": "hook"
+        },
+        {
+          "text": "bike",
+          "start": 2.7,
+          "end": 2.98,
+          "beat": "hook"
+        },
+        {
+          "text": "bet",
+          "start": 3.02,
+          "end": 3.16,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 3.42,
+          "end": 3.65,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 3.66,
+          "end": 3.8,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.9,
+          "end": 4.26,
+          "beat": "hook"
+        },
+        {
+          "text": "Why",
+          "start": 4.3,
+          "end": 4.58,
+          "beat": "hook"
+        },
+        {
+          "text": "steer",
+          "start": 4.62,
+          "end": 4.9,
+          "beat": "hook"
+        },
+        {
+          "text": "left",
+          "start": 4.94,
+          "end": 5.09,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 5.1,
+          "end": 5.33,
+          "beat": "hook"
+        },
+        {
+          "text": "turning",
+          "start": 5.34,
+          "end": 5.54,
+          "beat": "hook"
+        },
+        {
+          "text": "right?",
+          "start": 5.58,
+          "end": 5.86,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "start": 6.035,
+      "end": 11.371,
+      "words": [
+        {
+          "text": "Watch",
+          "start": 6.035,
+          "end": 6.395,
+          "beat": "setup"
+        },
+        {
+          "text": "from",
+          "start": 6.435,
+          "end": 6.575,
+          "beat": "setup"
+        },
+        {
+          "text": "directly",
+          "start": 6.595,
+          "end": 7.035,
+          "beat": "setup"
+        },
+        {
+          "text": "overhead",
+          "start": 7.075,
+          "end": 7.515,
+          "beat": "setup"
+        },
+        {
+          "text": "at",
+          "start": 7.555,
+          "end": 7.695,
+          "beat": "setup"
+        },
+        {
+          "text": "twenty",
+          "start": 7.795,
+          "end": 8.155,
+          "beat": "setup"
+        },
+        {
+          "text": "miles",
+          "start": 8.195,
+          "end": 8.475,
+          "beat": "setup"
+        },
+        {
+          "text": "per",
+          "start": 8.515,
+          "end": 8.655,
+          "beat": "setup"
+        },
+        {
+          "text": "hour:",
+          "start": 8.675,
+          "end": 8.955,
+          "beat": "setup"
+        },
+        {
+          "text": "try",
+          "start": 8.995,
+          "end": 9.275,
+          "beat": "setup"
+        },
+        {
+          "text": "forcing",
+          "start": 9.315,
+          "end": 9.755,
+          "beat": "setup"
+        },
+        {
+          "text": "bars",
+          "start": 9.795,
+          "end": 10.075,
+          "beat": "setup"
+        },
+        {
+          "text": "right",
+          "start": 10.115,
+          "end": 10.255,
+          "beat": "setup"
+        },
+        {
+          "text": "toward",
+          "start": 10.355,
+          "end": 10.555,
+          "beat": "setup"
+        },
+        {
+          "text": "the",
+          "start": 10.595,
+          "end": 10.665,
+          "beat": "setup"
+        },
+        {
+          "text": "clear",
+          "start": 10.675,
+          "end": 10.985,
+          "beat": "setup"
+        },
+        {
+          "text": "lane.",
+          "start": 10.995,
+          "end": 11.355,
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "start": 11.456,
+      "end": 16.096,
+      "words": [
+        {
+          "text": "Tire",
+          "start": 11.536,
+          "end": 11.896,
+          "beat": "twist"
+        },
+        {
+          "text": "contact",
+          "start": 11.936,
+          "end": 12.376,
+          "beat": "twist"
+        },
+        {
+          "text": "sweeps",
+          "start": 12.416,
+          "end": 12.806,
+          "beat": "twist"
+        },
+        {
+          "text": "right",
+          "start": 12.816,
+          "end": 12.956,
+          "beat": "twist"
+        },
+        {
+          "text": "under",
+          "start": 12.976,
+          "end": 13.116,
+          "beat": "twist"
+        },
+        {
+          "text": "you,",
+          "start": 13.136,
+          "end": 13.416,
+          "beat": "twist"
+        },
+        {
+          "text": "hurling",
+          "start": 13.456,
+          "end": 13.896,
+          "beat": "twist"
+        },
+        {
+          "text": "your",
+          "start": 13.936,
+          "end": 14.006,
+          "beat": "twist"
+        },
+        {
+          "text": "upper",
+          "start": 14.016,
+          "end": 14.216,
+          "beat": "twist"
+        },
+        {
+          "text": "body",
+          "start": 14.256,
+          "end": 14.456,
+          "beat": "twist"
+        },
+        {
+          "text": "violently",
+          "start": 14.496,
+          "end": 15.016,
+          "beat": "twist"
+        },
+        {
+          "text": "left",
+          "start": 15.056,
+          "end": 15.256,
+          "beat": "twist"
+        },
+        {
+          "text": "toward",
+          "start": 15.296,
+          "end": 15.496,
+          "beat": "twist"
+        },
+        {
+          "text": "impact!",
+          "start": 15.536,
+          "end": 15.976,
+          "beat": "twist"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 16.181,
+      "end": 21.703,
+      "words": [
+        {
+          "text": "Flick",
+          "start": 16.261,
+          "end": 16.311,
+          "beat": "payoff"
+        },
+        {
+          "text": "the",
+          "start": 16.261,
+          "end": 16.491,
+          "beat": "payoff"
+        },
+        {
+          "text": "bars",
+          "start": 16.501,
+          "end": 16.571,
+          "beat": "payoff"
+        },
+        {
+          "text": "left",
+          "start": 16.581,
+          "end": 16.971,
+          "beat": "payoff"
+        },
+        {
+          "text": "for",
+          "start": 16.981,
+          "end": 17.211,
+          "beat": "payoff"
+        },
+        {
+          "text": "zero",
+          "start": 17.221,
+          "end": 17.371,
+          "beat": "payoff"
+        },
+        {
+          "text": "point",
+          "start": 17.381,
+          "end": 18.251,
+          "beat": "payoff"
+        },
+        {
+          "text": "two",
+          "start": 18.261,
+          "end": 18.651,
+          "beat": "payoff"
+        },
+        {
+          "text": "seconds",
+          "start": 18.661,
+          "end": 19.131,
+          "beat": "payoff"
+        },
+        {
+          "text": "first.",
+          "start": 19.141,
+          "end": 19.191,
+          "beat": "payoff"
+        },
+        {
+          "text": "Tires",
+          "start": 19.141,
+          "end": 19.611,
+          "beat": "payoff"
+        },
+        {
+          "text": "dodge",
+          "start": 19.621,
+          "end": 20.011,
+          "beat": "payoff"
+        },
+        {
+          "text": "left,",
+          "start": 20.021,
+          "end": 20.411,
+          "beat": "payoff"
+        },
+        {
+          "text": "tipping",
+          "start": 20.421,
+          "end": 20.811,
+          "beat": "payoff"
+        },
+        {
+          "text": "you",
+          "start": 20.821,
+          "end": 20.891,
+          "beat": "payoff"
+        },
+        {
+          "text": "right",
+          "start": 20.901,
+          "end": 21.051,
+          "beat": "payoff"
+        },
+        {
+          "text": "into",
+          "start": 21.061,
+          "end": 21.211,
+          "beat": "payoff"
+        },
+        {
+          "text": "the",
+          "start": 21.221,
+          "end": 21.291,
+          "beat": "payoff"
+        },
+        {
+          "text": "curve.",
+          "start": 21.301,
+          "end": 21.661,
+          "beat": "payoff"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 21.788,
+      "end": 26.591,
+      "words": [
+        {
+          "text": "Double",
+          "start": 21.788,
+          "end": 22.068,
+          "beat": "loop"
+        },
+        {
+          "text": "tap",
+          "start": 22.108,
+          "end": 22.248,
+          "beat": "loop"
+        },
+        {
+          "text": "if",
+          "start": 22.428,
+          "end": 22.498,
+          "beat": "loop"
+        },
+        {
+          "text": "your",
+          "start": 22.508,
+          "end": 22.648,
+          "beat": "loop"
+        },
+        {
+          "text": "brain",
+          "start": 22.668,
+          "end": 22.868,
+          "beat": "loop"
+        },
+        {
+          "text": "missed",
+          "start": 22.908,
+          "end": 23.188,
+          "beat": "loop"
+        },
+        {
+          "text": "that",
+          "start": 23.228,
+          "end": 23.298,
+          "beat": "loop"
+        },
+        {
+          "text": "trick,",
+          "start": 23.308,
+          "end": 23.668,
+          "beat": "loop"
+        },
+        {
+          "text": "comment",
+          "start": 23.708,
+          "end": 23.988,
+          "beat": "loop"
+        },
+        {
+          "text": "Left",
+          "start": 24.028,
+          "end": 24.308,
+          "beat": "loop"
+        },
+        {
+          "text": "or",
+          "start": 24.348,
+          "end": 24.488,
+          "beat": "loop"
+        },
+        {
+          "text": "Right,",
+          "start": 24.508,
+          "end": 24.788,
+          "beat": "loop"
+        },
+        {
+          "text": "and",
+          "start": 24.828,
+          "end": 24.968,
+          "beat": "loop"
+        },
+        {
+          "text": "subscribe",
+          "start": 24.988,
+          "end": 25.458,
+          "beat": "loop"
+        },
+        {
+          "text": "for",
+          "start": 25.468,
+          "end": 25.608,
+          "beat": "loop"
+        },
+        {
+          "text": "tomorrow's",
+          "start": 25.628,
+          "end": 26.178,
+          "beat": "loop"
+        },
+        {
+          "text": "test!",
+          "start": 26.188,
+          "end": 26.548,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.34,
+      "beat": "hook"
+    },
+    {
+      "text": "instinct",
+      "start": 0.38,
+      "end": 0.74,
+      "beat": "hook"
+    },
+    {
+      "text": "fails",
+      "start": 0.78,
+      "end": 1.06,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 1.1,
+      "end": 1.24,
+      "beat": "hook"
+    },
+    {
+      "text": "forty",
+      "start": 1.34,
+      "end": 1.7,
+      "beat": "hook"
+    },
+    {
+      "text": "kilometer",
+      "start": 1.74,
+      "end": 2.18,
+      "beat": "hook"
+    },
+    {
+      "text": "per",
+      "start": 2.3,
+      "end": 2.44,
+      "beat": "hook"
+    },
+    {
+      "text": "hour",
+      "start": 2.46,
+      "end": 2.66,
+      "beat": "hook"
+    },
+    {
+      "text": "bike",
+      "start": 2.7,
+      "end": 2.98,
+      "beat": "hook"
+    },
+    {
+      "text": "bet",
+      "start": 3.02,
+      "end": 3.16,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 3.42,
+      "end": 3.65,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 3.66,
+      "end": 3.8,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.9,
+      "end": 4.26,
+      "beat": "hook"
+    },
+    {
+      "text": "Why",
+      "start": 4.3,
+      "end": 4.58,
+      "beat": "hook"
+    },
+    {
+      "text": "steer",
+      "start": 4.62,
+      "end": 4.9,
+      "beat": "hook"
+    },
+    {
+      "text": "left",
+      "start": 4.94,
+      "end": 5.09,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 5.1,
+      "end": 5.33,
+      "beat": "hook"
+    },
+    {
+      "text": "turning",
+      "start": 5.34,
+      "end": 5.54,
+      "beat": "hook"
+    },
+    {
+      "text": "right?",
+      "start": 5.58,
+      "end": 5.86,
+      "beat": "hook"
+    },
+    {
+      "text": "Watch",
+      "start": 6.035,
+      "end": 6.395,
+      "beat": "setup"
+    },
+    {
+      "text": "from",
+      "start": 6.435,
+      "end": 6.575,
+      "beat": "setup"
+    },
+    {
+      "text": "directly",
+      "start": 6.595,
+      "end": 7.035,
+      "beat": "setup"
+    },
+    {
+      "text": "overhead",
+      "start": 7.075,
+      "end": 7.515,
+      "beat": "setup"
+    },
+    {
+      "text": "at",
+      "start": 7.555,
+      "end": 7.695,
+      "beat": "setup"
+    },
+    {
+      "text": "twenty",
+      "start": 7.795,
+      "end": 8.155,
+      "beat": "setup"
+    },
+    {
+      "text": "miles",
+      "start": 8.195,
+      "end": 8.475,
+      "beat": "setup"
+    },
+    {
+      "text": "per",
+      "start": 8.515,
+      "end": 8.655,
+      "beat": "setup"
+    },
+    {
+      "text": "hour:",
+      "start": 8.675,
+      "end": 8.955,
+      "beat": "setup"
+    },
+    {
+      "text": "try",
+      "start": 8.995,
+      "end": 9.275,
+      "beat": "setup"
+    },
+    {
+      "text": "forcing",
+      "start": 9.315,
+      "end": 9.755,
+      "beat": "setup"
+    },
+    {
+      "text": "bars",
+      "start": 9.795,
+      "end": 10.075,
+      "beat": "setup"
+    },
+    {
+      "text": "right",
+      "start": 10.115,
+      "end": 10.255,
+      "beat": "setup"
+    },
+    {
+      "text": "toward",
+      "start": 10.355,
+      "end": 10.555,
+      "beat": "setup"
+    },
+    {
+      "text": "the",
+      "start": 10.595,
+      "end": 10.665,
+      "beat": "setup"
+    },
+    {
+      "text": "clear",
+      "start": 10.675,
+      "end": 10.985,
+      "beat": "setup"
+    },
+    {
+      "text": "lane.",
+      "start": 10.995,
+      "end": 11.355,
+      "beat": "setup"
+    },
+    {
+      "text": "Tire",
+      "start": 11.536,
+      "end": 11.896,
+      "beat": "twist"
+    },
+    {
+      "text": "contact",
+      "start": 11.936,
+      "end": 12.376,
+      "beat": "twist"
+    },
+    {
+      "text": "sweeps",
+      "start": 12.416,
+      "end": 12.806,
+      "beat": "twist"
+    },
+    {
+      "text": "right",
+      "start": 12.816,
+      "end": 12.956,
+      "beat": "twist"
+    },
+    {
+      "text": "under",
+      "start": 12.976,
+      "end": 13.116,
+      "beat": "twist"
+    },
+    {
+      "text": "you,",
+      "start": 13.136,
+      "end": 13.416,
+      "beat": "twist"
+    },
+    {
+      "text": "hurling",
+      "start": 13.456,
+      "end": 13.896,
+      "beat": "twist"
+    },
+    {
+      "text": "your",
+      "start": 13.936,
+      "end": 14.006,
+      "beat": "twist"
+    },
+    {
+      "text": "upper",
+      "start": 14.016,
+      "end": 14.216,
+      "beat": "twist"
+    },
+    {
+      "text": "body",
+      "start": 14.256,
+      "end": 14.456,
+      "beat": "twist"
+    },
+    {
+      "text": "violently",
+      "start": 14.496,
+      "end": 15.016,
+      "beat": "twist"
+    },
+    {
+      "text": "left",
+      "start": 15.056,
+      "end": 15.256,
+      "beat": "twist"
+    },
+    {
+      "text": "toward",
+      "start": 15.296,
+      "end": 15.496,
+      "beat": "twist"
+    },
+    {
+      "text": "impact!",
+      "start": 15.536,
+      "end": 15.976,
+      "beat": "twist"
+    },
+    {
+      "text": "Flick",
+      "start": 16.261,
+      "end": 16.311,
+      "beat": "payoff"
+    },
+    {
+      "text": "the",
+      "start": 16.261,
+      "end": 16.491,
+      "beat": "payoff"
+    },
+    {
+      "text": "bars",
+      "start": 16.501,
+      "end": 16.571,
+      "beat": "payoff"
+    },
+    {
+      "text": "left",
+      "start": 16.581,
+      "end": 16.971,
+      "beat": "payoff"
+    },
+    {
+      "text": "for",
+      "start": 16.981,
+      "end": 17.211,
+      "beat": "payoff"
+    },
+    {
+      "text": "zero",
+      "start": 17.221,
+      "end": 17.371,
+      "beat": "payoff"
+    },
+    {
+      "text": "point",
+      "start": 17.381,
+      "end": 18.251,
+      "beat": "payoff"
+    },
+    {
+      "text": "two",
+      "start": 18.261,
+      "end": 18.651,
+      "beat": "payoff"
+    },
+    {
+      "text": "seconds",
+      "start": 18.661,
+      "end": 19.131,
+      "beat": "payoff"
+    },
+    {
+      "text": "first.",
+      "start": 19.141,
+      "end": 19.191,
+      "beat": "payoff"
+    },
+    {
+      "text": "Tires",
+      "start": 19.141,
+      "end": 19.611,
+      "beat": "payoff"
+    },
+    {
+      "text": "dodge",
+      "start": 19.621,
+      "end": 20.011,
+      "beat": "payoff"
+    },
+    {
+      "text": "left,",
+      "start": 20.021,
+      "end": 20.411,
+      "beat": "payoff"
+    },
+    {
+      "text": "tipping",
+      "start": 20.421,
+      "end": 20.811,
+      "beat": "payoff"
+    },
+    {
+      "text": "you",
+      "start": 20.821,
+      "end": 20.891,
+      "beat": "payoff"
+    },
+    {
+      "text": "right",
+      "start": 20.901,
+      "end": 21.051,
+      "beat": "payoff"
+    },
+    {
+      "text": "into",
+      "start": 21.061,
+      "end": 21.211,
+      "beat": "payoff"
+    },
+    {
+      "text": "the",
+      "start": 21.221,
+      "end": 21.291,
+      "beat": "payoff"
+    },
+    {
+      "text": "curve.",
+      "start": 21.301,
+      "end": 21.661,
+      "beat": "payoff"
+    },
+    {
+      "text": "Double",
+      "start": 21.788,
+      "end": 22.068,
+      "beat": "loop"
+    },
+    {
+      "text": "tap",
+      "start": 22.108,
+      "end": 22.248,
+      "beat": "loop"
+    },
+    {
+      "text": "if",
+      "start": 22.428,
+      "end": 22.498,
+      "beat": "loop"
+    },
+    {
+      "text": "your",
+      "start": 22.508,
+      "end": 22.648,
+      "beat": "loop"
+    },
+    {
+      "text": "brain",
+      "start": 22.668,
+      "end": 22.868,
+      "beat": "loop"
+    },
+    {
+      "text": "missed",
+      "start": 22.908,
+      "end": 23.188,
+      "beat": "loop"
+    },
+    {
+      "text": "that",
+      "start": 23.228,
+      "end": 23.298,
+      "beat": "loop"
+    },
+    {
+      "text": "trick,",
+      "start": 23.308,
+      "end": 23.668,
+      "beat": "loop"
+    },
+    {
+      "text": "comment",
+      "start": 23.708,
+      "end": 23.988,
+      "beat": "loop"
+    },
+    {
+      "text": "Left",
+      "start": 24.028,
+      "end": 24.308,
+      "beat": "loop"
+    },
+    {
+      "text": "or",
+      "start": 24.348,
+      "end": 24.488,
+      "beat": "loop"
+    },
+    {
+      "text": "Right,",
+      "start": 24.508,
+      "end": 24.788,
+      "beat": "loop"
+    },
+    {
+      "text": "and",
+      "start": 24.828,
+      "end": 24.968,
+      "beat": "loop"
+    },
+    {
+      "text": "subscribe",
+      "start": 24.988,
+      "end": 25.458,
+      "beat": "loop"
+    },
+    {
+      "text": "for",
+      "start": 25.468,
+      "end": 25.608,
+      "beat": "loop"
+    },
+    {
+      "text": "tomorrow's",
+      "start": 25.628,
+      "end": 26.178,
+      "beat": "loop"
+    },
+    {
+      "text": "test!",
+      "start": 26.188,
+      "end": 26.548,
+      "beat": "loop"
+    }
+  ]
+}
