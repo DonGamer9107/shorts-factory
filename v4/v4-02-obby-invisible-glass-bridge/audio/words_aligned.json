@@ -1,0 +1,979 @@
+{
+  "text": "Your eyes fail this 50-50 glass bridge bet before two seconds. Now spot fake tiles. Step blind on a stage 12 over empty sky. Red racer jumps left. Pain snaps into shard. Switch to X-ray camera below, real glass rests locked on 1mm steel rail. Like glass floats with a hairline shadow gap, letting pros sprint clear across every state. Double tap the safe glass target before time runs out, comment left or right, and subscribe.",
+  "wordCount": 78,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 4.576,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "eyes",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "fail",
+          "start": 0.38,
+          "end": 0.53,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 0.54,
+          "end": 0.85,
+          "beat": "hook"
+        },
+        {
+          "text": "fifty",
+          "start": 0.86,
+          "end": 1.01,
+          "beat": "hook"
+        },
+        {
+          "text": "fifty",
+          "start": 1.02,
+          "end": 1.65,
+          "beat": "hook"
+        },
+        {
+          "text": "glass",
+          "start": 1.66,
+          "end": 1.89,
+          "beat": "hook"
+        },
+        {
+          "text": "bridge",
+          "start": 1.9,
+          "end": 2.29,
+          "beat": "hook"
+        },
+        {
+          "text": "bet",
+          "start": 2.3,
+          "end": 2.61,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 2.62,
+          "end": 2.85,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 2.86,
+          "end": 3.01,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.02,
+          "end": 3.41,
+          "beat": "hook"
+        },
+        {
+          "text": "How",
+          "start": 3.42,
+          "end": 3.65,
+          "beat": "hook"
+        },
+        {
+          "text": "spot",
+          "start": 3.66,
+          "end": 3.97,
+          "beat": "hook"
+        },
+        {
+          "text": "fake",
+          "start": 3.98,
+          "end": 4.21,
+          "beat": "hook"
+        },
+        {
+          "text": "tiles?",
+          "start": 4.22,
+          "end": 4.58,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "start": 4.656,
+      "end": 9.449,
+      "words": [
+        {
+          "text": "Step",
+          "start": 4.656,
+          "end": 4.966,
+          "beat": "setup"
+        },
+        {
+          "text": "blind",
+          "start": 4.976,
+          "end": 5.206,
+          "beat": "setup"
+        },
+        {
+          "text": "onto",
+          "start": 5.216,
+          "end": 5.286,
+          "beat": "setup"
+        },
+        {
+          "text": "stage",
+          "start": 5.296,
+          "end": 5.366,
+          "beat": "setup"
+        },
+        {
+          "text": "twelve",
+          "start": 5.376,
+          "end": 5.686,
+          "beat": "setup"
+        },
+        {
+          "text": "over",
+          "start": 5.696,
+          "end": 5.926,
+          "beat": "setup"
+        },
+        {
+          "text": "empty",
+          "start": 5.936,
+          "end": 6.166,
+          "beat": "setup"
+        },
+        {
+          "text": "sky.",
+          "start": 6.176,
+          "end": 6.486,
+          "beat": "setup"
+        },
+        {
+          "text": "Red",
+          "start": 6.496,
+          "end": 6.886,
+          "beat": "setup"
+        },
+        {
+          "text": "racer",
+          "start": 6.896,
+          "end": 7.126,
+          "beat": "setup"
+        },
+        {
+          "text": "jumps",
+          "start": 7.136,
+          "end": 7.606,
+          "beat": "setup"
+        },
+        {
+          "text": "left.",
+          "start": 7.616,
+          "end": 7.846,
+          "beat": "setup"
+        },
+        {
+          "text": "Pane",
+          "start": 7.856,
+          "end": 8.166,
+          "beat": "setup"
+        },
+        {
+          "text": "snaps",
+          "start": 8.176,
+          "end": 8.486,
+          "beat": "setup"
+        },
+        {
+          "text": "into",
+          "start": 8.496,
+          "end": 8.806,
+          "beat": "setup"
+        },
+        {
+          "text": "shards!",
+          "start": 8.816,
+          "end": 9.416,
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "start": 9.534,
+      "end": 13.796,
+      "words": [
+        {
+          "text": "Switch",
+          "start": 9.614,
+          "end": 9.664,
+          "beat": "twist"
+        },
+        {
+          "text": "to",
+          "start": 9.614,
+          "end": 9.844,
+          "beat": "twist"
+        },
+        {
+          "text": "X",
+          "start": 9.854,
+          "end": 9.924,
+          "beat": "twist"
+        },
+        {
+          "text": "ray",
+          "start": 9.934,
+          "end": 10.404,
+          "beat": "twist"
+        },
+        {
+          "text": "camera",
+          "start": 10.414,
+          "end": 10.724,
+          "beat": "twist"
+        },
+        {
+          "text": "below.",
+          "start": 10.734,
+          "end": 11.124,
+          "beat": "twist"
+        },
+        {
+          "text": "Real",
+          "start": 11.134,
+          "end": 11.444,
+          "beat": "twist"
+        },
+        {
+          "text": "glass",
+          "start": 11.454,
+          "end": 11.504,
+          "beat": "twist"
+        },
+        {
+          "text": "rests",
+          "start": 11.454,
+          "end": 11.764,
+          "beat": "twist"
+        },
+        {
+          "text": "locked",
+          "start": 11.774,
+          "end": 12.084,
+          "beat": "twist"
+        },
+        {
+          "text": "on",
+          "start": 12.094,
+          "end": 12.324,
+          "beat": "twist"
+        },
+        {
+          "text": "one",
+          "start": 12.334,
+          "end": 12.484,
+          "beat": "twist"
+        },
+        {
+          "text": "millimeter",
+          "start": 12.494,
+          "end": 13.204,
+          "beat": "twist"
+        },
+        {
+          "text": "steel",
+          "start": 13.214,
+          "end": 13.364,
+          "beat": "twist"
+        },
+        {
+          "text": "rails.",
+          "start": 13.374,
+          "end": 13.734,
+          "beat": "twist"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 13.881,
+      "end": 18.165,
+      "words": [
+        {
+          "text": "Fake",
+          "start": 13.961,
+          "end": 14.111,
+          "beat": "payoff"
+        },
+        {
+          "text": "glass",
+          "start": 14.121,
+          "end": 14.321,
+          "beat": "payoff"
+        },
+        {
+          "text": "floats",
+          "start": 14.361,
+          "end": 14.671,
+          "beat": "payoff"
+        },
+        {
+          "text": "with",
+          "start": 14.681,
+          "end": 14.751,
+          "beat": "payoff"
+        },
+        {
+          "text": "a",
+          "start": 14.761,
+          "end": 14.831,
+          "beat": "payoff"
+        },
+        {
+          "text": "hairline",
+          "start": 14.841,
+          "end": 15.201,
+          "beat": "payoff"
+        },
+        {
+          "text": "shadow",
+          "start": 15.401,
+          "end": 15.681,
+          "beat": "payoff"
+        },
+        {
+          "text": "gap,",
+          "start": 15.721,
+          "end": 16.031,
+          "beat": "payoff"
+        },
+        {
+          "text": "letting",
+          "start": 16.041,
+          "end": 16.271,
+          "beat": "payoff"
+        },
+        {
+          "text": "pros",
+          "start": 16.281,
+          "end": 16.421,
+          "beat": "payoff"
+        },
+        {
+          "text": "sprint",
+          "start": 16.681,
+          "end": 16.961,
+          "beat": "payoff"
+        },
+        {
+          "text": "clear",
+          "start": 17.001,
+          "end": 17.231,
+          "beat": "payoff"
+        },
+        {
+          "text": "across",
+          "start": 17.241,
+          "end": 17.471,
+          "beat": "payoff"
+        },
+        {
+          "text": "every",
+          "start": 17.481,
+          "end": 17.681,
+          "beat": "payoff"
+        },
+        {
+          "text": "stage!",
+          "start": 17.721,
+          "end": 18.081,
+          "beat": "payoff"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 18.25,
+      "end": 22.58,
+      "words": [
+        {
+          "text": "Double",
+          "start": 18.25,
+          "end": 18.53,
+          "beat": "loop"
+        },
+        {
+          "text": "tap",
+          "start": 18.57,
+          "end": 18.71,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 18.81,
+          "end": 18.88,
+          "beat": "loop"
+        },
+        {
+          "text": "safe",
+          "start": 18.89,
+          "end": 19.09,
+          "beat": "loop"
+        },
+        {
+          "text": "glass",
+          "start": 19.13,
+          "end": 19.41,
+          "beat": "loop"
+        },
+        {
+          "text": "target",
+          "start": 19.45,
+          "end": 19.81,
+          "beat": "loop"
+        },
+        {
+          "text": "before",
+          "start": 19.85,
+          "end": 20.08,
+          "beat": "loop"
+        },
+        {
+          "text": "time",
+          "start": 20.09,
+          "end": 20.23,
+          "beat": "loop"
+        },
+        {
+          "text": "runs",
+          "start": 20.33,
+          "end": 20.53,
+          "beat": "loop"
+        },
+        {
+          "text": "out,",
+          "start": 20.57,
+          "end": 20.85,
+          "beat": "loop"
+        },
+        {
+          "text": "comment",
+          "start": 20.89,
+          "end": 21.17,
+          "beat": "loop"
+        },
+        {
+          "text": "Left",
+          "start": 21.21,
+          "end": 21.41,
+          "beat": "loop"
+        },
+        {
+          "text": "or",
+          "start": 21.45,
+          "end": 21.59,
+          "beat": "loop"
+        },
+        {
+          "text": "Right,",
+          "start": 21.61,
+          "end": 21.84,
+          "beat": "loop"
+        },
+        {
+          "text": "and",
+          "start": 21.85,
+          "end": 21.99,
+          "beat": "loop"
+        },
+        {
+          "text": "subscribe!",
+          "start": 22.01,
+          "end": 22.61,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "eyes",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "fail",
+      "start": 0.38,
+      "end": 0.53,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 0.54,
+      "end": 0.85,
+      "beat": "hook"
+    },
+    {
+      "text": "fifty",
+      "start": 0.86,
+      "end": 1.01,
+      "beat": "hook"
+    },
+    {
+      "text": "fifty",
+      "start": 1.02,
+      "end": 1.65,
+      "beat": "hook"
+    },
+    {
+      "text": "glass",
+      "start": 1.66,
+      "end": 1.89,
+      "beat": "hook"
+    },
+    {
+      "text": "bridge",
+      "start": 1.9,
+      "end": 2.29,
+      "beat": "hook"
+    },
+    {
+      "text": "bet",
+      "start": 2.3,
+      "end": 2.61,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 2.62,
+      "end": 2.85,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 2.86,
+      "end": 3.01,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.02,
+      "end": 3.41,
+      "beat": "hook"
+    },
+    {
+      "text": "How",
+      "start": 3.42,
+      "end": 3.65,
+      "beat": "hook"
+    },
+    {
+      "text": "spot",
+      "start": 3.66,
+      "end": 3.97,
+      "beat": "hook"
+    },
+    {
+      "text": "fake",
+      "start": 3.98,
+      "end": 4.21,
+      "beat": "hook"
+    },
+    {
+      "text": "tiles?",
+      "start": 4.22,
+      "end": 4.58,
+      "beat": "hook"
+    },
+    {
+      "text": "Step",
+      "start": 4.656,
+      "end": 4.966,
+      "beat": "setup"
+    },
+    {
+      "text": "blind",
+      "start": 4.976,
+      "end": 5.206,
+      "beat": "setup"
+    },
+    {
+      "text": "onto",
+      "start": 5.216,
+      "end": 5.286,
+      "beat": "setup"
+    },
+    {
+      "text": "stage",
+      "start": 5.296,
+      "end": 5.366,
+      "beat": "setup"
+    },
+    {
+      "text": "twelve",
+      "start": 5.376,
+      "end": 5.686,
+      "beat": "setup"
+    },
+    {
+      "text": "over",
+      "start": 5.696,
+      "end": 5.926,
+      "beat": "setup"
+    },
+    {
+      "text": "empty",
+      "start": 5.936,
+      "end": 6.166,
+      "beat": "setup"
+    },
+    {
+      "text": "sky.",
+      "start": 6.176,
+      "end": 6.486,
+      "beat": "setup"
+    },
+    {
+      "text": "Red",
+      "start": 6.496,
+      "end": 6.886,
+      "beat": "setup"
+    },
+    {
+      "text": "racer",
+      "start": 6.896,
+      "end": 7.126,
+      "beat": "setup"
+    },
+    {
+      "text": "jumps",
+      "start": 7.136,
+      "end": 7.606,
+      "beat": "setup"
+    },
+    {
+      "text": "left.",
+      "start": 7.616,
+      "end": 7.846,
+      "beat": "setup"
+    },
+    {
+      "text": "Pane",
+      "start": 7.856,
+      "end": 8.166,
+      "beat": "setup"
+    },
+    {
+      "text": "snaps",
+      "start": 8.176,
+      "end": 8.486,
+      "beat": "setup"
+    },
+    {
+      "text": "into",
+      "start": 8.496,
+      "end": 8.806,
+      "beat": "setup"
+    },
+    {
+      "text": "shards!",
+      "start": 8.816,
+      "end": 9.416,
+      "beat": "setup"
+    },
+    {
+      "text": "Switch",
+      "start": 9.614,
+      "end": 9.664,
+      "beat": "twist"
+    },
+    {
+      "text": "to",
+      "start": 9.614,
+      "end": 9.844,
+      "beat": "twist"
+    },
+    {
+      "text": "X",
+      "start": 9.854,
+      "end": 9.924,
+      "beat": "twist"
+    },
+    {
+      "text": "ray",
+      "start": 9.934,
+      "end": 10.404,
+      "beat": "twist"
+    },
+    {
+      "text": "camera",
+      "start": 10.414,
+      "end": 10.724,
+      "beat": "twist"
+    },
+    {
+      "text": "below.",
+      "start": 10.734,
+      "end": 11.124,
+      "beat": "twist"
+    },
+    {
+      "text": "Real",
+      "start": 11.134,
+      "end": 11.444,
+      "beat": "twist"
+    },
+    {
+      "text": "glass",
+      "start": 11.454,
+      "end": 11.504,
+      "beat": "twist"
+    },
+    {
+      "text": "rests",
+      "start": 11.454,
+      "end": 11.764,
+      "beat": "twist"
+    },
+    {
+      "text": "locked",
+      "start": 11.774,
+      "end": 12.084,
+      "beat": "twist"
+    },
+    {
+      "text": "on",
+      "start": 12.094,
+      "end": 12.324,
+      "beat": "twist"
+    },
+    {
+      "text": "one",
+      "start": 12.334,
+      "end": 12.484,
+      "beat": "twist"
+    },
+    {
+      "text": "millimeter",
+      "start": 12.494,
+      "end": 13.204,
+      "beat": "twist"
+    },
+    {
+      "text": "steel",
+      "start": 13.214,
+      "end": 13.364,
+      "beat": "twist"
+    },
+    {
+      "text": "rails.",
+      "start": 13.374,
+      "end": 13.734,
+      "beat": "twist"
+    },
+    {
+      "text": "Fake",
+      "start": 13.961,
+      "end": 14.111,
+      "beat": "payoff"
+    },
+    {
+      "text": "glass",
+      "start": 14.121,
+      "end": 14.321,
+      "beat": "payoff"
+    },
+    {
+      "text": "floats",
+      "start": 14.361,
+      "end": 14.671,
+      "beat": "payoff"
+    },
+    {
+      "text": "with",
+      "start": 14.681,
+      "end": 14.751,
+      "beat": "payoff"
+    },
+    {
+      "text": "a",
+      "start": 14.761,
+      "end": 14.831,
+      "beat": "payoff"
+    },
+    {
+      "text": "hairline",
+      "start": 14.841,
+      "end": 15.201,
+      "beat": "payoff"
+    },
+    {
+      "text": "shadow",
+      "start": 15.401,
+      "end": 15.681,
+      "beat": "payoff"
+    },
+    {
+      "text": "gap,",
+      "start": 15.721,
+      "end": 16.031,
+      "beat": "payoff"
+    },
+    {
+      "text": "letting",
+      "start": 16.041,
+      "end": 16.271,
+      "beat": "payoff"
+    },
+    {
+      "text": "pros",
+      "start": 16.281,
+      "end": 16.421,
+      "beat": "payoff"
+    },
+    {
+      "text": "sprint",
+      "start": 16.681,
+      "end": 16.961,
+      "beat": "payoff"
+    },
+    {
+      "text": "clear",
+      "start": 17.001,
+      "end": 17.231,
+      "beat": "payoff"
+    },
+    {
+      "text": "across",
+      "start": 17.241,
+      "end": 17.471,
+      "beat": "payoff"
+    },
+    {
+      "text": "every",
+      "start": 17.481,
+      "end": 17.681,
+      "beat": "payoff"
+    },
+    {
+      "text": "stage!",
+      "start": 17.721,
+      "end": 18.081,
+      "beat": "payoff"
+    },
+    {
+      "text": "Double",
+      "start": 18.25,
+      "end": 18.53,
+      "beat": "loop"
+    },
+    {
+      "text": "tap",
+      "start": 18.57,
+      "end": 18.71,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 18.81,
+      "end": 18.88,
+      "beat": "loop"
+    },
+    {
+      "text": "safe",
+      "start": 18.89,
+      "end": 19.09,
+      "beat": "loop"
+    },
+    {
+      "text": "glass",
+      "start": 19.13,
+      "end": 19.41,
+      "beat": "loop"
+    },
+    {
+      "text": "target",
+      "start": 19.45,
+      "end": 19.81,
+      "beat": "loop"
+    },
+    {
+      "text": "before",
+      "start": 19.85,
+      "end": 20.08,
+      "beat": "loop"
+    },
+    {
+      "text": "time",
+      "start": 20.09,
+      "end": 20.23,
+      "beat": "loop"
+    },
+    {
+      "text": "runs",
+      "start": 20.33,
+      "end": 20.53,
+      "beat": "loop"
+    },
+    {
+      "text": "out,",
+      "start": 20.57,
+      "end": 20.85,
+      "beat": "loop"
+    },
+    {
+      "text": "comment",
+      "start": 20.89,
+      "end": 21.17,
+      "beat": "loop"
+    },
+    {
+      "text": "Left",
+      "start": 21.21,
+      "end": 21.41,
+      "beat": "loop"
+    },
+    {
+      "text": "or",
+      "start": 21.45,
+      "end": 21.59,
+      "beat": "loop"
+    },
+    {
+      "text": "Right,",
+      "start": 21.61,
+      "end": 21.84,
+      "beat": "loop"
+    },
+    {
+      "text": "and",
+      "start": 21.85,
+      "end": 21.99,
+      "beat": "loop"
+    },
+    {
+      "text": "subscribe!",
+      "start": 22.01,
+      "end": 22.61,
+      "beat": "loop"
+    }
+  ]
+}

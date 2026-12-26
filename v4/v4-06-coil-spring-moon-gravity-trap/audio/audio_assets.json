@@ -1,0 +1,24 @@
+{
+  "vo_wav": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\vo_raw.wav",
+  "words_json": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\words_aligned.json",
+  "beats_json": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\beats_manifest.json",
+  "bgm1": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\bgm_pulse.wav",
+  "bgm2": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\bgm_reveal.wav",
+  "sfx": {
+    "gate_latch": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_gate_latch.wav",
+    "whoosh": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_whoosh.wav",
+    "glass_ping": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_glass_ping.wav",
+    "impact_lock": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_impact_lock.wav",
+    "cinema_boom": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_cinema_boom.wav",
+    "metal_snap": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_metal_snap.wav",
+    "mech_whir": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_mech_whir.wav",
+    "photon_zip": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_photon_zip.wav",
+    "target_lock": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_target_lock.wav",
+    "bass_drop": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_bass_drop.wav",
+    "coin_pickup": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_coin_pickup.wav",
+    "block_pop": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\sfx\\sfx_block_pop.wav"
+  },
+  "vo_end": 23.716,
+  "recommended_dur": 24.57,
+  "recommended_switch": 11.79
+}

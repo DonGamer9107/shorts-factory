@@ -1,0 +1,967 @@
+{
+  "text": "Your tycoon loses$1,000 per second before two seconds. Why do 10 fast droppers stall? by ten cheap speed droppers side by side. Hundreds of cubes flood onto one conveyor belt. Collision boxes jam at the collector's chute. Overflow bloc spill straight off the edge. Swap to one neon diamond mega dropper instead, hitting one million cleanly at sixty frames. Tap the Mega Upgrade pad right now. Comment Fast Spam or Mega Drop and subscribe.",
+  "wordCount": 77,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 5.526,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.14,
+          "end": 0.19,
+          "beat": "hook"
+        },
+        {
+          "text": "tycoon",
+          "start": 0.14,
+          "end": 0.37,
+          "beat": "hook"
+        },
+        {
+          "text": "loses",
+          "start": 0.38,
+          "end": 0.93,
+          "beat": "hook"
+        },
+        {
+          "text": "one",
+          "start": 0.94,
+          "end": 1.25,
+          "beat": "hook"
+        },
+        {
+          "text": "thousand",
+          "start": 1.26,
+          "end": 2.29,
+          "beat": "hook"
+        },
+        {
+          "text": "dollars",
+          "start": 2.3,
+          "end": 2.45,
+          "beat": "hook"
+        },
+        {
+          "text": "per",
+          "start": 2.46,
+          "end": 2.77,
+          "beat": "hook"
+        },
+        {
+          "text": "second",
+          "start": 2.78,
+          "end": 3.09,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 3.1,
+          "end": 3.15,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 3.1,
+          "end": 3.25,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.26,
+          "end": 3.73,
+          "beat": "hook"
+        },
+        {
+          "text": "Why",
+          "start": 3.74,
+          "end": 3.97,
+          "beat": "hook"
+        },
+        {
+          "text": "do",
+          "start": 3.98,
+          "end": 4.13,
+          "beat": "hook"
+        },
+        {
+          "text": "ten",
+          "start": 4.14,
+          "end": 4.37,
+          "beat": "hook"
+        },
+        {
+          "text": "fast",
+          "start": 4.38,
+          "end": 4.69,
+          "beat": "hook"
+        },
+        {
+          "text": "droppers",
+          "start": 4.7,
+          "end": 5.17,
+          "beat": "hook"
+        },
+        {
+          "text": "stall?",
+          "start": 5.18,
+          "end": 5.54,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "start": 5.606,
+      "end": 10.656,
+      "words": [
+        {
+          "text": "Buy",
+          "start": 5.686,
+          "end": 5.826,
+          "beat": "setup"
+        },
+        {
+          "text": "ten",
+          "start": 5.846,
+          "end": 5.986,
+          "beat": "setup"
+        },
+        {
+          "text": "cheap",
+          "start": 6.086,
+          "end": 6.366,
+          "beat": "setup"
+        },
+        {
+          "text": "speed",
+          "start": 6.406,
+          "end": 6.686,
+          "beat": "setup"
+        },
+        {
+          "text": "droppers",
+          "start": 6.806,
+          "end": 7.246,
+          "beat": "setup"
+        },
+        {
+          "text": "side",
+          "start": 7.366,
+          "end": 7.566,
+          "beat": "setup"
+        },
+        {
+          "text": "by",
+          "start": 7.606,
+          "end": 7.746,
+          "beat": "setup"
+        },
+        {
+          "text": "side.",
+          "start": 7.766,
+          "end": 8.126,
+          "beat": "setup"
+        },
+        {
+          "text": "Hundreds",
+          "start": 8.166,
+          "end": 8.556,
+          "beat": "setup"
+        },
+        {
+          "text": "of",
+          "start": 8.566,
+          "end": 8.636,
+          "beat": "setup"
+        },
+        {
+          "text": "cubes",
+          "start": 8.646,
+          "end": 8.926,
+          "beat": "setup"
+        },
+        {
+          "text": "flood",
+          "start": 9.126,
+          "end": 9.436,
+          "beat": "setup"
+        },
+        {
+          "text": "onto",
+          "start": 9.446,
+          "end": 9.676,
+          "beat": "setup"
+        },
+        {
+          "text": "one",
+          "start": 9.686,
+          "end": 9.826,
+          "beat": "setup"
+        },
+        {
+          "text": "conveyor",
+          "start": 9.846,
+          "end": 10.286,
+          "beat": "setup"
+        },
+        {
+          "text": "belt.",
+          "start": 10.326,
+          "end": 10.686,
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "start": 10.741,
+      "end": 14.994,
+      "words": [
+        {
+          "text": "Collision",
+          "start": 10.821,
+          "end": 11.261,
+          "beat": "twist"
+        },
+        {
+          "text": "boxes",
+          "start": 11.301,
+          "end": 11.581,
+          "beat": "twist"
+        },
+        {
+          "text": "jam",
+          "start": 11.621,
+          "end": 11.821,
+          "beat": "twist"
+        },
+        {
+          "text": "at",
+          "start": 11.861,
+          "end": 11.931,
+          "beat": "twist"
+        },
+        {
+          "text": "the",
+          "start": 11.941,
+          "end": 12.011,
+          "beat": "twist"
+        },
+        {
+          "text": "collector",
+          "start": 12.021,
+          "end": 12.491,
+          "beat": "twist"
+        },
+        {
+          "text": "chute!",
+          "start": 12.501,
+          "end": 12.891,
+          "beat": "twist"
+        },
+        {
+          "text": "Overflow",
+          "start": 12.901,
+          "end": 13.341,
+          "beat": "twist"
+        },
+        {
+          "text": "blocks",
+          "start": 13.381,
+          "end": 13.661,
+          "beat": "twist"
+        },
+        {
+          "text": "spill",
+          "start": 13.701,
+          "end": 13.981,
+          "beat": "twist"
+        },
+        {
+          "text": "straight",
+          "start": 14.101,
+          "end": 14.331,
+          "beat": "twist"
+        },
+        {
+          "text": "off",
+          "start": 14.341,
+          "end": 14.481,
+          "beat": "twist"
+        },
+        {
+          "text": "the",
+          "start": 14.501,
+          "end": 14.641,
+          "beat": "twist"
+        },
+        {
+          "text": "edge.",
+          "start": 14.661,
+          "end": 15.021,
+          "beat": "twist"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 15.079,
+      "end": 20.356,
+      "words": [
+        {
+          "text": "Swap",
+          "start": 15.159,
+          "end": 15.439,
+          "beat": "payoff"
+        },
+        {
+          "text": "to",
+          "start": 15.479,
+          "end": 15.619,
+          "beat": "payoff"
+        },
+        {
+          "text": "one",
+          "start": 15.639,
+          "end": 15.779,
+          "beat": "payoff"
+        },
+        {
+          "text": "neon",
+          "start": 15.799,
+          "end": 16.159,
+          "beat": "payoff"
+        },
+        {
+          "text": "diamond",
+          "start": 16.279,
+          "end": 16.719,
+          "beat": "payoff"
+        },
+        {
+          "text": "mega",
+          "start": 16.759,
+          "end": 17.069,
+          "beat": "payoff"
+        },
+        {
+          "text": "dropper",
+          "start": 17.079,
+          "end": 17.439,
+          "beat": "payoff"
+        },
+        {
+          "text": "instead,",
+          "start": 17.479,
+          "end": 17.919,
+          "beat": "payoff"
+        },
+        {
+          "text": "hitting",
+          "start": 17.959,
+          "end": 18.239,
+          "beat": "payoff"
+        },
+        {
+          "text": "one",
+          "start": 18.279,
+          "end": 18.419,
+          "beat": "payoff"
+        },
+        {
+          "text": "million",
+          "start": 18.519,
+          "end": 18.799,
+          "beat": "payoff"
+        },
+        {
+          "text": "cleanly",
+          "start": 18.839,
+          "end": 19.279,
+          "beat": "payoff"
+        },
+        {
+          "text": "at",
+          "start": 19.319,
+          "end": 19.459,
+          "beat": "payoff"
+        },
+        {
+          "text": "sixty",
+          "start": 19.479,
+          "end": 19.759,
+          "beat": "payoff"
+        },
+        {
+          "text": "frames!",
+          "start": 19.799,
+          "end": 20.239,
+          "beat": "payoff"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 20.441,
+      "end": 24.852,
+      "words": [
+        {
+          "text": "Tap",
+          "start": 20.441,
+          "end": 20.641,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 20.681,
+          "end": 20.751,
+          "beat": "loop"
+        },
+        {
+          "text": "mega",
+          "start": 20.761,
+          "end": 21.041,
+          "beat": "loop"
+        },
+        {
+          "text": "upgrade",
+          "start": 21.081,
+          "end": 21.521,
+          "beat": "loop"
+        },
+        {
+          "text": "pad",
+          "start": 21.561,
+          "end": 21.701,
+          "beat": "loop"
+        },
+        {
+          "text": "right",
+          "start": 21.801,
+          "end": 21.941,
+          "beat": "loop"
+        },
+        {
+          "text": "now,",
+          "start": 21.961,
+          "end": 22.241,
+          "beat": "loop"
+        },
+        {
+          "text": "comment",
+          "start": 22.281,
+          "end": 22.561,
+          "beat": "loop"
+        },
+        {
+          "text": "Fast",
+          "start": 22.601,
+          "end": 22.881,
+          "beat": "loop"
+        },
+        {
+          "text": "Spam",
+          "start": 23.001,
+          "end": 23.281,
+          "beat": "loop"
+        },
+        {
+          "text": "or",
+          "start": 23.401,
+          "end": 23.541,
+          "beat": "loop"
+        },
+        {
+          "text": "Mega",
+          "start": 23.561,
+          "end": 23.761,
+          "beat": "loop"
+        },
+        {
+          "text": "Drop,",
+          "start": 23.881,
+          "end": 24.161,
+          "beat": "loop"
+        },
+        {
+          "text": "and",
+          "start": 24.281,
+          "end": 24.421,
+          "beat": "loop"
+        },
+        {
+          "text": "subscribe!",
+          "start": 24.441,
+          "end": 24.881,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.14,
+      "end": 0.19,
+      "beat": "hook"
+    },
+    {
+      "text": "tycoon",
+      "start": 0.14,
+      "end": 0.37,
+      "beat": "hook"
+    },
+    {
+      "text": "loses",
+      "start": 0.38,
+      "end": 0.93,
+      "beat": "hook"
+    },
+    {
+      "text": "one",
+      "start": 0.94,
+      "end": 1.25,
+      "beat": "hook"
+    },
+    {
+      "text": "thousand",
+      "start": 1.26,
+      "end": 2.29,
+      "beat": "hook"
+    },
+    {
+      "text": "dollars",
+      "start": 2.3,
+      "end": 2.45,
+      "beat": "hook"
+    },
+    {
+      "text": "per",
+      "start": 2.46,
+      "end": 2.77,
+      "beat": "hook"
+    },
+    {
+      "text": "second",
+      "start": 2.78,
+      "end": 3.09,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 3.1,
+      "end": 3.15,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 3.1,
+      "end": 3.25,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.26,
+      "end": 3.73,
+      "beat": "hook"
+    },
+    {
+      "text": "Why",
+      "start": 3.74,
+      "end": 3.97,
+      "beat": "hook"
+    },
+    {
+      "text": "do",
+      "start": 3.98,
+      "end": 4.13,
+      "beat": "hook"
+    },
+    {
+      "text": "ten",
+      "start": 4.14,
+      "end": 4.37,
+      "beat": "hook"
+    },
+    {
+      "text": "fast",
+      "start": 4.38,
+      "end": 4.69,
+      "beat": "hook"
+    },
+    {
+      "text": "droppers",
+      "start": 4.7,
+      "end": 5.17,
+      "beat": "hook"
+    },
+    {
+      "text": "stall?",
+      "start": 5.18,
+      "end": 5.54,
+      "beat": "hook"
+    },
+    {
+      "text": "Buy",
+      "start": 5.686,
+      "end": 5.826,
+      "beat": "setup"
+    },
+    {
+      "text": "ten",
+      "start": 5.846,
+      "end": 5.986,
+      "beat": "setup"
+    },
+    {
+      "text": "cheap",
+      "start": 6.086,
+      "end": 6.366,
+      "beat": "setup"
+    },
+    {
+      "text": "speed",
+      "start": 6.406,
+      "end": 6.686,
+      "beat": "setup"
+    },
+    {
+      "text": "droppers",
+      "start": 6.806,
+      "end": 7.246,
+      "beat": "setup"
+    },
+    {
+      "text": "side",
+      "start": 7.366,
+      "end": 7.566,
+      "beat": "setup"
+    },
+    {
+      "text": "by",
+      "start": 7.606,
+      "end": 7.746,
+      "beat": "setup"
+    },
+    {
+      "text": "side.",
+      "start": 7.766,
+      "end": 8.126,
+      "beat": "setup"
+    },
+    {
+      "text": "Hundreds",
+      "start": 8.166,
+      "end": 8.556,
+      "beat": "setup"
+    },
+    {
+      "text": "of",
+      "start": 8.566,
+      "end": 8.636,
+      "beat": "setup"
+    },
+    {
+      "text": "cubes",
+      "start": 8.646,
+      "end": 8.926,
+      "beat": "setup"
+    },
+    {
+      "text": "flood",
+      "start": 9.126,
+      "end": 9.436,
+      "beat": "setup"
+    },
+    {
+      "text": "onto",
+      "start": 9.446,
+      "end": 9.676,
+      "beat": "setup"
+    },
+    {
+      "text": "one",
+      "start": 9.686,
+      "end": 9.826,
+      "beat": "setup"
+    },
+    {
+      "text": "conveyor",
+      "start": 9.846,
+      "end": 10.286,
+      "beat": "setup"
+    },
+    {
+      "text": "belt.",
+      "start": 10.326,
+      "end": 10.686,
+      "beat": "setup"
+    },
+    {
+      "text": "Collision",
+      "start": 10.821,
+      "end": 11.261,
+      "beat": "twist"
+    },
+    {
+      "text": "boxes",
+      "start": 11.301,
+      "end": 11.581,
+      "beat": "twist"
+    },
+    {
+      "text": "jam",
+      "start": 11.621,
+      "end": 11.821,
+      "beat": "twist"
+    },
+    {
+      "text": "at",
+      "start": 11.861,
+      "end": 11.931,
+      "beat": "twist"
+    },
+    {
+      "text": "the",
+      "start": 11.941,
+      "end": 12.011,
+      "beat": "twist"
+    },
+    {
+      "text": "collector",
+      "start": 12.021,
+      "end": 12.491,
+      "beat": "twist"
+    },
+    {
+      "text": "chute!",
+      "start": 12.501,
+      "end": 12.891,
+      "beat": "twist"
+    },
+    {
+      "text": "Overflow",
+      "start": 12.901,
+      "end": 13.341,
+      "beat": "twist"
+    },
+    {
+      "text": "blocks",
+      "start": 13.381,
+      "end": 13.661,
+      "beat": "twist"
+    },
+    {
+      "text": "spill",
+      "start": 13.701,
+      "end": 13.981,
+      "beat": "twist"
+    },
+    {
+      "text": "straight",
+      "start": 14.101,
+      "end": 14.331,
+      "beat": "twist"
+    },
+    {
+      "text": "off",
+      "start": 14.341,
+      "end": 14.481,
+      "beat": "twist"
+    },
+    {
+      "text": "the",
+      "start": 14.501,
+      "end": 14.641,
+      "beat": "twist"
+    },
+    {
+      "text": "edge.",
+      "start": 14.661,
+      "end": 15.021,
+      "beat": "twist"
+    },
+    {
+      "text": "Swap",
+      "start": 15.159,
+      "end": 15.439,
+      "beat": "payoff"
+    },
+    {
+      "text": "to",
+      "start": 15.479,
+      "end": 15.619,
+      "beat": "payoff"
+    },
+    {
+      "text": "one",
+      "start": 15.639,
+      "end": 15.779,
+      "beat": "payoff"
+    },
+    {
+      "text": "neon",
+      "start": 15.799,
+      "end": 16.159,
+      "beat": "payoff"
+    },
+    {
+      "text": "diamond",
+      "start": 16.279,
+      "end": 16.719,
+      "beat": "payoff"
+    },
+    {
+      "text": "mega",
+      "start": 16.759,
+      "end": 17.069,
+      "beat": "payoff"
+    },
+    {
+      "text": "dropper",
+      "start": 17.079,
+      "end": 17.439,
+      "beat": "payoff"
+    },
+    {
+      "text": "instead,",
+      "start": 17.479,
+      "end": 17.919,
+      "beat": "payoff"
+    },
+    {
+      "text": "hitting",
+      "start": 17.959,
+      "end": 18.239,
+      "beat": "payoff"
+    },
+    {
+      "text": "one",
+      "start": 18.279,
+      "end": 18.419,
+      "beat": "payoff"
+    },
+    {
+      "text": "million",
+      "start": 18.519,
+      "end": 18.799,
+      "beat": "payoff"
+    },
+    {
+      "text": "cleanly",
+      "start": 18.839,
+      "end": 19.279,
+      "beat": "payoff"
+    },
+    {
+      "text": "at",
+      "start": 19.319,
+      "end": 19.459,
+      "beat": "payoff"
+    },
+    {
+      "text": "sixty",
+      "start": 19.479,
+      "end": 19.759,
+      "beat": "payoff"
+    },
+    {
+      "text": "frames!",
+      "start": 19.799,
+      "end": 20.239,
+      "beat": "payoff"
+    },
+    {
+      "text": "Tap",
+      "start": 20.441,
+      "end": 20.641,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 20.681,
+      "end": 20.751,
+      "beat": "loop"
+    },
+    {
+      "text": "mega",
+      "start": 20.761,
+      "end": 21.041,
+      "beat": "loop"
+    },
+    {
+      "text": "upgrade",
+      "start": 21.081,
+      "end": 21.521,
+      "beat": "loop"
+    },
+    {
+      "text": "pad",
+      "start": 21.561,
+      "end": 21.701,
+      "beat": "loop"
+    },
+    {
+      "text": "right",
+      "start": 21.801,
+      "end": 21.941,
+      "beat": "loop"
+    },
+    {
+      "text": "now,",
+      "start": 21.961,
+      "end": 22.241,
+      "beat": "loop"
+    },
+    {
+      "text": "comment",
+      "start": 22.281,
+      "end": 22.561,
+      "beat": "loop"
+    },
+    {
+      "text": "Fast",
+      "start": 22.601,
+      "end": 22.881,
+      "beat": "loop"
+    },
+    {
+      "text": "Spam",
+      "start": 23.001,
+      "end": 23.281,
+      "beat": "loop"
+    },
+    {
+      "text": "or",
+      "start": 23.401,
+      "end": 23.541,
+      "beat": "loop"
+    },
+    {
+      "text": "Mega",
+      "start": 23.561,
+      "end": 23.761,
+      "beat": "loop"
+    },
+    {
+      "text": "Drop,",
+      "start": 23.881,
+      "end": 24.161,
+      "beat": "loop"
+    },
+    {
+      "text": "and",
+      "start": 24.281,
+      "end": 24.421,
+      "beat": "loop"
+    },
+    {
+      "text": "subscribe!",
+      "start": 24.441,
+      "end": 24.881,
+      "beat": "loop"
+    }
+  ]
+}

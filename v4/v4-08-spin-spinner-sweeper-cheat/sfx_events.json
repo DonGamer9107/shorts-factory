@@ -1,0 +1,16 @@
+[
+  { "key": "block_pop", "at": 0.55, "gain": 0.23, "lp": 5200, "trim": 0.38 },
+  { "key": "whoosh", "at": 4.10, "gain": 0.20, "lp": 4800, "trim": 0.55 },
+  { "key": "whoosh", "at": 7.20, "gain": 0.19, "lp": 4800, "trim": 0.50 },
+  { "key": "gate_latch", "at": 8.40, "gain": 0.22, "lp": 4800, "trim": 0.35 },
+  { "key": "mech_whir", "at": 8.60, "gain": 0.20, "lp": 4400, "trim": 1.20 },
+  { "key": "bass_drop", "at": 9.95, "gain": 0.26, "lp": 3600, "trim": 0.80 },
+  { "key": "target_lock", "at": 10.65, "gain": 0.22, "lp": 5600, "trim": 0.45 },
+  { "key": "metal_snap", "at": 11.15, "gain": 0.23, "lp": 5400, "trim": 0.38 },
+  { "key": "block_pop", "at": 12.25, "gain": 0.22, "lp": 5000, "trim": 0.36 },
+  { "key": "whoosh", "at": 14.20, "gain": 0.20, "lp": 4800, "trim": 0.55 },
+  { "key": "coin_pickup", "at": 15.80, "gain": 0.23, "lp": 5800, "trim": 0.40 },
+  { "key": "cinema_boom", "at": 16.85, "gain": 0.25, "lp": 3800, "trim": 0.90 },
+  { "key": "impact_lock", "at": 16.95, "gain": 0.23, "lp": 5600, "trim": 0.65 },
+  { "key": "whoosh", "at": 18.34, "gain": 0.20, "lp": 4800, "trim": 0.55 }
+]

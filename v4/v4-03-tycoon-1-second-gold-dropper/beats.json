@@ -1,0 +1,46 @@
+{
+  "slug": "v4-03-tycoon-1-second-gold-dropper",
+  "engine": "v4",
+  "title": "10x Fast Droppers CRASH Tycoons! #shorts",
+  "thumb": "MEGA vs SPAM!",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 136,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for Stage 2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your tycoon loses $1,000 per second before 2 seconds\u2014why do 10 fast droppers stall?",
+      "spoken": "Your tycoon loses one thousand dollars per second before two seconds. Why do ten fast droppers stall?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Buy ten cheap speed droppers side by side. Hundreds of cubes flood onto one conveyor belt.",
+      "spoken": "Buy ten cheap speed droppers side by side. Hundreds of cubes flood onto one conveyor belt.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Collision boxes jam at the collector chute! Overflow blocks spill straight off the edge.",
+      "spoken": "Collision boxes jam at the collector chute! Overflow blocks spill straight off the edge.",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Swap to one Neon Diamond Mega-Dropper instead\u2014hitting one million cleanly at 60 FPS!",
+      "spoken": "Swap to one neon diamond mega dropper instead, hitting one million cleanly at sixty frames!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Tap the mega upgrade pad right now, comment Fast Spam or Mega Drop, and subscribe!",
+      "spoken": "Tap the mega upgrade pad right now, comment Fast Spam or Mega Drop, and subscribe!",
+      "gap_ms": 110
+    }
+  ]
+}

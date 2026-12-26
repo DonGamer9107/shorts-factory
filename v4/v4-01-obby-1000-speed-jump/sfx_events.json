@@ -1,0 +1,14 @@
+[
+  { "key": "whoosh", "at": 3.45, "gain": 0.20, "lp": 4800, "trim": 0.50 },
+  { "key": "mech_whir", "at": 5.45, "gain": 0.18, "lp": 4400, "trim": 0.70 },
+  { "key": "whoosh", "at": 7.75, "gain": 0.22, "lp": 5200, "trim": 0.50 },
+  { "key": "photon_zip", "at": 8.45, "gain": 0.22, "lp": 5800, "trim": 0.45 },
+  { "key": "bass_drop", "at": 11.40, "gain": 0.24, "lp": 3600, "trim": 0.80 },
+  { "key": "target_lock", "at": 11.55, "gain": 0.22, "lp": 5600, "trim": 0.45 },
+  { "key": "block_pop", "at": 12.35, "gain": 0.28, "lp": 5200, "trim": 0.65 },
+  { "key": "mech_whir", "at": 15.32, "gain": 0.19, "lp": 4400, "trim": 0.65 },
+  { "key": "whoosh", "at": 16.55, "gain": 0.20, "lp": 5000, "trim": 0.50 },
+  { "key": "coin_pickup", "at": 18.65, "gain": 0.26, "lp": 6000, "trim": 0.75 },
+  { "key": "impact_lock", "at": 18.72, "gain": 0.24, "lp": 5600, "trim": 0.70 },
+  { "key": "whoosh", "at": 20.00, "gain": 0.18, "lp": 4800, "trim": 0.50 }
+]

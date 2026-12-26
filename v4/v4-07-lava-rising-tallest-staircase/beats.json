@@ -1,0 +1,46 @@
+{
+  "slug": "v4-07-lava-rising-tallest-staircase",
+  "engine": "v4",
+  "title": "Spiral Stairs BEAT Straight in 5m/s Lava! #shorts",
+  "thumb": "FASTEST ESCAPE!",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 138,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for Stage 2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You burn in 5-m/s rising lava before 2 seconds building straight\u2014why does spiral escape?",
+      "spoken": "You burn in five meter per second rising lava before two seconds building straight. Why does spiral escape?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Race two builders up a narrow glass shaft while neon magma floods upward nonstop.",
+      "spoken": "Race two builders up a narrow glass shaft while neon magma floods upward nonstop.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Straight stairs crash into the wall at half height\u2014trapping the red builder cleanly!",
+      "spoken": "Straight stairs crash into the wall at half height, trapping the red builder cleanly!",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Spiral bricks hug one center pillar tightly, climbing three times higher per brick straight to freedom!",
+      "spoken": "Spiral bricks hug one center pillar tightly, climbing three times higher per brick straight to freedom!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the golden escape hatch, comment Straight or Spiral, and subscribe right now!",
+      "spoken": "Double tap the golden escape hatch, comment Straight or Spiral, and subscribe right now!",
+      "gap_ms": 110
+    }
+  ]
+}

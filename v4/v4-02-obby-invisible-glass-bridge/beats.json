@@ -1,0 +1,46 @@
+{
+  "slug": "v4-02-obby-invisible-glass-bridge",
+  "engine": "v4",
+  "title": "1mm Crack Spots FAKE Glass Tile! #shorts",
+  "thumb": "WHICH PANE HOLDS?",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 136,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for Stage 2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes fail this 50/50 glass bridge bet before 2 seconds\u2014how spot fake tiles?",
+      "spoken": "Your eyes fail this fifty fifty glass bridge bet before two seconds. How spot fake tiles?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Step blind onto Stage 12 over empty sky. Red racer jumps left\u2014pane snaps into shards!",
+      "spoken": "Step blind onto stage twelve over empty sky. Red racer jumps left. Pane snaps into shards!",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Switch to X-ray camera below. Real glass rests locked on one-millimeter steel rails.",
+      "spoken": "Switch to X ray camera below. Real glass rests locked on one millimeter steel rails.",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Fake glass floats with a hairline shadow gap\u2014letting pros sprint clear across every stage!",
+      "spoken": "Fake glass floats with a hairline shadow gap, letting pros sprint clear across every stage!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the safe glass target before time runs out, comment Left or Right, and subscribe!",
+      "spoken": "Double tap the safe glass target before time runs out, comment Left or Right, and subscribe!",
+      "gap_ms": 110
+    }
+  ]
+}

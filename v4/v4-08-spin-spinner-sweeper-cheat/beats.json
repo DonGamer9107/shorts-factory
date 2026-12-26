@@ -1,0 +1,46 @@
+{
+  "slug": "v4-08-spin-spinner-sweeper-cheat",
+  "engine": "v4",
+  "title": "60 RPM Spinner Trap: Outer Rim FAILS! #shorts",
+  "thumb": "STAND AT CENTER!",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 138,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for Stage 2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose on this 60-RPM spinner before 2 seconds\u2014why do outer players always lose?",
+      "spoken": "Your eyes lose on this sixty RPM spinner before two seconds. Why do outer players always lose?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Stand six blocky players across a hexagon survival disc as a red laser beam locks to spin.",
+      "spoken": "Stand six blocky players across a hexagon survival disc as a red laser beam locks to spin.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "At the rim, tangential speed whips six times faster\u2014blasting edge rookies off the map!",
+      "spoken": "At the rim, tangential speed whips six times faster, blasting edge rookies off the map!",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Step half a meter near the center axle\u2014barely hopping a slow beam while dodging wipeout!",
+      "spoken": "Step half a meter near the center axle, barely hopping a slow beam while dodging wipeout!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the safe center target circle, comment Center or Rim, and subscribe for Stage 2!",
+      "spoken": "Double tap the safe center target circle, comment Center or Rim, and subscribe for stage two!",
+      "gap_ms": 110
+    }
+  ]
+}

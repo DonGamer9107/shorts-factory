@@ -1,0 +1,52 @@
+{
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "totalVoDur": 22.69,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes fail this 50/50 glass bridge bet before 2 seconds\u2014how spot fake tiles?",
+      "spoken": "Your eyes fail this fifty fifty glass bridge bet before two seconds. How spot fake tiles?",
+      "wav": "v4\\v4-02-obby-invisible-glass-bridge\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 4.576,
+      "dur": 4.436
+    },
+    {
+      "id": "setup",
+      "text": "Step blind onto Stage 12 over empty sky. Red racer jumps left\u2014pane snaps into shards!",
+      "spoken": "Step blind onto stage twelve over empty sky. Red racer jumps left. Pane snaps into shards!",
+      "wav": "v4\\v4-02-obby-invisible-glass-bridge\\audio\\clips\\beat_01.wav",
+      "start": 4.656,
+      "end": 9.449,
+      "dur": 4.793
+    },
+    {
+      "id": "twist",
+      "text": "Switch to X-ray camera below. Real glass rests locked on one-millimeter steel rails.",
+      "spoken": "Switch to X ray camera below. Real glass rests locked on one millimeter steel rails.",
+      "wav": "v4\\v4-02-obby-invisible-glass-bridge\\audio\\clips\\beat_02.wav",
+      "start": 9.534,
+      "end": 13.796,
+      "dur": 4.263
+    },
+    {
+      "id": "payoff",
+      "text": "Fake glass floats with a hairline shadow gap\u2014letting pros sprint clear across every stage!",
+      "spoken": "Fake glass floats with a hairline shadow gap, letting pros sprint clear across every stage!",
+      "wav": "v4\\v4-02-obby-invisible-glass-bridge\\audio\\clips\\beat_03.wav",
+      "start": 13.881,
+      "end": 18.165,
+      "dur": 4.283
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the safe glass target before time runs out, comment Left or Right, and subscribe!",
+      "spoken": "Double tap the safe glass target before time runs out, comment Left or Right, and subscribe!",
+      "wav": "v4\\v4-02-obby-invisible-glass-bridge\\audio\\clips\\beat_04.wav",
+      "start": 18.25,
+      "end": 22.58,
+      "dur": 4.33
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "v4-06-coil-spring-moon-gravity-trap",
+  "engine": "v4",
+  "title": "15-Grav Coil Jumps PAST Skybox! #shorts",
+  "thumb": "NEVER LANDS BACK!",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 136,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for Stage 2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your 15-gravity coil jump loses this 400-stud map before 2 seconds\u2014why never land back?",
+      "spoken": "Your fifteen gravity coil jump loses this four hundred stud map before two seconds. Why never land back?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Equip a glowing cyan Gravity Coil and drop world pull down from two hundred to fifteen.",
+      "spoken": "Equip a glowing cyan Gravity Coil and drop world pull down from two hundred to fifteen.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Take one casual spacebar hop! Low gravity stops pulling you sideways before drifting past clouds.",
+      "spoken": "Take one casual spacebar hop! Low gravity stops pulling you sideways before drifting past clouds.",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Your block avatar sails four hundred studs horizontally\u2014missing every tiny safe tile far below!",
+      "spoken": "Your block avatar sails four hundred studs horizontally, missing every tiny safe tile far below!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the falling target dot to rescue him, comment Moon or Earth, and subscribe!",
+      "spoken": "Double tap the falling target dot to rescue him, comment Moon or Earth, and subscribe!",
+      "gap_ms": 110
+    }
+  ]
+}

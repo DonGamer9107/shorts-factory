@@ -1,0 +1,46 @@
+{
+  "slug": "v4-05-giant-noob-vs-tiny-gravity",
+  "engine": "v4",
+  "title": "10x GIANT Avatars Lose Jumps! #shorts",
+  "thumb": "SCALE TRAP WIN!",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 138,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for Stage 2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your 10x giant avatar fails this 3-step stair jump before 2 seconds\u2014why does tiny win?",
+      "spoken": "Your ten X giant avatar fails this three step stair jump before two seconds. Why does tiny win?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Line up a ten-times Giant Noob beside a zero-point-three Tiny racer facing tall steps.",
+      "spoken": "Line up a ten times Giant Noob beside a zero point three Tiny racer facing tall steps.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Volume scales eight times heavier than muscle strength\u2014pinning giants to barely ankle height!",
+      "spoken": "Volume scales eight times heavier than muscle strength, pinning giants to barely ankle height!",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Watch the Tiny racer blast clean over ten stairs in a single effortless square-cube leap!",
+      "spoken": "Watch the Tiny racer blast clean over ten stairs in a single effortless square cube leap!",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the tiny jumper at peak height, comment Giant or Tiny, and subscribe today!",
+      "spoken": "Double tap the tiny jumper at peak height, comment Giant or Tiny, and subscribe today!",
+      "gap_ms": 110
+    }
+  ]
+}

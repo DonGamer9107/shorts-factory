@@ -2,12 +2,260 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-26T05:26:19Z",
-  "generated_at_ist": "2026-12-26 10:56:19 IST",
+  "generated_at_utc": "2026-12-26T06:41:06Z",
+  "generated_at_ist": "2026-12-26 12:11:06 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
   "cinema_3d_pilots": [
+    {
+      "generation": "V4",
+      "slug": "v4-01-obby-1000-speed-jump",
+      "title": "Why 1,000 Speed FAILS This Obby! #shorts",
+      "thumb": "TOO FAST = OOF!",
+      "voice": "am_michael",
+      "bpm": 138,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 19518375,
+        "duration_s": 26.467,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.09",
+          "tp_dbtp": "-1.89",
+          "lra": "1.20"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 120.58,
+          "luma_min": 112.61,
+          "luma_max": 134.6,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V4",
+      "slug": "v4-02-obby-invisible-glass-bridge",
+      "title": "1mm Crack Spots FAKE Glass Tile! #shorts",
+      "thumb": "WHICH PANE HOLDS?",
+      "voice": "am_onyx",
+      "bpm": 136,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 16364921,
+        "duration_s": 23.43,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.32",
+          "tp_dbtp": "-1.86",
+          "lra": "3.60"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 119.09,
+          "luma_min": 78.72,
+          "luma_max": 132.86,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V4",
+      "slug": "v4-03-tycoon-1-second-gold-dropper",
+      "title": "10x Fast Droppers CRASH Tycoons! #shorts",
+      "thumb": "MEGA vs SPAM!",
+      "voice": "am_michael",
+      "bpm": 136,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 18525554,
+        "duration_s": 25.7,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.06",
+          "tp_dbtp": "-1.95",
+          "lra": "1.30"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 69.29,
+          "luma_min": 61.11,
+          "luma_max": 79.08,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V4",
+      "slug": "v4-04-tower-100-block-noob-collapse",
+      "title": "1 Stud Pull Crushes 100 Floors! #shorts",
+      "thumb": "JENGA BASEPLATE!",
+      "voice": "am_onyx",
+      "bpm": 134,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 23418771,
+        "duration_s": 23.833,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.37",
+          "tp_dbtp": "-1.92",
+          "lra": "4.10"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 107.88,
+          "luma_min": 100.43,
+          "luma_max": 115.69,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V4",
+      "slug": "v4-05-giant-noob-vs-tiny-gravity",
+      "title": "10x GIANT Avatars Lose Jumps! #shorts",
+      "thumb": "SCALE TRAP WIN!",
+      "voice": "am_michael",
+      "bpm": 138,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 16261984,
+        "duration_s": 25.533,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.12",
+          "tp_dbtp": "-1.92",
+          "lra": "1.70"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 105.86,
+          "luma_min": 87.42,
+          "luma_max": 137.2,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V4",
+      "slug": "v4-06-coil-spring-moon-gravity-trap",
+      "title": "15-Grav Coil Jumps PAST Skybox! #shorts",
+      "thumb": "NEVER LANDS BACK!",
+      "voice": "am_onyx",
+      "bpm": 136,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 10781013,
+        "duration_s": 24.567,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.39",
+          "tp_dbtp": "-1.93",
+          "lra": "3.70"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 111.31,
+          "luma_min": 95.82,
+          "luma_max": 129.76,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V4",
+      "slug": "v4-07-lava-rising-tallest-staircase",
+      "title": "Spiral Stairs BEAT Straight in 5m/s Lava! #shorts",
+      "thumb": "FASTEST ESCAPE!",
+      "voice": "am_michael",
+      "bpm": 138,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 18615232,
+        "duration_s": 24.92,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.16",
+          "tp_dbtp": "-1.79",
+          "lra": "2.90"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 71.91,
+          "luma_min": 65.09,
+          "luma_max": 78.12,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
+    {
+      "generation": "V4",
+      "slug": "v4-08-spin-spinner-sweeper-cheat",
+      "title": "60 RPM Spinner Trap: Outer Rim FAILS! #shorts",
+      "thumb": "STAND AT CENTER!",
+      "voice": "am_onyx",
+      "bpm": 138,
+      "status": "qa_ready",
+      "confirmed_at_ist": null,
+      "youtube_id": null,
+      "youtube_url": null,
+      "qa": {
+        "bytes": 15981587,
+        "duration_s": 24.067,
+        "resolution": "1080x1920",
+        "fps": 30.0,
+        "loudness": {
+          "lufs": "-14.39",
+          "tp_dbtp": "-1.94",
+          "lra": "4.90"
+        },
+        "exposure": {
+          "samples": 16,
+          "luma_mean": 98.21,
+          "luma_min": 88.57,
+          "luma_max": 105.44,
+          "frames_glare_yhigh_ge_245": 0
+        },
+        "passed": true
+      }
+    },
     {
       "generation": "V3",
       "slug": "v3-01-light-stick-paradox",
@@ -1039,7 +1287,7 @@
     "scheduled_youtube": 2,
     "ready": 9,
     "planned": 45,
-    "cinema_3d_total": 33,
+    "cinema_3d_total": 41,
     "cinema_3d_published": 1,
     "cinema_3d_scheduled": 24,
     "released_on_github": 17,
@@ -2098,6 +2346,15 @@
   ],
   "commits": [
     {
+      "sha": "1b190ce45e71c9c32cb33578c635110955d99276",
+      "short_sha": "1b190ce",
+      "date_iso": "2026-12-26T10:56:24+05:30",
+      "date_ist": "2026-12-26 10:56:24 IST",
+      "author": "DonGamer9107",
+      "subject": "chore(dashboard): refresh telemetry after V3.1 sync [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1b190ce45e71c9c32cb33578c635110955d99276"
+    },
+    {
       "sha": "e28bd1f7d74158372814b0ec0d7deec8f60f3522",
       "short_sha": "e28bd1f",
       "date_iso": "2026-12-26T10:56:16+05:30",
@@ -2312,18 +2569,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/7a29ddad4f5b90ca4a122dcf50a71c14b737e7c8"
-    },
-    {
-      "sha": "8df02eb70633e0226251f2a28b2aba4cdd51f4bf",
-      "short_sha": "8df02eb",
-      "date_iso": "2026-12-22T19:32:00Z",
-      "date_ist": "2026-12-23 01:02:00 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/8df02eb70633e0226251f2a28b2aba4cdd51f4bf"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-26T10:56:24+05:30",
+      "timestamp_ist": "2026-12-26 10:56:24 IST",
+      "title": "chore(dashboard): refresh telemetry after V3.1 sync [skip ci]",
+      "detail": "1b190ce · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1b190ce45e71c9c32cb33578c635110955d99276"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-26T10:56:16+05:30",
@@ -2435,14 +2691,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "45848b1 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/45848b108b21d148261dc60684d1c9d754a90240"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-24T06:32:27Z",
-      "timestamp_ist": "2026-12-24 12:02:27 IST",
-      "title": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "detail": "3ffc7fd · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/3ffc7fd976d79073f8bfd332c637d3cf037aa5c5"
     },
     {
       "kind": "release",

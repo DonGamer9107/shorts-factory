@@ -1,0 +1,46 @@
+{
+  "slug": "v4-01-obby-1000-speed-jump",
+  "engine": "v4",
+  "title": "Why 1,000 Speed FAILS This Obby! #shorts",
+  "thumb": "TOO FAST = OOF!",
+  "voice": "am_michael",
+  "speed": 1.15,
+  "bpm": 138,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for Stage 2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose this 1,000-speed obby jump before 2 seconds\u2014why does max speed fail?",
+      "spoken": "Your eyes lose this one thousand speed obby jump before two seconds. Why does max speed fail?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Spawn at Speed 1,000 beside the lava gap. Tap jump cleanly off the neon tile edge.",
+      "spoken": "Spawn at speed one thousand beside the lava gap. Tap jump cleanly off the neon tile edge.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Overspeed rockets past the finish platform straight into red lava\u2014shattering every block!",
+      "spoken": "Overspeed rockets past the finish platform straight into red lava, shattering every block!",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Drop slider to Speed 48. Gravity curves your arc right onto the glowing gold checkpoint.",
+      "spoken": "Drop slider to speed forty eight. Gravity curves your arc right onto the glowing gold checkpoint.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the target checkpoint dot, comment Speed 48 or 1,000, and subscribe for Stage 2!",
+      "spoken": "Double tap the target checkpoint dot, comment speed forty eight or one thousand, and subscribe for stage two!",
+      "gap_ms": 110
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  { "key": "whoosh", "at": 3.55, "gain": 0.20, "lp": 4800, "trim": 0.50 },
+  { "key": "whoosh", "at": 6.75, "gain": 0.21, "lp": 5000, "trim": 0.50 },
+  { "key": "metal_snap", "at": 7.35, "gain": 0.26, "lp": 5600, "trim": 0.45 },
+  { "key": "glass_ping", "at": 7.42, "gain": 0.24, "lp": 6200, "trim": 0.48 },
+  { "key": "block_pop", "at": 7.50, "gain": 0.26, "lp": 5200, "trim": 0.60 },
+  { "key": "bass_drop", "at": 9.53, "gain": 0.24, "lp": 3600, "trim": 0.85 },
+  { "key": "target_lock", "at": 10.00, "gain": 0.22, "lp": 5600, "trim": 0.45 },
+  { "key": "whoosh", "at": 13.88, "gain": 0.20, "lp": 4900, "trim": 0.50 },
+  { "key": "glass_ping", "at": 14.80, "gain": 0.19, "lp": 6000, "trim": 0.40 },
+  { "key": "glass_ping", "at": 15.65, "gain": 0.19, "lp": 6000, "trim": 0.40 },
+  { "key": "coin_pickup", "at": 17.55, "gain": 0.26, "lp": 6000, "trim": 0.70 },
+  { "key": "impact_lock", "at": 17.62, "gain": 0.24, "lp": 5600, "trim": 0.70 },
+  { "key": "whoosh", "at": 18.25, "gain": 0.18, "lp": 4800, "trim": 0.50 }
+]

@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 24.181,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "You burn in 5-m/s rising lava before 2 seconds building straight\u2014why does spiral escape?",
+      "spoken": "You burn in five meter per second rising lava before two seconds building straight. Why does spiral escape?",
+      "wav": "v4\\v4-07-lava-rising-tallest-staircase\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.841,
+      "dur": 5.701
+    },
+    {
+      "id": "setup",
+      "text": "Race two builders up a narrow glass shaft while neon magma floods upward nonstop.",
+      "spoken": "Race two builders up a narrow glass shaft while neon magma floods upward nonstop.",
+      "wav": "v4\\v4-07-lava-rising-tallest-staircase\\audio\\clips\\beat_01.wav",
+      "start": 5.921,
+      "end": 10.223,
+      "dur": 4.303
+    },
+    {
+      "id": "twist",
+      "text": "Straight stairs crash into the wall at half height\u2014trapping the red builder cleanly!",
+      "spoken": "Straight stairs crash into the wall at half height, trapping the red builder cleanly!",
+      "wav": "v4\\v4-07-lava-rising-tallest-staircase\\audio\\clips\\beat_02.wav",
+      "start": 10.308,
+      "end": 14.124,
+      "dur": 3.815
+    },
+    {
+      "id": "payoff",
+      "text": "Spiral bricks hug one center pillar tightly, climbing three times higher per brick straight to freedom!",
+      "spoken": "Spiral bricks hug one center pillar tightly, climbing three times higher per brick straight to freedom!",
+      "wav": "v4\\v4-07-lava-rising-tallest-staircase\\audio\\clips\\beat_03.wav",
+      "start": 14.209,
+      "end": 19.31,
+      "dur": 5.101
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the golden escape hatch, comment Straight or Spiral, and subscribe right now!",
+      "spoken": "Double tap the golden escape hatch, comment Straight or Spiral, and subscribe right now!",
+      "wav": "v4\\v4-07-lava-rising-tallest-staircase\\audio\\clips\\beat_04.wav",
+      "start": 19.395,
+      "end": 24.071,
+      "dur": 4.676
+    }
+  ]
+}

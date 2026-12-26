@@ -1,0 +1,52 @@
+{
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "totalVoDur": 23.332,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose on this 60-RPM spinner before 2 seconds\u2014why do outer players always lose?",
+      "spoken": "Your eyes lose on this sixty RPM spinner before two seconds. Why do outer players always lose?",
+      "wav": "v4\\v4-08-spin-spinner-sweeper-cheat\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 4.918,
+      "dur": 4.778
+    },
+    {
+      "id": "setup",
+      "text": "Stand six blocky players across a hexagon survival disc as a red laser beam locks to spin.",
+      "spoken": "Stand six blocky players across a hexagon survival disc as a red laser beam locks to spin.",
+      "wav": "v4\\v4-08-spin-spinner-sweeper-cheat\\audio\\clips\\beat_01.wav",
+      "start": 4.998,
+      "end": 9.737,
+      "dur": 4.739
+    },
+    {
+      "id": "twist",
+      "text": "At the rim, tangential speed whips six times faster\u2014blasting edge rookies off the map!",
+      "spoken": "At the rim, tangential speed whips six times faster, blasting edge rookies off the map!",
+      "wav": "v4\\v4-08-spin-spinner-sweeper-cheat\\audio\\clips\\beat_02.wav",
+      "start": 9.822,
+      "end": 14.112,
+      "dur": 4.29
+    },
+    {
+      "id": "payoff",
+      "text": "Step half a meter near the center axle\u2014barely hopping a slow beam while dodging wipeout!",
+      "spoken": "Step half a meter near the center axle, barely hopping a slow beam while dodging wipeout!",
+      "wav": "v4\\v4-08-spin-spinner-sweeper-cheat\\audio\\clips\\beat_03.wav",
+      "start": 14.197,
+      "end": 18.258,
+      "dur": 4.062
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the safe center target circle, comment Center or Rim, and subscribe for Stage 2!",
+      "spoken": "Double tap the safe center target circle, comment Center or Rim, and subscribe for stage two!",
+      "wav": "v4\\v4-08-spin-spinner-sweeper-cheat\\audio\\clips\\beat_04.wav",
+      "start": 18.343,
+      "end": 23.222,
+      "dur": 4.879
+    }
+  ]
+}

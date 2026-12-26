@@ -15,7 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 
 def resolve_ep_dir(name: str) -> pathlib.Path:
-    for root_name in ("v3", "v2"):
+    for root_name in ("v4", "v3", "v2"):
         cand = ROOT / root_name / name
         if cand.exists():
             return cand
@@ -28,12 +28,14 @@ def build_html(ep_dir: pathlib.Path) -> pathlib.Path:
     words_data = json.loads((ep_dir / "audio" / "words_aligned.json").read_text(encoding="utf-8"))
     beats_manifest = json.loads((ep_dir / "audio" / "beats_manifest.json").read_text(encoding="utf-8"))
 
-    use_v3 = beats_cfg.get("engine") == "v3" or ep_dir.parent.name == "v3"
+    use_v4 = beats_cfg.get("engine") == "v4" or ep_dir.parent.name == "v4"
+    use_v3 = use_v4 or beats_cfg.get("engine") == "v3" or ep_dir.parent.name == "v3"
     three_name = "three_v3.iife.min.js" if use_v3 else "three_v2.iife.min.js"
     hud_name = "v3_hud.js" if use_v3 else "v2_hud.js"
 
     three_js = (ROOT / "vendor" / "three" / three_name).read_text(encoding="utf-8")
     hud_js = (ROOT / "v2" / "lib" / hud_name).read_text(encoding="utf-8")
+    kit_js = (ROOT / "v2" / "lib" / "v4_roblox.js").read_text(encoding="utf-8") if use_v4 else ""
     scene_js = (ep_dir / "scene.js").read_text(encoding="utf-8")
 
     dur_s = float(beats_cfg.get("duration_s") or audio_assets["recommended_dur"])
@@ -75,6 +77,9 @@ def build_html(ep_dir: pathlib.Path) -> pathlib.Path:
 {hud_js}
 </script>
 <script>
+{kit_js}
+</script>
+<script>
 {scene_js}
 </script>
 <script>
@@ -103,7 +108,7 @@ def main():
     args = ap.parse_args()
 
     ep_dir = resolve_ep_dir(args.episode)
-    sub_out = "v3" if ep_dir.parent.name == "v3" else "v2"
+    sub_out = ep_dir.parent.name if ep_dir.parent.name in ("v4", "v3") else "v2"
     out_dir = ROOT / "dist" / sub_out
     work_dir = ROOT / "work" / args.episode
     out_dir.mkdir(parents=True, exist_ok=True)

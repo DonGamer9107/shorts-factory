@@ -1,0 +1,46 @@
+{
+  "slug": "v4-04-tower-100-block-noob-collapse",
+  "engine": "v4",
+  "title": "1 Stud Pull Crushes 100 Floors! #shorts",
+  "thumb": "JENGA BASEPLATE!",
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "bpm": 134,
+  "cta": {
+    "like": "Double-tap target",
+    "comment": "Drop your pick below",
+    "subscribe": "Subscribe for Stage 2"
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your eyes lose this 100-floor block tower bet before 2 seconds\u2014why does 1 stud fail?",
+      "spoken": "Your eyes lose this hundred floor block tower bet before two seconds. Why does one stud fail?",
+      "gap_ms": 80
+    },
+    {
+      "id": "setup",
+      "text": "Stack one hundred studded neon bricks high above the baseplate\u2014swaying calmly in crosswind.",
+      "spoken": "Stack one hundred studded neon bricks high above the baseplate, swaying calmly in crosswind.",
+      "gap_ms": 85
+    },
+    {
+      "id": "twist",
+      "text": "Pull just one bottom corner brick out once. Entire upper weight shifts past zero support!",
+      "spoken": "Pull just one bottom corner brick out once. Entire upper weight shifts past zero support!",
+      "gap_ms": 85
+    },
+    {
+      "id": "payoff",
+      "text": "Wait zero point four seconds\u2014every top story shears cleanly before exploding across baseplate.",
+      "spoken": "Wait zero point four seconds. Every top story shears cleanly before exploding across baseplate.",
+      "gap_ms": 85
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the weakest stud target first, comment Safe or Collapse, and subscribe for more builds!",
+      "spoken": "Double tap the weakest stud target first, comment Safe or Collapse, and subscribe for more builds!",
+      "gap_ms": 110
+    }
+  ]
+}

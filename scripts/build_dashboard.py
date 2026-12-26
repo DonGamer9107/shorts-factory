@@ -323,7 +323,7 @@ def build_snapshot(fetch_github=True):
         if isinstance(p, dict) and p.get('slug')
     }
     cinema_pilots = []
-    for gen in ('v3', 'v2'):
+    for gen in ('v4', 'v3', 'v2'):
         gdir = ROOT / gen
         if not gdir.exists():
             continue

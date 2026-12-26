@@ -1,0 +1,14 @@
+[
+  { "key": "whoosh", "at": 3.55, "gain": 0.20, "lp": 4800, "trim": 0.50 },
+  { "key": "whoosh", "at": 6.90, "gain": 0.19, "lp": 4600, "trim": 0.50 },
+  { "key": "whoosh", "at": 9.13, "gain": 0.20, "lp": 4900, "trim": 0.50 },
+  { "key": "mech_whir", "at": 9.48, "gain": 0.19, "lp": 4400, "trim": 0.85 },
+  { "key": "target_lock", "at": 10.35, "gain": 0.22, "lp": 5600, "trim": 0.45 },
+  { "key": "metal_snap", "at": 13.54, "gain": 0.25, "lp": 5400, "trim": 0.40 },
+  { "key": "cinema_boom", "at": 13.94, "gain": 0.28, "lp": 3800, "trim": 1.05 },
+  { "key": "bass_drop", "at": 13.98, "gain": 0.26, "lp": 3600, "trim": 0.90 },
+  { "key": "block_pop", "at": 14.35, "gain": 0.24, "lp": 5200, "trim": 0.55 },
+  { "key": "block_pop", "at": 14.85, "gain": 0.22, "lp": 5000, "trim": 0.55 },
+  { "key": "impact_lock", "at": 15.20, "gain": 0.20, "lp": 5400, "trim": 0.65 },
+  { "key": "whoosh", "at": 18.53, "gain": 0.18, "lp": 4800, "trim": 0.50 }
+]

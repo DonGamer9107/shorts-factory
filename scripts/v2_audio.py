@@ -320,6 +320,30 @@ def synth_sfx_library(sfx_dir):
     write_stereo_wav(p, drop_s, drop_s)
     paths["bass_drop"] = str(p)
 
+    # 11. Bright Roblox-style coin/checkpoint chime (B5 -> E6 clean harmonic ring)
+    d = 0.34
+    dt = np.arange(int(d * SR)) / SR
+    n1 = (dt < 0.085) * np.sin(2 * np.pi * 987.77 * dt) * np.exp(-dt * 22.0) * 0.65
+    dt2 = np.maximum(0.0, dt - 0.075)
+    n2 = (dt >= 0.075) * (np.sin(2 * np.pi * 1318.51 * dt2) * 0.72 + np.sin(2 * np.pi * 2637.02 * dt2) * 0.14) * np.exp(-dt2 * 14.0)
+    coin_s = (n1 + n2) * 0.78
+    p = sfx_dir / "sfx_coin_pickup.wav"
+    write_stereo_wav(p, coin_s * 0.85, coin_s * 0.75)
+    paths["coin_pickup"] = str(p)
+
+    # 12. Playful plastic block pop / comical fall shatter thump
+    d = 0.38
+    dt = np.arange(int(d * SR)) / SR
+    bf1 = 380.0 * np.exp(-dt * 18.0) + 145.0
+    pop1 = np.sin(2 * np.pi * np.cumsum(bf1) / SR) * np.exp(-dt * 18.0) * 0.7
+    dt_o = np.maximum(0.0, dt - 0.11)
+    bf2 = 240.0 * np.exp(-dt_o * 12.0) + 88.0
+    pop2 = (dt >= 0.11) * np.sin(2 * np.pi * np.cumsum(bf2) / SR) * np.exp(-dt_o * 14.0) * 0.65
+    pop_s = (pop1 + pop2) * 0.82
+    p = sfx_dir / "sfx_block_pop.wav"
+    write_stereo_wav(p, pop_s, pop_s * 0.92)
+    paths["block_pop"] = str(p)
+
     return paths
 
 

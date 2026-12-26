@@ -1,0 +1,52 @@
+{
+  "voice": "am_onyx",
+  "speed": 1.15,
+  "totalVoDur": 23.826,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your 15-gravity coil jump loses this 400-stud map before 2 seconds\u2014why never land back?",
+      "spoken": "Your fifteen gravity coil jump loses this four hundred stud map before two seconds. Why never land back?",
+      "wav": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 4.959,
+      "dur": 4.819
+    },
+    {
+      "id": "setup",
+      "text": "Equip a glowing cyan Gravity Coil and drop world pull down from two hundred to fifteen.",
+      "spoken": "Equip a glowing cyan Gravity Coil and drop world pull down from two hundred to fifteen.",
+      "wav": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\clips\\beat_01.wav",
+      "start": 5.039,
+      "end": 9.478,
+      "dur": 4.439
+    },
+    {
+      "id": "twist",
+      "text": "Take one casual spacebar hop! Low gravity stops pulling you sideways before drifting past clouds.",
+      "spoken": "Take one casual spacebar hop! Low gravity stops pulling you sideways before drifting past clouds.",
+      "wav": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\clips\\beat_02.wav",
+      "start": 9.563,
+      "end": 14.3,
+      "dur": 4.737
+    },
+    {
+      "id": "payoff",
+      "text": "Your block avatar sails four hundred studs horizontally\u2014missing every tiny safe tile far below!",
+      "spoken": "Your block avatar sails four hundred studs horizontally, missing every tiny safe tile far below!",
+      "wav": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\clips\\beat_03.wav",
+      "start": 14.385,
+      "end": 19.448,
+      "dur": 5.064
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the falling target dot to rescue him, comment Moon or Earth, and subscribe!",
+      "spoken": "Double tap the falling target dot to rescue him, comment Moon or Earth, and subscribe!",
+      "wav": "v4\\v4-06-coil-spring-moon-gravity-trap\\audio\\clips\\beat_04.wav",
+      "start": 19.533,
+      "end": 23.716,
+      "dur": 4.183
+    }
+  ]
+}

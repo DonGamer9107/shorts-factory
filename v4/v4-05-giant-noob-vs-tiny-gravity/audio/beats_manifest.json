@@ -1,0 +1,52 @@
+{
+  "voice": "am_michael",
+  "speed": 1.15,
+  "totalVoDur": 24.803,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Your 10x giant avatar fails this 3-step stair jump before 2 seconds\u2014why does tiny win?",
+      "spoken": "Your ten X giant avatar fails this three step stair jump before two seconds. Why does tiny win?",
+      "wav": "v4\\v4-05-giant-noob-vs-tiny-gravity\\audio\\clips\\beat_00.wav",
+      "start": 0.14,
+      "end": 5.463,
+      "dur": 5.323
+    },
+    {
+      "id": "setup",
+      "text": "Line up a ten-times Giant Noob beside a zero-point-three Tiny racer facing tall steps.",
+      "spoken": "Line up a ten times Giant Noob beside a zero point three Tiny racer facing tall steps.",
+      "wav": "v4\\v4-05-giant-noob-vs-tiny-gravity\\audio\\clips\\beat_01.wav",
+      "start": 5.543,
+      "end": 10.689,
+      "dur": 5.145
+    },
+    {
+      "id": "twist",
+      "text": "Volume scales eight times heavier than muscle strength\u2014pinning giants to barely ankle height!",
+      "spoken": "Volume scales eight times heavier than muscle strength, pinning giants to barely ankle height!",
+      "wav": "v4\\v4-05-giant-noob-vs-tiny-gravity\\audio\\clips\\beat_02.wav",
+      "start": 10.774,
+      "end": 15.415,
+      "dur": 4.641
+    },
+    {
+      "id": "payoff",
+      "text": "Watch the Tiny racer blast clean over ten stairs in a single effortless square-cube leap!",
+      "spoken": "Watch the Tiny racer blast clean over ten stairs in a single effortless square cube leap!",
+      "wav": "v4\\v4-05-giant-noob-vs-tiny-gravity\\audio\\clips\\beat_03.wav",
+      "start": 15.5,
+      "end": 20.072,
+      "dur": 4.572
+    },
+    {
+      "id": "loop",
+      "text": "Double-tap the tiny jumper at peak height, comment Giant or Tiny, and subscribe today!",
+      "spoken": "Double tap the tiny jumper at peak height, comment Giant or Tiny, and subscribe today!",
+      "wav": "v4\\v4-05-giant-noob-vs-tiny-gravity\\audio\\clips\\beat_04.wav",
+      "start": 20.157,
+      "end": 24.693,
+      "dur": 4.536
+    }
+  ]
+}

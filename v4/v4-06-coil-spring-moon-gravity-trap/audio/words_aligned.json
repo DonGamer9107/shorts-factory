@@ -1,0 +1,991 @@
+{
+  "text": "fifteen gravity coil jump loses this four hundred stud map before two seconds. Why never land back? Equip a glowing cyan gravity coil and drop world pull down from 200 to 15. Take one casual space bar hop, low gravity stops pulling you sideways before drifting past clouds. Your block avatar sails four hundred studs horizontally, missing every tiny safe tile far below. Double tap the falling target dot to rescue him, comment moon or earth, and subscribe.",
+  "wordCount": 79,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.14,
+      "end": 4.959,
+      "words": [
+        {
+          "text": "Your",
+          "start": 0.38,
+          "end": 0.43,
+          "beat": "hook"
+        },
+        {
+          "text": "fifteen",
+          "start": 0.38,
+          "end": 0.69,
+          "beat": "hook"
+        },
+        {
+          "text": "gravity",
+          "start": 0.7,
+          "end": 1.01,
+          "beat": "hook"
+        },
+        {
+          "text": "coil",
+          "start": 1.02,
+          "end": 1.33,
+          "beat": "hook"
+        },
+        {
+          "text": "jump",
+          "start": 1.34,
+          "end": 1.65,
+          "beat": "hook"
+        },
+        {
+          "text": "loses",
+          "start": 1.66,
+          "end": 1.89,
+          "beat": "hook"
+        },
+        {
+          "text": "this",
+          "start": 1.9,
+          "end": 2.05,
+          "beat": "hook"
+        },
+        {
+          "text": "four",
+          "start": 2.06,
+          "end": 2.29,
+          "beat": "hook"
+        },
+        {
+          "text": "hundred",
+          "start": 2.3,
+          "end": 2.61,
+          "beat": "hook"
+        },
+        {
+          "text": "stud",
+          "start": 2.62,
+          "end": 3.01,
+          "beat": "hook"
+        },
+        {
+          "text": "map",
+          "start": 3.02,
+          "end": 3.25,
+          "beat": "hook"
+        },
+        {
+          "text": "before",
+          "start": 3.26,
+          "end": 3.49,
+          "beat": "hook"
+        },
+        {
+          "text": "two",
+          "start": 3.5,
+          "end": 3.65,
+          "beat": "hook"
+        },
+        {
+          "text": "seconds.",
+          "start": 3.66,
+          "end": 4.05,
+          "beat": "hook"
+        },
+        {
+          "text": "Why",
+          "start": 4.06,
+          "end": 4.29,
+          "beat": "hook"
+        },
+        {
+          "text": "never",
+          "start": 4.3,
+          "end": 4.45,
+          "beat": "hook"
+        },
+        {
+          "text": "land",
+          "start": 4.46,
+          "end": 4.69,
+          "beat": "hook"
+        },
+        {
+          "text": "back?",
+          "start": 4.7,
+          "end": 4.9,
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "start": 5.039,
+      "end": 9.478,
+      "words": [
+        {
+          "text": "Equip",
+          "start": 5.039,
+          "end": 5.089,
+          "beat": "setup"
+        },
+        {
+          "text": "a",
+          "start": 5.039,
+          "end": 5.349,
+          "beat": "setup"
+        },
+        {
+          "text": "glowing",
+          "start": 5.359,
+          "end": 5.429,
+          "beat": "setup"
+        },
+        {
+          "text": "cyan",
+          "start": 5.439,
+          "end": 5.669,
+          "beat": "setup"
+        },
+        {
+          "text": "Gravity",
+          "start": 5.679,
+          "end": 6.309,
+          "beat": "setup"
+        },
+        {
+          "text": "Coil",
+          "start": 6.319,
+          "end": 6.629,
+          "beat": "setup"
+        },
+        {
+          "text": "and",
+          "start": 6.639,
+          "end": 6.949,
+          "beat": "setup"
+        },
+        {
+          "text": "drop",
+          "start": 6.959,
+          "end": 7.109,
+          "beat": "setup"
+        },
+        {
+          "text": "world",
+          "start": 7.119,
+          "end": 7.429,
+          "beat": "setup"
+        },
+        {
+          "text": "pull",
+          "start": 7.439,
+          "end": 7.749,
+          "beat": "setup"
+        },
+        {
+          "text": "down",
+          "start": 7.759,
+          "end": 8.069,
+          "beat": "setup"
+        },
+        {
+          "text": "from",
+          "start": 8.079,
+          "end": 8.309,
+          "beat": "setup"
+        },
+        {
+          "text": "two",
+          "start": 8.319,
+          "end": 8.469,
+          "beat": "setup"
+        },
+        {
+          "text": "hundred",
+          "start": 8.479,
+          "end": 8.869,
+          "beat": "setup"
+        },
+        {
+          "text": "to",
+          "start": 8.879,
+          "end": 9.029,
+          "beat": "setup"
+        },
+        {
+          "text": "fifteen.",
+          "start": 9.039,
+          "end": 9.479,
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "start": 9.563,
+      "end": 14.3,
+      "words": [
+        {
+          "text": "Take",
+          "start": 9.643,
+          "end": 9.793,
+          "beat": "twist"
+        },
+        {
+          "text": "one",
+          "start": 9.803,
+          "end": 9.953,
+          "beat": "twist"
+        },
+        {
+          "text": "casual",
+          "start": 9.963,
+          "end": 10.273,
+          "beat": "twist"
+        },
+        {
+          "text": "spacebar",
+          "start": 10.283,
+          "end": 10.593,
+          "beat": "twist"
+        },
+        {
+          "text": "hop!",
+          "start": 10.603,
+          "end": 10.833,
+          "beat": "twist"
+        },
+        {
+          "text": "Low",
+          "start": 10.843,
+          "end": 11.153,
+          "beat": "twist"
+        },
+        {
+          "text": "gravity",
+          "start": 11.163,
+          "end": 11.473,
+          "beat": "twist"
+        },
+        {
+          "text": "stops",
+          "start": 11.483,
+          "end": 11.873,
+          "beat": "twist"
+        },
+        {
+          "text": "pulling",
+          "start": 11.883,
+          "end": 12.193,
+          "beat": "twist"
+        },
+        {
+          "text": "you",
+          "start": 12.203,
+          "end": 12.513,
+          "beat": "twist"
+        },
+        {
+          "text": "sideways",
+          "start": 12.523,
+          "end": 12.593,
+          "beat": "twist"
+        },
+        {
+          "text": "before",
+          "start": 12.603,
+          "end": 12.993,
+          "beat": "twist"
+        },
+        {
+          "text": "drifting",
+          "start": 13.003,
+          "end": 13.313,
+          "beat": "twist"
+        },
+        {
+          "text": "past",
+          "start": 13.323,
+          "end": 13.633,
+          "beat": "twist"
+        },
+        {
+          "text": "clouds.",
+          "start": 13.643,
+          "end": 14.323,
+          "beat": "twist"
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 14.385,
+      "end": 19.448,
+      "words": [
+        {
+          "text": "Your",
+          "start": 14.385,
+          "end": 14.535,
+          "beat": "payoff"
+        },
+        {
+          "text": "block",
+          "start": 14.545,
+          "end": 14.745,
+          "beat": "payoff"
+        },
+        {
+          "text": "avatar",
+          "start": 14.785,
+          "end": 15.225,
+          "beat": "payoff"
+        },
+        {
+          "text": "sails",
+          "start": 15.265,
+          "end": 15.545,
+          "beat": "payoff"
+        },
+        {
+          "text": "four",
+          "start": 15.665,
+          "end": 15.815,
+          "beat": "payoff"
+        },
+        {
+          "text": "hundred",
+          "start": 15.825,
+          "end": 16.025,
+          "beat": "payoff"
+        },
+        {
+          "text": "studs",
+          "start": 16.065,
+          "end": 16.425,
+          "beat": "payoff"
+        },
+        {
+          "text": "horizontally,",
+          "start": 16.465,
+          "end": 17.225,
+          "beat": "payoff"
+        },
+        {
+          "text": "missing",
+          "start": 17.265,
+          "end": 17.545,
+          "beat": "payoff"
+        },
+        {
+          "text": "every",
+          "start": 17.585,
+          "end": 17.785,
+          "beat": "payoff"
+        },
+        {
+          "text": "tiny",
+          "start": 17.825,
+          "end": 18.025,
+          "beat": "payoff"
+        },
+        {
+          "text": "safe",
+          "start": 18.065,
+          "end": 18.345,
+          "beat": "payoff"
+        },
+        {
+          "text": "tile",
+          "start": 18.545,
+          "end": 18.825,
+          "beat": "payoff"
+        },
+        {
+          "text": "far",
+          "start": 18.865,
+          "end": 19.005,
+          "beat": "payoff"
+        },
+        {
+          "text": "below!",
+          "start": 19.025,
+          "end": 19.465,
+          "beat": "payoff"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "start": 19.533,
+      "end": 23.716,
+      "words": [
+        {
+          "text": "Double",
+          "start": 19.533,
+          "end": 19.813,
+          "beat": "loop"
+        },
+        {
+          "text": "tap",
+          "start": 19.853,
+          "end": 19.993,
+          "beat": "loop"
+        },
+        {
+          "text": "the",
+          "start": 20.173,
+          "end": 20.243,
+          "beat": "loop"
+        },
+        {
+          "text": "falling",
+          "start": 20.253,
+          "end": 20.563,
+          "beat": "loop"
+        },
+        {
+          "text": "target",
+          "start": 20.573,
+          "end": 20.853,
+          "beat": "loop"
+        },
+        {
+          "text": "dot",
+          "start": 20.893,
+          "end": 21.033,
+          "beat": "loop"
+        },
+        {
+          "text": "to",
+          "start": 21.213,
+          "end": 21.283,
+          "beat": "loop"
+        },
+        {
+          "text": "rescue",
+          "start": 21.293,
+          "end": 21.603,
+          "beat": "loop"
+        },
+        {
+          "text": "him,",
+          "start": 21.613,
+          "end": 21.893,
+          "beat": "loop"
+        },
+        {
+          "text": "comment",
+          "start": 21.933,
+          "end": 22.213,
+          "beat": "loop"
+        },
+        {
+          "text": "Moon",
+          "start": 22.333,
+          "end": 22.533,
+          "beat": "loop"
+        },
+        {
+          "text": "or",
+          "start": 22.573,
+          "end": 22.713,
+          "beat": "loop"
+        },
+        {
+          "text": "Earth,",
+          "start": 22.733,
+          "end": 23.043,
+          "beat": "loop"
+        },
+        {
+          "text": "and",
+          "start": 23.053,
+          "end": 23.193,
+          "beat": "loop"
+        },
+        {
+          "text": "subscribe!",
+          "start": 23.213,
+          "end": 23.733,
+          "beat": "loop"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.38,
+      "end": 0.43,
+      "beat": "hook"
+    },
+    {
+      "text": "fifteen",
+      "start": 0.38,
+      "end": 0.69,
+      "beat": "hook"
+    },
+    {
+      "text": "gravity",
+      "start": 0.7,
+      "end": 1.01,
+      "beat": "hook"
+    },
+    {
+      "text": "coil",
+      "start": 1.02,
+      "end": 1.33,
+      "beat": "hook"
+    },
+    {
+      "text": "jump",
+      "start": 1.34,
+      "end": 1.65,
+      "beat": "hook"
+    },
+    {
+      "text": "loses",
+      "start": 1.66,
+      "end": 1.89,
+      "beat": "hook"
+    },
+    {
+      "text": "this",
+      "start": 1.9,
+      "end": 2.05,
+      "beat": "hook"
+    },
+    {
+      "text": "four",
+      "start": 2.06,
+      "end": 2.29,
+      "beat": "hook"
+    },
+    {
+      "text": "hundred",
+      "start": 2.3,
+      "end": 2.61,
+      "beat": "hook"
+    },
+    {
+      "text": "stud",
+      "start": 2.62,
+      "end": 3.01,
+      "beat": "hook"
+    },
+    {
+      "text": "map",
+      "start": 3.02,
+      "end": 3.25,
+      "beat": "hook"
+    },
+    {
+      "text": "before",
+      "start": 3.26,
+      "end": 3.49,
+      "beat": "hook"
+    },
+    {
+      "text": "two",
+      "start": 3.5,
+      "end": 3.65,
+      "beat": "hook"
+    },
+    {
+      "text": "seconds.",
+      "start": 3.66,
+      "end": 4.05,
+      "beat": "hook"
+    },
+    {
+      "text": "Why",
+      "start": 4.06,
+      "end": 4.29,
+      "beat": "hook"
+    },
+    {
+      "text": "never",
+      "start": 4.3,
+      "end": 4.45,
+      "beat": "hook"
+    },
+    {
+      "text": "land",
+      "start": 4.46,
+      "end": 4.69,
+      "beat": "hook"
+    },
+    {
+      "text": "back?",
+      "start": 4.7,
+      "end": 4.9,
+      "beat": "hook"
+    },
+    {
+      "text": "Equip",
+      "start": 5.039,
+      "end": 5.089,
+      "beat": "setup"
+    },
+    {
+      "text": "a",
+      "start": 5.039,
+      "end": 5.349,
+      "beat": "setup"
+    },
+    {
+      "text": "glowing",
+      "start": 5.359,
+      "end": 5.429,
+      "beat": "setup"
+    },
+    {
+      "text": "cyan",
+      "start": 5.439,
+      "end": 5.669,
+      "beat": "setup"
+    },
+    {
+      "text": "Gravity",
+      "start": 5.679,
+      "end": 6.309,
+      "beat": "setup"
+    },
+    {
+      "text": "Coil",
+      "start": 6.319,
+      "end": 6.629,
+      "beat": "setup"
+    },
+    {
+      "text": "and",
+      "start": 6.639,
+      "end": 6.949,
+      "beat": "setup"
+    },
+    {
+      "text": "drop",
+      "start": 6.959,
+      "end": 7.109,
+      "beat": "setup"
+    },
+    {
+      "text": "world",
+      "start": 7.119,
+      "end": 7.429,
+      "beat": "setup"
+    },
+    {
+      "text": "pull",
+      "start": 7.439,
+      "end": 7.749,
+      "beat": "setup"
+    },
+    {
+      "text": "down",
+      "start": 7.759,
+      "end": 8.069,
+      "beat": "setup"
+    },
+    {
+      "text": "from",
+      "start": 8.079,
+      "end": 8.309,
+      "beat": "setup"
+    },
+    {
+      "text": "two",
+      "start": 8.319,
+      "end": 8.469,
+      "beat": "setup"
+    },
+    {
+      "text": "hundred",
+      "start": 8.479,
+      "end": 8.869,
+      "beat": "setup"
+    },
+    {
+      "text": "to",
+      "start": 8.879,
+      "end": 9.029,
+      "beat": "setup"
+    },
+    {
+      "text": "fifteen.",
+      "start": 9.039,
+      "end": 9.479,
+      "beat": "setup"
+    },
+    {
+      "text": "Take",
+      "start": 9.643,
+      "end": 9.793,
+      "beat": "twist"
+    },
+    {
+      "text": "one",
+      "start": 9.803,
+      "end": 9.953,
+      "beat": "twist"
+    },
+    {
+      "text": "casual",
+      "start": 9.963,
+      "end": 10.273,
+      "beat": "twist"
+    },
+    {
+      "text": "spacebar",
+      "start": 10.283,
+      "end": 10.593,
+      "beat": "twist"
+    },
+    {
+      "text": "hop!",
+      "start": 10.603,
+      "end": 10.833,
+      "beat": "twist"
+    },
+    {
+      "text": "Low",
+      "start": 10.843,
+      "end": 11.153,
+      "beat": "twist"
+    },
+    {
+      "text": "gravity",
+      "start": 11.163,
+      "end": 11.473,
+      "beat": "twist"
+    },
+    {
+      "text": "stops",
+      "start": 11.483,
+      "end": 11.873,
+      "beat": "twist"
+    },
+    {
+      "text": "pulling",
+      "start": 11.883,
+      "end": 12.193,
+      "beat": "twist"
+    },
+    {
+      "text": "you",
+      "start": 12.203,
+      "end": 12.513,
+      "beat": "twist"
+    },
+    {
+      "text": "sideways",
+      "start": 12.523,
+      "end": 12.593,
+      "beat": "twist"
+    },
+    {
+      "text": "before",
+      "start": 12.603,
+      "end": 12.993,
+      "beat": "twist"
+    },
+    {
+      "text": "drifting",
+      "start": 13.003,
+      "end": 13.313,
+      "beat": "twist"
+    },
+    {
+      "text": "past",
+      "start": 13.323,
+      "end": 13.633,
+      "beat": "twist"
+    },
+    {
+      "text": "clouds.",
+      "start": 13.643,
+      "end": 14.323,
+      "beat": "twist"
+    },
+    {
+      "text": "Your",
+      "start": 14.385,
+      "end": 14.535,
+      "beat": "payoff"
+    },
+    {
+      "text": "block",
+      "start": 14.545,
+      "end": 14.745,
+      "beat": "payoff"
+    },
+    {
+      "text": "avatar",
+      "start": 14.785,
+      "end": 15.225,
+      "beat": "payoff"
+    },
+    {
+      "text": "sails",
+      "start": 15.265,
+      "end": 15.545,
+      "beat": "payoff"
+    },
+    {
+      "text": "four",
+      "start": 15.665,
+      "end": 15.815,
+      "beat": "payoff"
+    },
+    {
+      "text": "hundred",
+      "start": 15.825,
+      "end": 16.025,
+      "beat": "payoff"
+    },
+    {
+      "text": "studs",
+      "start": 16.065,
+      "end": 16.425,
+      "beat": "payoff"
+    },
+    {
+      "text": "horizontally,",
+      "start": 16.465,
+      "end": 17.225,
+      "beat": "payoff"
+    },
+    {
+      "text": "missing",
+      "start": 17.265,
+      "end": 17.545,
+      "beat": "payoff"
+    },
+    {
+      "text": "every",
+      "start": 17.585,
+      "end": 17.785,
+      "beat": "payoff"
+    },
+    {
+      "text": "tiny",
+      "start": 17.825,
+      "end": 18.025,
+      "beat": "payoff"
+    },
+    {
+      "text": "safe",
+      "start": 18.065,
+      "end": 18.345,
+      "beat": "payoff"
+    },
+    {
+      "text": "tile",
+      "start": 18.545,
+      "end": 18.825,
+      "beat": "payoff"
+    },
+    {
+      "text": "far",
+      "start": 18.865,
+      "end": 19.005,
+      "beat": "payoff"
+    },
+    {
+      "text": "below!",
+      "start": 19.025,
+      "end": 19.465,
+      "beat": "payoff"
+    },
+    {
+      "text": "Double",
+      "start": 19.533,
+      "end": 19.813,
+      "beat": "loop"
+    },
+    {
+      "text": "tap",
+      "start": 19.853,
+      "end": 19.993,
+      "beat": "loop"
+    },
+    {
+      "text": "the",
+      "start": 20.173,
+      "end": 20.243,
+      "beat": "loop"
+    },
+    {
+      "text": "falling",
+      "start": 20.253,
+      "end": 20.563,
+      "beat": "loop"
+    },
+    {
+      "text": "target",
+      "start": 20.573,
+      "end": 20.853,
+      "beat": "loop"
+    },
+    {
+      "text": "dot",
+      "start": 20.893,
+      "end": 21.033,
+      "beat": "loop"
+    },
+    {
+      "text": "to",
+      "start": 21.213,
+      "end": 21.283,
+      "beat": "loop"
+    },
+    {
+      "text": "rescue",
+      "start": 21.293,
+      "end": 21.603,
+      "beat": "loop"
+    },
+    {
+      "text": "him,",
+      "start": 21.613,
+      "end": 21.893,
+      "beat": "loop"
+    },
+    {
+      "text": "comment",
+      "start": 21.933,
+      "end": 22.213,
+      "beat": "loop"
+    },
+    {
+      "text": "Moon",
+      "start": 22.333,
+      "end": 22.533,
+      "beat": "loop"
+    },
+    {
+      "text": "or",
+      "start": 22.573,
+      "end": 22.713,
+      "beat": "loop"
+    },
+    {
+      "text": "Earth,",
+      "start": 22.733,
+      "end": 23.043,
+      "beat": "loop"
+    },
+    {
+      "text": "and",
+      "start": 23.053,
+      "end": 23.193,
+      "beat": "loop"
+    },
+    {
+      "text": "subscribe!",
+      "start": 23.213,
+      "end": 23.733,
+      "beat": "loop"
+    }
+  ]
+}

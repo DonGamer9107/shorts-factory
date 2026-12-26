@@ -307,7 +307,7 @@
       <div>
         <section class="panel" aria-label="Cinema 3D Series (V2 and V3)">
           <div class="panel-head">
-            <h2 class="panel-title">Cinema 3D Series (V2 + V3 Physics &amp; Engineering)</h2>
+            <h2 class="panel-title">Cinema 3D Series (V4 Roblox 3D · V3 · V2)</h2>
             <span id="cinemaSummaryBadge" class="badge queued">--</span>
           </div>
           <div class="table-wrap" style="max-height:430px;overflow-y:auto;">
@@ -957,7 +957,7 @@
             : '<span class="muted">Pending QA</span>';
           return `
             <tr style="cursor:default;">
-              <td class="mono" style="white-space:nowrap;"><span class="badge ${p.generation === 'V3' ? 'hero' : 'ready'}">${esc(p.generation)}</span></td>
+              <td class="mono" style="white-space:nowrap;"><span class="badge ${p.generation === 'V4' ? 'alert' : (p.generation === 'V3' ? 'hero' : 'ready')}">${esc(p.generation)}</span></td>
               <td>
                 <span class="ep-title">${esc(p.title || p.slug)}</span>
                 <span class="ep-sub mono">${esc(p.slug)} · ${esc(p.voice || 'kokoro')} · ${esc(p.bpm || '--')} BPM</span>
