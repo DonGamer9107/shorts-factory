@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-26T05:26:03Z",
-  "generated_at_ist": "2026-12-26 10:56:03 IST",
+  "generated_at_utc": "2026-12-26T05:26:19Z",
+  "generated_at_ist": "2026-12-26 10:56:19 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -2098,6 +2098,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "e28bd1f7d74158372814b0ec0d7deec8f60f3522",
+      "short_sha": "e28bd1f",
+      "date_iso": "2026-12-26T10:56:16+05:30",
+      "date_ist": "2026-12-26 10:56:16 IST",
+      "author": "DonGamer9107",
+      "subject": "feat(v3.1): produce 8 interactive Cinema 3D Shorts (v3-24..v3-31) with Like/Sub/Comment CTAs [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/e28bd1f7d74158372814b0ec0d7deec8f60f3522"
+    },
+    {
       "sha": "626a5d0d31174a9f85a41fbca72d4e76fa934e0c",
       "short_sha": "626a5d0",
       "date_iso": "2026-12-26T10:09:51+05:30",
@@ -2312,18 +2321,17 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "shorts-factory-bot",
       "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/8df02eb70633e0226251f2a28b2aba4cdd51f4bf"
-    },
-    {
-      "sha": "a5d0c9e76c014e57acd768282b1d34359e5383e2",
-      "short_sha": "a5d0c9e",
-      "date_iso": "2026-12-22T18:59:30Z",
-      "date_ist": "2026-12-23 00:29:30 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(episodes): auto-produce verified Shorts buffer [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a5d0c9e76c014e57acd768282b1d34359e5383e2"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-26T10:56:16+05:30",
+      "timestamp_ist": "2026-12-26 10:56:16 IST",
+      "title": "feat(v3.1): produce 8 interactive Cinema 3D Shorts (v3-24..v3-31) with Like/Sub/Comment CTAs [skip ci]",
+      "detail": "e28bd1f · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/e28bd1f7d74158372814b0ec0d7deec8f60f3522"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-26T10:09:51+05:30",
@@ -2443,14 +2451,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "Release short-ep16-ep16-pacman-only-red-chases published",
       "detail": "29.733s · LUFS -14.23 · Glare 0",
       "url": "https://github.com/DonGamer9107/shorts-factory/releases/tag/short-ep16-ep16-pacman-only-red-chases"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-24T03:49:55Z",
-      "timestamp_ist": "2026-12-24 09:19:55 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "35fc8ce · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/35fc8cef26540857d25a6d37c552590af253443a"
     },
     {
       "kind": "release",
