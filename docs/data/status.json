@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-26T23:10:57Z",
-  "generated_at_ist": "2026-12-27 04:40:57 IST",
+  "generated_at_utc": "2026-12-27T02:59:17Z",
+  "generated_at_ist": "2026-12-27 08:29:17 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1294,10 +1294,10 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep12",
-      "slug": "ep12-papa-ki-purani-cycle",
-      "title": "Special Story: Dad's Rusty Old Bicycle vs The Brand-New Car",
-      "publish_at_ist": "2026-12-27T07:30:00+05:30",
+      "id": "ep13",
+      "slug": "ep13-hourglass-never-slows",
+      "title": "Why Hourglass Sand Never Slows Down While Water Does",
+      "publish_at_ist": "2026-12-27T19:30:00+05:30",
       "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
@@ -1315,16 +1315,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52022963037,
+        "id": 52047601373,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-26T23:10:43Z",
-        "created_at_ist": "2026-12-27 04:40:43 IST",
-        "updated_at_ist": "2026-12-27 04:40:50 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52022963037"
+        "created_at": "2026-12-27T02:59:06Z",
+        "created_at_ist": "2026-12-27 08:29:06 IST",
+        "updated_at_ist": "2026-12-27 08:29:13 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52047601373"
       }
     },
     {
@@ -1533,15 +1533,27 @@
   },
   "workflows": [
     {
-      "id": 52022963037,
+      "id": 52047601373,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-27T02:59:06Z",
+      "created_at_ist": "2026-12-27 08:29:06 IST",
+      "updated_at_ist": "2026-12-27 08:29:13 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52047601373"
+    },
+    {
+      "id": 52022963037,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-26T23:10:43Z",
       "created_at_ist": "2026-12-27 04:40:43 IST",
-      "updated_at_ist": "2026-12-27 04:40:50 IST",
+      "updated_at_ist": "2026-12-27 04:41:04 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52022963037"
     },
     {
@@ -1699,18 +1711,6 @@
       "created_at_ist": "2026-12-24 11:03:57 IST",
       "updated_at_ist": "2026-12-24 11:05:15 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51518758278"
-    },
-    {
-      "id": 51503735350,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T03:49:39Z",
-      "created_at_ist": "2026-12-24 09:19:39 IST",
-      "updated_at_ist": "2026-12-24 09:20:00 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51503735350"
     }
   ],
   "releases": [
@@ -2346,6 +2346,15 @@
   ],
   "commits": [
     {
+      "sha": "7d34d641b5f8fd5df1fb47f43b94b6f27a4a7043",
+      "short_sha": "7d34d64",
+      "date_iso": "2026-12-26T23:10:59Z",
+      "date_ist": "2026-12-27 04:40:59 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/7d34d641b5f8fd5df1fb47f43b94b6f27a4a7043"
+    },
+    {
       "sha": "f4f03bd6a875f9522e924ad669d8511bd1495236",
       "short_sha": "f4f03bd",
       "date_iso": "2026-12-26T19:10:32Z",
@@ -2560,18 +2569,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/9840fff9da734b379d9e6dbbe643fe5c8858faf7"
-    },
-    {
-      "sha": "38ca4c5c772bf0640c821c66b8b7784fe1ccd721",
-      "short_sha": "38ca4c5",
-      "date_iso": "2026-12-23T18:17:58Z",
-      "date_ist": "2026-12-23 23:47:58 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/38ca4c5c772bf0640c821c66b8b7784fe1ccd721"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-26T23:10:59Z",
+      "timestamp_ist": "2026-12-27 04:40:59 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "7d34d64 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/7d34d641b5f8fd5df1fb47f43b94b6f27a4a7043"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-26T19:10:32Z",
@@ -2683,14 +2691,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "0d5f317 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/0d5f317d2476496b371936eb5accea6651c57d75"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-25T02:49:19Z",
-      "timestamp_ist": "2026-12-25 08:19:19 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "bc60127 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/bc60127755b70b6a0406f6e90de1c9dfd65ff0bc"
     },
     {
       "kind": "release",
