@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-27T09:49:51Z",
-  "generated_at_ist": "2026-12-27 15:19:51 IST",
+  "generated_at_utc": "2026-12-27T16:42:48Z",
+  "generated_at_ist": "2026-12-27 22:12:48 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1398,10 +1398,10 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep13",
-      "slug": "ep13-hourglass-never-slows",
-      "title": "Why Hourglass Sand Never Slows Down While Water Does",
-      "publish_at_ist": "2026-12-27T19:30:00+05:30",
+      "id": "ep14",
+      "slug": "ep14-why-yawning-is-contagious",
+      "title": "Did You Just Yawn Reading That Word? Brain Mirror Science!",
+      "publish_at_ist": "2026-12-28T07:30:00+05:30",
       "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
@@ -1419,16 +1419,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52090533286,
+        "id": 52139464246,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-27T09:49:39Z",
-        "created_at_ist": "2026-12-27 15:19:39 IST",
-        "updated_at_ist": "2026-12-27 15:19:47 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52090533286"
+        "created_at": "2026-12-27T16:42:37Z",
+        "created_at_ist": "2026-12-27 22:12:37 IST",
+        "updated_at_ist": "2026-12-27 22:12:44 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52139464246"
       }
     },
     {
@@ -1637,15 +1637,27 @@
   },
   "workflows": [
     {
-      "id": 52090533286,
+      "id": 52139464246,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-27T16:42:37Z",
+      "created_at_ist": "2026-12-27 22:12:37 IST",
+      "updated_at_ist": "2026-12-27 22:12:44 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52139464246"
+    },
+    {
+      "id": 52090533286,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-27T09:49:39Z",
       "created_at_ist": "2026-12-27 15:19:39 IST",
-      "updated_at_ist": "2026-12-27 15:19:47 IST",
+      "updated_at_ist": "2026-12-27 15:19:57 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52090533286"
     },
     {
@@ -1803,18 +1815,6 @@
       "created_at_ist": "2026-12-24 16:29:33 IST",
       "updated_at_ist": "2026-12-24 16:29:55 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51570729241"
-    },
-    {
-      "id": 51527123123,
-      "name": "Build & Release Short for Zapier",
-      "file": "shorts-factory.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T06:30:15Z",
-      "created_at_ist": "2026-12-24 12:00:15 IST",
-      "updated_at_ist": "2026-12-24 12:02:31 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51527123123"
     }
   ],
   "releases": [
@@ -2450,6 +2450,15 @@
   ],
   "commits": [
     {
+      "sha": "5bed03f1c624496a616fc67c4eb7b8a4efb06a57",
+      "short_sha": "5bed03f",
+      "date_iso": "2026-12-27T09:49:52Z",
+      "date_ist": "2026-12-27 15:19:52 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/5bed03f1c624496a616fc67c4eb7b8a4efb06a57"
+    },
+    {
       "sha": "bd74e3a41f83aa5d126bfb7c36a93fa8bd43b562",
       "short_sha": "bd74e3a",
       "date_iso": "2026-12-27T09:33:24+05:30",
@@ -2664,18 +2673,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/3ffc7fd976d79073f8bfd332c637d3cf037aa5c5"
-    },
-    {
-      "sha": "35fc8cef26540857d25a6d37c552590af253443a",
-      "short_sha": "35fc8ce",
-      "date_iso": "2026-12-24T03:49:55Z",
-      "date_ist": "2026-12-24 09:19:55 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/35fc8cef26540857d25a6d37c552590af253443a"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-27T09:49:52Z",
+      "timestamp_ist": "2026-12-27 15:19:52 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "5bed03f · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/5bed03f1c624496a616fc67c4eb7b8a4efb06a57"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-27T09:33:24+05:30",
@@ -2779,14 +2787,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "49970cd · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/49970cda21694dadfc034420f2fefa776c7d4add"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-25T19:31:35+05:30",
-      "timestamp_ist": "2026-12-25 19:31:35 IST",
-      "title": "feat(v3): produce 20 QA-verified Cinema 3D Shorts (v3-04..v3-23) [skip ci]",
-      "detail": "a3381e9 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a3381e927beb639baa90c97089d098beb0f05f73"
     },
     {
       "kind": "commit",
