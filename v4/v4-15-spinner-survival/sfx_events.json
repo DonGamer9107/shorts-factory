@@ -1,0 +1,94 @@
+{
+  "duration_s": 19.0,
+  "bpm": 138,
+  "sfx_events": [
+    {
+      "id": 0,
+      "time": 0.5,
+      "type": "whoosh",
+      "params": {}
+    },
+    {
+      "id": 1,
+      "time": 1.8,
+      "type": "impact_lock",
+      "params": {}
+    },
+    {
+      "id": 2,
+      "time": 3.0,
+      "type": "whoosh",
+      "params": {}
+    },
+    {
+      "id": 3,
+      "time": 4.0,
+      "type": "bass_drop",
+      "params": {}
+    },
+    {
+      "id": 4,
+      "time": 5.3,
+      "type": "photon_zip",
+      "params": {}
+    },
+    {
+      "id": 5,
+      "time": 5.8,
+      "type": "cinema_boom",
+      "params": {}
+    },
+    {
+      "id": 6,
+      "time": 6.2,
+      "type": "metal_snap",
+      "params": {}
+    },
+    {
+      "id": 7,
+      "time": 8.0,
+      "type": "whoosh",
+      "params": {}
+    },
+    {
+      "id": 8,
+      "time": 9.0,
+      "type": "coin_pickup",
+      "params": {}
+    },
+    {
+      "id": 9,
+      "time": 10.0,
+      "type": "whoosh",
+      "params": {}
+    },
+    {
+      "id": 10,
+      "time": 10.7,
+      "type": "block_pop",
+      "params": {}
+    },
+    {
+      "id": 11,
+      "time": 11.8,
+      "type": "whoosh",
+      "params": {}
+    },
+    {
+      "id": 12,
+      "time": 12.2,
+      "type": "impact_lock",
+      "params": {}
+    }
+  ],
+  "sfx_library": {
+    "whoosh": "v2/assets/sfx/whoosh.wav",
+    "impact_lock": "v2/assets/sfx/impact_lock.wav",
+    "bass_drop": "v2/assets/sfx/bass_drop.wav",
+    "photon_zip": "v2/assets/sfx/photon_zip.wav",
+    "cinema_boom": "v2/assets/sfx/cinema_boom.wav",
+    "metal_snap": "v2/assets/sfx/metal_snap.wav",
+    "coin_pickup": "v2/assets/sfx/coin_pickup.wav",
+    "block_pop": "v2/assets/sfx/block_pop.wav"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "recommended_dur": 19.5,
+  "recommended_switch": 9.2,
+  "vo_wav": "v4\\v4-14-lava-rise-escape\\audio\\vo_raw.wav",
+  "words_json": "v4\\v4-14-lava-rise-escape\\audio\\words_aligned.json",
+  "beats_json": "v4\\v4-14-lava-rise-escape\\audio\\beats_manifest.json",
+  "bgm1": "v2/assets/bgm/pulse_loop.wav",
+  "bgm2": "v2/assets/bgm/reveal_sting.wav",
+  "sfx": {
+    "gate_latch": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_gate_latch.wav",
+    "whoosh": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_whoosh.wav",
+    "glass_ping": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_glass_ping.wav",
+    "impact_lock": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_impact_lock.wav",
+    "cinema_boom": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_cinema_boom.wav",
+    "metal_snap": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_metal_snap.wav",
+    "mech_whir": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_mech_whir.wav",
+    "photon_zip": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_photon_zip.wav",
+    "target_lock": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_target_lock.wav",
+    "bass_drop": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_bass_drop.wav",
+    "coin_pickup": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_coin_pickup.wav",
+    "block_pop": "v4\\v4-14-lava-rise-escape\\audio\\sfx\\sfx_block_pop.wav"
+  }
+}

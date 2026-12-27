@@ -1,0 +1,52 @@
+{
+  "words": [
+    {
+      "word": "your",
+      "start": 0.5,
+      "end": 0.7,
+      "aligned": true
+    },
+    {
+      "word": "eyes",
+      "start": 0.7,
+      "end": 0.9,
+      "aligned": true
+    },
+    {
+      "word": "lose",
+      "start": 0.9,
+      "end": 1.1,
+      "aligned": true
+    },
+    {
+      "word": "this",
+      "start": 1.1,
+      "end": 1.3,
+      "aligned": true
+    },
+    {
+      "word": "1000",
+      "start": 1.3,
+      "end": 1.5,
+      "aligned": true
+    },
+    {
+      "word": "speed",
+      "start": 1.5,
+      "end": 1.7,
+      "aligned": true
+    },
+    {
+      "word": "obby",
+      "start": 1.7,
+      "end": 1.9,
+      "aligned": true
+    },
+    {
+      "word": "jump",
+      "start": 1.9,
+      "end": 2.1,
+      "aligned": true
+    }
+  ]
+}
