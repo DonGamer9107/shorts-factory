@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-27T02:59:17Z",
-  "generated_at_ist": "2026-12-27 08:29:17 IST",
+  "generated_at_utc": "2026-12-27T09:49:51Z",
+  "generated_at_ist": "2026-12-27 15:19:51 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1419,16 +1419,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52047601373,
+        "id": 52090533286,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-27T02:59:06Z",
-        "created_at_ist": "2026-12-27 08:29:06 IST",
-        "updated_at_ist": "2026-12-27 08:29:13 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52047601373"
+        "created_at": "2026-12-27T09:49:39Z",
+        "created_at_ist": "2026-12-27 15:19:39 IST",
+        "updated_at_ist": "2026-12-27 15:19:47 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52090533286"
       }
     },
     {
@@ -1637,15 +1637,27 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
-      "id": 52047601373,
+      "id": 52090533286,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-27T09:49:39Z",
+      "created_at_ist": "2026-12-27 15:19:39 IST",
+      "updated_at_ist": "2026-12-27 15:19:47 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52090533286"
+    },
+    {
+      "id": 52047601373,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-27T02:59:06Z",
       "created_at_ist": "2026-12-27 08:29:06 IST",
-      "updated_at_ist": "2026-12-27 08:29:13 IST",
+      "updated_at_ist": "2026-12-27 08:29:24 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52047601373"
     },
     {
@@ -1803,18 +1815,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "created_at_ist": "2026-12-24 12:00:15 IST",
       "updated_at_ist": "2026-12-24 12:02:31 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51527123123"
-    },
-    {
-      "id": 51518758278,
-      "name": "Auto-Produce Next Shorts Buffer",
-      "file": "auto-produce-episodes.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T05:33:57Z",
-      "created_at_ist": "2026-12-24 11:03:57 IST",
-      "updated_at_ist": "2026-12-24 11:05:15 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51518758278"
     }
   ],
   "releases": [
@@ -2450,6 +2450,24 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "bd74e3a41f83aa5d126bfb7c36a93fa8bd43b562",
+      "short_sha": "bd74e3a",
+      "date_iso": "2026-12-27T09:33:24+05:30",
+      "date_ist": "2026-12-27 09:33:24 IST",
+      "author": "DonGamer9107",
+      "subject": "Add V4 Roblox Shorts v4-09..v4-16 with researched camera movement standards (handheld shake, FOV punch, velocity ramps, micro-cuts). All 8 episodes pass hookscore≥72/title≥84 gates. Audio generation pending numpy dependency.",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/bd74e3a41f83aa5d126bfb7c36a93fa8bd43b562"
+    },
+    {
+      "sha": "7628a9b641dd6b74faddcf9a1a2d418306fea44e",
+      "short_sha": "7628a9b",
+      "date_iso": "2026-12-27T02:59:19Z",
+      "date_ist": "2026-12-27 08:29:19 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/7628a9b641dd6b74faddcf9a1a2d418306fea44e"
+    },
+    {
       "sha": "7d34d641b5f8fd5df1fb47f43b94b6f27a4a7043",
       "short_sha": "7d34d64",
       "date_iso": "2026-12-26T23:10:59Z",
@@ -2655,27 +2673,25 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/35fc8cef26540857d25a6d37c552590af253443a"
-    },
-    {
-      "sha": "335796424f7d0babe9a8275fc66e7ce7afcc47b9",
-      "short_sha": "3357964",
-      "date_iso": "2026-12-23T23:35:07Z",
-      "date_ist": "2026-12-24 05:05:07 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/335796424f7d0babe9a8275fc66e7ce7afcc47b9"
-    },
-    {
-      "sha": "9840fff9da734b379d9e6dbbe643fe5c8858faf7",
-      "short_sha": "9840fff",
-      "date_iso": "2026-12-23T19:14:19Z",
-      "date_ist": "2026-12-24 00:44:19 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(schedule): mark released episodes queued_to_zapier [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/9840fff9da734b379d9e6dbbe643fe5c8858faf7"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-27T09:33:24+05:30",
+      "timestamp_ist": "2026-12-27 09:33:24 IST",
+      "title": "Add V4 Roblox Shorts v4-09..v4-16 with researched camera movement standards (handheld shake, FOV punch, velocity ramps, micro-cuts). All 8 episodes pass hookscore≥72/title≥84 gates. Audio generation pending numpy dependency.",
+      "detail": "bd74e3a · DonGamer9107",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/bd74e3a41f83aa5d126bfb7c36a93fa8bd43b562"
+    },
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-27T02:59:19Z",
+      "timestamp_ist": "2026-12-27 08:29:19 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "7628a9b · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/7628a9b641dd6b74faddcf9a1a2d418306fea44e"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-26T23:10:59Z",
@@ -2779,22 +2795,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "d7f6f4c · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/d7f6f4cf83c1d916db8d0128ab92228004242c95"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-25T15:59:30+05:30",
-      "timestamp_ist": "2026-12-25 15:59:30 IST",
-      "title": "feat(v3): add UnrealBloom PBR shader cinema 3D engine and 3 flagship Shorts [skip ci]",
-      "detail": "6fe9ecd · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/6fe9ecdc0610abf9ac6700f75825f1594a0ba8ce"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-25T09:37:27Z",
-      "timestamp_ist": "2026-12-25 15:07:27 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "0d5f317 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0d5f317d2476496b371936eb5accea6651c57d75"
     },
     {
       "kind": "release",
