@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-27T21:09:32Z",
-  "generated_at_ist": "2026-12-28 02:39:32 IST",
+  "generated_at_utc": "2026-12-28T01:45:09Z",
+  "generated_at_ist": "2026-12-28 07:15:09 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1419,16 +1419,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52171851680,
+        "id": 52204422350,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-27T21:09:14Z",
-        "created_at_ist": "2026-12-28 02:39:14 IST",
-        "updated_at_ist": "2026-12-28 02:39:23 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52171851680"
+        "created_at": "2026-12-28T01:44:59Z",
+        "created_at_ist": "2026-12-28 07:14:59 IST",
+        "updated_at_ist": "2026-12-28 07:15:05 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52204422350"
       }
     },
     {
@@ -1637,15 +1637,27 @@
   },
   "workflows": [
     {
-      "id": 52171851680,
+      "id": 52204422350,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-28T01:44:59Z",
+      "created_at_ist": "2026-12-28 07:14:59 IST",
+      "updated_at_ist": "2026-12-28 07:15:05 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52204422350"
+    },
+    {
+      "id": 52171851680,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-27T21:09:14Z",
       "created_at_ist": "2026-12-28 02:39:14 IST",
-      "updated_at_ist": "2026-12-28 02:39:23 IST",
+      "updated_at_ist": "2026-12-28 02:39:38 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52171851680"
     },
     {
@@ -1803,18 +1815,6 @@
       "created_at_ist": "2026-12-25 03:45:34 IST",
       "updated_at_ist": "2026-12-25 03:45:53 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51676659851"
-    },
-    {
-      "id": 51635336352,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T17:33:19Z",
-      "created_at_ist": "2026-12-24 23:03:19 IST",
-      "updated_at_ist": "2026-12-24 23:03:56 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51635336352"
     }
   ],
   "releases": [
@@ -2450,6 +2450,15 @@
   ],
   "commits": [
     {
+      "sha": "0555669ca6ca38ceb3df00f991770477a602bbc8",
+      "short_sha": "0555669",
+      "date_iso": "2026-12-27T21:09:33Z",
+      "date_ist": "2026-12-28 02:39:33 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0555669ca6ca38ceb3df00f991770477a602bbc8"
+    },
+    {
       "sha": "2b471182b06b3aaf4ee0c868c4822a942406a81c",
       "short_sha": "2b47118",
       "date_iso": "2026-12-27T16:42:49Z",
@@ -2664,18 +2673,17 @@
       "author": "DonGamer9107",
       "subject": "feat(v2): add Three.js 3D physics and ray-optics Shorts engine plus 2 QA-verified pilots [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/a400fb8c5dd6d6bf6c356f2631f468fbeda04cd7"
-    },
-    {
-      "sha": "d6c806f2235bb0d20359d75768f0776007b3e321",
-      "short_sha": "d6c806f",
-      "date_iso": "2026-12-24T15:29:15+05:30",
-      "date_ist": "2026-12-24 15:29:15 IST",
-      "author": "DonGamer9107",
-      "subject": "chore: pause V1 2D crons ahead of V2 3D simulation pivot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d6c806f2235bb0d20359d75768f0776007b3e321"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-27T21:09:33Z",
+      "timestamp_ist": "2026-12-28 02:39:33 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "0555669 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/0555669ca6ca38ceb3df00f991770477a602bbc8"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-27T16:42:49Z",
@@ -2787,14 +2795,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "135a8c6 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/135a8c6e8261ba9e10538c01af6fcb2f73f5bce9"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-25T21:43:07Z",
-      "timestamp_ist": "2026-12-26 03:13:07 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "49970cd · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/49970cda21694dadfc034420f2fefa776c7d4add"
     },
     {
       "kind": "release",
