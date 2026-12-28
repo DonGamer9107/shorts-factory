@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-28T01:45:09Z",
-  "generated_at_ist": "2026-12-28 07:15:09 IST",
+  "generated_at_utc": "2026-12-28T08:55:18Z",
+  "generated_at_ist": "2026-12-28 14:25:18 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1398,10 +1398,10 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep14",
-      "slug": "ep14-why-yawning-is-contagious",
-      "title": "Did You Just Yawn Reading That Word? Brain Mirror Science!",
-      "publish_at_ist": "2026-12-28T07:30:00+05:30",
+      "id": "ep15",
+      "slug": "ep15-airplane-food-taste-myth",
+      "title": "Why Airplane Meals Taste Bland at 35,000 Feet (Except One Drink!)",
+      "publish_at_ist": "2026-12-28T19:30:00+05:30",
       "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
@@ -1419,16 +1419,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52204422350,
+        "id": 52260917114,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-28T01:44:59Z",
-        "created_at_ist": "2026-12-28 07:14:59 IST",
-        "updated_at_ist": "2026-12-28 07:15:05 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52204422350"
+        "created_at": "2026-12-28T08:55:07Z",
+        "created_at_ist": "2026-12-28 14:25:07 IST",
+        "updated_at_ist": "2026-12-28 14:25:14 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52260917114"
       }
     },
     {
@@ -1637,15 +1637,27 @@
   },
   "workflows": [
     {
-      "id": 52204422350,
+      "id": 52260917114,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-28T08:55:07Z",
+      "created_at_ist": "2026-12-28 14:25:07 IST",
+      "updated_at_ist": "2026-12-28 14:25:14 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52260917114"
+    },
+    {
+      "id": 52204422350,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-28T01:44:59Z",
       "created_at_ist": "2026-12-28 07:14:59 IST",
-      "updated_at_ist": "2026-12-28 07:15:05 IST",
+      "updated_at_ist": "2026-12-28 07:15:15 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52204422350"
     },
     {
@@ -1803,18 +1815,6 @@
       "created_at_ist": "2026-12-25 08:18:54 IST",
       "updated_at_ist": "2026-12-25 08:19:24 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51712129400"
-    },
-    {
-      "id": 51676659851,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-24T22:15:34Z",
-      "created_at_ist": "2026-12-25 03:45:34 IST",
-      "updated_at_ist": "2026-12-25 03:45:53 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51676659851"
     }
   ],
   "releases": [
@@ -2450,6 +2450,15 @@
   ],
   "commits": [
     {
+      "sha": "c035c5b73fb017211e82cb2d953fb944fded80b5",
+      "short_sha": "c035c5b",
+      "date_iso": "2026-12-28T01:45:11Z",
+      "date_ist": "2026-12-28 07:15:11 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/c035c5b73fb017211e82cb2d953fb944fded80b5"
+    },
+    {
       "sha": "0555669ca6ca38ceb3df00f991770477a602bbc8",
       "short_sha": "0555669",
       "date_iso": "2026-12-27T21:09:33Z",
@@ -2664,18 +2673,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/45848b108b21d148261dc60684d1c9d754a90240"
-    },
-    {
-      "sha": "a400fb8c5dd6d6bf6c356f2631f468fbeda04cd7",
-      "short_sha": "a400fb8",
-      "date_iso": "2026-12-24T15:51:17+05:30",
-      "date_ist": "2026-12-24 15:51:17 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(v2): add Three.js 3D physics and ray-optics Shorts engine plus 2 QA-verified pilots [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/a400fb8c5dd6d6bf6c356f2631f468fbeda04cd7"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-28T01:45:11Z",
+      "timestamp_ist": "2026-12-28 07:15:11 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "c035c5b · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/c035c5b73fb017211e82cb2d953fb944fded80b5"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-27T21:09:33Z",
@@ -2787,14 +2795,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "86be4a5 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/86be4a5d1832cc7bded6dc3574266fda300e65b8"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-26T01:52:47Z",
-      "timestamp_ist": "2026-12-26 07:22:47 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "135a8c6 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/135a8c6e8261ba9e10538c01af6fcb2f73f5bce9"
     },
     {
       "kind": "release",
