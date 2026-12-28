@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-28T08:55:18Z",
-  "generated_at_ist": "2026-12-28 14:25:18 IST",
+  "generated_at_utc": "2026-12-28T19:31:49Z",
+  "generated_at_ist": "2026-12-29 01:01:49 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1398,10 +1398,10 @@ window.__SHORTS_DASHBOARD_DATA__ = {
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep15",
-      "slug": "ep15-airplane-food-taste-myth",
-      "title": "Why Airplane Meals Taste Bland at 35,000 Feet (Except One Drink!)",
-      "publish_at_ist": "2026-12-28T19:30:00+05:30",
+      "id": "ep16",
+      "slug": "ep16-pacman-only-red-chases",
+      "title": "Why Only the Red Ghost Actually Chases You in Pac-Man!",
+      "publish_at_ist": "2026-12-29T07:30:00+05:30",
       "status": "queued_to_zapier"
     },
     "next_heygen_reset": {
@@ -1419,16 +1419,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52260917114,
+        "id": 52369324313,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-28T08:55:07Z",
-        "created_at_ist": "2026-12-28 14:25:07 IST",
-        "updated_at_ist": "2026-12-28 14:25:14 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52260917114"
+        "created_at": "2026-12-28T19:31:36Z",
+        "created_at_ist": "2026-12-29 01:01:36 IST",
+        "updated_at_ist": "2026-12-29 01:01:45 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52369324313"
       }
     },
     {
@@ -1637,15 +1637,27 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
-      "id": 52260917114,
+      "id": 52369324313,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-28T19:31:36Z",
+      "created_at_ist": "2026-12-29 01:01:36 IST",
+      "updated_at_ist": "2026-12-29 01:01:45 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52369324313"
+    },
+    {
+      "id": 52260917114,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-28T08:55:07Z",
       "created_at_ist": "2026-12-28 14:25:07 IST",
-      "updated_at_ist": "2026-12-28 14:25:14 IST",
+      "updated_at_ist": "2026-12-28 14:25:25 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52260917114"
     },
     {
@@ -1803,18 +1815,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "created_at_ist": "2026-12-25 15:07:13 IST",
       "updated_at_ist": "2026-12-25 15:07:32 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51764183815"
-    },
-    {
-      "id": 51712129400,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-25T02:48:54Z",
-      "created_at_ist": "2026-12-25 08:18:54 IST",
-      "updated_at_ist": "2026-12-25 08:19:24 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51712129400"
     }
   ],
   "releases": [
@@ -2450,6 +2450,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "fe1952f6d4f5ef9011af281c7b5453e3fc822b98",
+      "short_sha": "fe1952f",
+      "date_iso": "2026-12-28T08:55:20Z",
+      "date_ist": "2026-12-28 14:25:20 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/fe1952f6d4f5ef9011af281c7b5453e3fc822b98"
+    },
+    {
       "sha": "c035c5b73fb017211e82cb2d953fb944fded80b5",
       "short_sha": "c035c5b",
       "date_iso": "2026-12-28T01:45:11Z",
@@ -2664,18 +2673,17 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/6348ba6f7008a32af99f7630b0c9f4e2bbc83bdd"
-    },
-    {
-      "sha": "45848b108b21d148261dc60684d1c9d754a90240",
-      "short_sha": "45848b1",
-      "date_iso": "2026-12-24T10:59:50Z",
-      "date_ist": "2026-12-24 16:29:50 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/45848b108b21d148261dc60684d1c9d754a90240"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-28T08:55:20Z",
+      "timestamp_ist": "2026-12-28 14:25:20 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "fe1952f · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/fe1952f6d4f5ef9011af281c7b5453e3fc822b98"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-28T01:45:11Z",
@@ -2779,14 +2787,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "feat(v3.1): produce 8 interactive Cinema 3D Shorts (v3-24..v3-31) with Like/Sub/Comment CTAs [skip ci]",
       "detail": "e28bd1f · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/e28bd1f7d74158372814b0ec0d7deec8f60f3522"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-26T10:09:51+05:30",
-      "timestamp_ist": "2026-12-26 10:09:51 IST",
-      "title": "chore(dashboard): show 25 Cinema 3D Shorts as live/scheduled on YouTube [skip ci]",
-      "detail": "626a5d0 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/626a5d0d31174a9f85a41fbca72d4e76fa934e0c"
     },
     {
       "kind": "commit",
