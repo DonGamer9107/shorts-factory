@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-29T10:08:49Z",
-  "generated_at_ist": "2026-12-29 15:38:49 IST",
+  "generated_at_utc": "2026-12-29T18:21:45Z",
+  "generated_at_ist": "2026-12-29 23:51:45 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1398,10 +1398,10 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep17",
-      "slug": "ep17-shared-school-tiffin",
-      "title": "The Half Lunchbox Kid Who Bought Every Student Hot Meals",
-      "publish_at_ist": "2026-12-29T19:30:00+05:30",
+      "id": "ep18",
+      "slug": "ep18-wifi-wall-physics",
+      "title": "Why 5 GHz Wi-Fi Dies Behind One Wall While 2.4 GHz Reaches",
+      "publish_at_ist": "2026-12-30T07:30:00+05:30",
       "status": "ready"
     },
     "next_heygen_reset": {
@@ -1419,16 +1419,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52497854592,
+        "id": 52584659798,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-29T10:08:36Z",
-        "created_at_ist": "2026-12-29 15:38:36 IST",
-        "updated_at_ist": "2026-12-29 15:38:45 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52497854592"
+        "created_at": "2026-12-29T18:21:34Z",
+        "created_at_ist": "2026-12-29 23:51:34 IST",
+        "updated_at_ist": "2026-12-29 23:51:41 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52584659798"
       }
     },
     {
@@ -1637,15 +1637,27 @@
   },
   "workflows": [
     {
-      "id": 52497854592,
+      "id": 52584659798,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-29T18:21:34Z",
+      "created_at_ist": "2026-12-29 23:51:34 IST",
+      "updated_at_ist": "2026-12-29 23:51:41 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52584659798"
+    },
+    {
+      "id": 52497854592,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-29T10:08:36Z",
       "created_at_ist": "2026-12-29 15:38:36 IST",
-      "updated_at_ist": "2026-12-29 15:38:45 IST",
+      "updated_at_ist": "2026-12-29 15:38:54 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52497854592"
     },
     {
@@ -1803,18 +1815,6 @@
       "created_at_ist": "2026-12-26 07:22:30 IST",
       "updated_at_ist": "2026-12-26 07:22:51 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51880162267"
-    },
-    {
-      "id": 51852280893,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-25T21:42:52Z",
-      "created_at_ist": "2026-12-26 03:12:52 IST",
-      "updated_at_ist": "2026-12-26 03:13:11 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51852280893"
     }
   ],
   "releases": [
@@ -2450,6 +2450,15 @@
   ],
   "commits": [
     {
+      "sha": "3e1f4b5f0ce148217ec47ff0d2d1af9219f41b86",
+      "short_sha": "3e1f4b5",
+      "date_iso": "2026-12-29T10:08:50Z",
+      "date_ist": "2026-12-29 15:38:50 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/3e1f4b5f0ce148217ec47ff0d2d1af9219f41b86"
+    },
+    {
       "sha": "c1c9dadd6acb5d50967b6040f69be6fd77330f66",
       "short_sha": "c1c9dad",
       "date_iso": "2026-12-29T02:38:57Z",
@@ -2664,18 +2673,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/0d5f317d2476496b371936eb5accea6651c57d75"
-    },
-    {
-      "sha": "bc60127755b70b6a0406f6e90de1c9dfd65ff0bc",
-      "short_sha": "bc60127",
-      "date_iso": "2026-12-25T02:49:19Z",
-      "date_ist": "2026-12-25 08:19:19 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/bc60127755b70b6a0406f6e90de1c9dfd65ff0bc"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-29T10:08:50Z",
+      "timestamp_ist": "2026-12-29 15:38:50 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "3e1f4b5 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/3e1f4b5f0ce148217ec47ff0d2d1af9219f41b86"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-29T02:38:57Z",
@@ -2779,14 +2787,6 @@
       "title": "chore(dashboard): refresh telemetry after V4 Roblox batch [skip ci]",
       "detail": "985175c · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/985175c6f3bc6dcb72436961bb1a92de60dc2075"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-26T12:11:10+05:30",
-      "timestamp_ist": "2026-12-26 12:11:10 IST",
-      "title": "feat(v4): produce 8 Roblox-style 3D test Shorts (v4-01..v4-08) [skip ci]",
-      "detail": "d4ef330 · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/d4ef33064bb109ed52e81352b2c5570a8f6e3f0b"
     },
     {
       "kind": "commit",
