@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-28T19:31:49Z",
-  "generated_at_ist": "2026-12-29 01:01:49 IST",
+  "generated_at_utc": "2026-12-29T02:38:56Z",
+  "generated_at_ist": "2026-12-29 08:08:56 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1398,11 +1398,11 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep16",
-      "slug": "ep16-pacman-only-red-chases",
-      "title": "Why Only the Red Ghost Actually Chases You in Pac-Man!",
-      "publish_at_ist": "2026-12-29T07:30:00+05:30",
-      "status": "queued_to_zapier"
+      "id": "ep17",
+      "slug": "ep17-shared-school-tiffin",
+      "title": "The Half Lunchbox Kid Who Bought Every Student Hot Meals",
+      "publish_at_ist": "2026-12-29T19:30:00+05:30",
+      "status": "ready"
     },
     "next_heygen_reset": {
       "reset_date": "2026-12-31",
@@ -1419,16 +1419,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52369324313,
+        "id": 52434667779,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-28T19:31:36Z",
-        "created_at_ist": "2026-12-29 01:01:36 IST",
-        "updated_at_ist": "2026-12-29 01:01:45 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52369324313"
+        "created_at": "2026-12-29T02:38:44Z",
+        "created_at_ist": "2026-12-29 08:08:44 IST",
+        "updated_at_ist": "2026-12-29 08:08:52 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52434667779"
       }
     },
     {
@@ -1637,15 +1637,27 @@
   },
   "workflows": [
     {
-      "id": 52369324313,
+      "id": 52434667779,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-29T02:38:44Z",
+      "created_at_ist": "2026-12-29 08:08:44 IST",
+      "updated_at_ist": "2026-12-29 08:08:52 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52434667779"
+    },
+    {
+      "id": 52369324313,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-28T19:31:36Z",
       "created_at_ist": "2026-12-29 01:01:36 IST",
-      "updated_at_ist": "2026-12-29 01:01:45 IST",
+      "updated_at_ist": "2026-12-29 01:01:55 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52369324313"
     },
     {
@@ -1803,18 +1815,6 @@
       "created_at_ist": "2026-12-25 22:24:32 IST",
       "updated_at_ist": "2026-12-25 22:24:54 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51817793262"
-    },
-    {
-      "id": 51764183815,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-25T09:37:13Z",
-      "created_at_ist": "2026-12-25 15:07:13 IST",
-      "updated_at_ist": "2026-12-25 15:07:32 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51764183815"
     }
   ],
   "releases": [
@@ -2450,6 +2450,15 @@
   ],
   "commits": [
     {
+      "sha": "1053b19fbd5e4336db2c6ec7606e5697edc62b82",
+      "short_sha": "1053b19",
+      "date_iso": "2026-12-28T19:31:51Z",
+      "date_ist": "2026-12-29 01:01:51 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1053b19fbd5e4336db2c6ec7606e5697edc62b82"
+    },
+    {
       "sha": "fe1952f6d4f5ef9011af281c7b5453e3fc822b98",
       "short_sha": "fe1952f",
       "date_iso": "2026-12-28T08:55:20Z",
@@ -2664,18 +2673,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/66d6f9f30293272996aec1d9848736df077db32d"
-    },
-    {
-      "sha": "6348ba6f7008a32af99f7630b0c9f4e2bbc83bdd",
-      "short_sha": "6348ba6",
-      "date_iso": "2026-12-24T17:33:50Z",
-      "date_ist": "2026-12-24 23:03:50 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/6348ba6f7008a32af99f7630b0c9f4e2bbc83bdd"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-28T19:31:51Z",
+      "timestamp_ist": "2026-12-29 01:01:51 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "1053b19 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/1053b19fbd5e4336db2c6ec7606e5697edc62b82"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-28T08:55:20Z",
@@ -2779,14 +2787,6 @@
       "title": "chore(dashboard): refresh telemetry after V3.1 sync [skip ci]",
       "detail": "1b190ce · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/1b190ce45e71c9c32cb33578c635110955d99276"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-26T10:56:16+05:30",
-      "timestamp_ist": "2026-12-26 10:56:16 IST",
-      "title": "feat(v3.1): produce 8 interactive Cinema 3D Shorts (v3-24..v3-31) with Like/Sub/Comment CTAs [skip ci]",
-      "detail": "e28bd1f · DonGamer9107",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/e28bd1f7d74158372814b0ec0d7deec8f60f3522"
     },
     {
       "kind": "commit",
