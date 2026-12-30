@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-29T23:58:21Z",
-  "generated_at_ist": "2026-12-30 05:28:21 IST",
+  "generated_at_utc": "2026-12-30T04:44:28Z",
+  "generated_at_ist": "2026-12-30 10:14:28 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1398,10 +1398,10 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep18",
-      "slug": "ep18-wifi-wall-physics",
-      "title": "Why 5 GHz Wi-Fi Dies Behind One Wall While 2.4 GHz Reaches",
-      "publish_at_ist": "2026-12-30T07:30:00+05:30",
+      "id": "ep19",
+      "slug": "ep19-why-pipes-never-straight",
+      "title": "Why Giant Industrial Pipes NEVER Go Straight (U-Loop Engineering)",
+      "publish_at_ist": "2026-12-30T19:30:00+05:30",
       "status": "ready"
     },
     "next_heygen_reset": {
@@ -1419,16 +1419,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52641407798,
+        "id": 52681227735,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-29T23:58:08Z",
-        "created_at_ist": "2026-12-30 05:28:08 IST",
-        "updated_at_ist": "2026-12-30 05:28:16 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52641407798"
+        "created_at": "2026-12-30T04:44:17Z",
+        "created_at_ist": "2026-12-30 10:14:17 IST",
+        "updated_at_ist": "2026-12-30 10:14:23 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52681227735"
       }
     },
     {
@@ -1637,15 +1637,27 @@
   },
   "workflows": [
     {
-      "id": 52641407798,
+      "id": 52681227735,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-30T04:44:17Z",
+      "created_at_ist": "2026-12-30 10:14:17 IST",
+      "updated_at_ist": "2026-12-30 10:14:23 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52681227735"
+    },
+    {
+      "id": 52641407798,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-29T23:58:08Z",
       "created_at_ist": "2026-12-30 05:28:08 IST",
-      "updated_at_ist": "2026-12-30 05:28:16 IST",
+      "updated_at_ist": "2026-12-30 05:28:26 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52641407798"
     },
     {
@@ -1803,18 +1815,6 @@
       "created_at_ist": "2026-12-26 19:59:53 IST",
       "updated_at_ist": "2026-12-26 20:00:09 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51961389498"
-    },
-    {
-      "id": 51918144955,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T07:53:18Z",
-      "created_at_ist": "2026-12-26 13:23:18 IST",
-      "updated_at_ist": "2026-12-26 13:23:35 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/51918144955"
     }
   ],
   "releases": [
@@ -2450,6 +2450,15 @@
   ],
   "commits": [
     {
+      "sha": "83680deb8532e71b889c0c4bc00d39992ae26076",
+      "short_sha": "83680de",
+      "date_iso": "2026-12-29T23:58:22Z",
+      "date_ist": "2026-12-30 05:28:22 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/83680deb8532e71b889c0c4bc00d39992ae26076"
+    },
+    {
       "sha": "7dd2f4d52ad1b8e91b395dd8dd5e41dfef30d059",
       "short_sha": "7dd2f4d",
       "date_iso": "2026-12-29T18:21:47Z",
@@ -2664,18 +2673,17 @@
       "author": "DonGamer9107",
       "subject": "feat(v3): produce 20 QA-verified Cinema 3D Shorts (v3-04..v3-23) [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/a3381e927beb639baa90c97089d098beb0f05f73"
-    },
-    {
-      "sha": "6fe9ecdc0610abf9ac6700f75825f1594a0ba8ce",
-      "short_sha": "6fe9ecd",
-      "date_iso": "2026-12-25T15:59:30+05:30",
-      "date_ist": "2026-12-25 15:59:30 IST",
-      "author": "DonGamer9107",
-      "subject": "feat(v3): add UnrealBloom PBR shader cinema 3D engine and 3 flagship Shorts [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/6fe9ecdc0610abf9ac6700f75825f1594a0ba8ce"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-29T23:58:22Z",
+      "timestamp_ist": "2026-12-30 05:28:22 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "83680de · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/83680deb8532e71b889c0c4bc00d39992ae26076"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-29T18:21:47Z",
@@ -2787,14 +2795,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "8b55f79 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/8b55f7904f4651c925dfc3b72a3092d0342e651b"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-26T07:53:30Z",
-      "timestamp_ist": "2026-12-26 13:23:30 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "86be4a5 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/86be4a5d1832cc7bded6dc3574266fda300e65b8"
     },
     {
       "kind": "release",
