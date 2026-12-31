@@ -2,8 +2,8 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-30T19:57:37Z",
-  "generated_at_ist": "2026-12-31 01:27:37 IST",
+  "generated_at_utc": "2026-12-31T00:47:22Z",
+  "generated_at_ist": "2026-12-31 06:17:22 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1419,16 +1419,16 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52828456374,
+        "id": 52873294264,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-30T19:57:07Z",
-        "created_at_ist": "2026-12-31 01:27:07 IST",
-        "updated_at_ist": "2026-12-31 01:27:29 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52828456374"
+        "created_at": "2026-12-31T00:47:08Z",
+        "created_at_ist": "2026-12-31 06:17:08 IST",
+        "updated_at_ist": "2026-12-31 06:17:17 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52873294264"
       }
     },
     {
@@ -1637,15 +1637,27 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   },
   "workflows": [
     {
-      "id": 52828456374,
+      "id": 52873294264,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-31T00:47:08Z",
+      "created_at_ist": "2026-12-31 06:17:08 IST",
+      "updated_at_ist": "2026-12-31 06:17:17 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52873294264"
+    },
+    {
+      "id": 52828456374,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-30T19:57:07Z",
       "created_at_ist": "2026-12-31 01:27:07 IST",
-      "updated_at_ist": "2026-12-31 01:27:29 IST",
+      "updated_at_ist": "2026-12-31 01:27:44 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52828456374"
     },
     {
@@ -1803,18 +1815,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "created_at_ist": "2026-12-27 08:29:06 IST",
       "updated_at_ist": "2026-12-27 08:29:24 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52047601373"
-    },
-    {
-      "id": 52022963037,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-26T23:10:43Z",
-      "created_at_ist": "2026-12-27 04:40:43 IST",
-      "updated_at_ist": "2026-12-27 04:41:04 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52022963037"
     }
   ],
   "releases": [
@@ -2450,6 +2450,15 @@ window.__SHORTS_DASHBOARD_DATA__ = {
   ],
   "commits": [
     {
+      "sha": "5bc4795f65fac97e9312018ab08a996ed27e77f2",
+      "short_sha": "5bc4795",
+      "date_iso": "2026-12-30T19:57:39Z",
+      "date_ist": "2026-12-31 01:27:39 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/5bc4795f65fac97e9312018ab08a996ed27e77f2"
+    },
+    {
       "sha": "342eb51d3509a72906f3ad01923fd4feec67c3ee",
       "short_sha": "342eb51",
       "date_iso": "2026-12-30T12:22:29Z",
@@ -2664,18 +2673,17 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/135a8c6e8261ba9e10538c01af6fcb2f73f5bce9"
-    },
-    {
-      "sha": "49970cda21694dadfc034420f2fefa776c7d4add",
-      "short_sha": "49970cd",
-      "date_iso": "2026-12-25T21:43:07Z",
-      "date_ist": "2026-12-26 03:13:07 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/49970cda21694dadfc034420f2fefa776c7d4add"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-30T19:57:39Z",
+      "timestamp_ist": "2026-12-31 01:27:39 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "5bc4795 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/5bc4795f65fac97e9312018ab08a996ed27e77f2"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-30T12:22:29Z",
@@ -2787,14 +2795,6 @@ window.__SHORTS_DASHBOARD_DATA__ = {
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "7628a9b · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/7628a9b641dd6b74faddcf9a1a2d418306fea44e"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-26T23:10:59Z",
-      "timestamp_ist": "2026-12-27 04:40:59 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "7d34d64 · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/7d34d641b5f8fd5df1fb47f43b94b6f27a4a7043"
     },
     {
       "kind": "release",
