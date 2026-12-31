@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2026-12-31T00:47:22Z",
-  "generated_at_ist": "2026-12-31 06:17:22 IST",
+  "generated_at_utc": "2026-12-31T07:29:49Z",
+  "generated_at_ist": "2026-12-31 12:59:49 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1398,10 +1398,10 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep20",
-      "slug": "ep20-identical-twins-fingerprints",
-      "title": "Identical Twins Share 100% DNA — So Why Not Fingerprints?",
-      "publish_at_ist": "2026-12-31T07:30:00+05:30",
+      "id": "ep21",
+      "slug": "ep21-uk-halftime-tea-surge",
+      "title": "Why Britain Needs Hidden Mountain Hydro Dams for TV Halftimes!",
+      "publish_at_ist": "2026-12-31T19:30:00+05:30",
       "status": "ready"
     },
     "next_heygen_reset": {
@@ -1419,16 +1419,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 52873294264,
+        "id": 52923792699,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2026-12-31T00:47:08Z",
-        "created_at_ist": "2026-12-31 06:17:08 IST",
-        "updated_at_ist": "2026-12-31 06:17:17 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52873294264"
+        "created_at": "2026-12-31T07:29:38Z",
+        "created_at_ist": "2026-12-31 12:59:38 IST",
+        "updated_at_ist": "2026-12-31 12:59:46 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52923792699"
       }
     },
     {
@@ -1637,15 +1637,27 @@
   },
   "workflows": [
     {
-      "id": 52873294264,
+      "id": 52923792699,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2026-12-31T07:29:38Z",
+      "created_at_ist": "2026-12-31 12:59:38 IST",
+      "updated_at_ist": "2026-12-31 12:59:46 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52923792699"
+    },
+    {
+      "id": 52873294264,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2026-12-31T00:47:08Z",
       "created_at_ist": "2026-12-31 06:17:08 IST",
-      "updated_at_ist": "2026-12-31 06:17:17 IST",
+      "updated_at_ist": "2026-12-31 06:17:28 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52873294264"
     },
     {
@@ -1803,18 +1815,6 @@
       "created_at_ist": "2026-12-27 15:19:39 IST",
       "updated_at_ist": "2026-12-27 15:19:57 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52090533286"
-    },
-    {
-      "id": 52047601373,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-27T02:59:06Z",
-      "created_at_ist": "2026-12-27 08:29:06 IST",
-      "updated_at_ist": "2026-12-27 08:29:24 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52047601373"
     }
   ],
   "releases": [
@@ -2450,6 +2450,15 @@
   ],
   "commits": [
     {
+      "sha": "40de7a50285ef958de35b02aea2748c5e91c8ad7",
+      "short_sha": "40de7a5",
+      "date_iso": "2026-12-31T00:47:23Z",
+      "date_ist": "2026-12-31 06:17:23 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/40de7a50285ef958de35b02aea2748c5e91c8ad7"
+    },
+    {
       "sha": "5bc4795f65fac97e9312018ab08a996ed27e77f2",
       "short_sha": "5bc4795",
       "date_iso": "2026-12-30T19:57:39Z",
@@ -2664,18 +2673,17 @@
       "author": "DonGamer9107",
       "subject": "chore(dashboard): show 25 Cinema 3D Shorts as live/scheduled on YouTube [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/626a5d0d31174a9f85a41fbca72d4e76fa934e0c"
-    },
-    {
-      "sha": "135a8c6e8261ba9e10538c01af6fcb2f73f5bce9",
-      "short_sha": "135a8c6",
-      "date_iso": "2026-12-26T01:52:47Z",
-      "date_ist": "2026-12-26 07:22:47 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/135a8c6e8261ba9e10538c01af6fcb2f73f5bce9"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2026-12-31T00:47:23Z",
+      "timestamp_ist": "2026-12-31 06:17:23 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "40de7a5 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/40de7a50285ef958de35b02aea2748c5e91c8ad7"
+    },
     {
       "kind": "commit",
       "timestamp": "2026-12-30T19:57:39Z",
@@ -2787,14 +2795,6 @@
       "title": "Add V4 Roblox Shorts v4-09..v4-16 with researched camera movement standards (handheld shake, FOV punch, velocity ramps, micro-cuts). All 8 episodes pass hookscore≥72/title≥84 gates. Audio generation pending numpy dependency.",
       "detail": "bd74e3a · DonGamer9107",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/bd74e3a41f83aa5d126bfb7c36a93fa8bd43b562"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-27T02:59:19Z",
-      "timestamp_ist": "2026-12-27 08:29:19 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "7628a9b · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/7628a9b641dd6b74faddcf9a1a2d418306fea44e"
     },
     {
       "kind": "release",
