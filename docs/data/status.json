@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2027-01-01T10:23:06Z",
-  "generated_at_ist": "2027-01-01 15:53:06 IST",
+  "generated_at_utc": "2027-01-01T18:36:31Z",
+  "generated_at_ist": "2027-01-02 00:06:31 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1398,10 +1398,10 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep23",
-      "slug": "ep23-1949-water-computer",
-      "title": "In 1949 an Engineer Simulated a Whole Economy Using Water Tanks!",
-      "publish_at_ist": "2027-01-01T19:30:00+05:30",
+      "id": "ep24",
+      "slug": "ep24-why-sky-blue-not-violet",
+      "title": "Wait—If Violet Scatters More Than Blue, Why Isn’t the Sky Purple?",
+      "publish_at_ist": "2027-01-02T07:30:00+05:30",
       "status": "ready"
     },
     "next_heygen_reset": {
@@ -1419,16 +1419,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 53125110295,
+        "id": 53181636489,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2027-01-01T10:22:56Z",
-        "created_at_ist": "2027-01-01 15:52:56 IST",
-        "updated_at_ist": "2027-01-01 15:52:59 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/53125110295"
+        "created_at": "2027-01-01T18:36:24Z",
+        "created_at_ist": "2027-01-02 00:06:24 IST",
+        "updated_at_ist": "2027-01-02 00:06:27 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/53181636489"
       }
     },
     {
@@ -1615,15 +1615,27 @@
   },
   "workflows": [
     {
-      "id": 53125110295,
+      "id": 53181636489,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2027-01-01T18:36:24Z",
+      "created_at_ist": "2027-01-02 00:06:24 IST",
+      "updated_at_ist": "2027-01-02 00:06:27 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/53181636489"
+    },
+    {
+      "id": 53125110295,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2027-01-01T10:22:56Z",
       "created_at_ist": "2027-01-01 15:52:56 IST",
-      "updated_at_ist": "2027-01-01 15:52:59 IST",
+      "updated_at_ist": "2027-01-01 15:53:13 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/53125110295"
     },
     {
@@ -1781,18 +1793,6 @@
       "created_at_ist": "2026-12-29 01:01:36 IST",
       "updated_at_ist": "2026-12-29 01:01:55 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52369324313"
-    },
-    {
-      "id": 52260917114,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-28T08:55:07Z",
-      "created_at_ist": "2026-12-28 14:25:07 IST",
-      "updated_at_ist": "2026-12-28 14:25:25 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52260917114"
     }
   ],
   "releases": [
@@ -2428,6 +2428,15 @@
   ],
   "commits": [
     {
+      "sha": "e3e46f750885e247073cbdb71ba2633ce40fc52d",
+      "short_sha": "e3e46f7",
+      "date_iso": "2027-01-01T10:23:07Z",
+      "date_ist": "2027-01-01 15:53:07 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/e3e46f750885e247073cbdb71ba2633ce40fc52d"
+    },
+    {
       "sha": "501d86bd17426c383e32e51412f884159706c009",
       "short_sha": "501d86b",
       "date_iso": "2027-01-01T02:16:15Z",
@@ -2642,18 +2651,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/86be4a5d1832cc7bded6dc3574266fda300e65b8"
-    },
-    {
-      "sha": "985175c6f3bc6dcb72436961bb1a92de60dc2075",
-      "short_sha": "985175c",
-      "date_iso": "2026-12-26T12:11:30+05:30",
-      "date_ist": "2026-12-26 12:11:30 IST",
-      "author": "DonGamer9107",
-      "subject": "chore(dashboard): refresh telemetry after V4 Roblox batch [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/985175c6f3bc6dcb72436961bb1a92de60dc2075"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2027-01-01T10:23:07Z",
+      "timestamp_ist": "2027-01-01 15:53:07 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "e3e46f7 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/e3e46f750885e247073cbdb71ba2633ce40fc52d"
+    },
     {
       "kind": "commit",
       "timestamp": "2027-01-01T02:16:15Z",
@@ -2765,14 +2773,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "fe1952f · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/fe1952f6d4f5ef9011af281c7b5453e3fc822b98"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-28T01:45:11Z",
-      "timestamp_ist": "2026-12-28 07:15:11 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "c035c5b · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/c035c5b73fb017211e82cb2d953fb944fded80b5"
     },
     {
       "kind": "release",
