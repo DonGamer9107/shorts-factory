@@ -2,8 +2,8 @@
   "schema_version": 1,
   "repo": "DonGamer9107/shorts-factory",
   "repo_url": "https://github.com/DonGamer9107/shorts-factory",
-  "generated_at_utc": "2027-01-02T07:17:13Z",
-  "generated_at_ist": "2027-01-02 12:47:13 IST",
+  "generated_at_utc": "2027-01-02T14:53:25Z",
+  "generated_at_ist": "2027-01-02 20:23:25 IST",
   "timezone": "Asia/Kolkata (+05:30)",
   "default_publish_time_ist": "07:30 & 19:30 (Every 12h)",
   "horizon_end_ist": "2027-01-25T07:30:00+05:30",
@@ -1398,11 +1398,11 @@
     "heygen_hero_count": 3,
     "ready_runway_end_ist": "2027-01-02T19:30:00+05:30",
     "next_upcoming": {
-      "id": "ep25",
-      "slug": "ep25-late-night-cab-driver",
-      "title": "Why the Midnight Cab Driver Turned His Meter Off for 45 Minutes",
-      "publish_at_ist": "2027-01-02T19:30:00+05:30",
-      "status": "ready"
+      "id": "ep26",
+      "slug": "ep26-outrun-sunset-jet",
+      "title": "Can a Normal Passenger Jet Outrun Sunset Forever? (Exact Latitude Math)",
+      "publish_at_ist": "2027-01-03T07:30:00+05:30",
+      "status": "planned"
     },
     "next_heygen_reset": {
       "reset_date": "2027-01-31",
@@ -1419,16 +1419,16 @@
       "layer": "GitHub Actions (Cloud)",
       "workflow_file": ".github/workflows/update-dashboard.yml",
       "last_run": {
-        "id": 53265132518,
+        "id": 53313484418,
         "name": "Hourly Dashboard Updater",
         "file": "update-dashboard.yml",
         "status": "in_progress",
         "conclusion": null,
         "event": "schedule",
-        "created_at": "2027-01-02T07:17:05Z",
-        "created_at_ist": "2027-01-02 12:47:05 IST",
-        "updated_at_ist": "2027-01-02 12:47:09 IST",
-        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/53265132518"
+        "created_at": "2027-01-02T14:53:19Z",
+        "created_at_ist": "2027-01-02 20:23:19 IST",
+        "updated_at_ist": "2027-01-02 20:23:22 IST",
+        "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/53313484418"
       }
     },
     {
@@ -1615,15 +1615,27 @@
   },
   "workflows": [
     {
-      "id": 53265132518,
+      "id": 53313484418,
       "name": "Hourly Dashboard Updater",
       "file": "update-dashboard.yml",
       "status": "in_progress",
       "conclusion": null,
       "event": "schedule",
+      "created_at": "2027-01-02T14:53:19Z",
+      "created_at_ist": "2027-01-02 20:23:19 IST",
+      "updated_at_ist": "2027-01-02 20:23:22 IST",
+      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/53313484418"
+    },
+    {
+      "id": 53265132518,
+      "name": "Hourly Dashboard Updater",
+      "file": "update-dashboard.yml",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
       "created_at": "2027-01-02T07:17:05Z",
       "created_at_ist": "2027-01-02 12:47:05 IST",
-      "updated_at_ist": "2027-01-02 12:47:09 IST",
+      "updated_at_ist": "2027-01-02 12:47:18 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/53265132518"
     },
     {
@@ -1781,18 +1793,6 @@
       "created_at_ist": "2026-12-29 23:51:34 IST",
       "updated_at_ist": "2026-12-29 23:51:50 IST",
       "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52584659798"
-    },
-    {
-      "id": 52497854592,
-      "name": "Hourly Dashboard Updater",
-      "file": "update-dashboard.yml",
-      "status": "completed",
-      "conclusion": "success",
-      "event": "schedule",
-      "created_at": "2026-12-29T10:08:36Z",
-      "created_at_ist": "2026-12-29 15:38:36 IST",
-      "updated_at_ist": "2026-12-29 15:38:54 IST",
-      "html_url": "https://github.com/DonGamer9107/shorts-factory/actions/runs/52497854592"
     }
   ],
   "releases": [
@@ -2428,6 +2428,15 @@
   ],
   "commits": [
     {
+      "sha": "09a8956bf52995c8cd06eeaf950014047cf032a9",
+      "short_sha": "09a8956",
+      "date_iso": "2027-01-02T07:17:14Z",
+      "date_ist": "2027-01-02 12:47:14 IST",
+      "author": "shorts-factory-bot",
+      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/09a8956bf52995c8cd06eeaf950014047cf032a9"
+    },
+    {
       "sha": "a51431182bba8008bac1e75a3f71db1a7ed85ffc",
       "short_sha": "a514311",
       "date_iso": "2027-01-02T00:19:42Z",
@@ -2642,18 +2651,17 @@
       "author": "shorts-factory-bot",
       "subject": "chore(dashboard): hourly status snapshot [skip ci]",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/7d34d641b5f8fd5df1fb47f43b94b6f27a4a7043"
-    },
-    {
-      "sha": "f4f03bd6a875f9522e924ad669d8511bd1495236",
-      "short_sha": "f4f03bd",
-      "date_iso": "2026-12-26T19:10:32Z",
-      "date_ist": "2026-12-27 00:40:32 IST",
-      "author": "shorts-factory-bot",
-      "subject": "chore(dashboard): hourly status snapshot [skip ci]",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/f4f03bd6a875f9522e924ad669d8511bd1495236"
     }
   ],
   "updates_feed": [
+    {
+      "kind": "commit",
+      "timestamp": "2027-01-02T07:17:14Z",
+      "timestamp_ist": "2027-01-02 12:47:14 IST",
+      "title": "chore(dashboard): hourly status snapshot [skip ci]",
+      "detail": "09a8956 · shorts-factory-bot",
+      "url": "https://github.com/DonGamer9107/shorts-factory/commit/09a8956bf52995c8cd06eeaf950014047cf032a9"
+    },
     {
       "kind": "commit",
       "timestamp": "2027-01-02T00:19:42Z",
@@ -2765,14 +2773,6 @@
       "title": "chore(dashboard): hourly status snapshot [skip ci]",
       "detail": "3e1f4b5 · shorts-factory-bot",
       "url": "https://github.com/DonGamer9107/shorts-factory/commit/3e1f4b5f0ce148217ec47ff0d2d1af9219f41b86"
-    },
-    {
-      "kind": "commit",
-      "timestamp": "2026-12-29T02:38:57Z",
-      "timestamp_ist": "2026-12-29 08:08:57 IST",
-      "title": "chore(dashboard): hourly status snapshot [skip ci]",
-      "detail": "c1c9dad · shorts-factory-bot",
-      "url": "https://github.com/DonGamer9107/shorts-factory/commit/c1c9dadd6acb5d50967b6040f69be6fd77330f66"
     },
     {
       "kind": "release",
